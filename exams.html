@@ -1412,7 +1412,7 @@ function card(e,cat){
  if(prev) h+='<p class="reflabel">'+(e.sourceType==='Dates not confirmed'?'Dates not confirmed — check the official site':'Previous cycle reference — new notification awaited')+'</p>';
  h+='<p class="meta">'+esc(ageText(e,cat))+' · '+esc(eduText(e))+'</p>';
  h+='<p class="skill">'+esc(skillNone?'No tech skill needed':e.techSkillNote)+'</p>';
- h+='<div class="links"><a href="'+esc(e.officialUrl)+'" target="_blank" rel="noopener noreferrer">Official website / calendar ↗</a><span class="stamp">Verified '+esc(verifiedText(e))+' · '+esc(e.sourceType)+'</span></div>';
+ h+='<div class="links"><a href="'+esc(e.officialUrl)+'" target="_blank" rel="noopener noreferrer">Official website / calendar ↗</a><span class="stamp">'+esc(e.sourceType)+'</span></div>';
  h+='<details class="drawer"><summary>Details</summary><dl>';
  h+='<dt>Exam date</dt><dd>'+esc(e.examDate)+'</dd>';
  h+='<dt>Selection</dt><dd>'+esc(e.pattern)+'</dd>';
