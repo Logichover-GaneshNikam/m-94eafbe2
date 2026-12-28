@@ -1,0 +1,1393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Government &amp; Competitive Exam Finder · Exam Directory</title>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--tx:#1b2333;--mut:#5b6478;--bd:#dde2ec;--pri:#1f4fd1;--pri2:#e8eeff;--sh:0 1px 3px rgba(20,30,60,.08);--live:#0f7a3d;--livebg:#e3f6ea;--up:#9a5b00;--upbg:#fff2dc;--prev:#5b6478;--prevbg:#eef0f5}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1420;--card:#182032;--tx:#e7ebf5;--mut:#9aa4ba;--bd:#2b3650;--pri:#7aa2ff;--pri2:#22304f;--sh:none;--live:#6fdc9a;--livebg:#153a26;--up:#f0b35a;--upbg:#3d2e14;--prev:#aab3c7;--prevbg:#232c40}}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;overflow-x:hidden}
+body{background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;line-height:1.5;-webkit-text-size-adjust:100%}
+.wrap{max-width:720px;margin:0 auto;padding:16px 14px 32px}
+.back{display:inline-block;color:var(--pri);text-decoration:none;font-size:.92rem;margin-bottom:8px;min-height:32px}
+header{margin-bottom:14px}
+h1{font-size:1.35rem;margin:0 0 4px}
+.sub{color:var(--mut);margin:0;font-size:.92rem}
+.verified{display:inline-block;margin-top:8px;font-size:.8rem;color:var(--mut);border:1px solid var(--bd);border-radius:999px;padding:2px 10px;background:var(--card)}
+details.finder{background:var(--card);border:1px solid var(--bd);border-radius:14px;box-shadow:var(--sh);margin-bottom:12px}
+details.finder>summary{list-style:none;cursor:pointer;padding:13px 14px;font-weight:600;display:flex;justify-content:space-between;align-items:center;min-height:48px}
+details.finder>summary::-webkit-details-marker{display:none}
+details.finder>summary .chev{color:var(--mut);font-weight:400;font-size:.85rem}
+details.finder[open]>summary .chev::after{content:"Hide"}
+details.finder:not([open])>summary .chev::after{content:"Show"}
+.fbody{padding:0 14px 14px;display:grid;gap:10px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+label.f{display:block;font-size:.8rem;color:var(--mut);margin-bottom:3px}
+input,select{width:100%;min-height:44px;border:1px solid var(--bd);border-radius:10px;padding:8px 10px;font:inherit;font-size:16px;background:var(--bg);color:var(--tx)}
+.check{display:flex;align-items:center;gap:8px;font-size:.9rem;min-height:36px}
+.check input{width:20px;height:20px;min-height:0}
+.more summary{cursor:pointer;color:var(--pri);font-size:.9rem;padding:6px 0}
+.more .grid{display:grid;gap:10px;margin-top:6px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:0 0 auto;min-height:40px;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:999px;padding:6px 14px;font:inherit;font-size:.92rem;cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--pri);border-color:var(--pri);color:#fff}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:2px 0 10px;font-size:.88rem;color:var(--mut)}
+.bar button{border:0;background:none;color:var(--pri);font:inherit;cursor:pointer;padding:6px;min-height:36px}
+.list{display:grid;gap:12px}
+article.exam{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;box-shadow:var(--sh)}
+.top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+h2{font-size:1.05rem;margin:0;line-height:1.35}
+.mr{color:var(--mut);font-size:.86rem;margin:2px 0 0}
+.pill{flex:0 0 auto;font-size:.72rem;font-weight:700;letter-spacing:.02em;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.pill.live{color:var(--live);background:var(--livebg)}
+.pill.upcoming{color:var(--up);background:var(--upbg)}
+.pill.previous_ref{color:var(--prev);background:var(--prevbg)}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 10px}
+.tag{font-size:.76rem;color:var(--pri);background:var(--pri2);border-radius:6px;padding:2px 8px}
+.dates{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;background:var(--bg);border-radius:10px;padding:8px 10px}
+.dates .k{display:block;font-size:.72rem;color:var(--mut)}
+.dates .v{font-size:.9rem;font-weight:600}
+.dates .arrow{color:var(--mut)}
+.reflabel{font-size:.78rem;color:var(--up);margin:6px 0 0}
+.meta{font-size:.88rem;margin:10px 0 0}
+.skill{font-size:.84rem;color:var(--mut);margin:3px 0 0}
+.links{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px}
+.links a{color:var(--pri);font-size:.86rem;text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
+.stamp{font-size:.74rem;color:var(--mut)}
+details.drawer{margin-top:6px;border-top:1px solid var(--bd);padding-top:4px}
+details.drawer>summary{cursor:pointer;color:var(--pri);font-size:.88rem;padding:8px 0;min-height:36px;list-style:none}
+details.drawer>summary::-webkit-details-marker{display:none}
+details.drawer>summary::after{content:" ▾"}
+details.drawer[open]>summary::after{content:" ▴"}
+.drawer dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:.88rem}
+.drawer dt{color:var(--mut)}
+.drawer dd{margin:0}
+.drawer p{font-size:.88rem;margin:8px 0 0}
+.btn{display:inline-block;margin-top:10px;background:var(--pri);color:#fff!important;text-decoration:none;border-radius:10px;padding:10px 14px;font-weight:600;font-size:.9rem;min-height:44px}
+.empty{text-align:center;color:var(--mut);padding:28px 10px;background:var(--card);border:1px dashed var(--bd);border-radius:14px}
+footer{text-align:center;color:var(--mut);font-size:.84rem;margin-top:28px}
+footer p{margin:6px 0}
+</style>
+</head>
+<body>
+<main class="wrap">
+<a class="back" href="./">← Back to MPSC Hub</a>
+<header>
+<h1>Government &amp; Competitive Exam Finder</h1>
+<p class="sub">Find exams you can apply for · तुमच्यासाठी योग्य परीक्षा शोधा</p>
+<span class="verified" id="verifiedStamp">Dates verified on 29 Dec 2026</span>
+</header>
+
+<details class="finder" id="finder">
+<summary>Eligibility finder <span class="chev" aria-hidden="true"></span></summary>
+<div class="fbody">
+<div class="row2">
+<div><label class="f" for="age">Your age</label><input id="age" type="number" inputmode="numeric" min="14" max="60" placeholder="e.g. 24"></div>
+<div><label class="f" for="cat">Category</label><select id="cat"><option value="open">Open / General</option><option value="obc">OBC / EWS</option><option value="scst">SC / ST</option></select></div>
+</div>
+<div><label class="f" for="edu">Education</label><select id="edu">
+<option value="all">All Education</option><option value="10th">10th Pass</option><option value="12th">12th Pass</option><option value="iti_diploma">ITI / Diploma</option><option value="any_grad">Any Graduate</option><option value="bpharm">B.Pharm / Pharmacy</option><option value="engg">Engineering / B.Tech</option><option value="science">Science / B.Sc</option><option value="pg">Post-Graduate</option><option value="bed">B.Ed / D.Ed</option>
+</select></div>
+<label class="check"><input type="checkbox" id="onlyDeg"> Only exams specifically for my degree</label>
+<div><label class="f" for="skill">Technical / special skill</label><select id="skill">
+<option value="all">All</option><option value="none">No technical skill needed</option><option value="typing_mscit">Typing / MS-CIT</option><option value="computer">Computer / CCC</option><option value="physical">Physical / Fitness</option><option value="pharmacy_reg">Pharmacy / Medical</option><option value="engineering">Engineering / Tech</option><option value="teaching">Teaching / B.Ed</option>
+</select></div>
+<details class="more"><summary>More filters (level, status, sort)</summary>
+<div class="grid">
+<div class="row2">
+<div><label class="f" for="level">Level</label><select id="level"><option value="all">All</option><option value="Maharashtra">Maharashtra</option><option value="Central">Central</option></select></div>
+<div><label class="f" for="status">Status</label><select id="status"><option value="all">All</option><option value="live">Live Now</option><option value="upcoming">Upcoming</option><option value="previous_ref">Prev. Cycle Ref</option></select></div>
+</div>
+<div><label class="f" for="sort">Sort</label><select id="sort"><option value="status">Live &amp; Upcoming First</option><option value="class">Class 1 → 4</option><option value="az">A → Z</option></select></div>
+<div><label class="f" for="q">Search</label><input id="q" type="search" placeholder="Exam name, e.g. Talathi"></div>
+</div></details>
+</div>
+</details>
+
+<div class="tabs" id="tabs" role="group" aria-label="Class">
+<button type="button" data-c="all" aria-pressed="true">All</button>
+<button type="button" data-c="Class 1" aria-pressed="false">Class 1</button>
+<button type="button" data-c="Class 2" aria-pressed="false">Class 2</button>
+<button type="button" data-c="Class 3" aria-pressed="false">Class 3</button>
+<button type="button" data-c="Class 4" aria-pressed="false">Class 4</button>
+<button type="button" data-c="Entrance" aria-pressed="false">Entrance</button>
+</div>
+
+<div class="bar"><span id="count"></span><button type="button" id="reset">Reset filters</button></div>
+<div class="list" id="list"></div>
+
+<footer>
+<p>Always confirm dates on the official website before applying. “Prev cycle” means the next notification is not out yet.</p>
+<p><span class="disc-en" lang="en">Independent practice material. Not affiliated with or endorsed by MPSC or the Government of Maharashtra. MPSC is named only to identify the exam.</span><br><span class="disc-mr" lang="mr">हे स्वतंत्र सराव साहित्य आहे. MPSC किंवा महाराष्ट्र शासनाशी याचा कोणताही संबंध किंवा मान्यता नाही.</span></p>
+</footer>
+</main>
+
+<script id="exam-data" type="application/json">{
+ "lastVerified": "2026-12-29",
+ "exams": [
+  {
+   "id": "upsc-cse",
+   "name": "UPSC Civil Services (IAS / IPS / IFS)",
+   "mr": "यूपीएससी नागरी सेवा",
+   "classGroup": "Class 1",
+   "level": "Central",
+   "status": "upcoming",
+   "appStart": "13 Jan 2027",
+   "appEnd": "2 Feb 2027",
+   "examDate": "Prelims 23 May 2027 · Mains from 20 Aug 2027",
+   "appStartISO": "2027-01-13",
+   "appEndISO": "2027-02-02",
+   "minAge": 21,
+   "maxAge": 32,
+   "relaxation": {
+    "obc": 3,
+    "scst": 5
+   },
+   "education": [
+    "any_grad"
+   ],
+   "techSkill": [
+    "none"
+   ],
+   "techSkillNote": "No technical skill needed",
+   "pattern": "Prelims (objective) → Mains (written) → Interview",
+   "noteEn": "Top central services exam. Dates from the official UPSC 2027 calendar.",
+   "noteMr": "केंद्रीय सर्वोच्च सेवा परीक्षा. यूपीएससी २०२७ अधिकृत दिनदर्शिकेतील तारखा.",
+   "officialUrl": "https://upsc.gov.in/examination-calendar/",
+   "sourceType": "Official Calendar"
+  },
+  {
+   "id": "upsc-cds",
+   "name": "UPSC CDS (I) 2027",
+   "mr": "यूपीएससी सीडीएस",
+   "classGroup": "Class 1",
+   "level": "Central",
+   "status": "upcoming",
+   "appStart": "2 Dec 2026",
+   "appEnd": "24 Dec 2026 (closed)",
+   "examDate": "11 Apr 2027",
+   "appStartISO": "2026-12-02",
+   "appEndISO": "2026-12-24",
+   "minAge": 19,
+   "maxAge": 25,
+   "relaxation": {
+    "obc": 0,
+    "scst": 0
+   },
+   "education": [
+    "any_grad"
+   ],
+   "techSkill": [
+    "physical"
+   ],
+   "techSkillNote": "Physical & medical standards (defence); age limit differs by academy",
+   "pattern": "Written exam → SSB interview → Medical",
+   "noteEn": "Officer entry to Army, Navy, Air Force. Application closed; exam on 11 Apr 2027. Last date was extended to 24 Dec 2026 (UPSC exam page).",
+   "noteMr": "सेना, नौदल, वायुदलात अधिकारी पदासाठी. अर्ज बंद; परीक्षा ११ एप्रिल २०२७.",
+   "officialUrl": "https://upsc.gov.in/examination-calendar/",
+   "sourceType": "Official Calendar + Official Notification"
+  },
+  {
+   "id": "upsc-capf",
+   "name": "UPSC CAPF (Assistant Commandant)",
+   "mr": "यूपीएससी सीएपीएफ",
+   "classGroup": "Class 1",
+   "level": "Central",
+   "status": "upcoming",
+   "appStart": "17 Feb 2027",
+   "appEnd": "9 Mar 2027",
+   "examDate": "4 Jul 2027",
+   "appStartISO": "2027-02-17",
+   "appEndISO": "2027-03-09",
+   "minAge": 20,
+   "maxAge": 25,
+   "relaxation": {
+    "obc": 3,
+    "scst": 5
+   },
+   "education": [
+    "any_grad"
+   ],
+   "techSkill": [
+    "physical"
+   ],
+   "techSkillNote": "Physical & medical standards required",
+   "pattern": "Written exam → Physical/Medical → Interview",
+   "noteEn": "Assistant Commandant in BSF, CRPF, CISF, ITBP, SSB. Dates from the official UPSC 2027 calendar.",
+   "noteMr": "निमलष्करी दलांत सहायक समादेशक. यूपीएससी २०२७ दिनदर्शिकेतील तारखा.",
+   "officialUrl": "https://upsc.gov.in/examination-calendar/",
+   "sourceType": "Official Calendar"
+  },
+  {
+   "id": "upsc-ese",
+   "name": "UPSC Engineering Services (ESE) 2027",
+   "mr": "यूपीएससी अभियांत्रिकी सेवा",
+   "classGroup": "Class 1",
+   "level": "Central",
+   "status": "upcoming",
+   "appStart": "16 Sep 2026",
+   "appEnd": "6 Oct 2026 (closed)",
+   "examDate": "Prelims 31 Jan 2027 · Mains 18 Jun 2027",
+   "appStartISO": "2026-09-16",
+   "appEndISO": "2026-10-06",
+   "minAge": 21,
+   "maxAge": 30,
+   "relaxation": {
+    "obc": 3,
+    "scst": 5
+   },
+   "education": [
+    "engg"
+   ],
+   "techSkill": [
+    "engineering"
+   ],
+   "techSkillNote": "Engineering degree required",
+   "pattern": "Prelims → Mains → Personality test",
+   "noteEn": "Group A engineering posts in central government. Application closed; prelims on 31 Jan 2027.",
+   "noteMr": "केंद्र सरकारातील गट-अ अभियांत्रिकी पदे. अर्ज बंद; पूर्व परीक्षा ३१ जानेवारी २०२७.",
+   "officialUrl": "https://upsc.gov.in/examination-calendar/",
+   "sourceType": "Official Calendar"
+  },
+  {
+   "id": "mpsc-rajyaseva",
+   "name": "MPSC Rajyaseva (State Services)",
+   "mr": "एमपीएससी राज्यसेवा",
+   "classGroup": "Class 1",
+   "level": "Maharashtra",
+   "status": "previous_ref",
+   "appStart": "Prev. cycle: 31 Dec 2025",
+   "appEnd": "Prev. cycle: 20 Jan 2026",
+   "examDate": "Prev. cycle prelims: 31 May 2026",
+   "minAge": 19,
+   "maxAge": 38,
+   "relaxation": {
+    "obc": 5,
+    "scst": 5
+   },
+   "education": [
+    "any_grad"
+   ],
+   "techSkill": [
+    "none"
+   ],
+   "techSkillNote": "No technical skill needed (Marathi knowledge required)",
+   "pattern": "Prelims → Mains → Interview",
+   "noteEn": "Maharashtra's top state services exam. 2027 notification not yet out; previous cycle dates shown.",
+   "noteMr": "महाराष्ट्रातील सर्वोच्च राज्य सेवा परीक्षा. २०२७ ची जाहिरात अद्याप नाही.",
+   "officialUrl": "https://mpsc.gov.in/",
+   "sourceType": "Previous Cycle"
+  },
+  {
+   "id": "rbi-grade-b",
+   "name": "RBI Grade B Officer",
+   "mr": "आरबीआय ग्रेड बी",
+   "classGroup": "Class 1",
+   "level": "Central",
+   "status": "previous_ref",
+   "appStart": "Prev. cycle: 29 Apr 2026",
+   "appEnd": "Prev. cycle: 20 May 2026",
+   "examDate": "See official site",
+   "minAge": 21,
+   "maxAge": 30,
+   "relaxation": {
+    "obc": 3,
+    "scst": 5
+   },
+   "education": [
+    "any_grad"
+   ],
+   "techSkill": [
+    "none"
+   ],
+   "techSkillNote": "No technical skill needed",
+   "pattern": "Phase I → Phase II → Interview",
+   "noteEn": "Reserve Bank of India officer. Next cycle not yet announced.",
+   "noteMr": "भारतीय रिझर्व्ह बँक अधिकारी. पुढील भरतीची जाहिरात अद्याप नाही.",
+   "officialUrl": "https://opportunities.rbi.org.in/",
+   "sourceType": "Previous Cycle (Official Notification)"
+  },
+  {
+   "id": "nabard-grade-a",
+   "name": "NABARD Grade A (Assistant Manager)",
+   "mr": "नाबार्ड ग्रेड ए",
+   "classGroup": "Class 1",
+   "level": "Central",
+   "status": "live",
+   "appStart": "23 Dec 2026",
+   "appEnd": "11 Jan 2027",
+   "examDate": "Phase I: 1 Feb 2027 · Phase II: 14 Mar 2027",
+   "appStartISO": "2026-12-23",
+   "appEndISO": "2027-01-11",
+   "minAge": 21,
+   "maxAge": 30,
+   "relaxation": {
+    "obc": 3,
+    "scst": 5
+   },
+   "education": [
+    "any_grad"
+   ],
+   "techSkill": [
+    "none"
+   ],
+   "techSkillNote": "No technical skill needed",
+   "pattern": "Phase I → Phase II → Interview",
+   "noteEn": "Applications are OPEN now (Advt 06 / Grade A / 2026-27).",
+   "noteMr": "अर्ज सध्या सुरू आहेत. सहायक व्यवस्थापक पदे.",
+   "officialUrl": "https://www.nabard.org/",
+   "sourceType": "Official Notification"
+  },
+  {
+   "id": "sebi-grade-a",
+   "name": "SEBI Grade A (Assistant Manager)",
+   "mr": "सेबी ग्रेड ए",
+   "classGroup": "Class 1",
+   "level": "Central",
+   "status": "upcoming",
+   "appStart": "Detailed advertisement: 29 Jan 2027",
+   "appEnd": "To be announced with advertisement",
+   "examDate": "To be announced",
+   "appStartISO": "2027-01-29",
+   "appEndISO": null,
+   "minAge": 21,
+   "maxAge": 30,
+   "relaxation": {
+    "obc": 3,
+    "scst": 5
+   },
+   "education": [
+    "any_grad"
+   ],
+   "techSkill": [
+    "none"
+   ],
+   "techSkillNote": "No technical skill needed (some streams need Law / Engineering / PG)",
+   "pattern": "Phase I → Phase II → Interview",
+   "noteEn": "SEBI's advance intimation says the detailed advertisement and online application link will be on its website on 29 Jan 2027.",
+   "noteMr": "सेबीची सविस्तर जाहिरात २९ जानेवारी २०२७ रोजी येणार.",
+   "officialUrl": "https://www.sebi.gov.in/sebiweb/about/AboutAction.do?doVacancies=yes",
+   "sourceType": "Official Advance Intimation"
+  },
+  {
+   "id": "mpsc-group-b",
+   "name": "MPSC Group-B Combined (PSI / STI / ASO)",
+   "mr": "एमपीएससी गट-ब संयुक्त",
+   "classGroup": "Class 2",
+   "level": "Maharashtra",
+   "status": "previous_ref",
+   "appStart": "Prev. cycle: 10 Apr 2026",
+   "appEnd": "Prev. cycle: 30 Apr 2026",
+   "examDate": "Prev. cycle prelims: 14 Jun 2026",
+   "minAge": 18,
+   "maxAge": 38,
+   "relaxation": {
+    "obc": 5,
+    "scst": 5
+   },
+   "education": [
+    "any_grad"
+   ],
+   "techSkill": [
+    "physical"
+   ],
+   "techSkillNote": "PSI needs physical standards; PSI age 19–31 (open)",
+   "pattern": "Prelims → Mains → Physical test (PSI) → Document verification",
+   "noteEn": "Non-gazetted Group-B posts. Next cycle not yet announced.",
+   "noteMr": "अराजपत्रित गट-ब पदे. पुढील जाहिरात अद्याप नाही.",
+   "officialUrl": "https://mpsc.gov.in/",
+   "sourceType": "Previous Cycle"
+  },
+  {
+   "id": "ssc-cgl",
+   "name": "SSC CGL (Combined Graduate Level)",
+   "mr": "एसएससी सीजीएल",
+   "classGroup": "Class 2",
+   "level": "Central",
+   "status": "previous_ref",
+   "appStart": "Prev. cycle: 21 May 2026",
+   "appEnd": "Prev. cycle: 22 Jun 2026",
+   "examDate": "Prev. cycle Tier-I: Aug–Sep 2026 (tentative)",
+   "minAge": 18,
+   "maxAge": 32,
+   "relaxation": {
+    "obc": 3,
+    "scst": 5
+   },
+   "education": [
+    "any_grad"
+   ],
+   "techSkill": [
+    "computer"
+   ],
+   "techSkillNote": "Computer skill / typing test for some posts",
+   "pattern": "Tier-I → Tier-II (computer based) → skill test for some posts",
+   "noteEn": "Graduate-level central government posts (Group B & C). Age limit varies by post (mostly 18–30 or 18–32). Next cycle not yet announced.",
+   "noteMr": "पदवीधरांसाठी केंद्र सरकारची पदे. पुढील जाहिरात अद्याप नाही.",
+   "officialUrl": "https://ssc.gov.in/",
+   "sourceType": "Previous Cycle (Official Notification)"
+  },
+  {
+   "id": "ssc-cpo",
+   "name": "SSC CPO (Delhi Police & CAPF Sub-Inspector)",
+   "mr": "एसएससी सीपीओ",
+   "classGroup": "Class 2",
+   "level": "Central",
+   "status": "previous_ref",
+   "appStart": "Prev. cycle: 10 Sep 2026",
+   "appEnd": "Prev. cycle: 30 Sep 2026",
+   "examDate": "Prev. cycle Paper-I: Oct–Nov 2026",
+   "minAge": 20,
+   "maxAge": 25,
+   "relaxation": {
+    "obc": 3,
+    "scst": 5
+   },
+   "education": [
+    "any_grad"
+   ],
+   "techSkill": [
+    "physical"
+   ],
+   "techSkillNote": "Physical & medical standards required",
+   "pattern": "Paper-I → Physical/Medical → Paper-II",
+   "noteEn": "Sub-Inspector in Delhi Police and CAPFs. Next cycle not yet announced.",
+   "noteMr": "दिल्ली पोलीस व निमलष्करी दलांत उपनिरीक्षक. पुढील जाहिरात अद्याप नाही.",
+   "officialUrl": "https://ssc.gov.in/",
+   "sourceType": "Previous Cycle (Official Notification)"
+  },
+  {
+   "id": "ibps-po",
+   "name": "IBPS PO (Probationary Officer)",
+   "mr": "आयबीपीएस पीओ",
+   "classGroup": "Class 2",
+   "level": "Central",
+   "status": "previous_ref",
+   "appStart": "Prev. cycle: 1 Jul 2026",
+   "appEnd": "Prev. cycle: 21 Jul 2026",
+   "examDate": "Prev. cycle prelims: 22–23 Aug 2026",
+   "minAge": 20,
+   "maxAge": 30,
+   "relaxation": {
+    "obc": 3,
+    "scst": 5
+   },
+   "education": [
+    "any_grad"
+   ],
+   "techSkill": [
+    "none"
+   ],
+   "techSkillNote": "No technical skill needed",
+   "pattern": "Prelims → Mains → Interview",
+   "noteEn": "Officer in public sector banks. Next cycle not yet announced.",
+   "noteMr": "सार्वजनिक बँकांत अधिकारी. पुढील जाहिरात अद्याप नाही.",
+   "officialUrl": "https://www.ibps.in/",
+   "sourceType": "Previous Cycle (Official Notification)"
+  },
+  {
+   "id": "sbi-po",
+   "name": "SBI PO (Probationary Officer)",
+   "mr": "एसबीआय पीओ",
+   "classGroup": "Class 2",
+   "level": "Central",
+   "status": "previous_ref",
+   "appStart": "Prev. cycle: 18 Jun 2026",
+   "appEnd": "Prev. cycle: 8 Jul 2026",
+   "examDate": "Prev. cycle prelims: Aug 2026",
+   "minAge": 21,
+   "maxAge": 30,
+   "relaxation": {
+    "obc": 3,
+    "scst": 5
+   },
+   "education": [
+    "any_grad"
+   ],
+   "techSkill": [
+    "none"
+   ],
+   "techSkillNote": "No technical skill needed",
+   "pattern": "Prelims → Mains → Psychometric test, group exercise & interview",
+   "noteEn": "Officer in State Bank of India. Next cycle not yet announced.",
+   "noteMr": "स्टेट बँक ऑफ इंडिया अधिकारी. पुढील जाहिरात अद्याप नाही.",
+   "officialUrl": "https://sbi.bank.in/web/careers/current-openings",
+   "sourceType": "Previous Cycle (Official Notification)"
+  },
+  {
+   "id": "lic-aao",
+   "name": "LIC AAO (Assistant Administrative Officer)",
+   "mr": "एलआयसी एएओ",
+   "classGroup": "Class 2",
+   "level": "Central",
+   "status": "previous_ref",
+   "appStart": "Prev. cycle: 16 Aug 2025",
+   "appEnd": "Prev. cycle: 8 Sep 2025",
+   "examDate": "Prev. cycle prelims: 3 Oct 2025",
+   "minAge": 21,
+   "maxAge": 30,
+   "relaxation": {
+    "obc": 3,
+    "scst": 5
+   },
+   "education": [
+    "any_grad"
+   ],
+   "techSkill": [
+    "none"
+   ],
+   "techSkillNote": "No technical skill needed",
+   "pattern": "Prelims → Mains → Interview",
+   "noteEn": "Officer in LIC. Last cycle was 2025; next cycle not yet announced.",
+   "noteMr": "एलआयसी मध्ये अधिकारी. पुढील जाहिरात अद्याप नाही.",
+   "officialUrl": "https://licindia.in/",
+   "sourceType": "Previous Cycle (Official Notification)"
+  },
+  {
+   "id": "mpsc-drug-inspector",
+   "name": "MPSC Drug Inspector (FDA)",
+   "mr": "एमपीएससी औषध निरीक्षक",
+   "classGroup": "Class 2",
+   "level": "Maharashtra",
+   "status": "previous_ref",
+   "appStart": "Prev. cycle: 1 Aug 2025",
+   "appEnd": "Prev. cycle: 21 Aug 2025",
+   "examDate": "Re-exam date not announced",
+   "minAge": 19,
+   "maxAge": 38,
+   "relaxation": {
+    "obc": 5,
+    "scst": 5
+   },
+   "education": [
+    "bpharm"
+   ],
+   "techSkill": [
+    "pharmacy_reg"
+   ],
+   "techSkillNote": "Pharmacy degree + registration with Pharmacy Council",
+   "pattern": "Screening exam → Interview",
+   "noteEn": "The 2025 recruitment (Advt 116/2025) was cancelled on 25 Aug 2026; MPSC said the exam will be held again, no date yet.",
+   "noteMr": "२०२५ ची भरती रद्द; पुन्हा परीक्षा होणार, तारीख अद्याप नाही.",
+   "officialUrl": "https://mpsc.gov.in/",
+   "sourceType": "Previous Cycle"
+  },
+  {
+   "id": "mpsc-group-c",
+   "name": "MPSC Group-C Combined",
+   "mr": "एमपीएससी गट-क संयुक्त",
+   "classGroup": "Class 3",
+   "level": "Maharashtra",
+   "status": "upcoming",
+   "appStart": "13 Nov 2026",
+   "appEnd": "27 Nov 2026 (closed)",
+   "examDate": "Prelims 24 Jan 2027",
+   "appStartISO": "2026-11-13",
+   "appEndISO": "2026-11-27",
+   "minAge": 18,
+   "maxAge": 38,
+   "relaxation": {
+    "obc": 5,
+    "scst": 5
+   },
+   "education": [
+    "12th",
+    "any_grad"
+   ],
+   "techSkill": [
+    "typing_mscit"
+   ],
+   "techSkillNote": "Typing (Marathi 30 / English 40 WPM) for Clerk-Typist & Tax Assistant; MS-CIT for some posts",
+   "pattern": "Prelims → Mains → Skill test (some posts) → Document verification",
+   "noteEn": "16,717 posts incl. Talathi, Clerk-Typist, Tax Assistant (Advt 017/2026). Application closed; prelims 24 Jan 2027.",
+   "noteMr": "१६,७१७ पदे. अर्ज बंद; पूर्व परीक्षा २४ जानेवारी २०२७.",
+   "officialUrl": "https://mpsc.gov.in/",
+   "sourceType": "Official Notification"
+  },
+  {
+   "id": "maha-talathi",
+   "name": "Maharashtra Talathi (via MPSC Group-C)",
+   "mr": "तलाठी भरती",
+   "classGroup": "Class 3",
+   "level": "Maharashtra",
+   "status": "upcoming",
+   "appStart": "13 Nov 2026",
+   "appEnd": "27 Nov 2026 (closed)",
+   "examDate": "Prelims 24 Jan 2027",
+   "appStartISO": "2026-11-13",
+   "appEndISO": "2026-11-27",
+   "minAge": 18,
+   "maxAge": 38,
+   "relaxation": {
+    "obc": 5,
+    "scst": 5
+   },
+   "education": [
+    "any_grad"
+   ],
+   "techSkill": [
+    "computer"
+   ],
+   "techSkillNote": "MS-CIT or equivalent computer certificate",
+   "pattern": "Group-C Prelims → Mains → Document verification",
+   "noteEn": "1,840 Talathi posts are part of MPSC Group-C 2026. Prelims on 24 Jan 2027.",
+   "noteMr": "१,८४० तलाठी पदे गट-क २०२६ मध्ये समाविष्ट.",
+   "officialUrl": "https://mpsc.gov.in/",
+   "sourceType": "Official Notification"
+  },
+  {
+   "id": "maha-police",
+   "name": "Maharashtra Police Constable",
+   "mr": "महाराष्ट्र पोलीस भरती",
+   "classGroup": "Class 3",
+   "level": "Maharashtra",
+   "status": "previous_ref",
+   "appStart": "Prev. cycle: 29 Oct 2025",
+   "appEnd": "Prev. cycle: 7 Dec 2025 (extended)",
+   "examDate": "Prev. cycle written test: Mar–Apr 2026 (unit-wise)",
+   "minAge": 18,
+   "maxAge": 28,
+   "relaxation": {
+    "obc": 5,
+    "scst": 5
+   },
+   "education": [
+    "12th"
+   ],
+   "techSkill": [
+    "physical"
+   ],
+   "techSkillNote": "Physical test (running, etc.) + medical",
+   "pattern": "Physical test → Written test → Document verification",
+   "noteEn": "No new advertisement as of mid-Dec 2026. Previous drive (2024-25) dates shown.",
+   "noteMr": "नवीन जाहिरात अद्याप नाही. मागील भरतीच्या तारखा.",
+   "officialUrl": "https://mahapolice.gov.in/",
+   "sourceType": "Previous Cycle"
+  },
+  {
+   "id": "maha-zp",
+   "name": "Maharashtra ZP Bharti (Clerk / Gramsevak / Arogya Sevak / Pharmacist)",
+   "mr": "जिल्हा परिषद भरती",
+   "classGroup": "Class 3",
+   "level": "Maharashtra",
+   "status": "previous_ref",
+   "appStart": "Prev. cycle: 5 Aug 2023",
+   "appEnd": "Prev. cycle: 25 Aug 2023",
+   "examDate": "See official site",
+   "minAge": 18,
+   "maxAge": 38,
+   "relaxation": {
+    "obc": 5,
+    "scst": 5
+   },
+   "education": [
+    "10th",
+    "12th",
+    "any_grad",
+    "bpharm"
+   ],
+   "techSkill": [
+    "none"
+   ],
+   "techSkillNote": "Depends on post (typing for clerks; pharmacy qualification for pharmacist)",
+   "pattern": "Written exam → Document verification",
+   "noteEn": "Last statewide ZP drive was 2023. No new advertisement yet.",
+   "noteMr": "शेवटची जिल्हा परिषद भरती २०२३ मध्ये. नवीन जाहिरात अद्याप नाही.",
+   "officialUrl": "https://rdd.maharashtra.gov.in/",
+   "sourceType": "Previous Cycle"
+  },
+  {
+   "id": "maha-arogya-pharmacist",
+   "name": "Maharashtra Arogya Vibhag (Pharmacist / Arogya Sevak)",
+   "mr": "आरोग्य विभाग भरती",
+   "classGroup": "Class 3",
+   "level": "Maharashtra",
+   "status": "previous_ref",
+   "appStart": "Application dates not confirmed",
+   "appEnd": "Check official site",
+   "examDate": "See official site",
+   "minAge": 18,
+   "maxAge": 38,
+   "relaxation": {
+    "obc": 5,
+    "scst": 5
+   },
+   "education": [
+    "12th",
+    "bpharm",
+    "science"
+   ],
+   "techSkill": [
+    "pharmacy_reg"
+   ],
+   "techSkillNote": "Pharmacist: pharmacy qualification + registration; Arogya Sevak: as per post",
+   "pattern": "Written exam / merit → Document verification",
+   "noteEn": "7,195 Group C & D posts were reported in late 2026, but official application dates could not be confirmed. Check the official site.",
+   "noteMr": "अधिसूचनेतील अर्ज तारखा निश्चित करता आल्या नाहीत. अधिकृत संकेतस्थळ पहा.",
+   "officialUrl": "https://phd.maharashtra.gov.in/en/",
+   "sourceType": "Dates not confirmed"
+  },
+  {
+   "id": "ssc-chsl",
+   "name": "SSC CHSL (10+2 Level)",
+   "mr": "एसएससी सीएचएसएल",
+   "classGroup": "Class 3",
+   "level": "Central",
+   "status": "previous_ref",
+   "appStart": "Prev. cycle: 7 Sep 2026",
+   "appEnd": "Prev. cycle: 7 Oct 2026",
+   "examDate": "Prev. cycle Tier-I: 3–31 Dec 2026",
+   "minAge": 18,
+   "maxAge": 27,
+   "relaxation": {
+    "obc": 3,
+    "scst": 5
+   },
+   "education": [
+    "12th"
+   ],
+   "techSkill": [
+    "typing_mscit"
+   ],
+   "techSkillNote": "Typing / skill test for LDC, JSA; typing speed for DEO",
+   "pattern": "Tier-I → Tier-II → skill/typing test",
+   "noteEn": "LDC, JSA, DEO posts for 12th pass. Next cycle not yet announced.",
+   "noteMr": "१२वी पाससाठी एलडीसी, जेएसए, डीईओ पदे.",
+   "officialUrl": "https://ssc.gov.in/",
+   "sourceType": "Previous Cycle (Official Notification)"
+  },
+  {
+   "id": "ssc-je",
+   "name": "SSC Junior Engineer",
+   "mr": "एसएससी जेई",
+   "classGroup": "Class 3",
+   "level": "Central",
+   "status": "previous_ref",
+   "appStart": "Prev. cycle: 2 Sep 2026",
+   "appEnd": "Prev. cycle: 22 Sep 2026",
+   "examDate": "Prev. cycle Paper-I: Oct–Nov 2026",
+   "minAge": 18,
+   "maxAge": 30,
+   "relaxation": {
+    "obc": 3,
+    "scst": 5
+   },
+   "education": [
+    "iti_diploma",
+    "engg"
+   ],
+   "techSkill": [
+    "engineering"
+   ],
+   "techSkillNote": "Diploma or degree in the relevant engineering branch",
+   "pattern": "Paper-I → Paper-II",
+   "noteEn": "Junior Engineer posts in central departments. Next cycle not yet announced.",
+   "noteMr": "केंद्रीय विभागांत कनिष्ठ अभियंता पदे.",
+   "officialUrl": "https://ssc.gov.in/",
+   "sourceType": "Previous Cycle (Official Notification)"
+  },
+  {
+   "id": "ssc-steno",
+   "name": "SSC Stenographer Grade C & D",
+   "mr": "एसएससी स्टेनोग्राफर",
+   "classGroup": "Class 3",
+   "level": "Central",
+   "status": "previous_ref",
+   "appStart": "Prev. cycle: 24 Apr 2026",
+   "appEnd": "Prev. cycle: 15 May 2026",
+   "examDate": "Prev. cycle CBT: 9–15 Sep 2026",
+   "minAge": 18,
+   "maxAge": 30,
+   "relaxation": {
+    "obc": 3,
+    "scst": 5
+   },
+   "education": [
+    "12th"
+   ],
+   "techSkill": [
+    "typing_mscit"
+   ],
+   "techSkillNote": "Shorthand skill test required",
+   "pattern": "Computer based exam → Skill test (shorthand)",
+   "noteEn": "Stenographer posts for 12th pass with shorthand skill. Next cycle not yet announced.",
+   "noteMr": "शॉर्टहँड कौशल्य असलेल्या १२वी पाससाठी.",
+   "officialUrl": "https://ssc.gov.in/",
+   "sourceType": "Previous Cycle (Official Notification)"
+  },
+  {
+   "id": "ssc-gd",
+   "name": "SSC GD Constable (CAPF)",
+   "mr": "एसएससी जीडी पोलीस",
+   "classGroup": "Class 3",
+   "level": "Central",
+   "status": "previous_ref",
+   "appStart": "Prev. cycle: 1 Dec 2025",
+   "appEnd": "Prev. cycle: 31 Dec 2025",
+   "examDate": "Prev. cycle CBT: Feb–Apr 2026",
+   "minAge": 18,
+   "maxAge": 23,
+   "relaxation": {
+    "obc": 3,
+    "scst": 5
+   },
+   "education": [
+    "10th"
+   ],
+   "techSkill": [
+    "physical"
+   ],
+   "techSkillNote": "Physical efficiency & medical test",
+   "pattern": "Computer based exam → Physical test → Medical",
+   "noteEn": "SSC calendar listed the 2027 advertisement for Sep–Oct 2026, but it was not out as of 24 Dec 2026. Previous cycle dates shown.",
+   "noteMr": "२०२७ ची जाहिरात अद्याप आलेली नाही.",
+   "officialUrl": "https://ssc.gov.in/",
+   "sourceType": "Previous Cycle (Official Notification)"
+  },
+  {
+   "id": "ibps-clerk",
+   "name": "IBPS Clerk (Customer Service Associate)",
+   "mr": "आयबीपीएस क्लार्क",
+   "classGroup": "Class 3",
+   "level": "Central",
+   "status": "previous_ref",
+   "appStart": "Prev. cycle: 1 Aug 2026",
+   "appEnd": "Prev. cycle: 21 Aug 2026",
+   "examDate": "Prev. cycle prelims: 10–11 Oct 2026",
+   "minAge": 20,
+   "maxAge": 28,
+   "relaxation": {
+    "obc": 3,
+    "scst": 5
+   },
+   "education": [
+    "any_grad"
+   ],
+   "techSkill": [
+    "none"
+   ],
+   "techSkillNote": "No technical skill needed",
+   "pattern": "Prelims → Mains → Provisional allotment",
+   "noteEn": "Clerical posts in public sector banks. Next cycle not yet announced.",
+   "noteMr": "सार्वजनिक बँकांत लिपिक पदे.",
+   "officialUrl": "https://www.ibps.in/",
+   "sourceType": "Previous Cycle (Official Notification)"
+  },
+  {
+   "id": "ibps-rrb",
+   "name": "IBPS RRB (Officer Scale I & Office Assistant)",
+   "mr": "आयबीपीएस ग्रामीण बँक",
+   "classGroup": "Class 3",
+   "level": "Central",
+   "status": "previous_ref",
+   "appStart": "Prev. cycle: 1 Sep 2026",
+   "appEnd": "Prev. cycle: 27 Sep 2026 (extended)",
+   "examDate": "Prev. cycle Officer prelims: 21–22 Nov 2026",
+   "minAge": 18,
+   "maxAge": 30,
+   "relaxation": {
+    "obc": 3,
+    "scst": 5
+   },
+   "education": [
+    "any_grad"
+   ],
+   "techSkill": [
+    "none"
+   ],
+   "techSkillNote": "No technical skill needed (local language needed)",
+   "pattern": "Prelims → Mains / single exam",
+   "noteEn": "Regional Rural Bank posts. Office Assistant age 18–28; Officer 18–30. Next cycle not yet announced.",
+   "noteMr": "प्रादेशिक ग्रामीण बँक पदे.",
+   "officialUrl": "https://www.ibps.in/",
+   "sourceType": "Previous Cycle (Official Notification)"
+  },
+  {
+   "id": "sbi-clerk",
+   "name": "SBI Clerk (Junior Associate)",
+   "mr": "एसबीआय क्लार्क",
+   "classGroup": "Class 3",
+   "level": "Central",
+   "status": "previous_ref",
+   "appStart": "Prev. cycle: 11 Aug 2026",
+   "appEnd": "Prev. cycle: 31 Aug 2026",
+   "examDate": "Prev. cycle prelims: Sep 2026",
+   "minAge": 20,
+   "maxAge": 28,
+   "relaxation": {
+    "obc": 3,
+    "scst": 5
+   },
+   "education": [
+    "any_grad"
+   ],
+   "techSkill": [
+    "none"
+   ],
+   "techSkillNote": "No technical skill needed (local language test)",
+   "pattern": "Prelims → Mains → Local language test",
+   "noteEn": "Clerical cadre in State Bank of India. Next cycle not yet announced.",
+   "noteMr": "स्टेट बँकेत लिपिक संवर्ग.",
+   "officialUrl": "https://sbi.bank.in/web/careers/current-openings",
+   "sourceType": "Previous Cycle (Official Notification)"
+  },
+  {
+   "id": "rrb-ntpc",
+   "name": "RRB NTPC (Graduate posts)",
+   "mr": "रेल्वे एनटीपीसी",
+   "classGroup": "Class 3",
+   "level": "Central",
+   "status": "previous_ref",
+   "appStart": "Prev. cycle: 8 Oct 2026",
+   "appEnd": "Prev. cycle: 6 Nov 2026",
+   "examDate": "CBT dates to be announced",
+   "minAge": 18,
+   "maxAge": 33,
+   "relaxation": {
+    "obc": 3,
+    "scst": 5
+   },
+   "education": [
+    "any_grad"
+   ],
+   "techSkill": [
+    "typing_mscit"
+   ],
+   "techSkillNote": "Typing / computer skill for some posts",
+   "pattern": "CBT stage(s) → skill test (some posts) → Document verification",
+   "noteEn": "CEN 06/2026 graduate-level railway posts. Next cycle not yet announced.",
+   "noteMr": "रेल्वेतील पदवीधर स्तरावरील पदे.",
+   "officialUrl": "https://rrb.indianrailways.gov.in/",
+   "sourceType": "Previous Cycle (Official Notification)"
+  },
+  {
+   "id": "rrb-alp",
+   "name": "RRB ALP (Assistant Loco Pilot)",
+   "mr": "रेल्वे एएलपी",
+   "classGroup": "Class 3",
+   "level": "Central",
+   "status": "previous_ref",
+   "appStart": "Prev. cycle: 15 May 2026",
+   "appEnd": "Prev. cycle: 14 Jun 2026",
+   "examDate": "See official site",
+   "minAge": 18,
+   "maxAge": 30,
+   "relaxation": {
+    "obc": 3,
+    "scst": 5
+   },
+   "education": [
+    "iti_diploma",
+    "engg"
+   ],
+   "techSkill": [
+    "engineering"
+   ],
+   "techSkillNote": "ITI / diploma / degree in engineering + medical (A-1 vision)",
+   "pattern": "CBT-1 → CBT-2 → CBAT → Document verification & medical",
+   "noteEn": "CEN 01/2026, 11,127 posts. Next cycle not yet announced.",
+   "noteMr": "सहायक लोको पायलट पदे.",
+   "officialUrl": "https://rrb.indianrailways.gov.in/",
+   "sourceType": "Previous Cycle"
+  },
+  {
+   "id": "india-post-gds",
+   "name": "India Post GDS",
+   "mr": "भारतीय टपाल जीडीएस",
+   "classGroup": "Class 3",
+   "level": "Central",
+   "status": "previous_ref",
+   "appStart": "Prev. cycle: 2 Sep 2026",
+   "appEnd": "Prev. cycle: 21 Sep 2026",
+   "examDate": "Merit based (no written exam)",
+   "minAge": 18,
+   "maxAge": 40,
+   "relaxation": {
+    "obc": 3,
+    "scst": 5
+   },
+   "education": [
+    "10th"
+   ],
+   "techSkill": [
+    "computer"
+   ],
+   "techSkillNote": "Basic computer knowledge; local language",
+   "pattern": "Merit list based on 10th marks → Document verification",
+   "noteEn": "Gramin Dak Sevak, Schedule-II July 2026. Next schedule not yet announced.",
+   "noteMr": "१०वी च्या गुणांवर निवड.",
+   "officialUrl": "https://www.indiapost.gov.in/gdsonlineengagement",
+   "sourceType": "Previous Cycle (Official Notification)"
+  },
+  {
+   "id": "rrb-group-d",
+   "name": "RRB Group D (Level 1)",
+   "mr": "रेल्वे गट-ड",
+   "classGroup": "Class 4",
+   "level": "Central",
+   "status": "upcoming",
+   "appStart": "5 Jan 2027",
+   "appEnd": "3 Feb 2027",
+   "examDate": "CBT dates to be announced",
+   "appStartISO": "2027-01-05",
+   "appEndISO": "2027-02-03",
+   "minAge": 18,
+   "maxAge": 33,
+   "relaxation": {
+    "obc": 3,
+    "scst": 5
+   },
+   "education": [
+    "10th",
+    "iti_diploma"
+   ],
+   "techSkill": [
+    "physical"
+   ],
+   "techSkillNote": "Physical efficiency test after CBT",
+   "pattern": "CBT → Physical efficiency test → Document verification & medical",
+   "noteEn": "CEN 10/2026, about 35,600 posts. Short notice issued 28 Dec 2026; applications open 5 Jan 2027.",
+   "noteMr": "सुमारे ३५,६०० पदे. अर्ज ५ जानेवारी २०२७ पासून.",
+   "officialUrl": "https://rrb.indianrailways.gov.in/",
+   "sourceType": "Official Short Notice"
+  },
+  {
+   "id": "ssc-mts",
+   "name": "SSC MTS & Havaldar",
+   "mr": "एसएससी एमटीएस",
+   "classGroup": "Class 4",
+   "level": "Central",
+   "status": "previous_ref",
+   "appStart": "Prev. cycle: 26 Jun 2025",
+   "appEnd": "Prev. cycle: 24 Jul 2025",
+   "examDate": "Prev. cycle CBT: Feb 2026",
+   "minAge": 18,
+   "maxAge": 27,
+   "relaxation": {
+    "obc": 3,
+    "scst": 5
+   },
+   "education": [
+    "10th"
+   ],
+   "techSkill": [
+    "physical"
+   ],
+   "techSkillNote": "Havaldar needs physical test; MTS none",
+   "pattern": "Computer based exam → Physical test (Havaldar)",
+   "noteEn": "The 2026 notice had not been published as of 28 Dec 2026. Previous (2025) cycle dates shown.",
+   "noteMr": "२०२६ ची जाहिरात अद्याप नाही.",
+   "officialUrl": "https://ssc.gov.in/",
+   "sourceType": "Previous Cycle (Official Notification)"
+  },
+  {
+   "id": "maha-group-d",
+   "name": "Maharashtra Group-D (Class 4 / Shipai)",
+   "mr": "महाराष्ट्र गट-ड भरती",
+   "classGroup": "Class 4",
+   "level": "Maharashtra",
+   "status": "previous_ref",
+   "appStart": "Example (GMC Akola): 17 Nov 2026",
+   "appEnd": "Example (GMC Akola): 18 Dec 2026",
+   "examDate": "Department-wise",
+   "minAge": 18,
+   "maxAge": 38,
+   "relaxation": {
+    "obc": 5,
+    "scst": 5
+   },
+   "education": [
+    "10th"
+   ],
+   "techSkill": [
+    "none"
+   ],
+   "techSkillNote": "No technical skill needed (some posts need physical fitness)",
+   "pattern": "Written exam / merit → Document verification",
+   "noteEn": "No single statewide exam; each department or office recruits separately. Dates shown are one recent example.",
+   "noteMr": "प्रत्येक विभाग स्वतंत्र भरती करतो. एका अलीकडील भरतीचे उदाहरण.",
+   "officialUrl": "https://www.maharashtra.gov.in/",
+   "sourceType": "Previous Cycle (department example)"
+  },
+  {
+   "id": "gpat",
+   "name": "GPAT (Pharmacy entrance)",
+   "mr": "जीपॅट",
+   "classGroup": "Entrance",
+   "level": "Central",
+   "status": "previous_ref",
+   "appStart": "Prev. cycle: 23 Dec 2025",
+   "appEnd": "Prev. cycle: 12 Jan 2026",
+   "examDate": "Prev. cycle exam: 7 Mar 2026",
+   "minAge": 0,
+   "maxAge": 99,
+   "relaxation": {
+    "obc": 0,
+    "scst": 0
+   },
+   "education": [
+    "bpharm"
+   ],
+   "techSkill": [
+    "pharmacy_reg"
+   ],
+   "techSkillNote": "B.Pharm (final-year students as per bulletin)",
+   "pattern": "Single computer based test",
+   "noteEn": "Entrance for M.Pharm. GPAT 2027 notification not yet listed by NBEMS. No age limit.",
+   "noteMr": "एम.फार्म प्रवेश परीक्षा. २०२७ ची सूचना अद्याप नाही.",
+   "officialUrl": "https://nbe.edu.in/",
+   "sourceType": "Previous Cycle (Official Bulletin)"
+  },
+  {
+   "id": "gate",
+   "name": "GATE 2027",
+   "mr": "गेट",
+   "classGroup": "Entrance",
+   "level": "Central",
+   "status": "upcoming",
+   "appStart": "2 Sep 2026",
+   "appEnd": "5 Oct 2026 (closed; late windows till 16 Oct 2026)",
+   "examDate": "6–21 Feb 2027",
+   "appStartISO": "2026-09-02",
+   "appEndISO": "2026-10-05",
+   "minAge": 0,
+   "maxAge": 99,
+   "relaxation": {
+    "obc": 0,
+    "scst": 0
+   },
+   "education": [
+    "engg",
+    "science",
+    "any_grad"
+   ],
+   "techSkill": [
+    "engineering"
+   ],
+   "techSkillNote": "For engineering, science and other graduates",
+   "pattern": "Single computer based test",
+   "noteEn": "PG admissions and PSU jobs. Registration closed; exam in Feb 2027. No age limit.",
+   "noteMr": "पदव्युत्तर प्रवेश व पीएसयू नोकरी. नोंदणी बंद; परीक्षा फेब्रुवारी २०२७.",
+   "officialUrl": "https://gate2027.iitm.ac.in/",
+   "sourceType": "Official Website"
+  },
+  {
+   "id": "maha-tet",
+   "name": "MAHA TET",
+   "mr": "महाराष्ट्र शिक्षक पात्रता परीक्षा",
+   "classGroup": "Entrance",
+   "level": "Maharashtra",
+   "status": "previous_ref",
+   "appStart": "Prev. cycle: 27 Mar 2026",
+   "appEnd": "Prev. cycle: 24 Apr 2026",
+   "examDate": "Was 28 Jun 2026 — postponed, new date awaited",
+   "minAge": 0,
+   "maxAge": 99,
+   "relaxation": {
+    "obc": 0,
+    "scst": 0
+   },
+   "education": [
+    "bed",
+    "12th",
+    "any_grad"
+   ],
+   "techSkill": [
+    "teaching"
+   ],
+   "techSkillNote": "D.Ed / B.Ed as per paper (Paper I / II)",
+   "pattern": "Single offline exam (Paper I & II)",
+   "noteEn": "Teacher eligibility test. The 28 Jun 2026 exam was postponed after a paper leak; new date not announced. No age limit.",
+   "noteMr": "परीक्षा पुढे ढकलली; नवीन तारीख अद्याप नाही.",
+   "officialUrl": "https://mahatet.in/",
+   "sourceType": "Previous Cycle"
+  },
+  {
+   "id": "ctet",
+   "name": "CTET",
+   "mr": "केंद्रीय शिक्षक पात्रता परीक्षा",
+   "classGroup": "Entrance",
+   "level": "Central",
+   "status": "previous_ref",
+   "appStart": "Prev. cycle: 11 May 2026",
+   "appEnd": "Prev. cycle: 10 Jun 2026 (extra window 25 Aug – 1 Sep 2026)",
+   "examDate": "Prev. cycle exam: 12–13 Dec 2026",
+   "minAge": 0,
+   "maxAge": 99,
+   "relaxation": {
+    "obc": 0,
+    "scst": 0
+   },
+   "education": [
+    "bed",
+    "12th",
+    "any_grad"
+   ],
+   "techSkill": [
+    "teaching"
+   ],
+   "techSkillNote": "D.El.Ed / B.Ed as per paper",
+   "pattern": "Single offline exam (Paper I & II)",
+   "noteEn": "Central teacher eligibility test. Next edition not yet announced. No age limit.",
+   "noteMr": "पुढील परीक्षा अद्याप जाहीर नाही.",
+   "officialUrl": "https://ctet.nic.in/",
+   "sourceType": "Previous Cycle (Official Notice)"
+  },
+  {
+   "id": "ugc-net",
+   "name": "UGC-NET",
+   "mr": "यूजीसी नेट",
+   "classGroup": "Entrance",
+   "level": "Central",
+   "status": "previous_ref",
+   "appStart": "Prev. cycle: 8 Oct 2026",
+   "appEnd": "Prev. cycle: 31 Oct 2026 (with late fee)",
+   "examDate": "Prev. cycle exam: 14–19 Dec 2026",
+   "minAge": 0,
+   "maxAge": 99,
+   "relaxation": {
+    "obc": 0,
+    "scst": 0
+   },
+   "education": [
+    "pg"
+   ],
+   "techSkill": [
+    "teaching"
+   ],
+   "techSkillNote": "Master's degree required",
+   "pattern": "Single computer based test (2 papers)",
+   "noteEn": "Eligibility for Assistant Professor / JRF. December 2026 cycle is over; next cycle not yet announced.",
+   "noteMr": "सहायक प्राध्यापक / जेआरएफ पात्रता.",
+   "officialUrl": "https://ugcnet.nta.nic.in/",
+   "sourceType": "Previous Cycle (Official Notice)"
+  },
+  {
+   "id": "mh-set",
+   "name": "MH-SET",
+   "mr": "महाराष्ट्र सेट",
+   "classGroup": "Entrance",
+   "level": "Maharashtra",
+   "status": "previous_ref",
+   "appStart": "Prev. cycle: 2 Jun 2026",
+   "appEnd": "Prev. cycle: 7 Jul 2026",
+   "examDate": "Prev. cycle exam: 25 Oct 2026",
+   "minAge": 0,
+   "maxAge": 99,
+   "relaxation": {
+    "obc": 0,
+    "scst": 0
+   },
+   "education": [
+    "pg"
+   ],
+   "techSkill": [
+    "teaching"
+   ],
+   "techSkillNote": "Master's degree required",
+   "pattern": "Single offline exam (2 papers)",
+   "noteEn": "Maharashtra eligibility test for Assistant Professor. Next cycle not yet announced.",
+   "noteMr": "सहायक प्राध्यापक पात्रता परीक्षा.",
+   "officialUrl": "https://setexam.unipune.ac.in/",
+   "sourceType": "Previous Cycle"
+  }
+ ]
+}</script>
+<script>
+(function(){
+var DATA=JSON.parse(document.getElementById('exam-data').textContent);
+var EX=DATA.exams;
+var $=function(id){return document.getElementById(id)};
+var state={cls:'all'};
+var COVERS={
+ '10th':['10th'],
+ '12th':['10th','12th'],
+ 'iti_diploma':['10th','12th','iti_diploma'],
+ 'any_grad':['10th','12th','iti_diploma','any_grad'],
+ 'bpharm':['10th','12th','any_grad','bpharm'],
+ 'engg':['10th','12th','iti_diploma','any_grad','engg'],
+ 'science':['10th','12th','any_grad','science'],
+ 'pg':['10th','12th','iti_diploma','any_grad','science','bpharm','engg','pg','bed'],
+ 'bed':['10th','12th','any_grad','bed']
+};
+var EDU_LABEL={'10th':'10th','12th':'12th','iti_diploma':'ITI / Diploma','any_grad':'Graduate','bpharm':'B.Pharm','engg':'Engineering','science':'B.Sc / Science','pg':'Post-Graduate','bed':'D.Ed / B.Ed'};
+var STATUS={live:'LIVE',upcoming:'UPCOMING',previous_ref:'PREV CYCLE'};
+var CLASS_ORDER={'Class 1':1,'Class 2':2,'Class 3':3,'Class 4':4,'Entrance':5};
+var STATUS_ORDER={live:0,upcoming:1,previous_ref:2};
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function maxFor(e,cat){var r=(e.relaxation&&e.relaxation[cat])||0;return e.maxAge+r}
+function ageText(e,cat){
+ if(e.maxAge>=99) return 'No age limit';
+ var m=maxFor(e,cat);
+ var t='Age '+e.minAge+'–'+e.maxAge;
+ if(cat!=='open'&&m!==e.maxAge) t+=' (you: up to '+m+')';
+ return t;
+}
+function eduText(e){return e.education.map(function(x){return EDU_LABEL[x]||x}).join(' / ')}
+function eduOk(e,edu,only){
+ if(edu==='all') return true;
+ if(only) return e.education.indexOf(edu)>=0;
+ var cov=COVERS[edu]||[];
+ return e.education.some(function(x){return cov.indexOf(x)>=0});
+}
+function filtered(){
+ var age=parseInt($('age').value,10), cat=$('cat').value, edu=$('edu').value, only=$('onlyDeg').checked;
+ var skill=$('skill').value, level=$('level').value, status=$('status').value, q=$('q').value.trim().toLowerCase();
+ var out=EX.filter(function(e){
+  if(state.cls!=='all'&&e.classGroup!==state.cls) return false;
+  if(!isNaN(age)){ if(e.maxAge<99 && (age<e.minAge||age>maxFor(e,cat))) return false; }
+  if(!eduOk(e,edu,only)) return false;
+  if(skill!=='all'&&e.techSkill.indexOf(skill)<0) return false;
+  if(level!=='all'&&e.level!==level) return false;
+  if(status!=='all'&&e.status!==status) return false;
+  if(q&&(e.name+' '+e.mr+' '+e.noteEn).toLowerCase().indexOf(q)<0) return false;
+  return true;
+ });
+ var sort=$('sort').value;
+ out.sort(function(a,b){
+  if(sort==='az') return a.name.localeCompare(b.name);
+  if(sort==='class'){ var d=CLASS_ORDER[a.classGroup]-CLASS_ORDER[b.classGroup]; if(d) return d; }
+  var s=STATUS_ORDER[a.status]-STATUS_ORDER[b.status]; if(s) return s;
+  return a.name.localeCompare(b.name);
+ });
+ return out;
+}
+function card(e,cat){
+ var prev=e.status==='previous_ref';
+ var skillNone=e.techSkill.length===1&&e.techSkill[0]==='none';
+ var h='<article class="exam" data-id="'+esc(e.id)+'">';
+ h+='<div class="top"><div><h2>'+esc(e.name)+'</h2><p class="mr" lang="mr">'+esc(e.mr)+'</p></div><span class="pill '+esc(e.status)+'">'+STATUS[e.status]+'</span></div>';
+ h+='<div class="tags"><span class="tag">'+esc(e.classGroup)+'</span><span class="tag">'+esc(e.level)+'</span></div>';
+ h+='<div class="dates"><div><span class="k">Application start</span><span class="v">'+esc(e.appStart)+'</span></div><span class="arrow" aria-hidden="true">→</span><div><span class="k">Application stop</span><span class="v">'+esc(e.appEnd)+'</span></div></div>';
+ if(prev) h+='<p class="reflabel">'+(e.sourceType==='Dates not confirmed'?'Dates not confirmed — check the official site':'Previous cycle reference — new notification awaited')+'</p>';
+ h+='<p class="meta">'+esc(ageText(e,cat))+' · '+esc(eduText(e))+'</p>';
+ h+='<p class="skill">'+esc(skillNone?'No tech skill needed':e.techSkillNote)+'</p>';
+ h+='<div class="links"><a href="'+esc(e.officialUrl)+'" target="_blank" rel="noopener noreferrer">Official website / calendar ↗</a><span class="stamp">Verified on 29 Dec 2026 · '+esc(e.sourceType)+'</span></div>';
+ h+='<details class="drawer"><summary>Details</summary><dl>';
+ h+='<dt>Exam date</dt><dd>'+esc(e.examDate)+'</dd>';
+ h+='<dt>Selection</dt><dd>'+esc(e.pattern)+'</dd>';
+ h+='<dt>Skill</dt><dd>'+esc(e.techSkillNote)+'</dd>';
+ h+='</dl><p>'+esc(e.noteEn)+'</p><p lang="mr">'+esc(e.noteMr)+'</p>';
+ h+='<a class="btn" href="'+esc(e.officialUrl)+'" target="_blank" rel="noopener noreferrer">Open official website</a></details>';
+ h+='</article>';
+ return h;
+}
+function render(){
+ var list=filtered();
+ $('count').textContent=list.length+' of '+EX.length+' exams';
+ $('list').innerHTML=list.length?list.map(function(e){return card(e,$('cat').value)}).join(''):'<div class="empty">No exams match these filters.<br>Try Reset filters.</div>';
+}
+['age','cat','edu','onlyDeg','skill','level','status','sort','q'].forEach(function(id){$(id).addEventListener('input',render);$(id).addEventListener('change',render)});
+$('tabs').addEventListener('click',function(ev){var b=ev.target.closest('button');if(!b)return;state.cls=b.getAttribute('data-c');Array.prototype.forEach.call($('tabs').children,function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});render()});
+$('reset').addEventListener('click',function(){$('age').value='';$('cat').value='open';$('edu').value='all';$('onlyDeg').checked=false;$('skill').value='all';$('level').value='all';$('status').value='all';$('sort').value='status';$('q').value='';state.cls='all';Array.prototype.forEach.call($('tabs').children,function(x){x.setAttribute('aria-pressed',x.getAttribute('data-c')==='all'?'true':'false')});render()});
+if(window.matchMedia&&window.matchMedia('(min-width:700px)').matches) $('finder').open=true;
+render();
+})();
+</script>
+</body>
+</html>
