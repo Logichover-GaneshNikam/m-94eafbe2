@@ -6,6 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <title>MPSC Group-C / Talathi 2027 · 10 Model Papers · Interactive</title>
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
 <style>
 :root{--navy:#12355b;--navy2:#1d4e89;--saffron:#f28c28;--bg:#f3f5f9;--card:#fff;--line:#e2e8f0;--txt:#0f172a;--mut:#64748b;
 --green:#15803d;--greenbg:#dcfce7;--red:#b91c1c;--redbg:#fee2e2;--blue:#1d4ed8;--bluebg:#dbeafe;--amber:#b45309;--amberbg:#fef3c7;
@@ -136,12 +137,85 @@ footer{color:var(--mut);font-size:12px;text-align:center;padding:18px 10px 30px}
  .row{margin-top:6px}
 }
 @media print{.sticky,.papers,.tools,.navgrid,.actions,.timer{display:none!important}}
+
+:root{color-scheme:light}
+:root[data-theme="dark"]{color-scheme:dark}
+.theme-topbar{display:flex;align-items:center;justify-content:flex-end;gap:10px;margin-bottom:8px}
+.theme-topbar .back{margin:0 auto 0 0;display:inline-flex;align-items:center;min-height:40px}
+.theme-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.theme-heading-text{flex:1;min-width:0}
+#themeToggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:40px;min-width:76px;padding:5px 12px;border:1px solid #c8d0df;border-radius:999px;background:#fff;color:#1b2333;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:13px;font-weight:600;line-height:1.2;white-space:nowrap;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#themeToggle:focus-visible{outline:3px solid #1f4fd1;outline-offset:2px}
+#themeToggle .to-light{display:none}
+:root[data-theme="dark"] #themeToggle .to-light{display:inline}
+:root[data-theme="dark"] #themeToggle .to-dark{display:none}
+:root[data-theme="dark"] #themeToggle{background:#222c42;color:#e7ebf5;border-color:#53617e}
+:root[data-theme="dark"] #themeToggle:focus-visible{outline-color:#a5c0ff}
+@media print{#themeToggle{display:none!important}}
+
+@media screen{
+:root[data-theme="dark"]{--navy:#12355b;--navy2:#1d4e89;--bg:#0f1420;--card:#182032;--line:#3b4863;--txt:#e7ebf5;--mut:#b0bad0;--green:#6ee7a0;--greenbg:#123524;--red:#ff9b9b;--redbg:#431e25;--blue:#8aafff;--bluebg:#22304f;--amber:#fbbf24;--amberbg:#3d3014;--sh:none}
+:root[data-theme="dark"] body{background:var(--bg);color:var(--txt)}
+:root[data-theme="dark"] header.top{background:linear-gradient(135deg,#12355b,#1d4e89);color:#fff;border-bottom:1px solid var(--line)}
+:root[data-theme="dark"] .sticky{background:#0f1420;border-color:var(--line)}
+:root[data-theme="dark"] .modes,:root[data-theme="dark"] .seg{background:#222c42}
+:root[data-theme="dark"] .modes button,:root[data-theme="dark"] .seg button{color:#d0d7e6}
+:root[data-theme="dark"] .modes button[aria-pressed="true"],:root[data-theme="dark"] .seg button[aria-pressed="true"]{background:#34415c;color:#fff}
+:root[data-theme="dark"] .modes button[data-mode="study"][aria-pressed="true"]{background:#6ee7a0;color:#0f1420}
+:root[data-theme="dark"] .modes button[data-mode="practice"][aria-pressed="true"]{background:#8aafff;color:#0f1420}
+:root[data-theme="dark"] .seg.neg button[aria-pressed="true"]{background:#432d18;color:#ffd3a8;outline-color:#f28c28}
+:root[data-theme="dark"] .btn,:root[data-theme="dark"] select,:root[data-theme="dark"] input[type=search]{background:var(--card);border-color:#53617e;color:var(--txt)}
+:root[data-theme="dark"] .btn.primary{background:#f28c28;border-color:#f28c28;color:#0f1420}
+:root[data-theme="dark"] .btn.dark{background:#8aafff;border-color:#8aafff;color:#0f1420}
+:root[data-theme="dark"] .btn.danger{color:var(--red);border-color:#a4545c}
+:root[data-theme="dark"] .compact-line,:root[data-theme="dark"] .timer .t,:root[data-theme="dark"] .qno,:root[data-theme="dark"] .panel h2,:root[data-theme="dark"] .panel h3{color:#a9c5ff}
+:root[data-theme="dark"] .pill,:root[data-theme="dark"] .papers button,:root[data-theme="dark"] .timer,:root[data-theme="dark"] .navgrid{background:var(--card);border-color:var(--line)}
+:root[data-theme="dark"] .papers button{color:var(--txt);border-color:#53617e}
+:root[data-theme="dark"] .papers button[aria-pressed="true"]{background:#8aafff;border-color:#8aafff;color:#0f1420}
+:root[data-theme="dark"] .papers button[aria-pressed="true"] small{color:#0f1420}
+:root[data-theme="dark"] .pill.sc,:root[data-theme="dark"] .stat.big{background:#432d18;border-color:#8c6035}
+:root[data-theme="dark"] .pill.sc b,:root[data-theme="dark"] .stat.big b{color:#ffd3a8}
+:root[data-theme="dark"] .navgrid button{background:#222c42;border-color:#46536e;color:var(--txt)}
+:root[data-theme="dark"] .navgrid button.sel{background:var(--bluebg);border-color:#8aafff;color:#c4d7ff}
+:root[data-theme="dark"] .navgrid button.ok{background:var(--greenbg);border-color:#6ee7a0;color:#a7f3c5}
+:root[data-theme="dark"] .navgrid button.bad{background:var(--redbg);border-color:#ff9b9b;color:#ffc2c2}
+:root[data-theme="dark"] .banner{color:#ffe3a3;border-color:#80652b}
+:root[data-theme="dark"] .banner.info{color:#c4d7ff;border-color:#4c6494}
+:root[data-theme="dark"] .banner.ok{color:#a7f3c5;border-color:#3d805b}
+:root[data-theme="dark"] .chip{background:#292b50;color:#d0ccff}
+:root[data-theme="dark"] .chip.st.ok{background:var(--greenbg);color:#a7f3c5}
+:root[data-theme="dark"] .chip.st.bad{background:var(--redbg);color:#ffc2c2}
+:root[data-theme="dark"] .chip.st.sel{background:var(--bluebg);color:#c4d7ff}
+:root[data-theme="dark"] .qt.e,:root[data-theme="dark"] .opt .ot.e,:root[data-theme="dark"] .formula{color:#c6cfe0}
+:root[data-theme="dark"] .opt{background:var(--card);border-color:#46536e;color:var(--txt)}
+:root[data-theme="dark"] .opt .k{background:#2a354c;color:var(--txt)}
+:root[data-theme="dark"] .opt.correct{background:var(--greenbg);border-color:var(--green)}
+:root[data-theme="dark"] .opt.wrong{background:var(--redbg);border-color:var(--red)}
+:root[data-theme="dark"] .opt.chosen{background:var(--bluebg);border-color:#8aafff}
+:root[data-theme="dark"] .opt.correct .k{background:var(--green);color:#0f1420}
+:root[data-theme="dark"] .opt.wrong .k{background:var(--red);color:#0f1420}
+:root[data-theme="dark"] .opt.chosen .k{background:var(--blue);color:#0f1420}
+:root[data-theme="dark"] .expl{background:#202b40;border-left-color:#8aafff}
+:root[data-theme="dark"] .panel,:root[data-theme="dark"] .stat,:root[data-theme="dark"] th{background:var(--card)}
+:root[data-theme="dark"] .stat,:root[data-theme="dark"] th{background:#222c42;color:var(--txt)}
+:root[data-theme="dark"] .formula{background:#222c42}
+:root[data-theme="dark"] .toast{background:#34415c;color:#fff;border:1px solid #64728e}
+:root[data-theme="dark"] .legend i{border-color:#64728e}
+:root[data-theme="dark"] .legend i[style*="#dcfce7"]{background:var(--greenbg)!important;border-color:var(--green)!important}
+:root[data-theme="dark"] .legend i[style*="#fee2e2"]{background:var(--redbg)!important;border-color:var(--red)!important}
+:root[data-theme="dark"] .legend i[style*="#dbeafe"]{background:var(--bluebg)!important;border-color:var(--blue)!important}
+:root[data-theme="dark"] .legend i[style*="#f8fafc"]{background:var(--card)!important}
+:root[data-theme="dark"] mark{background:#5b4b12;color:#fff6c7}
+:root[data-theme="dark"] a{color:#8aafff}
+}
+@media screen{:root[data-theme="light"] .btn.primary{color:#1b2333}}
+@media screen{:root[data-theme="light"]{--mut:#526077}:root[data-theme="light"] .modes button[data-mode="study"][aria-pressed="true"] small{opacity:1}:root[data-theme="light"] .modes button[data-mode="study"][aria-pressed="true"]{background:#166534}}
 </style>
 </head>
 <body class="lang-both">
 <header class="top"><div class="wrap">
-  <h1>MPSC गट-क / तलाठी पूर्व परीक्षा २०२७ · 10 Model Papers</h1>
-  <div class="sub">१० सराव प्रश्नपत्रिका · 1,000 प्रश्न · मराठी + English · Interactive practice</div>
+  <div class="theme-heading"><div class="theme-heading-text"><h1>MPSC गट-क / तलाठी पूर्व परीक्षा २०२७ · 10 Model Papers</h1>
+  <div class="sub">१० सराव प्रश्नपत्रिका · 1,000 प्रश्न · मराठी + English · Interactive practice</div></div><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark"><span aria-hidden="true">🌙</span> Dark</span><span class="to-light"><span aria-hidden="true">☀️</span> Light</span></button></div>
 </div></header>
 
 <div class="sticky" id="stickyBar"><div class="wrap">
@@ -571,5 +645,23 @@ renderTimer();
 refresh();
 })();
 </script>
+<script id="theme-toggle-script">(function(){
+var root=document.documentElement,b=document.getElementById('themeToggle');
+function apply(t){
+ t=t==='dark'?'dark':'light';
+ root.setAttribute('data-theme',t);root.style.colorScheme=t;
+ var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t);
+ var label=t==='dark'?'Switch to light mode':'Switch to dark mode';
+ b.setAttribute('aria-label',label);b.setAttribute('title',label);
+}
+function saved(){try{return localStorage.getItem('mpsc_hub_theme')==='dark'?'dark':'light'}catch(e){return root.getAttribute('data-theme')||'light'}}
+apply(root.getAttribute('data-theme'));
+b.addEventListener('click',function(){
+ var t=root.getAttribute('data-theme')==='dark'?'light':'dark';
+ apply(t);try{localStorage.setItem('mpsc_hub_theme',t)}catch(e){}
+});
+window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key===null)apply(e.newValue)});
+window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
+})();</script>
 </body>
 </html>

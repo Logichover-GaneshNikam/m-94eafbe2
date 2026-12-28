@@ -4,11 +4,12 @@
 <meta name="robots" content="noindex, nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="light">
 <title>MPSC Group-C / Talathi 2027 · 53-Day Question Bank (5,300 Questions)</title>
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
 <style>
 :root{--bg:#f4f6fb;--card:#fff;--tx:#1b2333;--mut:#5b6478;--bd:#dde2ec;--pri:#1f4fd1;--pri2:#e8eeff;--ok:#15803d;--okbg:#e3f7ea;--bad:#c0262d;--badbg:#fde8e9;--warn:#b45309;--chip:#eef1f7;--sh:0 1px 3px rgba(20,30,60,.08)}
-@media (prefers-color-scheme:dark){:root{--bg:#0f1420;--card:#182032;--tx:#e7ebf5;--mut:#9aa4ba;--bd:#2b3650;--pri:#7aa2ff;--pri2:#22304f;--ok:#4ade80;--okbg:#123524;--bad:#f87171;--badbg:#3b1a1e;--warn:#fbbf24;--chip:#222c42;--sh:none}}
+:root[data-theme="dark"]{--bg:#0f1420;--card:#182032;--tx:#e7ebf5;--mut:#9aa4ba;--bd:#2b3650;--pri:#7aa2ff;--pri2:#22304f;--ok:#4ade80;--okbg:#123524;--bad:#f87171;--badbg:#3b1a1e;--warn:#fbbf24;--chip:#222c42;--sh:none}
 *{box-sizing:border-box}
 [hidden]{display:none !important}
 html,body{margin:0;padding:0;max-width:100%;overflow-x:hidden}
@@ -91,12 +92,40 @@ th:first-child,td:first-child{text-align:left}
 .between{display:flex;justify-content:space-between;align-items:center;gap:8px}
 .footer{color:var(--mut);font-size:.78rem;text-align:center;margin:0 0 30px}
 @media(max-width:420px){body{font-size:15.5px}.stats{font-size:.8rem}.cards{grid-template-columns:repeat(3,1fr)}}
+
+:root{color-scheme:light}
+:root[data-theme="dark"]{color-scheme:dark}
+.theme-topbar{display:flex;align-items:center;justify-content:flex-end;gap:10px;margin-bottom:8px}
+.theme-topbar .back{margin:0 auto 0 0;display:inline-flex;align-items:center;min-height:40px}
+.theme-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.theme-heading-text{flex:1;min-width:0}
+#themeToggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:40px;min-width:76px;padding:5px 12px;border:1px solid #c8d0df;border-radius:999px;background:#fff;color:#1b2333;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:13px;font-weight:600;line-height:1.2;white-space:nowrap;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#themeToggle:focus-visible{outline:3px solid #1f4fd1;outline-offset:2px}
+#themeToggle .to-light{display:none}
+:root[data-theme="dark"] #themeToggle .to-light{display:inline}
+:root[data-theme="dark"] #themeToggle .to-dark{display:none}
+:root[data-theme="dark"] #themeToggle{background:#222c42;color:#e7ebf5;border-color:#53617e}
+:root[data-theme="dark"] #themeToggle:focus-visible{outline-color:#a5c0ff}
+@media print{#themeToggle{display:none!important}}
+
+@media screen{
+:root[data-theme="dark"]{--bg:#0f1420;--card:#182032;--tx:#e7ebf5;--mut:#b0bad0;--bd:#3b4863;--pri:#8aafff;--pri2:#22304f;--ok:#6ee7a0;--okbg:#123524;--bad:#ff9b9b;--badbg:#431e25;--warn:#fbbf24;--chip:#222c42;--sh:none}
+:root[data-theme="dark"] body{background:var(--bg);color:var(--tx)}
+:root[data-theme="dark"] header.top,:root[data-theme="dark"] .scorebar{background:#182032;border-color:var(--bd)}
+:root[data-theme="dark"] .seg button[aria-pressed=true],:root[data-theme="dark"] .btn.pri,:root[data-theme="dark"] .opt.sel .k,:root[data-theme="dark"] .opt.correct .k,:root[data-theme="dark"] .opt.wrong .k{color:#0f1420}
+:root[data-theme="dark"] .opt.correct .en,:root[data-theme="dark"] .opt.wrong .en,:root[data-theme="dark"] .opt.sel .en,:root[data-theme="dark"] .expl .en{color:#d0d7e6}
+:root[data-theme="dark"] mark{background:#5b4b12;color:#fff6c7}
+:root[data-theme="dark"] a{color:var(--pri)}
+:root[data-theme="dark"] input::placeholder{color:#aab4c8;opacity:1}
+}
+@media screen{:root[data-theme="light"]{--ok:#147237}}
+.theme-heading .sub{margin-bottom:0}.theme-heading{margin-bottom:8px}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
-<h1>MPSC Group-C / Talathi 2027 · 53-Day Question Bank</h1>
-<p class="sub">५,३०० द्विभाषिक प्रश्न · 5,300 bilingual questions · works offline · progress saved on this device</p>
+<div class="theme-heading"><div class="theme-heading-text"><h1>MPSC Group-C / Talathi 2027 · 53-Day Question Bank</h1>
+<p class="sub">५,३०० द्विभाषिक प्रश्न · 5,300 bilingual questions · works offline · progress saved on this device</p></div><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark"><span aria-hidden="true">🌙</span> Dark</span><span class="to-light"><span aria-hidden="true">☀️</span> Light</span></button></div>
 <div class="seg" role="group" aria-label="Mode">
 <button id="modeStudy" aria-pressed="true">✅ Answers Highlighted<br><small>Study Mode</small></button>
 <button id="modePractice" aria-pressed="false">✍️ Practice Mode<br><small>Answers Hidden</small></button>
@@ -409,5 +438,23 @@ render();
 window.__qbank={Q:Q, S:S, stats:stats, baseList:baseList};
 })();
 </script>
+<script id="theme-toggle-script">(function(){
+var root=document.documentElement,b=document.getElementById('themeToggle');
+function apply(t){
+ t=t==='dark'?'dark':'light';
+ root.setAttribute('data-theme',t);root.style.colorScheme=t;
+ var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t);
+ var label=t==='dark'?'Switch to light mode':'Switch to dark mode';
+ b.setAttribute('aria-label',label);b.setAttribute('title',label);
+}
+function saved(){try{return localStorage.getItem('mpsc_hub_theme')==='dark'?'dark':'light'}catch(e){return root.getAttribute('data-theme')||'light'}}
+apply(root.getAttribute('data-theme'));
+b.addEventListener('click',function(){
+ var t=root.getAttribute('data-theme')==='dark'?'light':'dark';
+ apply(t);try{localStorage.setItem('mpsc_hub_theme',t)}catch(e){}
+});
+window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key===null)apply(e.newValue)});
+window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
+})();</script>
 </body>
 </html>

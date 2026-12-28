@@ -6,6 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="color-scheme" content="light">
 <title>MPSC Group-C 2027 · 53-Day Bilingual Study Notes</title>
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
 <style>
 :root{--bg:#f6f4ef;--card:#fff;--ink:#1c1c1c;--muted:#5b5b5b;--line:#e1dccf;--brand:#7a1f3d;--brand2:#14507a;--accent:#f3e7d3;--fs:16px;--top:0px}
 *{box-sizing:border-box}
@@ -95,6 +96,61 @@ mark.hit{background:#ffb74d;outline:1px solid #f57c00}
 .res b{color:var(--brand)}
 .res .sn{display:block;font-size:.88em;color:#333;margin-top:2px}
 .foot{font-size:.8em;color:var(--muted);text-align:center;margin-top:20px}
+
+:root{color-scheme:light}
+:root[data-theme="dark"]{color-scheme:dark}
+.theme-topbar{display:flex;align-items:center;justify-content:flex-end;gap:10px;margin-bottom:8px}
+.theme-topbar .back{margin:0 auto 0 0;display:inline-flex;align-items:center;min-height:40px}
+.theme-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.theme-heading-text{flex:1;min-width:0}
+#themeToggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:40px;min-width:76px;padding:5px 12px;border:1px solid #c8d0df;border-radius:999px;background:#fff;color:#1b2333;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:13px;font-weight:600;line-height:1.2;white-space:nowrap;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#themeToggle:focus-visible{outline:3px solid #1f4fd1;outline-offset:2px}
+#themeToggle .to-light{display:none}
+:root[data-theme="dark"] #themeToggle .to-light{display:inline}
+:root[data-theme="dark"] #themeToggle .to-dark{display:none}
+:root[data-theme="dark"] #themeToggle{background:#222c42;color:#e7ebf5;border-color:#53617e}
+:root[data-theme="dark"] #themeToggle:focus-visible{outline-color:#a5c0ff}
+@media print{#themeToggle{display:none!important}}
+
+@media screen{
+:root[data-theme="dark"]{--bg:#0f1420;--card:#182032;--ink:#e7ebf5;--muted:#b0bad0;--line:#3b4863;--brand:#f5a9c4;--brand2:#8fc5f5;--accent:#30283b;--sh:none}
+:root[data-theme="dark"] body{background:var(--bg);color:var(--ink)}
+:root[data-theme="dark"] .top{background:#182032;border-color:var(--line);box-shadow:none}
+:root[data-theme="dark"] .fs button,:root[data-theme="dark"] select,:root[data-theme="dark"] input[type=search],:root[data-theme="dark"] .btn,:root[data-theme="dark"] .chip,:root[data-theme="dark"] .tw,:root[data-theme="dark"] .tab{background:var(--card);border-color:#46536e;color:var(--ink)}
+:root[data-theme="dark"] .fs button[aria-pressed=true],:root[data-theme="dark"] .btn.primary,:root[data-theme="dark"] .chip[aria-pressed=true],:root[data-theme="dark"] .tab.active,:root[data-theme="dark"] .totop{background:#8fc5f5;border-color:#8fc5f5;color:#0f1420}
+:root[data-theme="dark"] .fs button+button{border-left-color:var(--line)}
+:root[data-theme="dark"] .tw th{background:#222c42}
+:root[data-theme="dark"] mark{background:#5b4b12;color:#fff6c7}
+:root[data-theme="dark"] mark.hit{background:#754313;color:#fff;outline-color:#ffb74d}
+:root[data-theme="dark"] input::placeholder{color:#aab4c8;opacity:1}
+:root[data-theme="dark"] .prog .bar{background:#34415c}
+:root[data-theme="dark"] .prog .bar i{background:#6ee7a0}
+:root[data-theme="dark"] .done-btn{background:var(--card);border-color:#6ee7a0;color:#6ee7a0}
+:root[data-theme="dark"] .done-btn[aria-pressed=true]{background:#6ee7a0;color:#0f1420}
+:root[data-theme="dark"] .note h2{background:linear-gradient(90deg,#22304f,transparent)}
+:root[data-theme="dark"] .note blockquote{background:#2d2a20;border-left-color:#c5a45e}
+:root[data-theme="dark"] .note pre.ascii,:root[data-theme="dark"] .callout{background:#202b40}
+:root[data-theme="dark"] .co-key{background:#38321b;border-left-color:#e5c451}
+:root[data-theme="dark"] .co-key .co-title{color:#ffe58a}
+:root[data-theme="dark"] .co-trap{background:#431e25;border-left-color:#ff8a8a}
+:root[data-theme="dark"] .co-trap .co-title{color:#ffb3b3}
+:root[data-theme="dark"] .co-mnem{background:#302447;border-left-color:#b99af0}
+:root[data-theme="dark"] .co-mnem .co-title{color:#ddc8ff}
+:root[data-theme="dark"] .co-pyq{background:#1d304c;border-left-color:#79b5f5}
+:root[data-theme="dark"] .co-pyq .co-title{color:#b5d8ff}
+:root[data-theme="dark"] .co-ex{background:#153526;border-left-color:#6ee7a0}
+:root[data-theme="dark"] .co-ex .co-title{color:#a7f3c5}
+:root[data-theme="dark"] .co-ca{background:#422b1b;border-left-color:#ffab66}
+:root[data-theme="dark"] .co-ca .co-title{color:#ffc99c}
+:root[data-theme="dark"] .co-ref{background:#252e40;border-left-color:#aab4c8}
+:root[data-theme="dark"] .co-ref .co-title{color:#e7ebf5}
+:root[data-theme="dark"] .co-tip{background:#153638;border-left-color:#5ed1c5}
+:root[data-theme="dark"] .co-tip .co-title{color:#9cebe1}
+:root[data-theme="dark"] .res{background:none}
+:root[data-theme="dark"] .res .sn{color:#c6cfe0}
+}
+
+header.top .prog #themeToggle{flex:0 0 auto;margin-left:2px}
 </style>
 </head>
 <body>
@@ -119,7 +175,7 @@ mark.hit{background:#ffb74d;outline:1px solid #f57c00}
     <input type="search" id="q" placeholder="Search all 53 days · शोधा (मराठी / English)" autocomplete="off" enterkeyhint="search">
     <button type="button" class="btn" id="qclear" aria-label="Clear search" hidden>✕</button>
   </div></div>
-  <div class="row"><div class="prog" style="width:100%"><span id="progtxt">0/53 Days Read</span><span class="bar"><i id="progbar"></i></span></div></div>
+  <div class="row"><div class="prog" style="width:100%"><span id="progtxt">0/53 Days Read</span><span class="bar"><i id="progbar"></i></span><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark"><span aria-hidden="true">🌙</span> Dark</span><span class="to-light"><span aria-hidden="true">☀️</span> Light</span></button></div></div>
 </header>
 <main class="wrap">
   <div class="chips" id="chips" role="group" aria-label="Subject filter"></div>
@@ -356,5 +412,23 @@ setTop();
 window.__notes = {days: DAYS, showDay: showDay, getDone: function(){ return done; }, search: function(s){ $('q').value = s; runSearch(); }, setSubject: function(s){ subject = s; updateChips(); fillSelect(); }};
 })();
 </script>
+<script id="theme-toggle-script">(function(){
+var root=document.documentElement,b=document.getElementById('themeToggle');
+function apply(t){
+ t=t==='dark'?'dark':'light';
+ root.setAttribute('data-theme',t);root.style.colorScheme=t;
+ var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t);
+ var label=t==='dark'?'Switch to light mode':'Switch to dark mode';
+ b.setAttribute('aria-label',label);b.setAttribute('title',label);
+}
+function saved(){try{return localStorage.getItem('mpsc_hub_theme')==='dark'?'dark':'light'}catch(e){return root.getAttribute('data-theme')||'light'}}
+apply(root.getAttribute('data-theme'));
+b.addEventListener('click',function(){
+ var t=root.getAttribute('data-theme')==='dark'?'light':'dark';
+ apply(t);try{localStorage.setItem('mpsc_hub_theme',t)}catch(e){}
+});
+window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key===null)apply(e.newValue)});
+window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
+})();</script>
 </body>
 </html>

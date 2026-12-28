@@ -6,6 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="color-scheme" content="light">
 <title>MPSC Group-C 2027 · Final Revision Notes</title>
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
 <style>
 :root{--bg:#f6f4ef;--card:#fff;--ink:#1c1c1c;--muted:#5b5b5b;--line:#e1dccf;--brand:#7a1f3d;--brand2:#14507a;--accent:#f3e7d3;--fs:16px;--top:0px}
 *{box-sizing:border-box}
@@ -117,11 +118,67 @@ mark.hit{background:#ffb74d;outline:1px solid #f57c00}
   .grp{padding:0 14px 12px}.gh{margin:0 -14px 8px}
   .jump{max-width:300px}
 }
+
+:root{color-scheme:light}
+:root[data-theme="dark"]{color-scheme:dark}
+.theme-topbar{display:flex;align-items:center;justify-content:flex-end;gap:10px;margin-bottom:8px}
+.theme-topbar .back{margin:0 auto 0 0;display:inline-flex;align-items:center;min-height:40px}
+.theme-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.theme-heading-text{flex:1;min-width:0}
+#themeToggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:40px;min-width:76px;padding:5px 12px;border:1px solid #c8d0df;border-radius:999px;background:#fff;color:#1b2333;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:13px;font-weight:600;line-height:1.2;white-space:nowrap;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#themeToggle:focus-visible{outline:3px solid #1f4fd1;outline-offset:2px}
+#themeToggle .to-light{display:none}
+:root[data-theme="dark"] #themeToggle .to-light{display:inline}
+:root[data-theme="dark"] #themeToggle .to-dark{display:none}
+:root[data-theme="dark"] #themeToggle{background:#222c42;color:#e7ebf5;border-color:#53617e}
+:root[data-theme="dark"] #themeToggle:focus-visible{outline-color:#a5c0ff}
+@media print{#themeToggle{display:none!important}}
+
+@media screen{
+:root[data-theme="dark"]{--bg:#0f1420;--card:#182032;--ink:#e7ebf5;--muted:#b0bad0;--line:#3b4863;--brand:#f5a9c4;--brand2:#8fc5f5;--accent:#30283b;--sh:none}
+:root[data-theme="dark"] body{background:var(--bg);color:var(--ink)}
+:root[data-theme="dark"] .top{background:#182032;border-color:var(--line);box-shadow:none}
+:root[data-theme="dark"] .fs button,:root[data-theme="dark"] select,:root[data-theme="dark"] input[type=search],:root[data-theme="dark"] .btn,:root[data-theme="dark"] .chip,:root[data-theme="dark"] .tw,:root[data-theme="dark"] .tab{background:var(--card);border-color:#46536e;color:var(--ink)}
+:root[data-theme="dark"] .fs button[aria-pressed=true],:root[data-theme="dark"] .btn.primary,:root[data-theme="dark"] .chip[aria-pressed=true],:root[data-theme="dark"] .tab.active,:root[data-theme="dark"] .totop{background:#8fc5f5;border-color:#8fc5f5;color:#0f1420}
+:root[data-theme="dark"] .fs button+button{border-left-color:var(--line)}
+:root[data-theme="dark"] .tw th{background:#222c42}
+:root[data-theme="dark"] mark{background:#5b4b12;color:#fff6c7}
+:root[data-theme="dark"] mark.hit{background:#754313;color:#fff;outline-color:#ffb74d}
+:root[data-theme="dark"] input::placeholder{color:#aab4c8;opacity:1}
+:root[data-theme="dark"] .hero{background:linear-gradient(160deg,#182032,#242b40)}
+:root[data-theme="dark"] .intro,:root[data-theme="dark"] .grp,:root[data-theme="dark"] .col,:root[data-theme="dark"] .grp .col,:root[data-theme="dark"] .note,:root[data-theme="dark"] .caitem,:root[data-theme="dark"] .chklist li{background:var(--card);border-color:var(--line)}
+:root[data-theme="dark"] .note{border-color:#46536e}
+:root[data-theme="dark"] .topic{background:color-mix(in srgb,var(--c) 28%,#182032);border-left-color:color-mix(in srgb,var(--c) 45%,#fff);color:var(--ink)}
+:root[data-theme="dark"] .col .tag{background:#46536e;color:#fff}
+:root[data-theme="dark"] .col.mr .tag{background:#8e3155}
+:root[data-theme="dark"] .col.en .tag{background:#245e88}
+:root[data-theme="dark"] .mn{background:#302447;border-left-color:#b99af0}
+:root[data-theme="dark"] .tr{background:#431e25;border-left-color:#ff8a8a}
+:root[data-theme="dark"] .fqwrap tr.sb td{background:#222c42}
+:root[data-theme="dark"] .fqwrap td.h{background:#513b1c;color:#ffe3b5}
+:root[data-theme="dark"] .fqwrap td.z{color:#aab4c8}
+:root[data-theme="dark"] .fqwrap .en2,:root[data-theme="dark"] .ca-en,:root[data-theme="dark"] .ex,:root[data-theme="dark"] .chk-en{color:#c6cfe0}
+:root[data-theme="dark"] .canum{background:#431e25;color:#ffb3b3}
+:root[data-theme="dark"] .chkprog .bar{background:#34415c}
+:root[data-theme="dark"] .chkprog .bar i{background:#6ee7a0}
+:root[data-theme="dark"] .chk input:checked+.chktext,:root[data-theme="dark"] .chk input:checked+.chktext .chk-en{color:var(--muted)}
+:root[data-theme="dark"] .searchbar{background:#38321b;border-color:#806c30;color:#fff6d8}
+}
+
+@media(max-width:599px){
+ header.top .theme-reader-row{display:grid;grid-template-columns:1fr auto;gap:6px 8px}
+ header.top .theme-reader-row .back{grid-column:1;grid-row:1;justify-self:start}
+ header.top .theme-reader-row #themeToggle{grid-column:2;grid-row:1;justify-self:end}
+ header.top .theme-reader-row .ttl{grid-column:1;grid-row:2;white-space:normal}
+ header.top .theme-reader-row .fs{grid-column:2;grid-row:2;justify-self:end}
+}
+@media(min-width:600px){header.top .theme-reader-row #themeToggle{margin-left:4px}}
+@media screen{:root[data-theme="light"] .col .tag{background:#666}:root[data-theme="light"] .fqwrap td.z{color:#666}}
 </style>
 </head>
 <body>
 <header class="top" id="top">
-  <div class="row">
+  <div class="row theme-reader-row">
     <a class="back" href="./index.html">← All Study Tools</a>
     <div class="ttl">Final Revision Notes<small>अंतिम उजळणी · मराठी + English</small></div>
     <div class="fs" role="group" aria-label="Font size">
@@ -129,6 +186,7 @@ mark.hit{background:#ffb74d;outline:1px solid #f57c00}
       <button type="button" data-fs="m" aria-label="Normal text">A</button>
       <button type="button" data-fs="l" aria-label="Larger text">A+</button>
     </div>
+    <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark"><span aria-hidden="true">🌙</span> Dark</span><span class="to-light"><span aria-hidden="true">☀️</span> Light</span></button>
   </div>
   <div class="row"><nav class="tabs" id="tabs" aria-label="Sections">
     <button type="button" class="tab" data-target="strategy">Strategy · रणनीती</button>
@@ -702,5 +760,23 @@ window.__rev = {search: function(s){ $('q').value = s; runSearch(); }, setMonth:
   counts: function(){ return {ca: caItems.length, pairs: document.querySelectorAll('.pair').length, groups: document.querySelectorAll('.grp').length, checks: boxes.length}; }};
 })();
 </script>
+<script id="theme-toggle-script">(function(){
+var root=document.documentElement,b=document.getElementById('themeToggle');
+function apply(t){
+ t=t==='dark'?'dark':'light';
+ root.setAttribute('data-theme',t);root.style.colorScheme=t;
+ var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t);
+ var label=t==='dark'?'Switch to light mode':'Switch to dark mode';
+ b.setAttribute('aria-label',label);b.setAttribute('title',label);
+}
+function saved(){try{return localStorage.getItem('mpsc_hub_theme')==='dark'?'dark':'light'}catch(e){return root.getAttribute('data-theme')||'light'}}
+apply(root.getAttribute('data-theme'));
+b.addEventListener('click',function(){
+ var t=root.getAttribute('data-theme')==='dark'?'light':'dark';
+ apply(t);try{localStorage.setItem('mpsc_hub_theme',t)}catch(e){}
+});
+window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key===null)apply(e.newValue)});
+window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
+})();</script>
 </body>
 </html>
