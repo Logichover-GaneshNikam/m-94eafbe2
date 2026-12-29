@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>अभ्यास नोट्स · Drug Inspector & Pharmacist</title>
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--tx:#1b2333;--mut:#5b6478;--bd:#dde2ec;--pri:#1f4fd1;--pri2:#e8eeff;--ok:#157a3a;--okbg:#e6f6ec;--bad:#b42318;--badbg:#fdecea;--chip:#eef1f7;--sh:0 1px 3px rgba(20,30,60,.08);color-scheme:light}
+:root[data-theme="dark"]{--bg:#0f1420;--card:#182032;--tx:#e7ebf5;--mut:#b0bad0;--bd:#3b4863;--pri:#8aafff;--pri2:#22304f;--ok:#6ee7a0;--okbg:#123524;--bad:#ff9b9b;--badbg:#431e25;--chip:#222c42;--sh:none;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;overflow-x:hidden}
+body{background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;line-height:1.55;-webkit-text-size-adjust:100%}
+a{color:var(--pri);overflow-wrap:anywhere}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+.wrap{max-width:760px;margin:0 auto;padding:14px 14px 36px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
+.back{display:inline-flex;align-items:center;min-height:44px;padding:4px 12px;border-radius:10px;background:var(--pri2);color:var(--pri);text-decoration:none;font-weight:600;font-size:.92rem}
+#themeToggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:44px;min-width:84px;padding:5px 12px;border:1px solid #c8d0df;border-radius:999px;background:#fff;color:#1b2333;font-size:14px;font-weight:600;line-height:1.2;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+#themeToggle:focus-visible{outline:3px solid #1f4fd1;outline-offset:2px}
+#themeToggle .to-light{display:none}
+:root[data-theme="dark"] #themeToggle .to-light{display:inline}
+:root[data-theme="dark"] #themeToggle .to-dark{display:none}
+:root[data-theme="dark"] #themeToggle{background:#222c42;color:#e7ebf5;border-color:#53617e}
+h1{font-size:1.4rem;line-height:1.3;margin:6px 0 4px}
+h2{font-size:1.15rem;margin:0 0 4px}
+.sub{color:var(--mut);margin:0 0 14px;font-size:.96rem}
+.card,.panel{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px;box-shadow:var(--sh);margin:0 0 14px}
+.cards{display:grid;gap:14px}
+a.card{display:block;color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+a.card:hover,a.card:focus-visible{border-color:var(--pri);outline:none}
+.badge{display:inline-block;background:var(--pri2);color:var(--pri);font-weight:600;font-size:.8rem;border-radius:999px;padding:3px 10px;margin-bottom:8px}
+.mr{color:var(--mut);font-size:.95rem;margin:0 0 8px}
+ul{margin:0 0 12px;padding-left:20px}
+li{margin:3px 0}
+.open{display:inline-flex;align-items:center;background:var(--pri);color:#fff;font-weight:600;border-radius:10px;padding:10px 16px;min-height:44px}
+:root[data-theme="dark"] .open{color:#0f1420}
+table{border-collapse:collapse;width:100%;font-size:.94rem}
+th,td{border-bottom:1px solid var(--bd);padding:9px 6px;text-align:left;vertical-align:top}
+th{color:var(--mut);font-weight:600;font-size:.85rem}
+.note-sm{font-size:.88rem;color:var(--mut)}
+footer{color:var(--mut);font-size:.86rem;margin-top:22px;text-align:center}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 8px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.chip{flex:none;border:1px solid var(--bd);background:var(--card);border-radius:999px;padding:8px 14px;min-height:44px;font-weight:600;font-size:.92rem;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--pri);border-color:var(--pri);color:#fff}
+:root[data-theme="dark"] .chip[aria-pressed=true]{color:#0f1420}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border:1px solid var(--bd);border-radius:10px;background:var(--card);padding:6px 14px;font-weight:600}
+.btn.pri{background:var(--pri);border-color:var(--pri);color:#fff}
+:root[data-theme="dark"] .btn.pri{color:#0f1420}
+.btn:disabled{opacity:.45;cursor:default}
+.sticky{position:sticky;top:0;z-index:20;background:var(--bg);padding:6px 0;border-bottom:1px solid var(--bd);margin:0 0 10px}
+.scorebar{display:flex;flex-wrap:wrap;gap:6px 14px;font-weight:600;font-size:.95rem;padding:4px 0}
+.q{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;margin:0 0 12px}
+.q .meta{font-size:.8rem;color:var(--mut);font-weight:600;margin-bottom:4px}
+.qt{font-weight:600;margin:0}
+.qt .en,.opt .en,.expl .en{display:block;color:var(--mut);font-weight:400;font-size:.93rem}
+.opts{display:grid;gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;min-height:44px;border:1px solid var(--bd);border-radius:10px;background:var(--chip);padding:9px 10px}
+.opt .k{flex:none;width:28px;height:28px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:var(--card);border:1px solid var(--bd);font-weight:700;font-size:.85rem}
+.opt.sel{border-color:var(--pri);box-shadow:inset 0 0 0 1px var(--pri)}
+.opt.correct{background:var(--okbg);border-color:var(--ok)}
+.opt.wrong{background:var(--badbg);border-color:var(--bad)}
+.opt:disabled{cursor:default}
+.qact{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.expl{margin-top:10px;border-left:4px solid var(--pri);background:var(--pri2);border-radius:8px;padding:8px 10px;font-size:.94rem}
+.tag{font-weight:700}
+.hidden{display:none!important}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+select{min-height:44px;border:1px solid var(--bd);border-radius:10px;background:var(--card);padding:6px 10px;max-width:100%}
+.timer{display:inline-flex;align-items:center;gap:8px;font-variant-numeric:tabular-nums}
+.timer .t{font-weight:700;font-size:1.1rem;min-width:64px}
+.result{border:2px solid var(--pri)}
+.big{font-size:1.6rem;font-weight:800;margin:4px 0}
+details{border:1px solid var(--bd);border-radius:12px;background:var(--card);margin:0 0 10px;padding:4px 12px}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700}
+details h3{font-size:1rem;margin:12px 0 4px;color:var(--pri)}
+details p{margin:4px 0 8px}
+.yr{font-weight:700}
+.na{color:var(--mut)}
+.pill{display:inline-block;border-radius:999px;padding:1px 8px;font-size:.78rem;font-weight:700;background:var(--pri2);color:var(--pri)}
+@media print{#themeToggle{display:none!important}}
+
+.neg{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;font-size:.92rem}
+.neg input{width:20px;height:20px}
+.sec{margin:16px 0 8px;font-weight:700;color:var(--pri)}
+</style>
+</head>
+<body>
+<main class="wrap">
+<div class="topbar"><a class="back" href="./index.html">← मुख्य पान · Home</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark"><span aria-hidden="true">🌙</span> Dark</span><span class="to-light"><span aria-hidden="true">☀️</span> Light</span></button></div>
+<h1>अभ्यास नोट्स · Study Notes</h1>
+<p class="sub">कायदे व औषधनिर्माण विषयांची थोडक्यात नोट्स · Short notes for Drug Inspector and Pharmacist exams. Technical notes are in English. General section is bilingual.</p>
+
+<details open>
+<summary>1. Drugs and Cosmetics Act, 1940</summary>
+<h3>Scope and definitions</h3>
+<p>The Drugs and Cosmetics Act, 1940 regulates import, manufacture, sale and distribution of drugs and cosmetics. The Drugs Rules, 1945 give the detailed licensing procedure and schedules.</p>
+<p><b>Drug — Section 3(b):</b> medicines for internal or external use in diagnosis, treatment, mitigation or prevention of disease, and substances intended to affect the structure or function of the body. It includes medical devices and some components.<br>
+<b>Cosmetic — Section 3(aaa):</b> an article intended to be rubbed, poured, sprinkled, sprayed, introduced into, or otherwise applied to the human body for cleansing, beautifying, promoting attractiveness or altering appearance.</p>
+<h3>Statutory bodies</h3>
+<p><b>DTAB — Section 5:</b> Drugs Technical Advisory Board advises the Central and State Governments on technical matters.<br>
+<b>DCC — Section 7:</b> Drugs Consultative Committee advises the governments and DTAB and helps secure uniform administration of the Act.<br>
+CDSCO is headed by the Drugs Controller General (India). New drugs and clinical trials are regulated under the New Drugs and Clinical Trials Rules, 2019.</p>
+<h3>Quality terms</h3>
+<p><b>Standard quality — Section 16.</b><br>
+<b>Misbranded — Section 17:</b> label missing, false or misleading, or the drug coloured/coated to conceal damage.<br>
+<b>Adulterated — Section 17A:</b> filthy, putrid or decomposed substance; harmful or toxic substance; or strength/quality below what is claimed.<br>
+<b>Spurious — Section 17B:</b> sold under a name belonging to another drug, an imitation likely to deceive, or labelled as the product of a manufacturer who did not make it.<br>
+Cosmetics: misbranded 17C, adulterated 17D, spurious 17E.</p>
+<h3>Control provisions</h3>
+<p><b>Section 18:</b> prohibits manufacture, sale or distribution of drugs and cosmetics that are not of standard quality, or that are misbranded, adulterated or spurious, and prohibits sale without the required licence.<br>
+<b>Section 18A:</b> disclosure of the name of the manufacturer or supplier.<br>
+<b>Section 18B:</b> maintenance of records.<br>
+<b>Chapter III:</b> import. <b>Chapter IV:</b> manufacture, sale and distribution. <b>Chapter IVA:</b> Ayurvedic, Siddha and Unani drugs.<br>
+<b>Section 27:</b> penalties relating to adulterated and spurious drugs.</p>
+<h3>Analysts and Inspectors</h3>
+<p><b>Government Analyst — Section 20.</b> Report of analysis is dealt with in <b>Section 25</b> and is given in <b>Form 13</b>.<br>
+<b>Inspector — Section 21</b> (appointment), <b>Section 22</b> (powers), <b>Section 23</b> (procedure for samples).<br>
+An Inspector inspects licensed premises, takes samples for test, and pays the fair price of the sample if it is demanded. The sample is divided into portions: one is sent to the Government Analyst and one is offered to the person from whom it was taken. The memorandum to the Government Analyst is <b>Form 18</b>. A person from whom a sample is taken may ask that the sample be tested by the Central Drugs Laboratory, Kolkata.</p>
+</details>
+
+<details>
+<summary>2. Schedules, licences and labelling</summary>
+<table>
+<tr><th>Schedule</th><th>What it covers</th></tr>
+<tr><td>C and C(1)</td><td>Biological and special products such as sera, vaccines and toxins</td></tr>
+<tr><td>D</td><td>Drugs exempted from certain import provisions</td></tr>
+<tr><td>F(II)</td><td>Standards for surgical dressings</td></tr>
+<tr><td>FF</td><td>Standards for ophthalmic preparations</td></tr>
+<tr><td>G</td><td>Drugs labelled “Caution: it is dangerous to take this preparation except under medical supervision”</td></tr>
+<tr><td>H</td><td>Prescription drugs sold by retail only on the prescription of a Registered Medical Practitioner</td></tr>
+<tr><td>H1</td><td>Specified antibiotics and habit-forming drugs; red vertical line on the left of the label with Rx in red, and a boxed warning. Sale record in a separate register, kept for 3 years</td></tr>
+<tr><td>J</td><td>Diseases and ailments for which a drug may not claim to prevent or cure</td></tr>
+<tr><td>K</td><td>Drugs exempted from certain provisions of Chapter IV</td></tr>
+<tr><td>M</td><td>Good Manufacturing Practices and requirements of premises, plant and equipment</td></tr>
+<tr><td>N</td><td>Minimum equipment for the efficient running of a pharmacy</td></tr>
+<tr><td>P</td><td>Life period (shelf life) of drugs</td></tr>
+<tr><td>S</td><td>Standards for cosmetics</td></tr>
+<tr><td>T</td><td>GMP for Ayurvedic, Siddha and Unani medicines</td></tr>
+<tr><td>U</td><td>Particulars to be shown in manufacturing records</td></tr>
+<tr><td>V</td><td>Standards for patent or proprietary medicines</td></tr>
+<tr><td>X</td><td>Narcotic and psychotropic drugs under special control. Prescription in duplicate; retailer keeps one copy for 2 years</td></tr>
+<tr><td>Y</td><td>Earlier requirements for clinical trials and new drugs; now largely covered by the New Drugs and Clinical Trials Rules, 2019</td></tr>
+</table>
+<h3>Common licence forms</h3>
+<p>Retail sale: <b>Form 20</b>; for Schedule C and C(1) drugs, <b>Form 21</b>.<br>
+Wholesale of drugs other than Schedule C and C(1): <b>Form 20B</b>.<br>
+Manufacture of drugs other than Schedules C, C(1) and X: <b>Form 25</b>. Loan licence: <b>Form 25A</b>.<br>
+Manufacture of Schedule C and C(1) drugs: <b>Form 28</b>.<br>
+Import application: <b>Form 8</b>. Import licence (excluding Schedule X): <b>Form 10</b>.</p>
+<p>Labelling of drugs is dealt with in <b>Part IX</b> of the Drugs Rules (Rules 96 and 97). “Rx” indicates a prescription medicine. A drug past its expiry date is not of standard quality.</p>
+<p>Related rules: Medical Devices Rules, 2017; Cosmetics Rules, 2020.</p>
+</details>
+
+<details>
+<summary>3. GMP and quality assurance</summary>
+<p><b>Schedule M</b> lays down GMP for pharmaceutical products: premises, equipment, personnel, sanitation, documentation, production and quality control. Beta-lactam antibiotics are manufactured in a separate facility to avoid cross-contamination.</p>
+<p><b>Batch:</b> a defined quantity processed so that it is expected to be homogeneous. <b>Batch number:</b> a distinctive combination of numbers and/or letters identifying a batch.<br>
+<b>Quarantine:</b> materials or products held apart until a release or rejection decision.<br>
+<b>Validation:</b> documented evidence that a process or method consistently gives the expected result.<br>
+<b>Calibration:</b> comparison of an instrument with a reference standard.<br>
+<b>SOP:</b> authorised written instructions for an operation.<br>
+<b>Master formula record:</b> formula, specifications and manufacturing instructions. <b>Batch manufacturing record:</b> the actual record of one batch.<br>
+<b>Clean area:</b> an area with defined control of particles and microorganisms.</p>
+<p>WHO-GMP certification in India is issued through the State Licensing Authority with CDSCO. GLP covers how non-clinical laboratory studies are planned, performed, monitored and reported.</p>
+<p>ICH: quality, safety and efficacy. <b>Q1A(R2)</b> stability testing; <b>Q8</b> pharmaceutical development / Quality by Design; <b>E6</b> Good Clinical Practice.</p>
+</details>
+
+<details>
+<summary>4. Pharmacy Act, NDPS, Magic Remedies, DPCO</summary>
+<h3>Pharmacy Act, 1948</h3>
+<p>Regulates the profession of pharmacy. The Pharmacy Council of India was first constituted in 1949 and frames the Education Regulations. It maintains the Central Register. Each State Pharmacy Council maintains the state register. A Joint State Pharmacy Council may be formed for two or more states. The minimum qualification for registration as a pharmacist is a Diploma in Pharmacy. Dispensing by a person who is not a registered pharmacist is prohibited.</p>
+<h3>NDPS Act, 1985</h3>
+<p>Controls narcotic drugs and psychotropic substances. It replaced the Opium Act, 1857 and the Dangerous Drugs Act, 1930. The Narcotics Control Bureau functions under the Ministry of Home Affairs. Cannabis includes charas, ganja and their mixtures. Coca derivative includes cocaine. Cultivation of opium poppy needs a Central Government licence. The 2014 amendment introduced the concept of Essential Narcotic Drugs, such as morphine for palliative care.</p>
+<h3>Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954</h3>
+<p>Controls misleading advertisements of drugs and prohibits advertisements of magic remedies. Advertisements claiming to cure diseases listed in the Schedule to the Act, such as cancer, are prohibited. Schedule J of the Drugs Rules lists diseases for which a drug may not claim prevention or cure.</p>
+<h3>DPCO, 2013</h3>
+<p>Issued under the Essential Commodities Act, 1955. NPPA was constituted in 1997 under the Department of Pharmaceuticals. Ceiling prices of scheduled formulations use market-based pricing: the simple average price to retailer of brands with at least 1% market share. Scheduled medicines are linked to the National List of Essential Medicines. The MRP of a non-scheduled formulation cannot be increased by more than 10% in a year. MRP is inclusive of all taxes. Jan Aushadhi Kendras sell generic medicines at affordable prices.</p>
+<h3>Other laws in the DI syllabus</h3>
+<p>Poisons Act, 1919 and Maharashtra Poisons Rules, 1970. Right to Information Act, 2005. Consumer Protection Act, 2019. Indian Pharmacopoeia is published by the Indian Pharmacopoeia Commission, Ghaziabad, which also coordinates the Pharmacovigilance Programme of India.</p>
+</details>
+
+<details>
+<summary>5. Pharmaceutics and biopharmaceutics</summary>
+<p><b>Bioavailability:</b> fraction of the dose that reaches systemic circulation unchanged. IV bioavailability is 100%. <b>Bioequivalence:</b> comparable rate and extent of absorption.<br>
+<b>Pharmacokinetics:</b> absorption, distribution, metabolism and excretion over time. Half-life is the time for plasma concentration to fall by half. Clearance is the volume of plasma cleared of drug per unit time.<br>
+Weak acids are largely unionised in the stomach; weak bases are largely ionised in acid. First-pass metabolism occurs mainly in the liver. The intravenous route avoids first-pass metabolism. Sublingual absorption drains towards the superior vena cava and largely avoids first-pass loss.</p>
+<p><b>Noyes–Whitney equation</b> describes dissolution rate. Smaller particle size generally increases dissolution of a poorly soluble drug.<br>
+Low HLB surfactants (about 3–6) favour water-in-oil emulsions. Creaming is reversible; cracking is irreversible. A flocculated suspension settles quickly but redisperses easily. Caking is a compact sediment that is hard to redisperse. Dilatant flow: viscosity rises with shear. Plastic flow has a yield value. Ostwald viscometer is used for Newtonian liquids. Stokes’ law describes sedimentation; higher viscosity slows settling.</p>
+<p>Tablet excipients: lactose — diluent; povidone — binder; magnesium stearate — lubricant; talc and colloidal silicon dioxide — glidants; sodium starch glycolate and croscarmellose sodium — superdisintegrants. Friability should generally not exceed 1%. Uncoated tablets generally disintegrate within 15 minutes in the IP test. Dissolution apparatus I is the basket; apparatus II is the paddle. Cellulose acetate phthalate is an enteric coating polymer.</p>
+</details>
+
+<details>
+<summary>6. Pharmacology — high-yield points</summary>
+<p><b>Autonomic:</b> acetylcholine acts on muscarinic and nicotinic receptors. Atropine is a muscarinic antagonist. Adrenaline acts on alpha and beta receptors. Propranolol is a non-selective beta blocker.<br>
+<b>CVS:</b> ACE inhibitors such as enalapril can cause dry cough. Amlodipine is a calcium-channel blocker. Digoxin is used in heart failure and some arrhythmias; toxicity risk rises with hypokalaemia. Nitroglycerin is used in angina. Loop diuretics such as furosemide act on the loop of Henle.<br>
+<b>CNS:</b> benzodiazepines enhance GABA action. Morphine is an opioid analgesic; naloxone is the opioid antagonist. Phenytoin, carbamazepine and valproate are antiepileptics. Levodopa is used in Parkinson’s disease, usually with carbidopa.<br>
+<b>Antimicrobials:</b> penicillins and cephalosporins inhibit cell-wall synthesis. Aminoglycosides and tetracyclines inhibit protein synthesis. Fluoroquinolones inhibit DNA gyrase. Sulfonamides inhibit folate synthesis. Isoniazid, rifampicin, pyrazinamide and ethambutol are first-line antitubercular drugs. Acyclovir is used for herpes viruses.<br>
+<b>Endocrine:</b> insulin lowers blood glucose. Metformin is a biguanide. Glimepiride is a sulfonylurea. Levothyroxine is used in hypothyroidism.<br>
+<b>GIT:</b> omeprazole is a proton-pump inhibitor. Ondansetron is a 5-HT3 antagonist antiemetic. Oral rehydration salts are used in diarrhoea.<br>
+<b>Toxicology:</b> chelating agents bind heavy metals. Activated charcoal can reduce absorption of some poisons if given early. Naloxone for opioids; flumazenil for benzodiazepines; atropine and pralidoxime for organophosphate poisoning.</p>
+</details>
+
+<details>
+<summary>7. Pharmaceutical chemistry, analysis and microbiology</summary>
+<p>Isomers have the same molecular formula but different arrangement. Tautomers are isomers that interconvert, commonly keto–enol forms. Steroids have the cyclopentanoperhydrophenanthrene nucleus.</p>
+<p>UV spectroscopy is widely used for assay of drugs that absorb ultraviolet light. IR helps identify functional groups. NMR gives information on hydrogen and carbon environments. Mass spectrometry gives molecular mass and fragments. HPLC and GC separate mixtures; HPTLC is a planar chromatographic method. Limit tests detect small amounts of impurities such as chloride, sulphate, iron and heavy metals.</p>
+<p>Sterility test media: fluid thioglycollate medium and soybean-casein digest medium. Incubation is not less than 14 days. The microbial limit test checks microorganisms in non-sterile products. Disinfection does not necessarily kill all spores. Antiseptics are used on living tissue. Holder pasteurisation is 63°C for 30 minutes. Tyndallisation is intermittent heating.</p>
+<p>BCG: tuberculosis. OPV: poliomyelitis. DPT: diphtheria, pertussis and tetanus. MMR: measles, mumps and rubella. Dengue is transmitted by Aedes; filariasis by Culex.</p>
+</details>
+
+<details>
+<summary>8. Hospital and clinical pharmacy</summary>
+<p>A hospital pharmacy procures, stores and dispenses medicines for patients. The Pharmacy and Therapeutics Committee frames drug-use policy and the hospital formulary. A formulary is the approved list of medicines with relevant information.</p>
+<p>Unit-dose distribution: each dose is packed separately and ready to administer. Ward-stock distribution keeps medicines on the ward. Cold-chain products such as many vaccines are stored at 2–8°C unless the label says otherwise.</p>
+<p>Patient counselling explains how, when and for how long to take a medicine, and important side effects. An adverse drug reaction is a harmful, unintended response to a medicine at a normal dose. Pharmacovigilance is the science of detecting, assessing and preventing adverse effects. Prescription checks include patient details, drug name, strength, dose, route, frequency and legibility.</p>
+<p>Essential medicines are those that satisfy the priority health-care needs of the population. Rational use means the right drug, dose, duration and cost for the right patient.</p>
+</details>
+
+<details>
+<summary>9. सामान्य ज्ञान · General knowledge (short)</summary>
+<p><b>संविधान · Constitution:</b> स्वीकार · adopted 26 November 1949; लागू · in force 26 January 1950. मूलभूत अधिकार भाग ३ · Fundamental Rights in Part III. मार्गदर्शक तत्त्वे भाग ४ · Directive Principles in Part IV. मूलभूत कर्तव्ये ४२ वी दुरुस्ती · Fundamental Duties by the 42nd Amendment. पंचायत राज ७३ वी दुरुस्ती · Panchayati Raj by the 73rd Amendment.</p>
+<p><b>महाराष्ट्र · Maharashtra:</b> महाराष्ट्र दिन १ मे · Maharashtra Day on 1 May. सह्याद्री म्हणजे पश्चिम घाट · Sahyadri is the Western Ghats. अजिंठा-वेरूळ छत्रपती संभाजीनगर जिल्हा · Ajanta and Ellora are in Chhatrapati Sambhajinagar district.</p>
+<p><b>आरोग्य · Health:</b> राष्ट्रीय आरोग्य अभियान · National Health Mission. औषध नियंत्रण · drug control in Maharashtra is by the Food and Drugs Administration.</p>
+<p class="note-sm">पुढील परीक्षेचा अभ्यासक्रम व नमुना नवीन अधिकृत जाहिरात तपासा. · For the syllabus of the next exam, check the latest official notification.</p>
+</details>
+
+<footer>औषध निरीक्षक व औषध निर्माण अधिकारी · Drug Inspector &amp; Pharmacist practice<br><span class="disc-en" lang="en">Independent practice material. Not affiliated with or endorsed by MPSC or the Government of Maharashtra. MPSC is named only to identify the exam.</span><br><span class="disc-mr" lang="mr">हे स्वतंत्र सराव साहित्य आहे. MPSC किंवा महाराष्ट्र शासनाशी याचा कोणताही संबंध किंवा मान्यता नाही.</span></footer>
+</main>
+<script id="theme-toggle-script">(function(){
+var root=document.documentElement,b=document.getElementById('themeToggle');
+function apply(t){
+ t=t==='dark'?'dark':'light';
+ root.setAttribute('data-theme',t);root.style.colorScheme=t;
+ var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t);
+ var label=t==='dark'?'Switch to light mode':'Switch to dark mode';
+ b.setAttribute('aria-label',label);b.setAttribute('title',label);
+}
+function saved(){try{return localStorage.getItem('mpsc_hub_theme')==='dark'?'dark':'light'}catch(e){return root.getAttribute('data-theme')||'light'}}
+apply(root.getAttribute('data-theme'));
+b.addEventListener('click',function(){
+ var t=root.getAttribute('data-theme')==='dark'?'light':'dark';
+ apply(t);try{localStorage.setItem('mpsc_hub_theme',t)}catch(e){}
+});
+window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key===null)apply(e.newValue)});
+window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
+})();</script>
+
+</body>
+</html>
