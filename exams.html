@@ -8,8 +8,8 @@
 <title>Government &amp; Competitive Exam Finder · Exam Directory</title>
 <script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
 <style>
-:root{--bg:#f4f6fb;--card:#fff;--tx:#1b2333;--mut:#5b6478;--bd:#dde2ec;--pri:#1f4fd1;--pri2:#e8eeff;--sh:0 1px 3px rgba(20,30,60,.08);--live:#0f7a3d;--livebg:#e3f6ea;--up:#9a5b00;--upbg:#fff2dc;--prev:#5b6478;--prevbg:#eef0f5}
-:root[data-theme="dark"]{--bg:#0f1420;--card:#182032;--tx:#e7ebf5;--mut:#9aa4ba;--bd:#2b3650;--pri:#7aa2ff;--pri2:#22304f;--sh:none;--live:#6fdc9a;--livebg:#153a26;--up:#f0b35a;--upbg:#3d2e14;--prev:#aab3c7;--prevbg:#232c40}
+:root{--bg:#f4f6fb;--card:#fff;--tx:#1b2333;--mut:#5b6478;--bd:#dde2ec;--pri:#1f4fd1;--pri2:#e8eeff;--sh:0 1px 3px rgba(20,30,60,.08);--live:#0f7a3d;--livebg:#e3f6ea;--up:#9a5b00;--upbg:#fff2dc;--prev:#5b6478;--prevbg:#eef0f5;--res:#6d28d9;--resbg:#f1eafe}
+:root[data-theme="dark"]{--bg:#0f1420;--card:#182032;--tx:#e7ebf5;--mut:#9aa4ba;--bd:#2b3650;--pri:#7aa2ff;--pri2:#22304f;--sh:none;--live:#6fdc9a;--livebg:#153a26;--up:#f0b35a;--upbg:#3d2e14;--prev:#aab3c7;--prevbg:#232c40;--res:#c4b5fd;--resbg:#2e2550}
 *{box-sizing:border-box}
 html,body{margin:0;padding:0;overflow-x:hidden}
 body{background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;line-height:1.5;-webkit-text-size-adjust:100%}
@@ -48,6 +48,8 @@ h2{font-size:1.05rem;margin:0;line-height:1.35}
 .pill.live{color:var(--live);background:var(--livebg)}
 .pill.upcoming{color:var(--up);background:var(--upbg)}
 .pill.previous_ref{color:var(--prev);background:var(--prevbg)}
+.pill.scheduled{color:var(--pri);background:var(--pri2)}
+.pill.result{color:var(--res);background:var(--resbg)}
 .tags{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 10px}
 .tag{font-size:.76rem;color:var(--pri);background:var(--pri2);border-radius:6px;padding:2px 8px}
 .dates{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;background:var(--bg);border-radius:10px;padding:8px 10px}
@@ -55,6 +57,8 @@ h2{font-size:1.05rem;margin:0;line-height:1.35}
 .dates .v{font-size:.9rem;font-weight:600}
 .dates .arrow{color:var(--mut)}
 .reflabel{font-size:.78rem;color:var(--up);margin:6px 0 0}
+.reslabel{font-size:.84rem;color:var(--tx);margin:8px 0 0}
+.reslabel b{color:var(--res)}
 .meta{font-size:.88rem;margin:10px 0 0}
 .skill{font-size:.84rem;color:var(--mut);margin:3px 0 0}
 .links{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px}
@@ -103,7 +107,7 @@ footer p{margin:6px 0}
 <header>
 <h1>Government &amp; Competitive Exam Finder</h1>
 <p class="sub">Find exams you can apply for · तुमच्यासाठी योग्य परीक्षा शोधा</p>
-<span class="verified" id="verifiedStamp">Last checked: 29 Dec 2026, 8:03 AM IST</span>
+<span class="verified" id="verifiedStamp">Last checked: 29 Dec 2026, 7:05 PM IST</span>
 </header>
 
 <details class="finder" id="finder">
@@ -124,9 +128,9 @@ footer p{margin:6px 0}
 <div class="grid">
 <div class="row2">
 <div><label class="f" for="level">Level</label><select id="level"><option value="all">All</option><option value="Maharashtra">Maharashtra</option><option value="Central">Central</option></select></div>
-<div><label class="f" for="status">Status</label><select id="status"><option value="all">All</option><option value="live">Live Now</option><option value="upcoming">Upcoming</option><option value="previous_ref">Prev. Cycle Ref</option></select></div>
+<div><label class="f" for="status">Status</label><select id="status"><option value="all">All</option><option value="live">Live Now</option><option value="upcoming">Upcoming</option><option value="scheduled">Exam Scheduled</option><option value="result">Result</option><option value="previous_ref">Prev. Cycle Ref</option></select></div>
 </div>
-<div><label class="f" for="sort">Sort</label><select id="sort"><option value="status">Live &amp; Upcoming First</option><option value="class">Class 1 → 4</option><option value="az">A → Z</option></select></div>
+<div><label class="f" for="sort">Sort</label><select id="sort"><option value="status">Live → Upcoming → Scheduled → Results → Prev</option><option value="class">Class 1 → 4</option><option value="az">A → Z</option></select></div>
 <div><label class="f" for="q">Search</label><input id="q" type="search" placeholder="Exam name, e.g. Talathi"></div>
 </div></details>
 </div>
@@ -152,8 +156,8 @@ footer p{margin:6px 0}
 
 <script id="exam-data" type="application/json">{
  "lastVerified": "2026-12-29",
- "verifiedTime": "8:03 AM IST",
- "lastVerifiedAt": "2026-12-29T08:03:57+05:30",
+ "verifiedTime": "7:05 PM IST",
+ "lastVerifiedAt": "2026-12-29T19:05:02+05:30",
  "timezone": "Asia/Kolkata",
  "checkScheduleIST": [
   "08:00",
@@ -197,7 +201,7 @@ footer p{margin:6px 0}
    "mr": "यूपीएससी सीडीएस",
    "classGroup": "Class 1",
    "level": "Central",
-   "status": "upcoming",
+   "status": "scheduled",
    "appStart": "2 Dec 2026",
    "appEnd": "24 Dec 2026 (closed)",
    "examDate": "11 Apr 2027",
@@ -259,7 +263,7 @@ footer p{margin:6px 0}
    "mr": "यूपीएससी अभियांत्रिकी सेवा",
    "classGroup": "Class 1",
    "level": "Central",
-   "status": "upcoming",
+   "status": "scheduled",
    "appStart": "16 Sep 2026",
    "appEnd": "6 Oct 2026 (closed)",
    "examDate": "Prelims 31 Jan 2027 · Mains 18 Jun 2027",
@@ -290,7 +294,7 @@ footer p{margin:6px 0}
    "mr": "एमपीएससी राज्यसेवा",
    "classGroup": "Class 1",
    "level": "Maharashtra",
-   "status": "previous_ref",
+   "status": "result",
    "appStart": "Prev. cycle: 31 Dec 2025",
    "appEnd": "Prev. cycle: 20 Jan 2026",
    "examDate": "Prev. cycle prelims: 31 May 2026",
@@ -311,7 +315,13 @@ footer p{margin:6px 0}
    "noteEn": "Maharashtra's top state services exam. 2027 notification not yet out; previous cycle dates shown.",
    "noteMr": "महाराष्ट्रातील सर्वोच्च राज्य सेवा परीक्षा. २०२७ ची जाहिरात अद्याप नाही.",
    "officialUrl": "https://mpsc.gov.in/",
-   "sourceType": "Previous Cycle"
+   "sourceType": "Previous Cycle",
+   "resultDate": "22 Jun 2026",
+   "resultDateISO": "2026-06-22",
+   "resultUrl": "https://mpsc.gov.in/result_of_exam/11",
+   "resultStage": "Prelims result (State Services 2026)",
+   "resultSource": "Official MPSC Results",
+   "resultDeclared": true
   },
   {
    "id": "rbi-grade-b",
@@ -319,7 +329,7 @@ footer p{margin:6px 0}
    "mr": "आरबीआय ग्रेड बी",
    "classGroup": "Class 1",
    "level": "Central",
-   "status": "previous_ref",
+   "status": "result",
    "appStart": "Prev. cycle: 29 Apr 2026",
    "appEnd": "Prev. cycle: 20 May 2026",
    "examDate": "See official site",
@@ -340,7 +350,13 @@ footer p{margin:6px 0}
    "noteEn": "Reserve Bank of India officer. Next cycle not yet announced.",
    "noteMr": "भारतीय रिझर्व्ह बँक अधिकारी. पुढील भरतीची जाहिरात अद्याप नाही.",
    "officialUrl": "https://opportunities.rbi.org.in/",
-   "sourceType": "Previous Cycle (Official Notification)"
+   "sourceType": "Previous Cycle (Official Notification)",
+   "resultDate": "15 Oct 2026",
+   "resultDateISO": "2026-10-15",
+   "resultUrl": "https://www.rbi.org.in/Scripts/Res_Ofcr_GRD_B_Gn_PH_II_2026.aspx",
+   "resultStage": "Phase II & interview scorecard (PY 2026)",
+   "resultSource": "Official RBI Result",
+   "resultDeclared": true
   },
   {
    "id": "nabard-grade-a",
@@ -410,7 +426,7 @@ footer p{margin:6px 0}
    "mr": "एमपीएससी गट-ब संयुक्त",
    "classGroup": "Class 2",
    "level": "Maharashtra",
-   "status": "previous_ref",
+   "status": "result",
    "appStart": "Prev. cycle: 10 Apr 2026",
    "appEnd": "Prev. cycle: 30 Apr 2026",
    "examDate": "Prev. cycle prelims: 14 Jun 2026",
@@ -431,7 +447,13 @@ footer p{margin:6px 0}
    "noteEn": "Non-gazetted Group-B posts. Next cycle not yet announced.",
    "noteMr": "अराजपत्रित गट-ब पदे. पुढील जाहिरात अद्याप नाही.",
    "officialUrl": "https://mpsc.gov.in/",
-   "sourceType": "Previous Cycle"
+   "sourceType": "Previous Cycle",
+   "resultDate": "1 Jul 2026",
+   "resultDateISO": "2026-07-01",
+   "resultUrl": "https://mpsc.gov.in/result_of_exam/11",
+   "resultStage": "Prelims result (Group-B 2026)",
+   "resultSource": "Official MPSC Results",
+   "resultDeclared": true
   },
   {
    "id": "ssc-cgl",
@@ -526,7 +548,7 @@ footer p{margin:6px 0}
    "mr": "एसबीआय पीओ",
    "classGroup": "Class 2",
    "level": "Central",
-   "status": "previous_ref",
+   "status": "result",
    "appStart": "Prev. cycle: 18 Jun 2026",
    "appEnd": "Prev. cycle: 8 Jul 2026",
    "examDate": "Prev. cycle prelims: Aug 2026",
@@ -547,7 +569,13 @@ footer p{margin:6px 0}
    "noteEn": "Officer in State Bank of India. Next cycle not yet announced.",
    "noteMr": "स्टेट बँक ऑफ इंडिया अधिकारी. पुढील जाहिरात अद्याप नाही.",
    "officialUrl": "https://sbi.bank.in/web/careers/current-openings",
-   "sourceType": "Previous Cycle (Official Notification)"
+   "sourceType": "Previous Cycle (Official Notification)",
+   "resultDate": "14 Oct 2026",
+   "resultDateISO": "2026-10-14",
+   "resultUrl": "https://sbi.bank.in/webfiles/uploads/files_2627/10/SBIPO2026-Main-WTRESULT-15_columns.pdf",
+   "resultStage": "Mains result (PO 2026-27)",
+   "resultSource": "Official SBI Result PDF",
+   "resultDeclared": true
   },
   {
    "id": "lic-aao",
@@ -613,7 +641,7 @@ footer p{margin:6px 0}
    "mr": "एमपीएससी गट-क संयुक्त",
    "classGroup": "Class 3",
    "level": "Maharashtra",
-   "status": "upcoming",
+   "status": "scheduled",
    "appStart": "13 Nov 2026",
    "appEnd": "29 Nov 2026 (closed)",
    "examDate": "Prelims 24 Jan 2027",
@@ -645,7 +673,7 @@ footer p{margin:6px 0}
    "mr": "तलाठी भरती",
    "classGroup": "Class 3",
    "level": "Maharashtra",
-   "status": "upcoming",
+   "status": "scheduled",
    "appStart": "13 Nov 2026",
    "appEnd": "29 Nov 2026 (closed)",
    "examDate": "Prelims 24 Jan 2027",
@@ -768,10 +796,10 @@ footer p{margin:6px 0}
    "mr": "एसएससी सीएचएसएल",
    "classGroup": "Class 3",
    "level": "Central",
-   "status": "previous_ref",
-   "appStart": "Prev. cycle: 7 Sep 2026",
-   "appEnd": "Prev. cycle: 7 Oct 2026",
-   "examDate": "Prev. cycle Tier-I: 3–31 Dec 2026",
+   "status": "scheduled",
+   "appStart": "7 Sep 2026",
+   "appEnd": "7 Oct 2026 (closed)",
+   "examDate": "Tier-I: 3–31 Dec 2026",
    "minAge": 18,
    "maxAge": 27,
    "relaxation": {
@@ -786,10 +814,10 @@ footer p{margin:6px 0}
    ],
    "techSkillNote": "Typing / skill test for LDC, JSA; typing speed for DEO",
    "pattern": "Tier-I → Tier-II → skill/typing test",
-   "noteEn": "LDC, JSA, DEO posts for 12th pass. Next cycle not yet announced.",
+   "noteEn": "LDC, JSA, DEO posts for 12th pass. Application closed; exam pending.",
    "noteMr": "१२वी पाससाठी एलडीसी, जेएसए, डीईओ पदे.",
    "officialUrl": "https://ssc.gov.in/",
-   "sourceType": "Previous Cycle (Official Notification)"
+   "sourceType": "Official Notification"
   },
   {
    "id": "ssc-je",
@@ -827,7 +855,7 @@ footer p{margin:6px 0}
    "mr": "एसएससी स्टेनोग्राफर",
    "classGroup": "Class 3",
    "level": "Central",
-   "status": "previous_ref",
+   "status": "result",
    "appStart": "Prev. cycle: 24 Apr 2026",
    "appEnd": "Prev. cycle: 15 May 2026",
    "examDate": "Prev. cycle CBT: 9–15 Sep 2026",
@@ -848,7 +876,13 @@ footer p{margin:6px 0}
    "noteEn": "Stenographer posts for 12th pass with shorthand skill. Next cycle not yet announced.",
    "noteMr": "शॉर्टहँड कौशल्य असलेल्या १२वी पाससाठी.",
    "officialUrl": "https://ssc.gov.in/",
-   "sourceType": "Previous Cycle (Official Notification)"
+   "sourceType": "Previous Cycle (Official Notification)",
+   "resultDate": "23 Dec 2026",
+   "resultDateISO": "2026-12-23",
+   "resultUrl": "https://ssc.gov.in/home/candidate-result",
+   "resultStage": "CBT result: qualified for skill test (2026)",
+   "resultSource": "Official SSC Results",
+   "resultDeclared": true
   },
   {
    "id": "ssc-gd",
@@ -856,7 +890,7 @@ footer p{margin:6px 0}
    "mr": "एसएससी जीडी पोलीस",
    "classGroup": "Class 3",
    "level": "Central",
-   "status": "previous_ref",
+   "status": "result",
    "appStart": "Prev. cycle: 1 Dec 2025",
    "appEnd": "Prev. cycle: 31 Dec 2025",
    "examDate": "Prev. cycle CBT: Feb–Apr 2026",
@@ -877,7 +911,13 @@ footer p{margin:6px 0}
    "noteEn": "SSC calendar listed the 2027 advertisement for Sep–Oct 2026, but it was not out as of 24 Dec 2026. Previous cycle dates shown.",
    "noteMr": "२०२७ ची जाहिरात अद्याप आलेली नाही.",
    "officialUrl": "https://ssc.gov.in/",
-   "sourceType": "Previous Cycle (Official Notification)"
+   "sourceType": "Previous Cycle (Official Notification)",
+   "resultDate": "24 Dec 2026",
+   "resultDateISO": "2026-12-24",
+   "resultUrl": "https://ssc.gov.in/home/candidate-result",
+   "resultStage": "Shortlist for DME/DV (GD 2026)",
+   "resultSource": "Official SSC Results",
+   "resultDeclared": true
   },
   {
    "id": "ibps-clerk",
@@ -885,7 +925,7 @@ footer p{margin:6px 0}
    "mr": "आयबीपीएस क्लार्क",
    "classGroup": "Class 3",
    "level": "Central",
-   "status": "previous_ref",
+   "status": "result",
    "appStart": "Prev. cycle: 1 Aug 2026",
    "appEnd": "Prev. cycle: 21 Aug 2026",
    "examDate": "Prev. cycle prelims: 10–11 Oct 2026",
@@ -906,7 +946,13 @@ footer p{margin:6px 0}
    "noteEn": "Clerical posts in public sector banks. Next cycle not yet announced.",
    "noteMr": "सार्वजनिक बँकांत लिपिक पदे.",
    "officialUrl": "https://www.ibps.in/",
-   "sourceType": "Previous Cycle (Official Notification)"
+   "sourceType": "Previous Cycle (Official Notification)",
+   "resultDate": "23 Dec 2026",
+   "resultDateISO": "2026-12-23",
+   "resultUrl": "https://www.ibps.in/index.php/clerical-cadre-xvi/",
+   "resultStage": "Prelims scores (CRP CSA-XVI)",
+   "resultSource": "Official IBPS Notice",
+   "resultDeclared": true
   },
   {
    "id": "ibps-rrb",
@@ -972,9 +1018,9 @@ footer p{margin:6px 0}
    "mr": "रेल्वे एनटीपीसी",
    "classGroup": "Class 3",
    "level": "Central",
-   "status": "previous_ref",
-   "appStart": "Prev. cycle: 8 Oct 2026",
-   "appEnd": "Prev. cycle: 6 Nov 2026",
+   "status": "scheduled",
+   "appStart": "8 Oct 2026",
+   "appEnd": "6 Nov 2026 (closed)",
    "examDate": "CBT dates to be announced",
    "minAge": 18,
    "maxAge": 33,
@@ -990,10 +1036,10 @@ footer p{margin:6px 0}
    ],
    "techSkillNote": "Typing / computer skill for some posts",
    "pattern": "CBT stage(s) → skill test (some posts) → Document verification",
-   "noteEn": "CEN 06/2026 graduate-level railway posts. Next cycle not yet announced.",
+   "noteEn": "CEN 06/2026 graduate-level railway posts. Application closed; exam pending.",
    "noteMr": "रेल्वेतील पदवीधर स्तरावरील पदे.",
    "officialUrl": "https://rrb.indianrailways.gov.in/",
-   "sourceType": "Previous Cycle (Official Notification)"
+   "sourceType": "Official Notification"
   },
   {
    "id": "rrb-alp",
@@ -1092,7 +1138,7 @@ footer p{margin:6px 0}
    "mr": "एसएससी एमटीएस",
    "classGroup": "Class 4",
    "level": "Central",
-   "status": "previous_ref",
+   "status": "result",
    "appStart": "Prev. cycle: 26 Jun 2025",
    "appEnd": "Prev. cycle: 24 Jul 2025",
    "examDate": "Prev. cycle CBT: Feb 2026",
@@ -1113,7 +1159,13 @@ footer p{margin:6px 0}
    "noteEn": "The 2026 notice had not been published as of 28 Dec 2026. Previous (2025) cycle dates shown.",
    "noteMr": "२०२६ ची जाहिरात अद्याप नाही.",
    "officialUrl": "https://ssc.gov.in/",
-   "sourceType": "Previous Cycle (Official Notification)"
+   "sourceType": "Previous Cycle (Official Notification)",
+   "resultDate": "18 Dec 2026",
+   "resultDateISO": "2026-12-18",
+   "resultUrl": "https://ssc.gov.in/home/candidate-result",
+   "resultStage": "Final shortlist (MTS & Havaldar 2025)",
+   "resultSource": "Official SSC Results",
+   "resultDeclared": true
   },
   {
    "id": "maha-group-d",
@@ -1179,7 +1231,7 @@ footer p{margin:6px 0}
    "mr": "गेट",
    "classGroup": "Entrance",
    "level": "Central",
-   "status": "upcoming",
+   "status": "scheduled",
    "appStart": "2 Sep 2026",
    "appEnd": "5 Oct 2026 (closed; late windows till 16 Oct 2026)",
    "examDate": "6–21 Feb 2027",
@@ -1346,9 +1398,18 @@ var COVERS={
  'bed':['10th','12th','any_grad','bed']
 };
 var EDU_LABEL={'10th':'10th','12th':'12th','iti_diploma':'ITI / Diploma','any_grad':'Graduate','bpharm':'B.Pharm','engg':'Engineering','science':'B.Sc / Science','pg':'Post-Graduate','bed':'D.Ed / B.Ed'};
-var STATUS={live:'LIVE',upcoming:'UPCOMING',previous_ref:'PREV CYCLE'};
+var STATUS={live:'LIVE',upcoming:'UPCOMING',scheduled:'EXAM SCHEDULED',result:'RESULT',previous_ref:'PREV CYCLE'};
 var CLASS_ORDER={'Class 1':1,'Class 2':2,'Class 3':3,'Class 4':4,'Entrance':5};
-var STATUS_ORDER={live:0,upcoming:1,previous_ref:2};
+var STATUS_ORDER={live:0,upcoming:1,scheduled:2,result:3,previous_ref:4};
+var MON={jan:'01',feb:'02',mar:'03',apr:'04',may:'05',jun:'06',jul:'07',aug:'08',sep:'09',oct:'10',nov:'11',dec:'12'};
+function examKey(e){
+ if(e.examDateISO) return e.examDateISO;
+ var m=String(e.examDate||'').match(/(\d{1,2})(?:\s*[–-]\s*\d{1,2})?\s+([A-Za-z]{3})[a-z]*\s+(\d{4})/);
+ if(!m) return '9999';
+ var mo=MON[m[2].toLowerCase()];
+ if(!mo) return '9999';
+ return m[3]+'-'+mo+'-'+(m[1].length<2?'0':'')+m[1];
+}
 function verifiedText(e){
  var value=(e&&e.lastVerifiedAt)||DATA.lastVerifiedAt;
  if(!value)return DATA.lastVerified||'';
@@ -1398,6 +1459,11 @@ function filtered(){
   if(sort==='az') return a.name.localeCompare(b.name);
   if(sort==='class'){ var d=CLASS_ORDER[a.classGroup]-CLASS_ORDER[b.classGroup]; if(d) return d; }
   var s=STATUS_ORDER[a.status]-STATUS_ORDER[b.status]; if(s) return s;
+  if(sort==='status'){
+   if(a.status==='upcoming'||a.status==='live'){var x=a.appStartISO||'9999',y=b.appStartISO||'9999'; if(x!==y) return x<y?-1:1;}
+   else if(a.status==='scheduled'){var p=examKey(a),q=examKey(b); if(p!==q) return p<q?-1:1;}
+   else if(a.status==='result'){var u=a.resultDateISO||'',v=b.resultDateISO||''; if(u!==v) return u>v?-1:1;}
+  }
   return a.name.localeCompare(b.name);
  });
  return out;
@@ -1409,15 +1475,19 @@ function card(e,cat){
  h+='<div class="top"><div><h2>'+esc(e.name)+'</h2><p class="mr" lang="mr">'+esc(e.mr)+'</p></div><span class="pill '+esc(e.status)+'">'+STATUS[e.status]+'</span></div>';
  h+='<div class="tags"><span class="tag">'+esc(e.classGroup)+'</span><span class="tag">'+esc(e.level)+'</span></div>';
  h+='<div class="dates"><div><span class="k">Application start</span><span class="v">'+esc(e.appStart)+'</span></div><span class="arrow" aria-hidden="true">→</span><div><span class="k">Application stop</span><span class="v">'+esc(e.appEnd)+'</span></div></div>';
+ if(e.status==='scheduled') h+='<p class="reflabel">Applications closed — exam scheduled</p>';
+ if(e.status==='result') h+='<p class="reslabel"><b>Result: '+esc(e.resultDate)+'</b>'+(e.resultStage?' · '+esc(e.resultStage):'')+'</p>';
  if(prev) h+='<p class="reflabel">'+(e.sourceType==='Dates not confirmed'?'Dates not confirmed — check the official site':'Previous cycle reference — new notification awaited')+'</p>';
  h+='<p class="meta">'+esc(ageText(e,cat))+' · '+esc(eduText(e))+'</p>';
  h+='<p class="skill">'+esc(skillNone?'No tech skill needed':e.techSkillNote)+'</p>';
- h+='<div class="links"><a href="'+esc(e.officialUrl)+'" target="_blank" rel="noopener noreferrer">Official website / calendar ↗</a><span class="stamp">'+esc(e.sourceType)+'</span></div>';
+ if(e.status==='result'&&e.resultUrl) h+='<div class="links"><a href="'+esc(e.resultUrl)+'" target="_blank" rel="noopener noreferrer">Check result ↗</a><a href="'+esc(e.officialUrl)+'" target="_blank" rel="noopener noreferrer">Official website ↗</a><span class="stamp">'+esc(e.resultSource||e.sourceType)+'</span></div>';
+ else h+='<div class="links"><a href="'+esc(e.officialUrl)+'" target="_blank" rel="noopener noreferrer">Official website / calendar ↗</a><span class="stamp">'+esc(e.sourceType)+'</span></div>';
  h+='<details class="drawer"><summary>Details</summary><dl>';
  h+='<dt>Exam date</dt><dd>'+esc(e.examDate)+'</dd>';
  h+='<dt>Selection</dt><dd>'+esc(e.pattern)+'</dd>';
  h+='<dt>Skill</dt><dd>'+esc(e.techSkillNote)+'</dd>';
  h+='</dl><p>'+esc(e.noteEn)+'</p><p lang="mr">'+esc(e.noteMr)+'</p>';
+ if(e.status==='result'&&e.resultUrl) h+='<a class="btn" href="'+esc(e.resultUrl)+'" target="_blank" rel="noopener noreferrer">Check result on official site</a> ';
  h+='<a class="btn" href="'+esc(e.officialUrl)+'" target="_blank" rel="noopener noreferrer">Open official website</a></details>';
  h+='</article>';
  return h;
