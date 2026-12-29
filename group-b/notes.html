@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Study Notes · MPSC Group-B Prelims</title>
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--tx:#1b2333;--mut:#5b6478;--bd:#dde2ec;--pri:#1f4fd1;--pri2:#e8eeff;--ok:#137a3a;--okbg:#e6f6ec;--bad:#b42318;--badbg:#fdecea;--sh:0 1px 3px rgba(20,30,60,.08);color-scheme:light}
+:root[data-theme="dark"]{--bg:#0f1420;--card:#182032;--tx:#e7ebf5;--mut:#9aa4ba;--bd:#2b3650;--pri:#7aa2ff;--pri2:#22304f;--ok:#5fd38a;--okbg:#16301f;--bad:#ff8a80;--badbg:#3a1d1d;--sh:none;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;overflow-x:hidden}
+body{background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;line-height:1.55;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:12px 14px 40px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.back{display:inline-flex;align-items:center;min-height:44px;color:var(--pri);text-decoration:none;font-weight:600;font-size:.95rem}
+#themeToggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:44px;min-width:84px;padding:5px 12px;border:1px solid #c8d0df;border-radius:999px;background:#fff;color:#1b2333;font:600 13px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;white-space:nowrap;cursor:pointer;touch-action:manipulation}
+#themeToggle .to-light{display:none}
+:root[data-theme="dark"] #themeToggle .to-light{display:inline}
+:root[data-theme="dark"] #themeToggle .to-dark{display:none}
+:root[data-theme="dark"] #themeToggle{background:#222c42;color:#e7ebf5;border-color:#53617e}
+:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+h1{font-size:1.4rem;margin:4px 0 4px;line-height:1.3}
+h2{font-size:1.12rem;margin:0 0 6px}
+h3{font-size:1rem;margin:12px 0 4px}
+.sub{color:var(--mut);margin:0 0 14px;font-size:.96rem}
+.mr{color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px;box-shadow:var(--sh);margin-bottom:14px}
+a.card{display:block;color:inherit;text-decoration:none}
+a.card:hover{border-color:var(--pri)}
+.badge{display:inline-block;background:var(--pri2);color:var(--pri);font-weight:600;font-size:.78rem;border-radius:999px;padding:3px 10px;margin-bottom:8px}
+.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 16px;border-radius:10px;border:1px solid var(--pri);background:var(--pri);color:#fff;font:600 .95rem inherit;font-family:inherit;cursor:pointer;text-decoration:none;touch-action:manipulation}
+.btn.sec{background:transparent;color:var(--pri)}
+:root[data-theme="dark"] .btn{color:#0f1420}
+:root[data-theme="dark"] .btn.sec{color:var(--pri);background:transparent}
+.btn:disabled{opacity:.5;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+ul{padding-left:20px;margin:6px 0}
+li{margin:4px 0}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{border-bottom:1px solid var(--bd);padding:9px 6px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+th{color:var(--mut);font-weight:600}
+.kv{display:grid;grid-template-columns:minmax(110px,38%) 1fr;gap:6px 10px;font-size:.95rem}
+.kv div:nth-child(odd){color:var(--mut)}
+footer{color:var(--mut);font-size:.86rem;text-align:center;margin-top:26px}
+a{color:var(--pri)}
+.note{font-size:.9rem;color:var(--mut)}
+/* topics */
+details.topic{background:var(--card);border:1px solid var(--bd);border-radius:14px;margin-bottom:10px;box-shadow:var(--sh)}
+details.topic>summary{cursor:pointer;list-style:none;padding:14px 16px;min-height:44px;font-weight:600;display:flex;flex-direction:column;gap:2px}
+details.topic>summary::-webkit-details-marker{display:none}
+details.topic>summary small{font-weight:400;color:var(--mut);font-size:.88rem}
+details.topic .body{padding:0 16px 14px}
+details.topic .body p.mr{margin-top:4px}
+/* questions */
+.q{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;margin-bottom:12px}
+.qn{font-size:.8rem;color:var(--mut);font-weight:600;margin-bottom:4px}
+.qt{white-space:pre-line;font-weight:600}
+.qt.en{font-weight:500;color:var(--mut);margin-top:4px}
+.opts{display:grid;gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;min-height:44px;padding:10px 12px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);font:inherit;cursor:pointer;touch-action:manipulation}
+.opt .k{font-weight:700;color:var(--pri);flex:0 0 auto}
+.opt .en{display:block;color:var(--mut);font-size:.92rem}
+.opt.sel{border-color:var(--pri);box-shadow:inset 0 0 0 1px var(--pri)}
+.opt.correct{border-color:var(--ok);background:var(--okbg)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.opt:disabled{cursor:default}
+.exp{margin-top:10px;padding:10px 12px;border-left:3px solid var(--pri);background:var(--pri2);border-radius:8px;font-size:.94rem}
+.exp .en{color:var(--mut)}
+.small-btn{min-height:44px;padding:8px 14px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--pri);font:600 .92rem inherit;font-family:inherit;cursor:pointer}
+.sticky{position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--bd);margin-bottom:12px}
+.score{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.92rem;font-weight:600}
+.score span b{color:var(--pri)}
+.sets{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.setbtn{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:64px;padding:10px 12px;border-radius:12px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:inherit;cursor:pointer;text-align:left}
+.setbtn small{color:var(--mut)}
+.setbtn.done{border-color:var(--ok)}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.05rem}
+.timer.low{color:var(--bad)}
+label.chk{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
+label.chk input{width:20px;height:20px}
+.pager{display:flex;justify-content:space-between;gap:8px;margin:10px 0}
+.pal{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin:8px 0 12px}
+.pal button{min-height:36px;border-radius:8px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:600 .8rem inherit;font-family:inherit;cursor:pointer;padding:0}
+.pal button.ans{background:var(--pri2);border-color:var(--pri);color:var(--pri)}
+.pal button.cur{outline:2px solid var(--pri)}
+.res{font-size:1rem}
+.res .big{font-size:1.6rem;font-weight:700;color:var(--pri)}
+.hidden{display:none!important}
+.tag{display:inline-block;font-size:.78rem;border-radius:999px;padding:2px 8px;background:var(--pri2);color:var(--pri);font-weight:600}
+.np{color:var(--mut);font-style:italic}
+@media (max-width:380px){.sets{grid-template-columns:1fr}.pal{grid-template-columns:repeat(8,1fr)}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<div class="topbar"><a class="back" href="./index.html">← Group-B Home</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark"><span aria-hidden="true">🌙</span> Dark</span><span class="to-light"><span aria-hidden="true">☀️</span> Light</span></button></div>
+
+<h1>Study Notes</h1>
+<p class="sub" lang="mr">अभ्यास नोट्स · Group-B Combined Prelims · मराठी + English</p>
+<p class="note">Tap a topic to open it. Syllabus source: official MPSC Group-B (Non-Gazetted) Prelims syllabus dated 9 October 2024.</p>
+<details class="topic" open><summary><span>1. Exam pattern &amp; strategy</span><small>परीक्षा पद्धती व रणनीती</small></summary><div class="body">
+<p><strong>Pattern (official syllabus, 9 Oct 2024).</strong> One paper, General Ability Test, 100 objective MCQs, 100 marks, 1 hour, degree level, Marathi + English. ¼ mark is deducted for each wrong answer. No negative marking for unanswered questions. If more than one option is marked, it is treated as wrong.</p>
+<p class="mr" lang="mr"><strong>पद्धती (अधिकृत अभ्यासक्रम, 9 ऑक्टोबर 2024).</strong> एक प्रश्नपत्रिका, सामान्य क्षमता चाचणी, 100 वस्तुनिष्ठ प्रश्न, 100 गुण, 1 तास, पदवी स्तर, मराठी व इंग्रजी. प्रत्येक चुकीच्या उत्तरासाठी ¼ गुण वजा. न सोडवलेल्या प्रश्नासाठी गुण वजा नाहीत. एकापेक्षा जास्त पर्याय चिन्हांकित केल्यास ते चुकीचे मानले जाते.</p>
+<ul>
+<li>Time is tight: about 36 seconds per question. Attempt only when you can eliminate options. / वेळ कमी आहे: प्रत्येक प्रश्नासाठी सुमारे 36 सेकंद. पर्याय वगळता येत असतील तरच उत्तर द्या.</li>
+<li>With −¼ marking, a random guess among 4 options has expected value zero; a guess between 2 options is favourable. / −¼ गुणपद्धतीत 4 पर्यायांतून अंदाजे उत्तर देण्याचे अपेक्षित मूल्य शून्य; 2 पर्यायांतून निवड फायदेशीर.</li>
+<li>Practise full papers with the timer on the Model Papers page. / नमुना प्रश्नपत्रिका पानावरील टायमरसह सराव करा.</li>
+</ul></div></details>
+
+<details class="topic"><summary><span>2. History</span><small>इतिहास – आधुनिक भारताचा, महाराष्ट्राच्या विशेष संदर्भासह</small></summary><div class="body">
+<h3>Modern India | आधुनिक भारत</h3>
+<ul>
+<li>Revolt of 1857 began at Meerut on 10 May 1857. Leaders: Rani Lakshmibai (Jhansi), Nana Saheb and Tatya Tope (Kanpur), Begum Hazrat Mahal (Lucknow), Kunwar Singh (Bihar). / 1857 चा उठाव 10 मे 1857 रोजी मेरठ येथे सुरू झाला.</li>
+<li>Indian National Congress founded in 1885; A. O. Hume played a key role; first president W. C. Bonnerjee; first session in Bombay. / भारतीय राष्ट्रीय काँग्रेसची स्थापना 1885; पहिले अध्यक्ष डब्ल्यू. सी. बॅनर्जी.</li>
+<li>Partition of Bengal, 1905 (Lord Curzon); annulled in 1911. Swadeshi movement followed. / बंगालची फाळणी 1905; 1911 मध्ये रद्द.</li>
+<li>Gandhi returned from South Africa in 1915. Champaran (1917), Non-Cooperation (1920), Civil Disobedience / Dandi March (1930), Quit India (1942). / गांधीजी 1915 मध्ये परतले. असहकार 1920, सविनय कायदेभंग 1930, छोडो भारत 1942.</li>
+</ul>
+<h3>Maharashtra | महाराष्ट्र</h3>
+<ul>
+<li>Mahatma Phule: first girls' school at Bhidewada, Pune (1848) with Savitribai Phule; Satyashodhak Samaj (24 Sept 1873); book <em>Gulamgiri</em> (1873); memorandum to Hunter Commission (1882). / महात्मा फुले: मुलींची पहिली शाळा 1848, सत्यशोधक समाज 1873, 'गुलामगिरी' 1873.</li>
+<li>Prarthana Samaj founded in Bombay in 1867. / प्रार्थना समाजाची स्थापना 1867, मुंबई.</li>
+<li>Rajarshi Shahu Maharaj introduced reservation for backward classes in Kolhapur (1902). / राजर्षी शाहू महाराजांनी कोल्हापुरात मागासवर्गीयांसाठी आरक्षण (1902).</li>
+<li>Dr B. R. Ambedkar: <em>Mooknayak</em> (1920), Bahishkrit Hitakarini Sabha (1924), Mahad Satyagraha (20 March 1927), Kalaram Temple entry movement (1930). / डॉ. आंबेडकर: मूकनायक 1920, महाड सत्याग्रह 1927.</li>
+<li>Krantisinha Nana Patil led the Prati Sarkar (parallel government) in Satara during the 1942 movement. / क्रांतिसिंह नाना पाटील – सातारा प्रतिसरकार.</li>
+<li>Samyukta Maharashtra movement; Maharashtra State formed on 1 May 1960. / संयुक्त महाराष्ट्र चळवळ; 1 मे 1960 रोजी महाराष्ट्र राज्याची स्थापना.</li>
+</ul></div></details>
+
+<details class="topic"><summary><span>3. Geography</span><small>भूगोल – महाराष्ट्राच्या भूगोलाचा, भारताच्या विशेष संदर्भासह</small></summary><div class="body">
+<ul>
+<li>Western Ghats = Sahyadri. Highest peak in Maharashtra: Kalsubai (about 1,646 m), Ahilyanagar district. / पश्चिम घाट = सह्याद्री; सर्वोच्च शिखर कळसूबाई.</li>
+<li>Rivers: Godavari rises at Trimbakeshwar (Nashik); Krishna at Mahabaleshwar; Bhima at Bhimashankar. Tapi and Narmada flow westwards into the Arabian Sea. / गोदावरी – त्र्यंबकेश्वर; कृष्णा – महाबळेश्वर; तापी पश्चिमवाहिनी.</li>
+<li>Black (regur) soil of the Deccan trap is good for cotton. / काळी (रेगूर) मृदा कापसासाठी उपयुक्त.</li>
+<li>Konkan coast: Palghar, Thane, Mumbai, Raigad, Ratnagiri, Sindhudurg. Amboli (Sindhudurg) is among the wettest places in Maharashtra. / आंबोली हे महाराष्ट्रातील सर्वाधिक पावसाच्या ठिकाणांपैकी एक.</li>
+<li>Lonar lake (Buldhana) was formed by a meteorite impact. / लोणार सरोवर उल्कापातामुळे तयार झाले.</li>
+<li>Ahilyanagar (formerly Ahmednagar) is the largest district by area. / अहिल्यानगर क्षेत्रफळाने सर्वात मोठा जिल्हा.</li>
+<li>Indian Standard Time is based on 82°30′ E and is UTC +5:30. Tropic of Cancer passes through 8 Indian states. / भारतीय प्रमाणवेळ 82°30′ पूर्व रेखावृत्तावर आधारित.</li>
+<li>Maharashtra has 36 districts and 6 administrative divisions (Konkan, Pune, Nashik, Chhatrapati Sambhajinagar, Amravati, Nagpur). / महाराष्ट्रात 36 जिल्हे व 6 प्रशासकीय विभाग.</li>
+</ul></div></details>
+
+<details class="topic"><summary><span>4. Economy and Planning</span><small>अर्थव्यवस्था – भारतीय व महाराष्ट्राची अर्थव्यवस्था</small></summary><div class="body">
+<h3>National income | राष्ट्रीय उत्पन्न</h3>
+<ul>
+<li>GDP = value of final goods and services produced within the country in a year. GNP = GDP + net factor income from abroad. Net = Gross − depreciation. / GDP देशाच्या सीमेतील उत्पादन; निव्वळ = एकूण − घसारा.</li>
+<li>Lorenz curve and Gini coefficient measure income inequality. / लोरेन्झ वक्र व गिनी गुणांक – उत्पन्न असमानता.</li>
+</ul>
+<h3>Money, banking, prices | पैसा, बँकिंग, किंमती</h3>
+<ul>
+<li>RBI established 1 April 1935; nationalised 1949. Repo rate: rate at which RBI lends to banks. CRR: cash kept with RBI; SLR: cash, gold and approved securities. / RBI स्थापना 1935; रेपो दर, CRR, SLR.</li>
+<li>CPI is released by the National Statistical Office (MoSPI). Demand-pull inflation: aggregate demand exceeds supply. / CPI – राष्ट्रीय सांख्यिकी कार्यालय.</li>
+<li>NABARD (1982) – rural and agricultural credit. PM Jan Dhan Yojana launched 28 August 2014. / नाबार्ड 1982; जन धन योजना 2014.</li>
+</ul>
+<h3>Public finance &amp; planning | सार्वजनिक वित्त व नियोजन</h3>
+<ul>
+<li>Fiscal deficit = total expenditure − (revenue receipts + non-debt capital receipts). Primary deficit = fiscal deficit − interest payments. / राजकोषीय तूट व प्राथमिक तूट.</li>
+<li>Capital expenditure creates assets (roads, bridges); revenue expenditure includes salaries, interest, subsidies. / भांडवली खर्च व महसुली खर्च.</li>
+<li>Planning Commission replaced by NITI Aayog on 1 January 2015. Twelve Five-Year Plans (1951–2017); First Plan focused on agriculture. New Economic Policy 1991. / नीति आयोग 2015; 1991 चे नवीन आर्थिक धोरण.</li>
+<li>GST implemented on 1 July 2017 (101st Amendment). Basic customs duty is not subsumed in GST. / GST 1 जुलै 2017.</li>
+</ul>
+<h3>Maharashtra economy | महाराष्ट्राची अर्थव्यवस्था</h3>
+<ul>
+<li>Cooperative movement: Asia's first cooperative sugar factory at Pravaranagar (1950), led by Vitthalrao Vikhe Patil. / प्रवरानगर सहकारी साखर कारखाना 1950.</li>
+<li>Green Revolution in India associated with Dr M. S. Swaminathan; White Revolution with Dr Verghese Kurien. / हरित क्रांती – स्वामीनाथन; श्वेत क्रांती – कुरियन.</li>
+</ul></div></details>
+
+<details class="topic"><summary><span>5. Current Affairs</span><small>चालू घडामोडी – राष्ट्रीय व महाराष्ट्रातील</small></summary><div class="body">
+<ul>
+<li>Current affairs change quickly. Revise events of roughly the last 12–18 months before the exam, from official sources such as PIB, the Maharashtra government portal and the Economic Survey / Budget. / परीक्षेपूर्वी साधारण 12–18 महिन्यांतील घडामोडी अधिकृत स्रोतांतून उजळणी करा.</li>
+<li>Stable milestones: new Parliament House inaugurated 28 May 2023; Chandrayaan-3 landing 23 August 2023; G20 Summit in New Delhi 9–10 September 2023 (African Union admitted); women's reservation – 106th Amendment (2023). / स्थिर टप्पे: नवीन संसद भवन 2023, चांद्रयान-3 2023, G20 नवी दिल्ली 2023.</li>
+<li>For Maharashtra: government schemes, district renamings, appointments, awards and state budget announcements. Always confirm dates in the latest official release. / महाराष्ट्र: योजना, जिल्ह्यांची नावे, नियुक्त्या, पुरस्कार, अर्थसंकल्प. नवीनतम अधिकृत माहिती तपासा.</li>
+</ul></div></details>
+
+<details class="topic"><summary><span>6. Polity</span><small>राज्यशास्त्र</small></summary><div class="body">
+<h3>Constitution | संविधान</h3>
+<ul>
+<li>Constituent Assembly first met on 9 December 1946; Constitution adopted 26 November 1949; in force 26 January 1950. / संविधान सभेची पहिली बैठक 9 डिसेंबर 1946.</li>
+<li>Preamble amended once, by the 42nd Amendment (1976): Socialist, Secular, Integrity. / उद्देशिका 42 व्या दुरुस्तीने बदलली.</li>
+<li>Article 368: amendment procedure. Basic structure doctrine – Kesavananda Bharati (1973); Minerva Mills (1980). / अनुच्छेद 368; मूलभूत संरचना सिद्धांत.</li>
+</ul>
+<h3>Rights, duties, principles | हक्क, कर्तव्ये, तत्त्वे</h3>
+<ul>
+<li>Fundamental Rights: Part III, Articles 12–35 (from USA). Article 32 called the "heart and soul" by Ambedkar. Writs: Habeas Corpus, Mandamus, Prohibition, Certiorari, Quo Warranto. / मूलभूत हक्क भाग 3; रिट.</li>
+<li>Directive Principles: Part IV, Articles 36–51 (from Ireland). Article 39A (free legal aid) added by 42nd Amendment. / मार्गदर्शक तत्त्वे भाग 4, आयर्लंड.</li>
+<li>Fundamental Duties: Part IV-A, Article 51A (42nd Amendment); 11th duty added by 86th Amendment (2002). / मूलभूत कर्तव्ये.</li>
+</ul>
+<h3>Union &amp; State | केंद्र व राज्य</h3>
+<ul>
+<li>Ordinance: President – Article 123; Governor – Article 213. / अध्यादेश.</li>
+<li>Money Bill – Article 110; Budget – Article 112. No-confidence motion only in Lok Sabha, needs 50 members' support. / धन विधेयक; अविश्वास प्रस्ताव.</li>
+<li>National Emergency – Article 352; Lok Sabha term extendable by up to one year at a time. / राष्ट्रीय आणीबाणी.</li>
+<li>Finance Commission – Article 280; Election Commission – Article 324; CAG – Article 148. / घटनात्मक संस्था.</li>
+<li>Schedules: Seventh – Union/State/Concurrent lists; Eighth – 22 languages; Tenth – anti-defection; Eleventh – Panchayats; Twelfth – Municipalities. / अनुसूच्या.</li>
+<li>Maharashtra: Legislative Assembly 288, Legislative Council 78 (members serve 6 years; one-third retire every two years). 73rd Amendment – Part IX; 74th – Part IX-A. / महाराष्ट्र विधानमंडळ.</li>
+<li>RTI Act, 2005. / माहिती अधिकार अधिनियम 2005.</li>
+</ul></div></details>
+
+<details class="topic"><summary><span>7. General Science</span><small>सामान्य विज्ञान – भौतिकशास्त्र, रसायनशास्त्र, प्राणिशास्त्र, वनस्पतिशास्त्र, आरोग्यशास्त्र</small></summary><div class="body">
+<ul>
+<li>Physics: SI unit of current – ampere; voltage – volt; resistance – ohm; power – watt. Speed of sound: solid &gt; liquid &gt; gas; none in vacuum. Light year measures distance. / ध्वनीचा वेग; प्रकाशवर्ष हे अंतराचे एकक.</li>
+<li>Chemistry: water H2O; blood pH about 7.4 (slightly alkaline). Acids turn blue litmus red; bases turn red litmus blue. / पाणी; रक्ताचा pH.</li>
+<li>Biology: liver is the largest gland; haemoglobin gives blood its red colour; photosynthesis makes food in plants; Lactobacillus curdles milk. / यकृत; हिमोग्लोबिन; प्रकाशसंश्लेषण.</li>
+<li>Vitamins: A – night blindness; B1 – beriberi; C – scurvy; D – rickets. / जीवनसत्त्वे व अभावजन्य रोग.</li>
+<li>Hygiene: balanced diet, safe drinking water, vaccination, sanitation. / आरोग्य: संतुलित आहार, शुद्ध पाणी, लसीकरण.</li>
+</ul></div></details>
+
+<details class="topic"><summary><span>8. Arithmetic</span><small>अंकगणित</small></summary><div class="body">
+<ul>
+<li>Successive change of +a% and −b%: net = a − b + (a×(−b))/100. +20% then −20% gives −4%. / सलग टक्केवारी बदल.</li>
+<li>Product of two numbers = HCF × LCM. / दोन संख्यांचा गुणाकार = मसावि × लसावि.</li>
+<li>Compound interest: A = P(1 + r/100)ⁿ. / चक्रवाढ व्याज.</li>
+<li>Work: if A does work in x days, one-day work = 1/x. Inverse proportion: M1D1 = M2D2. / काळ–काम.</li>
+<li>Speed: km/h × 5/18 = m/s. Train crossing a bridge covers train length + bridge length. Boats: upstream = b − s, downstream = b + s. / वेग, ट्रेन, नाव.</li>
+<li>Average: new average change × new count gives the added value. / सरासरी.</li>
+<li>Mixtures: keep track of the quantity that does not change (e.g., milk when only water is added). / मिश्रण.</li>
+</ul></div></details>
+
+<details class="topic"><summary><span>9. Intelligence Test</span><small>बुद्धिमत्ता चाचणी</small></summary><div class="body">
+<ul>
+<li>Series: look for differences, ratios, squares/cubes, or letter gaps. / मालिका: फरक, गुणोत्तर, वर्ग/घन तपासा.</li>
+<li>Coding: use letter positions A=1 … Z=26 and reverse positions (A=26). / सांकेतिक भाषा: अक्षरांची स्थाने.</li>
+<li>Blood relations: draw a family tree; note gender. / रक्तसंबंध: वंशवृक्ष काढा.</li>
+<li>Ranking: total = (rank from top) + (rank from bottom) − 1. / रांगेतील स्थान.</li>
+<li>Direction: sketch the path; opposite moves cancel. / दिशा: मार्ग आखा.</li>
+<li>Syllogism: use Venn diagrams; "all A are B, all B are C" ⇒ all A are C and some C are A. / विधाने–निष्कर्ष: व्हेन आकृत्या.</li>
+<li>Clock: angle = |30H − 5.5M|. Calendar: odd days; leap year has 366 days. / घड्याळ व दिनदर्शिका.</li>
+</ul></div></details>
+
+<footer><span lang="en">Independent practice material. Not affiliated with or endorsed by MPSC or the Government of Maharashtra. MPSC is named only to identify the exam.</span><br><span lang="mr">हे स्वतंत्र सराव साहित्य आहे. MPSC किंवा महाराष्ट्र शासनाशी याचा कोणताही संबंध किंवा मान्यता नाही.</span></footer>
+</main>
+<script id="theme-toggle-script">(function(){
+var root=document.documentElement,b=document.getElementById('themeToggle');
+function apply(t){t=t==='dark'?'dark':'light';root.setAttribute('data-theme',t);root.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t);var label=t==='dark'?'Switch to light mode':'Switch to dark mode';b.setAttribute('aria-label',label);b.setAttribute('title',label);}
+function saved(){try{return localStorage.getItem('mpsc_hub_theme')==='dark'?'dark':'light'}catch(e){return root.getAttribute('data-theme')||'light'}}
+apply(root.getAttribute('data-theme'));
+b.addEventListener('click',function(){var t=root.getAttribute('data-theme')==='dark'?'light':'dark';apply(t);try{localStorage.setItem('mpsc_hub_theme',t)}catch(e){}});
+window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key===null)apply(e.newValue)});
+window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
+})();</script>
+
+</body>
+</html>
