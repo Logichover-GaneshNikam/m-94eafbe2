@@ -81,7 +81,7 @@ select{appearance:none;-webkit-appearance:none;padding-right:28px;background-ima
 .statuschips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:0 14px 14px}
 .statuschips::-webkit-scrollbar{display:none}
 .statuschips button{flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;min-height:44px;border:1px solid var(--bd);background:var(--surface);color:var(--tx);border-radius:8px;padding:6px 10px;font:inherit;font-size:.86rem;font-weight:600;cursor:pointer;white-space:nowrap;justify-content:flex-start}
-.statuschips button .n{display:inline-block;min-width:24px;text-align:center;font-size:.78rem;font-weight:700;border-radius:999px;padding:1px 7px;background:var(--surface2);border:1px solid var(--bd);color:var(--mut)}
+.statuschips button{min-width:0;gap:6px;padding:6px 8px}@media(max-width:440px){.statuschips button{font-size:.8rem;gap:5px;padding:6px 7px;white-space:normal;line-height:1.15;text-align:left}.statuschips button .n{flex:0 0 auto}.statuschips button .n{padding:1px 5px;min-width:20px}}.statuschips button .n{margin-left:auto;display:inline-block;min-width:24px;text-align:center;font-size:.78rem;font-weight:700;border-radius:999px;padding:1px 7px;background:var(--surface2);border:1px solid var(--bd);color:var(--mut)}
 .statuschips button .sw{width:9px;height:9px;border-radius:50%;flex:0 0 auto}
 .statuschips button[data-s="live"] .sw{background:var(--live)}
 .statuschips button[data-s="upcoming"] .sw{background:var(--up)}
