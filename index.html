@@ -1,94 +1,172 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
-<meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<title>Exam Prep / परीक्षा तयारी</title>
+<title>MPSC Group-C &amp; Talathi 2027 · Interactive Practice</title>
 <script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
 <style>
-:root{--bg:#f6f7f4;--card:#fff;--tx:#1e2b28;--mut:#4f5e59;--bd:#dce3de;--pri:#1f6152;--soft:#eaf1ec;color-scheme:light}
-:root[data-theme="dark"]{--bg:#121a18;--card:#1c2724;--tx:#edf3ef;--mut:#b6c4bd;--bd:#354640;--pri:#9bd6c2;--soft:#17201d;color-scheme:dark}
+:root{--bg:#f4f6fb;--card:#fff;--tx:#1b2333;--mut:#5b6478;--bd:#dde2ec;--pri:#1f4fd1;--pri2:#e8eeff;--sh:0 1px 3px rgba(20,30,60,.08)}
+:root[data-theme="dark"]{--bg:#0f1420;--card:#182032;--tx:#e7ebf5;--mut:#9aa4ba;--bd:#2b3650;--pri:#7aa2ff;--pri2:#22304f;--sh:none}
 *{box-sizing:border-box}
-[hidden]{display:none!important}
-body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;font-size:18px;line-height:1.45;-webkit-text-size-adjust:100%;overflow-wrap:break-word}
-.wrap{max-width:620px;margin:0 auto;padding:calc(12px + env(safe-area-inset-top)) 18px calc(32px + env(safe-area-inset-bottom))}
-.topbar{display:flex;justify-content:flex-end;margin-bottom:8px}
-#themeToggle{min-height:44px;min-width:64px;padding:6px 14px;border:1px solid var(--bd);border-radius:999px;background:transparent;color:var(--tx);font:inherit;font-size:15px;cursor:pointer;touch-action:manipulation}
+html,body{margin:0;padding:0;overflow-x:hidden}
+body{background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;line-height:1.5;-webkit-text-size-adjust:100%}
+.wrap{max-width:720px;margin:0 auto;padding:24px 16px 32px}
+header{text-align:center;margin-bottom:20px}
+h1{font-size:1.45rem;margin:0 0 6px}
+.sub{color:var(--mut);margin:0;font-size:.98rem}
+.cards{display:grid;gap:16px}
+a.card{display:block;background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:20px 18px;color:inherit;text-decoration:none;box-shadow:var(--sh);-webkit-tap-highlight-color:transparent}
+a.card:hover,a.card:focus-visible{border-color:var(--pri);outline:none}
+a.card:active{transform:scale(.99)}
+.badge{display:inline-block;background:var(--pri2);color:var(--pri);font-weight:600;font-size:.8rem;border-radius:999px;padding:3px 10px;margin-bottom:8px}
+h2{font-size:1.2rem;margin:0 0 4px}
+.mr{color:var(--mut);font-size:.95rem;margin:0 0 10px}
+ul{margin:0 0 14px;padding-left:20px;font-size:.95rem}
+li{margin:3px 0}
+.open{display:inline-block;background:var(--pri);color:#fff;font-weight:600;border-radius:10px;padding:11px 18px;min-height:44px}
+footer{text-align:center;color:var(--mut);font-size:.88rem;margin-top:28px}
+
+:root{color-scheme:light}
+:root[data-theme="dark"]{color-scheme:dark}
+.theme-topbar{display:flex;align-items:center;justify-content:flex-end;gap:10px;margin-bottom:8px}
+.theme-topbar .back{margin:0 auto 0 0;display:inline-flex;align-items:center;min-height:40px}
+.theme-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.theme-heading-text{flex:1;min-width:0}
+#themeToggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:40px;min-width:76px;padding:5px 12px;border:1px solid #c8d0df;border-radius:999px;background:#fff;color:#1b2333;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:13px;font-weight:600;line-height:1.2;white-space:nowrap;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#themeToggle:focus-visible{outline:3px solid #1f4fd1;outline-offset:2px}
 #themeToggle .to-light{display:none}
 :root[data-theme="dark"] #themeToggle .to-light{display:inline}
 :root[data-theme="dark"] #themeToggle .to-dark{display:none}
-header{margin-bottom:28px}
-h1{font-size:clamp(27px,7vw,36px);line-height:1.25;margin:0 0 10px;font-weight:750;letter-spacing:-.3px}
-header p{margin:0;color:var(--mut);font-size:17px}
-.exams{display:flex;flex-direction:column;gap:14px}
-a{color:inherit;text-decoration:none}
-.card,.exam,.finder{display:block;background:var(--card);border:1px solid var(--bd);border-radius:16px;overflow:hidden}
-.row{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:100px;padding:20px 20px;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
-a.card:active,.exam>summary:active,.finder:active{background:var(--soft)}
-@media(hover:hover){a.card:hover,summary:hover,.finder:hover{border-color:var(--pri);background:var(--soft)}}
-summary{list-style:none}
-summary::-webkit-details-marker{display:none}
-.label{display:block;min-width:0}
-.en{display:block;font-size:20px;font-weight:700;line-height:1.3}
-.mr{display:block;font-size:17px;color:var(--mut);margin-top:3px;line-height:1.45}
-.date{display:block;font-size:16px;color:var(--pri);font-weight:600;margin-top:7px}
-.arrow{flex:0 0 auto;color:var(--pri);width:22px;height:22px}
-.exam[open] .arrow{transform:rotate(90deg)}
-.sublinks{margin:0;padding:4px 20px;list-style:none;border-top:1px solid var(--bd);background:var(--soft)}
-.sublinks li+li{border-top:1px solid var(--bd)}
-.sublinks a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:58px;padding:12px 0;font-size:17px;font-weight:600}
-.sublinks a:active{color:var(--pri);text-decoration:underline}
-.finder{margin-top:30px;background:var(--pri);border-color:var(--pri);color:#fff}
-:root[data-theme="dark"] .finder{color:#12221d}
-.finder .row{min-height:88px}
-.finder .mr,.finder .arrow{color:inherit}
-@media(hover:hover){.finder:hover{background:var(--pri);border-color:var(--pri);filter:brightness(1.06)}}
-.finder:active{background:var(--pri)}
-:focus-visible{outline:3px solid var(--pri);outline-offset:3px}
-footer{margin-top:34px;color:var(--mut);font-size:14px;line-height:1.6;text-align:center}
-footer p{margin:0 0 8px}
-@media(max-width:359px){.wrap{padding-left:12px;padding-right:12px}.row{padding:18px 16px;gap:10px}.en{font-size:19px}}
+:root[data-theme="dark"] #themeToggle{background:#222c42;color:#e7ebf5;border-color:#53617e}
+:root[data-theme="dark"] #themeToggle:focus-visible{outline-color:#a5c0ff}
+@media print{#themeToggle{display:none!important}}
+
+@media screen{
+:root[data-theme="dark"] .open{color:#0f1420}
+}
 </style>
 </head>
 <body>
-<div class="wrap">
-<div class="topbar">
-<button id="themeToggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark">Dark</span><span class="to-light">Light</span></button>
-</div>
+<main class="wrap">
 <header>
-<h1>Exam Prep / <span lang="mr">परीक्षा तयारी</span></h1>
-<p>Choose your exam / <span lang="mr">तुमची परीक्षा निवडा</span></p>
+<div class="theme-topbar"><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark"><span aria-hidden="true">🌙</span> Dark</span><span class="to-light"><span aria-hidden="true">☀️</span> Light</span></button></div>
+<h1>MPSC Group-C &amp; Talathi 2027</h1>
+<p class="sub">Interactive bilingual practice · संवादात्मक द्विभाषिक सराव</p>
 </header>
-<main>
-<nav class="exams" aria-label="Exams">
-<details class="exam" id="talathi">
-<summary class="row">
-<span class="label"><span class="en">MPSC Group-C / Talathi</span><span class="mr" lang="mr">एमपीएससी गट-क / तलाठी</span><span class="date" data-exam-date="2027-01-24">Prelims / <span lang="mr">पूर्व परीक्षा</span>: 24 Jan 2027</span></span>
-<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
-</summary>
-<ul class="sublinks">
-<li><a href="./question-bank.html"><span>Question bank / <span lang="mr">प्रश्नसंच</span></span></a></li>
-<li><a href="./model-papers.html"><span>Model papers / <span lang="mr">नमुना प्रश्नपत्रिका</span></span></a></li>
-<li><a href="./notes.html"><span>Notes / <span lang="mr">नोट्स</span></span></a></li>
-<li><a href="./revision.html"><span>Revision / <span lang="mr">उजळणी</span></span></a></li>
-<li><a href="./planner.html"><span>Planner / <span lang="mr">अभ्यास नियोजन</span></span></a></li>
+<div class="cards">
+<a class="card" href="./question-bank.html">
+<span class="badge">5,300 questions</span>
+<h2>53-Day Question Bank</h2>
+<p class="mr">५३ दिवसांची प्रश्नसंच</p>
+<ul>
+<li>5,300 bilingual questions (Marathi + English)</li>
+<li>Answers Highlighted (Study Mode) or Practice Mode</li>
+<li>MPSC −¼ negative marking or No Negative Marking scoring</li>
 </ul>
-</details>
-<a class="card row" id="group-b" href="./group-b/index.html"><span class="label"><span class="en">MPSC Group-B</span><span class="mr" lang="mr">एमपीएससी गट-ब</span></span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a>
-<a class="card row" id="police-bharti" href="./police-bharti/index.html"><span class="label"><span class="en">Police Bharti</span><span class="mr" lang="mr">महाराष्ट्र पोलीस भरती</span></span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a>
-<a class="card row" id="zp-saral-seva" href="./zp-saral-seva/index.html"><span class="label"><span class="en">ZP &amp; Saral Seva</span><span class="mr" lang="mr">जिल्हा परिषद व सरळसेवा</span></span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a>
-<a class="card row" id="gpat" href="./gpat/index.html"><span class="label"><span class="en">GPAT + NIPER</span><span class="mr" lang="mr">फार्मसी पदव्युत्तर प्रवेश परीक्षा</span></span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a>
-<a class="card row" id="drug-inspector-pharmacist" href="./drug-inspector-pharmacist/index.html"><span class="label"><span class="en">Drug Inspector &amp; Pharmacist</span><span class="mr" lang="mr">औषध निरीक्षक व औषधनिर्माण अधिकारी</span></span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a>
-</nav>
-<a class="finder" href="./exams.html"><span class="row"><span class="label"><span class="en">Exam Finder</span><span class="mr" lang="mr">परीक्षा शोध</span></span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></span></a>
-</main>
-<footer>
-<p lang="en">Independent practice site. Not affiliated with MPSC, NTA or any government body.</p>
-<p lang="mr">हे स्वतंत्र सराव संकेतस्थळ आहे. एमपीएससी, एनटीए किंवा कोणत्याही शासकीय संस्थेशी याचा संबंध नाही.</p>
-</footer>
+<span class="open">Open Question Bank →</span>
+</a>
+<a class="card" href="./model-papers.html">
+<span class="badge">10 papers · 1,000 questions</span>
+<h2>10 Model Question Papers</h2>
+<p class="mr">१० नमुना प्रश्नपत्रिका</p>
+<ul>
+<li>1,000 bilingual questions across 10 full papers</li>
+<li>Optional 60-minute exam timer</li>
+<li>Answers Highlighted (Study Mode) or Practice Mode</li>
+<li>MPSC −¼ negative marking or No Negative Marking scoring</li>
+</ul>
+<span class="open">Open Model Papers →</span>
+</a>
+<a class="card" href="./notes.html">
+<span class="badge">53 days · bilingual notes</span>
+<h2>53-Day Study Notes</h2>
+<p class="mr">५३ दिवसांचे अभ्यास नोट्स</p>
+<ul>
+<li>Complete bilingual study notes for Days 1–53 (Marathi + English)</li>
+<li>Subject filter and search</li>
+<li>Reading progress tracker</li>
+</ul>
+<span class="open">Open Study Notes →</span>
+</a>
+<a class="card" href="./revision.html">
+<span class="badge">Final revision</span>
+<h2>Final Revision Notes</h2>
+<p class="mr">अंतिम उजळणी नोट्स</p>
+<ul>
+<li>Exam strategy and past-paper trends</li>
+<li>Subject quick-revision sheets</li>
+<li>129 Current Affairs 2026 one-liners</li>
+<li>Interactive last-day checklist</li>
+</ul>
+<span class="open">Open Revision Notes →</span>
+</a>
+<a class="card" href="./exams.html">
+<span class="badge">60 exams · eligibility finder</span>
+<h2>Government &amp; Competitive Exam Finder</h2>
+<p class="mr">शासकीय व स्पर्धा परीक्षा शोध</p>
+<ul>
+<li>Class 1–4 and entrance exams, Maharashtra and Central</li>
+<li>Filter by age, category, education and technical skill</li>
+<li>Application start and stop dates with official website links</li>
+</ul>
+<span class="open">Open Exam Finder →</span>
+</a>
+<a class="card" href="./group-b/">
+<span class="badge">500 MCQs · 3 papers · 10-yr papers</span>
+<h2>MPSC Group-B Combined (PSI / STI / ASO)</h2>
+<p class="mr">एमपीएससी गट-ब संयुक्त पूर्व परीक्षा</p>
+<ul>
+<li>Notes, practice MCQs and timed model papers</li>
+<li>Official past papers linked</li>
+</ul>
+<span class="open">Open →</span>
+</a>
+<a class="card" href="./police-bharti/">
+<span class="badge">500 MCQs · 3 papers</span>
+<h2>Maharashtra Police Bharti (Written)</h2>
+<p class="mr">महाराष्ट्र पोलीस भरती लेखी परीक्षा</p>
+<ul>
+<li>Notes, practice MCQs and timed model papers</li>
+<li>Official past papers linked</li>
+</ul>
+<span class="open">Open →</span>
+</a>
+<a class="card" href="./zp-saral-seva/">
+<span class="badge">500 MCQs · 3 papers</span>
+<h2>ZP Bharti &amp; Saral Seva</h2>
+<p class="mr">जिल्हा परिषद भरती व सरळसेवा</p>
+<ul>
+<li>Notes, practice MCQs and timed model papers</li>
+<li>Official past papers linked</li>
+</ul>
+<span class="open">Open →</span>
+</a>
+<a class="card" href="./gpat/">
+<span class="badge">505 MCQs · 3 papers</span>
+<h2>GPAT + NIPER JEE</h2>
+<p class="mr">जीपॅट व नायपर जेईई</p>
+<ul>
+<li>Notes, practice MCQs and timed model papers</li>
+<li>Official past papers linked</li>
+</ul>
+<span class="open">Open →</span>
+</a>
+<a class="card" href="./drug-inspector-pharmacist/">
+<span class="badge">500 MCQs · 3 papers</span>
+<h2>Drug Inspector &amp; Pharmacist</h2>
+<p class="mr">औषध निरीक्षक व औषधनिर्माता</p>
+<ul>
+<li>Notes, practice MCQs and timed model papers</li>
+<li>Official past papers linked</li>
+</ul>
+<span class="open">Open →</span>
+</a>
 </div>
+<footer>For MPSC, Maharashtra and pharmacy exam practice<br><span class="disc-en" lang="en">Independent practice material. Not affiliated with or endorsed by MPSC or the Government of Maharashtra. MPSC is named only to identify the exam.</span><br><span class="disc-mr" lang="mr">हे स्वतंत्र सराव साहित्य आहे. MPSC किंवा महाराष्ट्र शासनाशी याचा कोणताही संबंध किंवा मान्यता नाही.</span></footer>
+</main>
 <script id="theme-toggle-script">(function(){
 var root=document.documentElement,b=document.getElementById('themeToggle');
 function apply(t){
@@ -106,8 +184,6 @@ b.addEventListener('click',function(){
 });
 window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key===null)apply(e.newValue)});
 window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
-var today=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
-document.querySelectorAll('[data-exam-date]').forEach(function(el){if(today>el.getAttribute('data-exam-date'))el.hidden=true});
 })();</script>
 </body>
 </html>

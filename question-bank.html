@@ -126,7 +126,6 @@ th:first-child,td:first-child{text-align:left}
 <header class="top"><div class="wrap">
 <div class="theme-heading"><div class="theme-heading-text"><h1>MPSC Group-C / Talathi 2027 · 53-Day Question Bank</h1>
 <p class="sub">५,३०० द्विभाषिक प्रश्न · 5,300 bilingual questions · works offline · progress saved on this device</p></div><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark"><span aria-hidden="true">🌙</span> Dark</span><span class="to-light"><span aria-hidden="true">☀️</span> Light</span></button></div>
-<nav aria-label="Study planner" style="margin:12px 0 4px"><a href="./planner.html" class="btn" style="display:inline-flex;align-items:center;min-height:44px;text-decoration:none">Study Planner · अभ्यास नियोजन →</a></nav>
 <div class="seg" role="group" aria-label="Mode">
 <button id="modeStudy" aria-pressed="true">✅ Answers Highlighted<br><small>Study Mode</small></button>
 <button id="modePractice" aria-pressed="false">✍️ Practice Mode<br><small>Answers Hidden</small></button>
@@ -435,23 +434,6 @@ $('resetAll').onclick=function(){
   if(!confirm('Reset ALL progress across all 53 days?')) return;
   S.ans={}; S.revealed=false; save(); render(); renderResult();
 };
-// Open the topic or day selected in the study planner.
-(function(){
- var params=new URLSearchParams(window.location.search);
- var subj=params.get('subject'), day=params.get('day');
- var valid=false;
- if(subj!==null && CATS.indexOf(subj)>=0){
-   S.day=0; S.subj=subj; valid=true;
- }else if(day!==null && /^\d+$/.test(day) && +day>=1 && +day<=DAYS.length){
-   S.day=+day; S.subj=''; valid=true;
- }
- if(valid){
-   S.tag=''; S.search=''; S.review='all'; S.page=1;
-   if(params.get('from')==='planner') S.mode='practice';
-   save();
-   try{ history.replaceState(null,'',window.location.pathname+window.location.hash); }catch(e){}
- }
-})();
 render();
 window.__qbank={Q:Q, S:S, stats:stats, baseList:baseList};
 })();
