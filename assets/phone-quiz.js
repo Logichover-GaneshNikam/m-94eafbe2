@@ -1,6 +1,11 @@
 (function(){
 "use strict";
 var mq=window.matchMedia('(max-width:600px)');
+// Layout choice: 'one' (one question per screen), 'all' (all questions on one page),
+// or unset = one on phones, all on larger screens. Saved per device.
+var LAYOUT_KEY='exam_quiz_layout';
+function layoutPref(){try{var v=localStorage.getItem(LAYOUT_KEY);return v==='one'||v==='all'?v:'';}catch(e){return '';}}
+function wantSingle(){var v=layoutPref();return v?v==='one':mq.matches;}
 var active=false,list=null,root,bar,stage,panel,panelBody,countBtn,timerEl,scoreEl,controlsBtn,prevBtn,nextBtn,emptyEl,navBox,navGrid,navPages;
 var moved=[],ancestors=[],index=0,currentKey=null,pending=null,observer=null,queued=false,initialised=false;
 var resultOpen={},savedScroll=0;
@@ -12,6 +17,7 @@ function getList(){return $('qlist')||$('list')||$('qList');}
 function cards(){
  if(!list)return [];
  return Array.prototype.filter.call(list.children,function(c){
+   if(c.classList.contains('qp-hide'))return false;
    return c.tagName==='ARTICLE'||c.matches('.qcard,.q,.card')&&!!c.querySelector('.opts,.options');
  });
 }
@@ -73,6 +79,8 @@ function changePage(dir){
 function step(dir){
  var cs=cards(),n=index+dir;
  if(n>=0&&n<cs.length){jump(n,true);return;}
+ // A review filter added by quiz-plus hides cards on this page; do not jump to another page.
+ if(list&&list.querySelector('.qp-hide,.qp-nomatch'))return;
  changePage(dir);
 }
 function renderNavigator(){
@@ -144,7 +152,8 @@ function sync(force){
      c.classList.toggle('pm-current',!!current);changed=true;
    }
  });
- emptyEl.hidden=cs.length>0||list.children.length>0&&list.textContent.trim().length>0;
+ emptyEl.hidden=cs.length>0||!!(list&&list.querySelector('.empty,.qp-nomatch'));
+ if(!cs.length)textSet(emptyEl,list.querySelector('.qp-nomatch')?'0 questions match this review filter.':'0 questions match. Change the filters in Controls.');
  var current=cs[index];
  if(current){
    if(force||changed){
@@ -206,7 +215,7 @@ function scheduleFit(){
  });
 }
 function maybeEnable(){
- if(mq.matches&&!active&&isQuestionList())enable();
+ if(wantSingle()&&!active&&isQuestionList())enable();
 }
 function observe(){
  if(observer)observer.disconnect();
@@ -411,8 +420,10 @@ Element.prototype.scrollIntoView=function(){
  return nativeScroll.apply(this,arguments);
 };
 
+window.addEventListener('qp-layout',changeMedia);
+window.addEventListener('qp-refresh',function(){if(active)sync(true);});
 function changeMedia(){
- if(mq.matches)maybeEnable();else disable();
+ if(wantSingle())maybeEnable();else disable();
 }
 function init(){
  if(initialised)return;initialised=true;

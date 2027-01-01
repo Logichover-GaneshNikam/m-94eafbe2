@@ -1,4 +1,4 @@
-@media screen and (max-width:600px){
+@media screen {
 html.pm-on,html.pm-on body{height:100%;overflow:hidden!important;margin:0!important;padding:0!important;overscroll-behavior:none}
 html.pm-on{--pm-bg:#f5f7fb;--pm-surface:#fff;--pm-text:#1a2233;--pm-muted:#566076;--pm-border:#d5dbe5;--pm-accent:#1d4ed8;--pm-header:#14264a}
 html.pm-on[data-theme="dark"]{--pm-bg:#0e1320;--pm-surface:#171f31;--pm-text:#e8ecf5;--pm-muted:#aab4c6;--pm-border:#344058;--pm-accent:#8fb0ff;--pm-header:#0b1530}
@@ -72,3 +72,14 @@ html.pm-on body #pm-root #pm-stage .pm-current.pm-extra :is(.meta,.qmeta,.qhead)
 html.pm-on body #pm-root #pm-stage .pm-current.pm-extra{padding:9px!important}
 }
 @media print{#pm-root{display:contents}}
+
+/* Desktop one-question view: keep the question card at a comfortable reading width. */
+@media screen and (min-width:601px){
+html.pm-on #pm-stage{align-items:center;padding:14px 16px}
+html.pm-on body #pm-stage .pm-list{max-width:860px!important}
+html.pm-on body #pm-stage .pm-list>.pm-current{padding:20px 24px!important}
+html.pm-on body #pm-stage .pm-current :is(.qt,.qtext,.qmr,.qen){font-size:17px!important;line-height:1.5!important}
+html.pm-on body #pm-stage .pm-current .opt{font-size:15.5px!important;padding:10px 12px!important}
+#pm-bottom{justify-content:center;grid-template-columns:160px 160px 160px}
+body>#pm-panel{left:auto;width:min(520px,100%);border-left:1px solid var(--pm-border)}
+}
