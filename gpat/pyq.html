@@ -199,6 +199,61 @@ footer.site-footer{margin:28px 0 36px;padding-top:14px;border-top:1px solid var(
 
 <script>
 (function(){
+
+var qpReview='all',qpShown=[],qpBeforePage=1;
+function qpAnswer(a,correct,accepted,graded){
+ var answered=a!==undefined&&a!==null&&a!==-1;
+ var ok=accepted&&accepted.length?accepted.indexOf(a)!==-1:a===correct;
+ return {answered:answered,wrong:answered&&graded!==false&&!ok,correct:answered&&ok};
+}
+function qpMatch(st){return qpReview==='wrong'?!!st.wrong:qpReview==='unatt'?!st.answered:true;}
+function qpPositional(card){
+ var l=card.parentElement;if(!l)return null;
+ var ix=0;
+ for(var c=l.firstElementChild;c;c=c.nextElementSibling){
+   if(c===card)return qpShown[ix]||null;
+   if(c.tagName==='ARTICLE')ix++;
+ }
+ return null;
+}
+function qpReviewApi(state,pageName,rerender){
+ return {
+  get:function(){return qpReview;},
+  set:function(v){
+    if(qpReview==='all'&&v!=='all'&&state)qpBeforePage=state[pageName];
+    var previous=qpReview;
+    qpReview=v;
+    if(state){
+      if(v==='all'&&previous!=='all')state[pageName]=qpBeforePage;
+      else if(v!=='all')state[pageName]=1;
+    }
+    rerender();
+  }
+ };
+}
+function qpPlain(o){
+ return function(){
+   function e(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+   function bi(mr,en,cls){
+     var lang=o.lang||'both';
+     if(lang==='en')return cls?'<span lang="en">'+e(en)+'</span>':'<div class="en" lang="en">'+e(en)+'</div>';
+     if(lang==='mr')return cls?'<span lang="mr">'+e(mr)+'</span>':'<div class="mr" lang="mr">'+e(mr)+'</div>';
+     if(mr&&en&&String(mr)!==String(en)){
+       if(cls)return '<span lang="mr">'+e(mr)+'</span><span class="en" lang="en">'+e(en)+'</span>';
+       return '<div class="mr" lang="mr">'+e(mr)+'</div><div class="en sublang" lang="en">'+e(en)+'</div>';
+     }
+     var v=en||mr||'';
+     return cls?e(v):'<div class="en">'+e(v)+'</div>';
+   }
+   var om=o.om||[],oe=o.oe||[],n=Math.max(om.length,oe.length),opts='';
+   for(var i=0;i<n;i++){
+     var mr=om[i]!=null?om[i]:oe[i],en=oe[i]!=null?oe[i]:om[i];
+     opts+='<div class="opt"><span class="t">'+bi(mr,en,true)+'</span></div>';
+   }
+   return '<article class="q"><div class="qtext">'+bi(o.mr,o.en,false)+'</div><div class="opts">'+opts+'</div></article>';
+ };
+}
+
   var DATA_BASE = './data/pyq/';
   var manifest = null, currentPaper = null, questions = [], mode = 'practice', showExpl = true, langMode = 'both';
   var answers = {}, timerSec = 0, timerLimit = 3600, timerId = null, timerRunning = false;
@@ -261,11 +316,14 @@ footer.site-footer{margin:28px 0 36px;padding-top:14px;border-top:1px solid var(
   }
 
   function renderQuestions(){
+ qpShown=[];
     var list = document.getElementById('qList');
     var labels = ['A','B','C','D'];
     var html = [];
     questions.forEach(function(q){
       var picked = answers[q.qno];
+      if(!qpMatch(qpPYQ(q)))return;
+      qpShown.push(function(){return qpPYQ(q);});
       var acc = (q.aAll && q.aAll.length) ? q.aAll : (q.a >= 0 ? [q.a] : []);
       var reveal = (mode === 'study') || (picked !== undefined) || q.cancelled;
       var qHtml = '';
@@ -321,6 +379,7 @@ footer.site-footer{margin:28px 0 36px;padding-top:14px;border-top:1px solid var(
     var idx = parseInt(btn.getAttribute('data-i'), 10);
     if(answers[qno] !== undefined) return;
     answers[qno] = idx;
+    qpSavePYQ();
     renderQuestions();
   });
 
@@ -347,7 +406,7 @@ footer.site-footer{margin:28px 0 36px;padding-top:14px;border-top:1px solid var(
     renderQuestions();
   });
   document.getElementById('btnReset').addEventListener('click', function(){
-    answers = {}; timerSec = 0; stopTimer(); updateTimerDisp(); renderQuestions();
+    answers = {}; qpSavePYQ(); timerSec = 0; stopTimer(); updateTimerDisp(); renderQuestions();
   });
 
   function openResult(){
@@ -368,7 +427,9 @@ footer.site-footer{margin:28px 0 36px;padding-top:14px;border-top:1px solid var(
 
   function loadPaper(p){
     currentPaper = p;
-    answers = {}; timerSec = 0; stopTimer();
+    answers = {};
+    var savedPaper=qpReadPYQ()[p.file];
+    if(savedPaper&&typeof savedPaper==='object')answers=Object.assign({},savedPaper); timerSec = 0; stopTimer();
     timerLimit = ((manifest.marking && manifest.marking.durationMin) || 60) * 60;
     updateTimerDisp();
     document.getElementById('introTitle').textContent = p.title;
@@ -382,6 +443,7 @@ footer.site-footer{margin:28px 0 36px;padding-top:14px;border-top:1px solid var(
     document.getElementById('qList').innerHTML = '<div class="card">Loading questions…</div>';
     fetch(DATA_BASE + p.file).then(function(r){ return r.json(); }).then(function(data){
       questions = data;
+      qpLegacyPYQ();
       var hasBi = questions.some(function(x){ return x.qmr && x.q && x.qmr !== x.q; });
       var bL = document.getElementById('btnLang');
       if(bL) bL.hidden = !hasBi;
@@ -422,11 +484,54 @@ footer.site-footer{margin:28px 0 36px;padding-top:14px;border-top:1px solid var(
     document.getElementById('introTitle').textContent = 'Could not load manifest';
     document.getElementById('introNote').textContent = String(err);
   });
+
+var qpPYQKey='qp_pyq_answers_'+location.pathname;
+function qpReadPYQ(){try{var v=JSON.parse(localStorage.getItem(qpPYQKey)||'{}');return v&&typeof v==='object'?v:{};}catch(e){return {};}}
+function qpSavePYQ(){
+ if(!currentPaper)return;
+ try{var all=qpReadPYQ();all[currentPaper.file]=answers;localStorage.setItem(qpPYQKey,JSON.stringify(all));}catch(e){}
+}
+function qpPYQ(q){
+ var acc=(q.aAll&&q.aAll.length)?q.aAll:(q.a>=0?[q.a]:[]);
+ var st=qpAnswer(answers[q.qno],q.a,acc,true);
+ if(q.cancelled){st.wrong=false;st.correct=false;}
+ return st;
+}
+function qpLegacyPYQ(){
+ try{
+   if(localStorage.getItem(qpPYQKey)!==null)return;
+   var old=JSON.parse(sessionStorage.getItem('qp_attempts_'+location.pathname)||'{}')||{};
+   questions.forEach(function(q){var a=old['k:'+q.qno];if(typeof a==='number'&&a>=0&&a<4&&answers[q.qno]===undefined)answers[q.qno]=a;});
+   localStorage.setItem(qpPYQKey,JSON.stringify(currentPaper?{[currentPaper.file]:answers}:{}));
+ }catch(e){}
+}
+window.qpBank={
+status:function(card){var f=qpPositional(card);return f?f():null;},
+ review:qpReviewApi(null,null,renderQuestions),
+ exam:function(){
+   var lang=langMode;
+   return questions.filter(function(q){return qpMatch(qpPYQ(q));}).map(function(q){
+     var acc=(q.aAll&&q.aAll.length)?q.aAll:(q.a>=0?[q.a]:[]);
+     var enq=q.q||q.qmr||'';
+     var mrq=(q.qmr&&q.q&&q.qmr!==q.q)?q.qmr:enq;
+     var oe=q.o||[],om=q.omr||[];
+     var optionE=[],optionM=[];
+     for(var i=0;i<4;i++){
+       var both=om[i]&&oe[i]&&om[i]!==oe[i];
+       optionE.push(both?oe[i]:(oe[i]||om[i]||''));
+       optionM.push(both?om[i]:(oe[i]||om[i]||''));
+     }
+     return {key:String(q.qno),sec:q.section||'',correct:q.cancelled?-1:(acc.length?acc[0]:-1),
+       render:qpPlain({mr:mrq,en:enq,om:optionM,oe:optionE,lang:lang})};
+   });
+ }
+};
+
 })();
 </script>
 <link rel="stylesheet" href="../assets/phone-quiz.css?v=1">
-<script defer src="../assets/phone-quiz.js?v=1"></script>
+<script defer src="../assets/phone-quiz.js?v=2"></script>
 <link rel="stylesheet" href="../assets/quiz-plus.css?v=1">
-<script defer src="../assets/quiz-plus.js?v=1"></script>
+<script defer src="../assets/quiz-plus.js?v=2"></script>
 </body>
 </html>

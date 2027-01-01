@@ -301,6 +301,61 @@ GPAT: +4 correct, −1 wrong, 0 unattempted.<br>Independent practice material. N
 <script>
 (function(){
 "use strict";
+
+var qpReview='all',qpShown=[],qpBeforePage=1;
+function qpAnswer(a,correct,accepted,graded){
+ var answered=a!==undefined&&a!==null&&a!==-1;
+ var ok=accepted&&accepted.length?accepted.indexOf(a)!==-1:a===correct;
+ return {answered:answered,wrong:answered&&graded!==false&&!ok,correct:answered&&ok};
+}
+function qpMatch(st){return qpReview==='wrong'?!!st.wrong:qpReview==='unatt'?!st.answered:true;}
+function qpPositional(card){
+ var l=card.parentElement;if(!l)return null;
+ var ix=0;
+ for(var c=l.firstElementChild;c;c=c.nextElementSibling){
+   if(c===card)return qpShown[ix]||null;
+   if(c.tagName==='ARTICLE')ix++;
+ }
+ return null;
+}
+function qpReviewApi(state,pageName,rerender){
+ return {
+  get:function(){return qpReview;},
+  set:function(v){
+    if(qpReview==='all'&&v!=='all'&&state)qpBeforePage=state[pageName];
+    var previous=qpReview;
+    qpReview=v;
+    if(state){
+      if(v==='all'&&previous!=='all')state[pageName]=qpBeforePage;
+      else if(v!=='all')state[pageName]=1;
+    }
+    rerender();
+  }
+ };
+}
+function qpPlain(o){
+ return function(){
+   function e(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+   function bi(mr,en,cls){
+     var lang=o.lang||'both';
+     if(lang==='en')return cls?'<span lang="en">'+e(en)+'</span>':'<div class="en" lang="en">'+e(en)+'</div>';
+     if(lang==='mr')return cls?'<span lang="mr">'+e(mr)+'</span>':'<div class="mr" lang="mr">'+e(mr)+'</div>';
+     if(mr&&en&&String(mr)!==String(en)){
+       if(cls)return '<span lang="mr">'+e(mr)+'</span><span class="en" lang="en">'+e(en)+'</span>';
+       return '<div class="mr" lang="mr">'+e(mr)+'</div><div class="en sublang" lang="en">'+e(en)+'</div>';
+     }
+     var v=en||mr||'';
+     return cls?e(v):'<div class="en">'+e(v)+'</div>';
+   }
+   var om=o.om||[],oe=o.oe||[],n=Math.max(om.length,oe.length),opts='';
+   for(var i=0;i<n;i++){
+     var mr=om[i]!=null?om[i]:oe[i],en=oe[i]!=null?oe[i]:om[i];
+     opts+='<div class="opt"><span class="t">'+bi(mr,en,true)+'</span></div>';
+   }
+   return '<article class="q"><div class="qtext">'+bi(o.mr,o.en,false)+'</div><div class="opts">'+opts+'</div></article>';
+ };
+}
+
 var D = JSON.parse(document.getElementById("qb-data").textContent);
 var SECS = D.s, PAPERS = D.p, NP = PAPERS.length;
 var SEC_MR = {History:"इतिहास",Geography:"भूगोल",Economy:"अर्थव्यवस्था","Current Affairs":"चालू घडामोडी",Polity:"राज्यशास्त्र",Science:"सामान्य विज्ञान",Arithmetic:"अंकगणित",Reasoning:"बुद्धिमापन"};
@@ -654,6 +709,33 @@ refresh = function(){ _refresh(); updateCompact(); };
 load();
 renderTimer();
 refresh();
+
+window.qpBank={
+ status:function(card){
+   if(!card.hasAttribute('data-i'))return null;
+   var i=+card.getAttribute('data-i'),q=PAPERS[S.paper]&&PAPERS[S.paper][i];
+   if(!q)return null;
+   return qpAnswer(getSel(S.paper,i),q[3],null,revealed(S.paper));
+ },
+ exam:function(){
+   var p=S.paper,out=[];
+   PAPERS[p].forEach(function(q,i){
+     if(!visible(p,i,q))return;
+     var sec=SECS[q[5]];
+     var label=String(sec)+(SEC_MR[sec]?' · '+SEC_MR[sec]:'');
+     out.push({key:String(p)+'-'+i,sec:window.qpFirstSection([label]),correct:q[3],render:function(){
+       var h='<article class="card" id="q'+i+'"><div class="qt m mr" lang="mr">'+esc(q[0])+'</div><div class="qt e" lang="en">'+esc(q[1])+'</div>';
+       if(q[6]&&q[6].svg)h+='<div class="qfig">'+q[6].svg+'</div>';
+       h+='<div class="opts">';
+       var n=/mba-cet/.test(location.pathname)?q[2].length:4;
+       for(var k=0;k<n;k++)h+='<div class="opt"><span class="tx">'+optText(q[2][k])+(q[6]&&q[6].osvg&&q[6].osvg[k]?'<span class="ofig">'+q[6].osvg[k]+'</span>':'')+'</span></div>';
+       return h+'</div></article>';
+     }});
+   });
+   return out;
+ }
+};
+
 })();
 </script>
 <script id="theme-toggle-script">(function(){
@@ -675,8 +757,8 @@ window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key
 window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
 })();</script>
 <link rel="stylesheet" href="../assets/phone-quiz.css?v=1">
-<script defer src="../assets/phone-quiz.js?v=1"></script>
+<script defer src="../assets/phone-quiz.js?v=2"></script>
 <link rel="stylesheet" href="../assets/quiz-plus.css?v=1">
-<script defer src="../assets/quiz-plus.js?v=1"></script>
+<script defer src="../assets/quiz-plus.js?v=2"></script>
 </body>
 </html>

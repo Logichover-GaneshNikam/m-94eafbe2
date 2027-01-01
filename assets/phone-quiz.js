@@ -79,9 +79,16 @@ function changePage(dir){
 function step(dir){
  var cs=cards(),n=index+dir;
  if(n>=0&&n<cs.length){jump(n,true);return;}
- // A review filter added by quiz-plus hides cards on this page; do not jump to another page.
- if(list&&list.querySelector('.qp-hide,.qp-nomatch'))return;
- changePage(dir);
+ // Legacy DOM-only review filters stay on the current page.
+ if(!(window.qpBank&&window.qpBank.review)&&list&&list.querySelector('.qp-hide,.qp-nomatch'))return;
+ var start=Date.now(),guard=0;
+ if(!changePage(dir))return;
+ if(window.qpBank&&window.qpBank.review&&window.qpBank.review.get()!=='all'){
+   // Skip any pages that contain no matching questions.
+   while(!cards().length&&guard++<1000&&Date.now()-start<1000){
+     if(!changePage(dir))break;
+   }
+ }
 }
 function renderNavigator(){
  if(!active)return;
@@ -421,6 +428,9 @@ Element.prototype.scrollIntoView=function(){
 };
 
 window.addEventListener('qp-layout',changeMedia);
+window.addEventListener('qp-review-start',function(){
+ if(active){pending='first';currentKey=null;index=0;sync(true);}
+});
 window.addEventListener('qp-refresh',function(){if(active)sync(true);});
 function changeMedia(){
  if(wantSingle())maybeEnable();else disable();

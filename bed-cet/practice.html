@@ -200,6 +200,72 @@ footer{text-align:center;color:var(--mut);font-size:.82rem;margin:20px 0 28px;pa
 <script>
 (function(){
 "use strict";
+
+var qpReview='all',qpShown=[],qpBeforePage=1;
+function qpAnswer(a,correct,accepted,graded){
+ var answered=a!==undefined&&a!==null&&a!==-1;
+ var ok=accepted&&accepted.length?accepted.indexOf(a)!==-1:a===correct;
+ return {answered:answered,wrong:answered&&graded!==false&&!ok,correct:answered&&ok};
+}
+function qpMatch(st){return qpReview==='wrong'?!!st.wrong:qpReview==='unatt'?!st.answered:true;}
+function qpPositional(card){
+ var l=card.parentElement;if(!l)return null;
+ var ix=0;
+ for(var c=l.firstElementChild;c;c=c.nextElementSibling){
+   if(c===card)return qpShown[ix]||null;
+   if(c.tagName==='ARTICLE')ix++;
+ }
+ return null;
+}
+function qpReviewApi(state,pageName,rerender){
+ return {
+  get:function(){return qpReview;},
+  set:function(v){
+    if(qpReview==='all'&&v!=='all'&&state)qpBeforePage=state[pageName];
+    var previous=qpReview;
+    qpReview=v;
+    if(state){
+      if(v==='all'&&previous!=='all')state[pageName]=qpBeforePage;
+      else if(v!=='all')state[pageName]=1;
+    }
+    rerender();
+  }
+ };
+}
+
+function qpBilingual(mr,en,lang,englishFirst){
+ function e(v){return String(v==null?'':v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+ var a=englishFirst?'<span>'+e(en)+'</span>':'<span lang="mr">'+e(mr)+'</span>';
+ var b=englishFirst?'<span class="omr" lang="mr">'+e(mr)+'</span>':'<span class="oe">'+e(en)+'</span>';
+ if(englishFirst)return (lang!=='mr'?a:'')+(lang!=='en'?b:'');
+ return (lang!=='en'?a:'')+(lang!=='mr'?b:'');
+}
+function qpPlain(o){
+ return function(){
+   function e(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+   function bi(mr,en,cls){
+     var lang=o.lang||'both';
+     if(lang==='en')return cls?'<span lang="en">'+e(en)+'</span>':'<div class="en" lang="en">'+e(en)+'</div>';
+     if(lang==='mr')return cls?'<span lang="mr">'+e(mr)+'</span>':'<div class="mr" lang="mr">'+e(mr)+'</div>';
+     if(mr&&en&&String(mr)!==String(en)){
+       if(cls)return '<span lang="mr">'+e(mr)+'</span><span class="en" lang="en">'+e(en)+'</span>';
+       return '<div class="mr" lang="mr">'+e(mr)+'</div><div class="en sublang" lang="en">'+e(en)+'</div>';
+     }
+     var v=en||mr||'';
+     return cls?e(v):'<div class="en">'+e(v)+'</div>';
+   }
+   var om=o.om||[],oe=o.oe||[],n=Math.max(om.length,oe.length),opts='';
+   for(var i=0;i<n;i++){
+     var mr=om[i]!=null?om[i]:oe[i],en=oe[i]!=null?oe[i]:om[i];
+     opts+='<div class="opt"><span class="t">'+qpBilingual(mr,en,o.lang||'both',false)+'</span></div>';
+   }
+   var lang=o.lang||'both';
+   function ee(v){return String(v==null?'':v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+   var qh=(lang!=='en'?'<p class="qmr" lang="mr">'+ee(o.mr)+'</p>':'')+(lang!=='mr'?'<p class="qen">'+ee(o.en)+'</p>':'');
+   return '<article class="q"><div class="qtext">'+qh+'</div><div class="opts">'+opts+'</div></article>';
+ };
+}
+
 var KEY = "bed_practice_v1";
 var TOPICS = [];
 var CACHE = {};
@@ -234,7 +300,7 @@ function ensureLoaded(){
   return loadAll();
 }
 function curPool(){ return S.topic ? (CACHE[S.topic]||[]) : (ALL||[]); }
-function filtered(){
+function qpFiltered(){
   var list = curPool();
   var q = S.search.trim().toLowerCase();
   return list.filter(function(item){
@@ -301,6 +367,7 @@ function renderResult(){
   $('resPanel').hidden = false;
 }
 function render(){
+ qpShown=[];
   document.body.className = 'lang-' + S.lang;
   $('mStudy').setAttribute('aria-pressed', S.mode==='study');
   $('mPrac').setAttribute('aria-pressed', S.mode==='practice');
@@ -332,6 +399,7 @@ function render(){
   var showJudge = (S.mode==='study') || (S.check==='instant') || S.revealed;
   var out = '';
   slice.forEach(function(q, idx){
+    qpShown.push(function(){return qpAnswer(S.ans[q.id],q.a,null,(S.mode==='study')||(S.check==='instant')||S.revealed);});
     var sel = S.ans[q.id];
     var stTag = '';
     if(sel !== undefined){
@@ -410,11 +478,29 @@ fetch('./data/manifest.json').then(function(r){ return r.json(); }).then(functio
   populateSubs();
   return ensureLoaded();
 }).then(render).catch(function(err){ $('qList').innerHTML='<div class="empty">Error loading questions: '+esc(err.message)+'</div>'; });
+
+function filtered(){
+ var list=qpFiltered();
+ if(qpReview==='all')return list;
+ var graded=(S.mode==='study')||(S.check==='instant')||S.revealed;
+ return list.filter(function(q){return qpMatch(qpAnswer(S.ans[q.id],q.a,null,graded));});
+}
+window.qpBank={
+status:function(card){var f=qpPositional(card);return f?f():null;},
+ review:qpReviewApi(S,'page',render),
+ exam:function(){
+   var lang=S.lang;
+   return filtered().map(function(q){
+     return {key:String(q.id),sec:'',correct:q.a,render:qpPlain({mr:q.qm,en:q.qe,om:q.om,oe:q.oe,lang:lang})};
+   });
+ }
+};
+
 })();
 </script>
 <link rel="stylesheet" href="../assets/phone-quiz.css?v=1">
-<script defer src="../assets/phone-quiz.js?v=1"></script>
+<script defer src="../assets/phone-quiz.js?v=2"></script>
 <link rel="stylesheet" href="../assets/quiz-plus.css?v=1">
-<script defer src="../assets/quiz-plus.js?v=1"></script>
+<script defer src="../assets/quiz-plus.js?v=2"></script>
 </body>
 </html>

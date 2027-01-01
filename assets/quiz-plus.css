@@ -91,3 +91,7 @@ html.xv-open,html.xv-open body{overflow:hidden!important}
  .xv-qbody{font-size:15px}
 }
 #qp-tools[hidden]{display:none!important}
+
+.xv-palnav{display:flex;align-items:center;gap:6px;margin:8px 0}
+.xv-palnav .xv-btn{min-width:40px}
+.xv-palselect{flex:1;min-width:0;min-height:38px;border:1px solid #cbd5e1;border-radius:8px;padding:4px 8px;font:inherit;background:var(--x-sf,#fff);color:inherit}

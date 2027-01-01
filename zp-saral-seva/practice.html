@@ -212,6 +212,61 @@ th:first-child,td:first-child{text-align:left}
 
 (function(){
 "use strict";
+
+var qpReview='all',qpShown=[],qpBeforePage=1;
+function qpAnswer(a,correct,accepted,graded){
+ var answered=a!==undefined&&a!==null&&a!==-1;
+ var ok=accepted&&accepted.length?accepted.indexOf(a)!==-1:a===correct;
+ return {answered:answered,wrong:answered&&graded!==false&&!ok,correct:answered&&ok};
+}
+function qpMatch(st){return qpReview==='wrong'?!!st.wrong:qpReview==='unatt'?!st.answered:true;}
+function qpPositional(card){
+ var l=card.parentElement;if(!l)return null;
+ var ix=0;
+ for(var c=l.firstElementChild;c;c=c.nextElementSibling){
+   if(c===card)return qpShown[ix]||null;
+   if(c.tagName==='ARTICLE')ix++;
+ }
+ return null;
+}
+function qpReviewApi(state,pageName,rerender){
+ return {
+  get:function(){return qpReview;},
+  set:function(v){
+    if(qpReview==='all'&&v!=='all'&&state)qpBeforePage=state[pageName];
+    var previous=qpReview;
+    qpReview=v;
+    if(state){
+      if(v==='all'&&previous!=='all')state[pageName]=qpBeforePage;
+      else if(v!=='all')state[pageName]=1;
+    }
+    rerender();
+  }
+ };
+}
+function qpPlain(o){
+ return function(){
+   function e(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+   function bi(mr,en,cls){
+     var lang=o.lang||'both';
+     if(lang==='en')return cls?'<span lang="en">'+e(en)+'</span>':'<div class="en" lang="en">'+e(en)+'</div>';
+     if(lang==='mr')return cls?'<span lang="mr">'+e(mr)+'</span>':'<div class="mr" lang="mr">'+e(mr)+'</div>';
+     if(mr&&en&&String(mr)!==String(en)){
+       if(cls)return '<span lang="mr">'+e(mr)+'</span><span class="en" lang="en">'+e(en)+'</span>';
+       return '<div class="mr" lang="mr">'+e(mr)+'</div><div class="en sublang" lang="en">'+e(en)+'</div>';
+     }
+     var v=en||mr||'';
+     return cls?e(v):'<div class="en">'+e(v)+'</div>';
+   }
+   var om=o.om||[],oe=o.oe||[],n=Math.max(om.length,oe.length),opts='';
+   for(var i=0;i<n;i++){
+     var mr=om[i]!=null?om[i]:oe[i],en=oe[i]!=null?oe[i]:om[i];
+     opts+='<div class="opt"><span class="t">'+bi(mr,en,true)+'</span></div>';
+   }
+   return '<article class="q"><div class="qtext">'+bi(o.mr,o.en,false)+'</div><div class="opts">'+opts+'</div></article>';
+ };
+}
+
 var CFG = {"adapter":"zp","bilingual":true,"manifest":null,"key":"zp_practice_talathi_v1","correct":2,"wrong":0,"markLabel":"no −ve","markName":"No negative marking: +2 per correct, 0 per wrong.","topics":[{"slug":"technical","nameEn":"Technical","nameMr":"तांत्रिक","count":113},{"slug":"gk","nameEn":"General Knowledge","nameMr":"सामान्य ज्ञान","count":103},{"slug":"reasoning-arithmetic","nameEn":"Reasoning & Arithmetic","nameMr":"बुद्धिमत्ता व अंकगणित","count":99},{"slug":"marathi","nameEn":"Marathi","nameMr":"मराठी","count":93},{"slug":"english","nameEn":"English","nameMr":"इंग्रजी","count":92}]};
 var BILI = CFG.bilingual;
 var TOPICS = CFG.topics || [];
@@ -405,6 +460,7 @@ function qHtml(q){
 var curList=[];
 var loadError='';
 function render(){
+ qpShown=[];
   refreshTopicOptions();
   $('modeStudy').setAttribute('aria-pressed', S.mode==='study');
   $('modePractice').setAttribute('aria-pressed', S.mode==='practice');
@@ -441,6 +497,7 @@ function render(){
     (S.review!=='all'? ' ('+(S.review==='wrong'?'wrong only':'unattempted only')+')':'')+' · solved '+st.att+'/'+st.total+'</p>';
 
   var start=(S.page-1)*S.per, slice=curList.slice(start, start+S.per);
+  qpShown=slice.map(function(q){return function(){return qpAnswer(S.ans[q.id],q.a);};});
   $('list').innerHTML = slice.length? slice.map(qHtml).join('') : '<div class="empty">No questions match these filters.'+(BILI?'<br>या फिल्टरसाठी प्रश्न नाहीत.':'')+'</div>';
 
   var ph='<button class="btn" id="pgPrev"'+(S.page<=1?' disabled':'')+'>‹ Prev</button><span>Page '+S.page+' / '+pages+'</span><button class="btn" id="pgNext"'+(S.page>=pages?' disabled':'')+'>Next ›</button>';
@@ -560,6 +617,22 @@ if(CFG.manifest){
 } else { start(); }
 
 window.__practice={get S(){return S;}, get CACHE(){return CACHE;}, get TOPICS(){return TOPICS;}, stats:stats, baseList:baseList};
+
+window.qpBank={
+status:function(card){var f=qpPositional(card);return f?f():null;},
+ exam:function(){
+   var pool=curList.slice();
+   return pool.map(function(q){
+     var chips=[q.sub,q.diff];
+     return {key:String(q.id),sec:window.qpFirstSection(chips.concat(S.topic?[]:[topicMeta(q.topic)?topicMeta(q.topic).nameEn:''])),correct:q.a,render:function(){
+       var saved=S.ans,mode=S.mode,check=S.check,rev=S.revealed;
+       try{S.ans={};S.mode='practice';S.check='instant';S.revealed=false;return qHtml(q);}
+       finally{S.ans=saved;S.mode=mode;S.check=check;S.revealed=rev;}
+     }};
+   });
+ }
+};
+
 })();
 
 </script>
@@ -582,8 +655,8 @@ window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key
 window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
 })();</script>
 <link rel="stylesheet" href="../assets/phone-quiz.css?v=1">
-<script defer src="../assets/phone-quiz.js?v=1"></script>
+<script defer src="../assets/phone-quiz.js?v=2"></script>
 <link rel="stylesheet" href="../assets/quiz-plus.css?v=1">
-<script defer src="../assets/quiz-plus.js?v=1"></script>
+<script defer src="../assets/quiz-plus.js?v=2"></script>
 </body>
 </html>
