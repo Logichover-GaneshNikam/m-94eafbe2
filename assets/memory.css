@@ -160,3 +160,42 @@ html.mem-open,html.mem-open body{overflow:hidden!important}
 .mem-secondary{background:var(--c-surface,#F1EFEA);color:inherit}
 .mem-end{padding-top:24px}
 .mem-end-h{font-size:20px;font-weight:600;margin:0 0 8px}
+
+/* Slightly larger reading text (+1px). Scoped to the calm look, so Talathi is unchanged. */
+html.calm body{font-size:15px}
+html.calm :is(.qtext,.qt,.qmr,.qen){font-size:18px!important;line-height:26px!important}
+html.calm :is(.qtext,.qt) [lang="mr"],html.calm .qtext .mr,html.calm .qt.mr{font-size:19px!important}
+html.calm .opt{font-size:16px!important;line-height:23px!important}
+html.calm .opt [lang="mr"],html.calm .opt .mr{font-size:17px!important}
+html.calm :is(.expl,.explanation,.keynote){font-size:15px!important;line-height:22px!important}
+html.calm :is(.expl,.explanation) [lang="mr"]{font-size:16px!important}
+html.calm.pm-on body #pm-root #pm-stage .pm-current.pm-tight :is(.qt,.qtext,.qmr,.qen){font-size:18px!important;line-height:26px!important}
+html.calm.pm-on body #pm-stage .pm-current .qtext [lang="mr"],html.calm.pm-on body #pm-stage .pm-current .qt.mr{font-size:19px!important}
+html.calm.pm-on body #pm-root #pm-stage .pm-current.pm-extra .opts>*{font-size:16px!important;line-height:23px!important}
+html.calm.pm-on body #pm-root #pm-stage .pm-current.pm-extra .opts>* :is(span,div,p){font-size:16px!important;line-height:23px!important}
+html.calm.pm-on body #pm-stage .pm-current .opt :is([lang="mr"],.mr){font-size:17px!important}
+html.calm.pm-on body #pm-root #pm-stage .pm-current.pm-tight .expl{font-size:15px!important;line-height:22px!important}
+html.calm .mem-q{font-size:18px;line-height:26px}
+html.calm .mem-q .mem-mr{font-size:19px}
+html.calm .mem-opt{font-size:16px;line-height:23px}
+html.calm .mem-opt .t .mem-mr{font-size:17px}
+html.calm .mem-fb,html.calm .mem-reveal{font-size:15px;line-height:22px}
+html.calm #xv{font-size:16px}
+html.calm .xv-qbody{font-size:17px}
+html.calm .xv-opt{font-size:16px}
+@media screen and (max-width:420px){html.calm .xv-qbody{font-size:16px}}
+html.calm.pm-on body #pm-stage .pm-current .opt,
+html.calm.pm-on body #pm-root #pm-stage .pm-current.pm-tight .opt{font-size:16px!important;line-height:23px!important}
+html.calm.pm-on body #pm-stage .pm-current :is(.expl,.explanation){font-size:15px!important;line-height:22px!important}
+html.calm.pm-on body #pm-stage .pm-current :is(.qt,.qtext,.qmr,.qen){font-size:18px!important;line-height:26px!important}
+html.calm.pm-on body #pm-stage .pm-current .qtext [lang="mr"],html.calm.pm-on body #pm-stage .pm-current .qt.mr{font-size:19px!important}
+
+/* Header brand text was white for the old dark header; the calm header is light. */
+html.calm .es-brand,html.calm .es-title{color:var(--c-text)!important}
+html.calm .es-sub{color:var(--c-muted)!important}
+html.calm .seg button.active,html.calm .seg button.active small{color:var(--c-on-accent,#fff)!important}
+html.calm .seg button.active{background:var(--c-accent)!important}
+html.calm.pm-on body #pm-root #pm-stage .pm-current.pm-extra .opts>* :is(span,div,p):is([lang="mr"],.mr){font-size:17px!important}
+html.calm.calm.pm-on body #pm-root #pm-stage .pm-current .opt .ot{font-size:16px!important;line-height:22px!important}
+html.calm.calm.pm-on body #pm-root #pm-stage .pm-current .opt .ot:is([lang="mr"],.mr,.m){font-size:17px!important;line-height:24px!important}
+html.calm.pm-on body #pm-root #pm-stage .pm-current.pm-tight .qt.mr{font-size:19px!important;line-height:1.65!important}

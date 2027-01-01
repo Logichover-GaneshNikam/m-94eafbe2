@@ -251,3 +251,16 @@ body[data-es-page] .sample-locked strong{font-size:14.5px}
 body[data-es-page] .sample-locked p{margin:3px 0 0;font-size:13.5px;line-height:1.5;color:var(--es-muted)}
 body[data-es-page] .sample-lock-label{flex:none;font-size:12px;border:1px solid var(--es-border);border-radius:4px;padding:2px 7px;color:var(--es-muted)}
 @media print{.sample-strip,.sample-locked{display:none}}
+
+/* Slightly larger notes text (+1px). Notes pages only; Talathi has no notes pages. */
+body[data-es-page="notes"]{font-size:16.5px}
+body[data-es-page="notes"] table{font-size:15px}
+body[data-es-page="notes"] .kv{font-size:15.5px}
+body[data-es-page="notes"] details .body,body[data-es-page="notes"] .note{font-size:15.4px}
+body[data-es-page="notes"] details.topic{font-size:15px}
+body[data-es-page="notes"] h3{font-size:16.5px}
+body[data-es-page] span.open{color:#fff}
+:root[data-theme="dark"] body[data-es-page] span.open{color:#0e1320}
+/* Dark theme accent is light blue, so white labels on accent buttons are hard to read. */
+:root[data-theme="dark"] body[data-es-page="planner"] #buildBtn,:root[data-theme="dark"] body[data-es-page] .cta{color:#0e1320}
+:root[data-theme="dark"] body[data-es-page] a.btn.sec{color:var(--es-accent)}
