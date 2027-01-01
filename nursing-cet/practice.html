@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Nursing &amp; GNM CET · Topic-wise Question Bank</title>
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--tx:#1b2333;--mut:#5b6478;--bd:#dde2ec;--pri:#1f4fd1;--pri2:#e8eeff;--ok:#15803d;--okbg:#e3f7ea;--bad:#c0262d;--badbg:#fde8e9;--warn:#b45309;--chip:#eef1f7;--sh:0 1px 3px rgba(20,30,60,.08)}
+:root[data-theme="dark"]{--bg:#0f1420;--card:#182032;--tx:#e7ebf5;--mut:#9aa4ba;--bd:#2b3650;--pri:#7aa2ff;--pri2:#22304f;--ok:#4ade80;--okbg:#123524;--bad:#f87171;--badbg:#3b1a1e;--warn:#fbbf24;--chip:#222c42;--sh:none}
+*{box-sizing:border-box}
+[hidden]{display:none !important}
+html,body{margin:0;padding:0;max-width:100%;overflow-x:hidden}
+body{background:var(--bg);color:var(--tx);font-family:"Noto Sans","Noto Sans Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.5;-webkit-text-size-adjust:100%}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+.wrap{max-width:980px;margin:0 auto;padding:0 10px}
+header.top{background:var(--card);border-bottom:1px solid var(--bd);padding:10px 0 8px}
+h1{font-size:1.12rem;margin:0 0 2px;line-height:1.3}
+.sub{color:var(--mut);font-size:.82rem;margin:0 0 8px}
+.seg{display:flex;gap:4px;background:var(--chip);border-radius:12px;padding:4px}
+.seg button{flex:1;border:0;background:transparent;border-radius:9px;padding:10px 6px;font-weight:600;min-height:44px;font-size:.95rem}
+.seg button[aria-pressed=true]{background:var(--pri);color:#fff}
+.seg.small button{min-height:38px;padding:6px 4px;font-size:.85rem;font-weight:500}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px}
+.row .lbl{font-size:.8rem;color:var(--mut);margin-right:2px}
+.grow{flex:1 1 200px;min-width:0}
+.btn{border:1px solid var(--bd);background:var(--card);border-radius:10px;padding:8px 12px;min-height:40px}
+.btn.on{background:var(--pri2);border-color:var(--pri);color:var(--pri);font-weight:600}
+.btn.pri{background:var(--pri);color:#fff;border-color:var(--pri);font-weight:600}
+.btn.danger{color:var(--bad)}
+select,input[type=search]{border:1px solid var(--bd);background:var(--card);border-radius:10px;padding:8px 10px;min-height:42px;max-width:100%;width:100%}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.grid2 .full{grid-column:1/-1}
+.fld label{display:block;font-size:.75rem;color:var(--mut);margin-bottom:2px}
+details.filters{margin-top:8px}
+details.filters summary{cursor:pointer;font-weight:600;padding:6px 0;color:var(--pri)}
+.scorebar{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1px solid var(--bd);box-shadow:var(--sh)}
+.scorebar .wrap{display:flex;align-items:center;gap:8px;padding-top:6px;padding-bottom:6px}
+.stats{display:flex;flex-wrap:wrap;gap:4px 10px;flex:1;min-width:0;font-size:.84rem}
+.stats b{font-variant-numeric:tabular-nums}
+.stats .ok{color:var(--ok)} .stats .bad{color:var(--bad)}
+.scorebig{font-weight:700;color:var(--pri)}
+.dayhead{margin:12px 0 6px}
+.dayhead h2{font-size:1rem;margin:0}
+.dayhead p{margin:2px 0 0;color:var(--mut);font-size:.86rem}
+.q{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px;margin:10px 0;box-shadow:var(--sh)}
+.qmeta{display:flex;flex-wrap:wrap;gap:6px;font-size:.74rem;color:var(--mut);margin-bottom:6px;align-items:center}
+.qmeta .no{font-weight:700;color:var(--tx);font-size:.85rem}
+.tag{background:var(--chip);border-radius:999px;padding:1px 8px}
+.qtext{white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word}
+.qtext .mr{font-weight:600}
+.qtext .en{color:var(--mut)}
+.lang-both .qtext .en{margin-top:3px}
+.opts{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;border:1.5px solid var(--bd);background:var(--card);border-radius:12px;padding:11px 12px;min-height:52px}
+.opt:disabled{cursor:default;opacity:1}
+.opt .k{flex:0 0 28px;height:28px;border-radius:50%;background:var(--chip);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+.opt .t{flex:1;min-width:0;overflow-wrap:anywhere;word-break:break-word;white-space:pre-wrap}
+.opt .t .en{display:block;color:var(--mut);font-size:.93em}
+.opt.sel{border-color:var(--pri);background:var(--pri2)}
+.opt.sel .k{background:var(--pri);color:#fff}
+.opt.correct{border-color:var(--ok);background:var(--okbg)}
+.opt.correct .k{background:var(--ok);color:#fff}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.opt.wrong .k{background:var(--bad);color:#fff}
+.opt .mark{font-weight:700;margin-left:4px}
+.expl{margin-top:10px;border-left:4px solid var(--pri);background:var(--pri2);border-radius:8px;padding:8px 10px;font-size:.93rem;white-space:pre-wrap;overflow-wrap:anywhere}
+.expl .en{color:var(--mut)}
+.verdict{font-weight:700;margin-top:8px;font-size:.9rem}
+.verdict.ok{color:var(--ok)} .verdict.bad{color:var(--bad)}
+.pager{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center;margin:14px 0 90px}
+.pager .btn{min-width:44px}
+.empty{padding:30px;text-align:center;color:var(--mut)}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:50;display:none;align-items:flex-end;justify-content:center}
+.modal.open{display:flex}
+.sheet{background:var(--card);width:100%;max-width:760px;max-height:92vh;overflow:auto;border-radius:16px 16px 0 0;padding:14px}
+@media(min-width:700px){.modal{align-items:center}.sheet{border-radius:16px}}
+.sheet h2{margin:0;font-size:1.1rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}
+.kpi{background:var(--chip);border-radius:10px;padding:8px;text-align:center}
+.kpi .v{font-size:1.25rem;font-weight:700;font-variant-numeric:tabular-nums}
+.kpi .l{font-size:.72rem;color:var(--mut)}
+.kpi.hl{background:var(--pri2)} .kpi.hl .v{color:var(--pri)}
+table{width:100%;border-collapse:collapse;font-size:.84rem;margin-top:6px}
+th,td{border-bottom:1px solid var(--bd);padding:6px 4px;text-align:right}
+th:first-child,td:first-child{text-align:left}
+.tblwrap{overflow-x:auto;max-width:100%}
+.note{font-size:.8rem;color:var(--mut)}
+.between{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.footer{color:var(--mut);font-size:.78rem;text-align:center;margin:0 0 30px}
+@media(max-width:420px){body{font-size:15.5px}.stats{font-size:.8rem}.cards{grid-template-columns:repeat(3,1fr)}}
+
+:root{color-scheme:light}
+:root[data-theme="dark"]{color-scheme:dark}
+.theme-topbar{display:flex;align-items:center;justify-content:flex-end;gap:10px;margin-bottom:8px}
+.theme-topbar .back{margin:0 auto 0 0;display:inline-flex;align-items:center;min-height:40px}
+.theme-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.theme-heading-text{flex:1;min-width:0}
+#themeToggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:40px;min-width:76px;padding:5px 12px;border:1px solid #c8d0df;border-radius:999px;background:#fff;color:#1b2333;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:13px;font-weight:600;line-height:1.2;white-space:nowrap;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#themeToggle:focus-visible{outline:3px solid #1f4fd1;outline-offset:2px}
+#themeToggle .to-light{display:none}
+:root[data-theme="dark"] #themeToggle .to-light{display:inline}
+:root[data-theme="dark"] #themeToggle .to-dark{display:none}
+:root[data-theme="dark"] #themeToggle{background:#222c42;color:#e7ebf5;border-color:#53617e}
+:root[data-theme="dark"] #themeToggle:focus-visible{outline-color:#a5c0ff}
+@media print{#themeToggle{display:none!important}}
+
+@media screen{
+:root[data-theme="dark"]{--bg:#0f1420;--card:#182032;--tx:#e7ebf5;--mut:#b0bad0;--bd:#3b4863;--pri:#8aafff;--pri2:#22304f;--ok:#6ee7a0;--okbg:#123524;--bad:#ff9b9b;--badbg:#431e25;--warn:#fbbf24;--chip:#222c42;--sh:none}
+:root[data-theme="dark"] body{background:var(--bg);color:var(--tx)}
+:root[data-theme="dark"] header.top,:root[data-theme="dark"] .scorebar{background:#182032;border-color:var(--bd)}
+:root[data-theme="dark"] .seg button[aria-pressed=true],:root[data-theme="dark"] .btn.pri,:root[data-theme="dark"] .opt.sel .k,:root[data-theme="dark"] .opt.correct .k,:root[data-theme="dark"] .opt.wrong .k{color:#0f1420}
+:root[data-theme="dark"] .opt.correct .en,:root[data-theme="dark"] .opt.wrong .en,:root[data-theme="dark"] .opt.sel .en,:root[data-theme="dark"] .expl .en{color:#d0d7e6}
+:root[data-theme="dark"] mark{background:#5b4b12;color:#fff6c7}
+:root[data-theme="dark"] a{color:var(--pri)}
+:root[data-theme="dark"] input::placeholder{color:#aab4c8;opacity:1}
+}
+@media screen{:root[data-theme="light"]{--ok:#147237}}
+.theme-heading .sub{margin-bottom:0}.theme-heading{margin-bottom:8px}
+
+.navlinks{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 2px}
+.navlinks a{display:inline-flex;align-items:center;min-height:40px;text-decoration:none;font-size:.9rem}
+.navlinks a[aria-current=page]{background:var(--pri2);border-color:var(--pri);color:var(--pri);font-weight:600}
+.loadmsg{padding:24px;text-align:center;color:var(--mut)}
+</style>
+<link rel="stylesheet" href="../assets/exam-site.css">
+</head>
+<body class="es" data-es-page="practice">
+<!-- es:chrome start -->
+<div class="es-top"><div class="es-bar">
+<a class="es-brand" href="index.html"><span class="es-mark" aria-hidden="true">NC</span><span class="es-brand-text"><span class="es-title">Nursing &amp; GNM CET 2027 Prep</span></span></a>
+<div class="es-actions"><a class="es-all" href="../all-exams/index.html">All Exams</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark">Dark</span><span class="to-light">Light</span></button></div>
+</div></div>
+<nav class="es-tabs" aria-label="Site sections"><div class="es-tabs-in"><a href="index.html">Home</a><a href="practice.html" aria-current="page">Practice</a><a href="model-papers.html">Model Papers</a><a href="pyq.html">Previous Papers</a><a href="notes.html">Notes</a><a href="planner.html">Planner</a></div></nav>
+<nav class="es-crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">Practice</span></nav>
+<!-- es:chrome end -->
+<div class="sample-strip"><div class="sample-strip-in"><strong>500 sample questions</strong><span>Full bank: 1,093 questions</span></div></div>
+<header class="top"><div class="wrap">
+<div class="theme-heading"><div class="theme-heading-text"><h1>Nursing &amp; GNM CET · Topic-wise Question Bank</h1>
+<p class="sub">Original English questions · 5 official sections + GNM foundation · +1 / no negative marking · progress saved on this device</p></div></div>
+<nav class="navlinks" aria-label="Exam pages"><a href="./index.html" class="btn">← Nursing CET Home</a><a href="./notes.html" class="btn">Notes · नोट्स</a><a href="./practice.html" class="btn" aria-current="page">Practice · सराव</a><a href="./model-papers.html" class="btn">Model Papers · नमुना प्रश्नपत्रिका</a><a href="./planner.html" class="btn">Study Planner · अभ्यास नियोजन</a><a href="./past-papers.html" class="btn">Past Papers · मागील प्रश्नपत्रिका</a></nav>
+<div class="seg" role="group" aria-label="Mode">
+<button id="modeStudy" aria-pressed="true">✅ Answers Highlighted<br><small>Study Mode</small></button>
+<button id="modePractice" aria-pressed="false">✍️ Practice Mode<br><small>Answers Hidden</small></button>
+</div>
+<div class="row" id="studyOpts"><span class="lbl">Explanations / स्पष्टीकरण:</span><button class="btn on" id="explToggle" aria-pressed="true">Shown</button></div>
+<div class="row" id="practiceOpts" hidden>
+<div class="seg small grow" role="group" aria-label="Check style">
+<button id="chkInstant" aria-pressed="true">⚡ Instant Check</button>
+<button id="chkExam" aria-pressed="false">📝 Exam Check</button>
+</div>
+<button class="btn pri" id="revealBtn">Show Result / Check Answers</button>
+</div>
+</div></header>
+
+<div class="scorebar"><div class="wrap">
+<div class="stats" id="liveStats"></div>
+<button class="btn pri" id="resultBtn">View Result</button>
+</div></div>
+
+<main class="wrap">
+<div class="grid2">
+<div class="fld full"><label for="topicSel">Topic / विषय</label><select id="topicSel"></select></div>
+</div>
+<details class="filters" id="filtersBox"><summary>Filters, language &amp; display ▾</summary>
+<div class="grid2">
+<div class="fld"><label for="subSel">Subtopic</label><select id="subSel"></select></div>
+
+<div class="fld"><label for="hpSel">High probability</label><select id="hpSel"><option value="">All questions</option><option value="hp">High probability only</option></select></div>
+<div class="fld"><label for="diffSel">Difficulty</label><select id="diffSel"><option value="">All difficulty</option><option value="Easy">Easy</option><option value="Medium">Medium</option><option value="Hard">Hard</option></select></div>
+<div class="fld full"><label for="searchBox">Search</label><input type="search" id="searchBox" placeholder="e.g. Article 21, BNSS s.173"></div>
+
+<div class="fld"><label for="perSel">Questions per page</label><select id="perSel"><option>25</option><option>50</option><option>100</option></select></div>
+</div>
+<div class="row"><span class="lbl">Review:</span>
+<button class="btn on" data-review="all">All</button>
+<button class="btn" data-review="wrong">Wrong Only</button>
+<button class="btn" data-review="unatt">Unattempted Only</button>
+</div>
+</details>
+<div class="dayhead" id="dayHead"></div>
+<div id="list" class="lang-both"><div class="loadmsg">Loading questions…</div></div>
+<div class="pager" id="pager"></div>
+<p class="footer es-practice-footer" data-es-lang="en">Original practice questions with answers and explanations. Always cross-check disputed facts with official sources.<br>
+<span lang="en">Independent practice material. Not affiliated with or endorsed by the State Common Entrance Test Cell, Maharashtra. The State CET Cell is named only to identify the exam.</span></p>
+</main>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="resTitle"><div class="sheet">
+<div class="between"><h2 id="resTitle">Result / निकाल</h2><button class="btn" id="closeModal" aria-label="Close">✕</button></div>
+<p class="note" style="margin:6px 0 0">Scoring: +1 per correct answer, no negative marking.</p>
+<h3 id="scopeTitle" style="margin:12px 0 0;font-size:.95rem"></h3>
+<div class="cards" id="scopeCards"></div>
+<h3 id="allTitle" style="margin:12px 0 0;font-size:.95rem">Overall</h3>
+<div class="cards" id="allCards"></div>
+<h3 style="margin:12px 0 0;font-size:.95rem">Topic-wise breakdown</h3>
+<div class="tblwrap"><table id="subjTable"></table></div>
+<p class="note" id="formulaNote"></p>
+<div class="row">
+<button class="btn" id="revWrong">Review Wrong Only</button>
+<button class="btn" id="revUnatt">Review Unattempted Only</button>
+<button class="btn" id="revAll">Show All</button>
+</div>
+<div class="row">
+<button class="btn danger" id="resetScope">Clear answers: current topic/filter</button>
+<button class="btn danger" id="resetAll">Reset all progress</button>
+</div>
+</div></div>
+
+<script>
+
+(function(){
+"use strict";
+var CFG = {"adapter": "aibe", "bilingual": false, "manifest": "manifest.json", "key": "nursing_cet_practice_v1", "correct": 1, "wrong": 0, "markLabel": "0", "markName": "+1 per correct answer, no negative marking.", "topics": null}
+var BILI = CFG.bilingual;
+var TOPICS = CFG.topics || [];
+var CACHE = {};
+var LOADING = {};
+var ALL = null;
+var KEY = CFG.key;
+var S = {mode:'study', check:'instant', revealed:false, expl:true, topic:'', sub:'', diff:'', search:'', lang:(BILI?'both':'en'),
+  per:(window.innerWidth<700?25:50), review:'all', page:1, ans:{}, sec:'', hp:''};
+try{ var saved=JSON.parse(localStorage.getItem(KEY)||'null'); if(saved){ for(var k in saved){ if(k in S) S[k]=saved[k]; } if(!S.ans) S.ans={}; } }catch(e){}
+S.revealed=false;
+if(!BILI) S.lang='en';
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} }
+var $=function(id){return document.getElementById(id);};
+function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+function fmt(x){ return (Math.round(x*100)/100).toFixed(2); }
+function L(){ return BILI ? S.lang : 'en'; }
+function topicMeta(slug){ for(var i=0;i<TOPICS.length;i++) if(TOPICS[i].slug===slug) return TOPICS[i]; return null; }
+function tName(t){ if(!t) return ''; return BILI && t.nameMr && t.nameMr!==t.nameEn ? t.nameEn+' · '+t.nameMr : t.nameEn; }
+
+/* adapters: normalize each site's data fields */
+var DIFF={easy:'Easy',medium:'Medium',hard:'Hard',E:'Easy',M:'Medium',H:'Hard'};
+function adapt(slug, data){
+  var meta=topicMeta(slug), out=[];
+  var subs = meta && meta.subtopics ? meta.subtopics : [];
+  function subName(x){ return typeof x==='string'? x : (x && x.name) || ''; }
+  if(CFG.adapter==='aibe'){
+    data.forEach(function(r,i){ out.push({id:r.id||(slug+'-'+(i+1)), topic:slug, n:i+1, qm:'', qe:r.q, om:r.o, oe:r.o, a:r.a, xm:'', xe:r.e||'', sub:r.sub||'', diff:DIFF[r.diff]||r.diff||'', sec:r.sec||'', act:r.act||'', oldSec:r.oldSec||'', hp:!!r.hp}); });
+  } else if(CFG.adapter==='gb'){
+    data.forEach(function(r,i){ out.push({id:r.id||(slug+'-'+(i+1)), topic:slug, n:i+1, qm:r.qmr, qe:r.qen, om:r.omr, oe:r.oen, a:r.a, xm:r.emr, xe:r.een, sub:r.sub||'', diff:DIFF[r.diff]||r.diff||''}); });
+  } else if(CFG.adapter==='zp'){
+    data.forEach(function(r,i){ out.push({id:slug+'-'+r.n, topic:slug, n:i+1, qm:r.qmr, qe:r.qen,
+      om:r.opts.map(function(o){return o.mr;}), oe:r.opts.map(function(o){return o.en;}), a:r.ans, xm:r.emr, xe:r.een, sub:r.sub||'', diff:DIFF[r.diff]||r.diff||''}); });
+  } else if(CFG.adapter==='gpat'){
+    var DL=['Easy','Medium','Hard'];
+    data.questions.forEach(function(r,i){ out.push({id:slug+'-'+(i+1), topic:slug, n:i+1, qm:'', qe:r[0], om:r[1], oe:r[1], a:r[2], xm:'', xe:r[3], sub:subName(subs[r[4]]), diff:DL[r[5]]||''}); });
+  } else if(CFG.adapter==='di'){
+    data.questions.forEach(function(r,i){
+      var q={id:r.id||(slug+'-'+(i+1)), topic:slug, n:i+1, a:r.a, sub:subName(subs[r.st]), diff:DIFF[r.d]||r.d||''};
+      if(r.qe){
+        q.qm=r.q; q.qe=r.qe; q.om=r.o; q.oe=r.oe||r.o; q.xm=r.e; q.xe=r.ee||'';
+      } else {
+        q.qm=''; q.qe=r.q; q.om=r.o; q.oe=r.o; q.xe=r.ee||r.e; q.xm=(r.ee && r.e!==r.ee)? r.e : '';
+      }
+      out.push(q);
+    });
+  }
+  return out;
+}
+function topicFile(slug){ var t=topicMeta(slug); var f=(t&&t.file)||slug; if(!/\.json$/.test(f)) f+='.json'; return './data/'+f; }
+function loadTopic(slug){
+  if(CACHE[slug]) return Promise.resolve(CACHE[slug]);
+  if(LOADING[slug]) return LOADING[slug];
+  LOADING[slug]=fetch(topicFile(slug)).then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
+    .then(function(d){ CACHE[slug]=adapt(slug,d); delete LOADING[slug]; return CACHE[slug]; })
+    .catch(function(e){ delete LOADING[slug]; throw e; });
+  return LOADING[slug];
+}
+function loadAll(){
+  return Promise.all(TOPICS.map(function(t){ return loadTopic(t.slug); })).then(function(arr){ ALL=[].concat.apply([],arr); return ALL; });
+}
+function currentQ(){ return S.topic ? (CACHE[S.topic]||null) : ALL; }
+function ensureLoaded(){
+  if(S.topic){ if(CACHE[S.topic]) return Promise.resolve(); return loadTopic(S.topic); }
+  if(ALL) return Promise.resolve();
+  return loadAll();
+}
+
+function baseList(){
+  var Q=currentQ()||[];
+  var s=(S.search||'').trim().toLowerCase();
+  return Q.filter(function(q){
+    if(S.sub && q.sub!==S.sub) return false;
+    if(S.diff && q.diff!==S.diff) return false;
+    if(S.sec && q.sec!==S.sec) return false;
+    if(S.hp==='hp' && !q.hp) return false;
+    if(s){
+      var hay=((q.qm||'')+' '+(q.qe||'')+' '+q.om.join(' ')+' '+q.oe.join(' ')).toLowerCase();
+      if(hay.indexOf(s)<0) return false;
+    }
+    return true;
+  });
+}
+function applyReview(list){
+  if(S.review==='wrong') return list.filter(function(q){ var a=S.ans[q.id]; return a!=null && a!==q.a; });
+  if(S.review==='unatt') return list.filter(function(q){ return S.ans[q.id]==null; });
+  return list;
+}
+function stats(list){
+  var att=0, cor=0;
+  list.forEach(function(q){ var a=S.ans[q.id]; if(a!=null){ att++; if(a===q.a) cor++; } });
+  var wr=att-cor;
+  return {total:list.length, att:att, cor:cor, wr:wr, un:list.length-att, acc:att?cor/att*100:0, score:cor*CFG.correct+wr*CFG.wrong};
+}
+function scopeName(){
+  var p=[]; var t=topicMeta(S.topic);
+  p.push(t? t.nameEn : 'All topics');
+  if(S.sub) p.push(S.sub);
+  if(S.diff) p.push(S.diff);
+  if(S.search) p.push('search "'+S.search+'"');
+  return p.join(' · ');
+}
+function solvedIn(slug){ var c=0, arr=CACHE[slug]||[]; arr.forEach(function(q){ if(S.ans[q.id]!=null) c++; }); return c; }
+
+function fillTopicSel(){
+  var sel=$('topicSel'), h='<option value="">'+(BILI?'All topics · सर्व विषय':'All topics')+'</option>';
+  TOPICS.forEach(function(t){ h+='<option value="'+esc(t.slug)+'">'+esc(tName(t))+' ('+t.count.toLocaleString('en-IN')+')</option>'; });
+  sel.innerHTML=h; sel.value=S.topic;
+}
+function fillSubSel(){
+  var sel=$('subSel'), h='<option value="">'+(BILI?'All subtopics · सर्व उपविषय':'All subtopics')+'</option>';
+  var Q = S.topic ? (CACHE[S.topic]||[]) : (ALL||[]);
+  var seen=[], cnt={};
+  Q.forEach(function(q){ if(q.sub){ if(!(q.sub in cnt)){ seen.push(q.sub); cnt[q.sub]=0; } cnt[q.sub]++; } });
+  seen.forEach(function(n){ h+='<option value="'+esc(n)+'">'+esc(n)+' ('+cnt[n]+')</option>'; });
+  sel.innerHTML=h;
+  if(S.sub && seen.indexOf(S.sub)<0) S.sub='';
+  sel.value=S.sub;
+  fillSecSel();
+}
+function fillSecSel(){
+  var sel=$('secSel'); if(!sel) return;
+  var h='<option value="">All sections</option>';
+  var Q = S.topic ? (CACHE[S.topic]||[]) : (ALL||[]);
+  var seen=[], cnt={};
+  Q.forEach(function(q){ if(q.sec){ if(!(q.sec in cnt)){ seen.push(q.sec); cnt[q.sec]=0; } cnt[q.sec]++; } });
+  seen.sort(function(a,b){ return a.localeCompare(b, undefined, {numeric:true}); });
+  seen.forEach(function(n){ h+='<option value="'+esc(n)+'">'+esc(n)+' ('+cnt[n]+')</option>'; });
+  sel.innerHTML=h;
+  if(S.sec && seen.indexOf(S.sec)<0) S.sec='';
+  sel.value=S.sec||'';
+}
+function refreshTopicOptions(){
+  var sel=$('topicSel');
+  var allSolved=0; for(var id in S.ans) allSolved++;
+  for(var i=0;i<sel.options.length;i++){
+    var o=sel.options[i];
+    if(!o.value){ var tot=0; TOPICS.forEach(function(x){ tot+=x.count; });
+      o.textContent=(BILI?'All topics · सर्व विषय':'All topics')+' ('+allSolved+'/'+tot.toLocaleString('en-IN')+' solved)'; }
+    else { var tm=topicMeta(o.value); var lab=tName(tm)+' ('+tm.count.toLocaleString('en-IN')+')';
+      if(CACHE[o.value]) lab=tName(tm)+' ('+solvedIn(o.value)+'/'+tm.count.toLocaleString('en-IN')+')';
+      o.textContent=lab; }
+  }
+  sel.value=S.topic;
+}
+
+/* question rendering: same card markup as the Talathi question bank */
+function hasMr(q){ return !!(q.qm); }
+function optHtml(q,i,state){
+  var cls='opt'+(state.cls[i]?' '+state.cls[i]:'');
+  var body='';
+  var om=q.om[i], oe=q.oe[i];
+  if(!BILI || !hasMr(q)){ body+=esc(oe!=null?oe:om); }
+  else {
+    if(L()!=='en') body+='<span class="mr" lang="mr">'+esc(om)+'</span>';
+    if(L()!=='mr'){
+      if(L()==='both' && String(oe).trim()===String(om).trim()) { }
+      else body+=(L()==='both'?'<span class="en" lang="en">'+esc(oe)+'</span>':esc(oe));
+    }
+  }
+  var mark=state.mark[i]||'';
+  return '<button type="button" class="'+cls+'" data-q="'+esc(q.id)+'" data-i="'+i+'"'+(state.disabled?' disabled':'')+' aria-label="Option '+'ABCD'[i]+'">'+
+    '<span class="k">'+'ABCD'[i]+'</span><span class="t">'+body+mark+'</span></button>';
+}
+function qHtml(q){
+  var sel=S.ans[q.id], st={cls:['','','',''],mark:['','','',''],disabled:false};
+  var showAns=false, showExpl=false, verdict='';
+  if(S.mode==='study'){ showAns=true; showExpl=S.expl; st.disabled=true; }
+  else if(S.check==='instant'){ if(sel!=null){ showAns=true; showExpl=true; } }
+  else { if(S.revealed){ showAns=true; showExpl=sel!=null; } }
+  if(sel!=null && !(S.mode==='study')) st.cls[sel]='sel';
+  if(showAns){
+    st.cls[q.a]='correct'; st.mark[q.a]=' <span class="mark" style="color:var(--ok)">✓</span>';
+    if(sel!=null && sel!==q.a && S.mode!=='study'){ st.cls[sel]='wrong'; st.mark[sel]=' <span class="mark" style="color:var(--bad)">✗</span>'; }
+    if(S.mode!=='study'){
+      if(sel==null) verdict='<div class="verdict">Not attempted'+(BILI?' · उत्तर':' · Answer')+': '+'ABCD'[q.a]+'</div>';
+      else if(sel===q.a) verdict='<div class="verdict ok">✓ Correct'+(BILI?' / बरोबर':'')+'</div>';
+      else verdict='<div class="verdict bad">✗ Wrong'+(BILI?' / चूक':'')+' · Correct answer: '+'ABCD'[q.a]+'</div>';
+    }
+  }
+  var qt='';
+  if(!BILI || !hasMr(q)){ qt+='<div class="en" lang="en" style="font-weight:600;color:var(--tx)">'+esc(q.qe)+'</div>'; }
+  else {
+    if(L()!=='en') qt+='<div class="mr" lang="mr">'+esc(q.qm)+'</div>';
+    if(L()!=='mr') qt+='<div class="en" lang="en">'+esc(q.qe)+'</div>';
+  }
+  var ex='';
+  if(showExpl && (q.xe||q.xm)){
+    var e='';
+    if(!BILI || !hasMr(q)){
+      if(q.xe) e+='<div class="en">'+esc(q.xe)+'</div>';
+      if(q.xm && BILI && L()!=='en') e+='<div class="mr" lang="mr">'+esc(q.xm)+'</div>';
+      if(!e) e='<div>'+esc(q.xm)+'</div>';
+    } else {
+      if(L()!=='en' && q.xm) e+='<div class="mr" lang="mr">'+esc(q.xm)+'</div>';
+      if(L()!=='mr' && q.xe) e+='<div class="en" lang="en">'+esc(q.xe)+'</div>';
+      if(!e) e='<div>'+esc(q.xe||q.xm)+'</div>';
+    }
+    ex='<div class="expl"><b>Explanation'+(BILI?' / स्पष्टीकरण':'')+':</b>'+e+'</div>';
+  }
+  var tm=topicMeta(q.topic);
+  var meta='<div class="qmeta"><span class="no">Q'+q.n+'</span>'+(q.sub?'<span class="tag">'+esc(q.sub)+'</span>':'')+(q.sec?'<span class="tag">'+esc(q.sec)+'</span>':'')+(q.oldSec?'<span class="tag">'+esc(q.oldSec)+'</span>':'')+(q.hp?'<span class="tag">High probability</span>':'')+(q.diff?'<span class="tag">'+esc(q.diff)+'</span>':'')+(S.topic?'':'<span class="tag">'+esc(tm?tm.nameEn:'')+'</span>')+'</div>';
+  var idx=[]; for(var i=0;i<q.om.length;i++) idx.push(i);
+  return '<article class="q" id="q-'+esc(q.id)+'" data-a="'+q.a+'">'+meta+'<div class="qtext">'+qt+'</div><div class="opts">'+
+    idx.map(function(i){return optHtml(q,i,st);}).join('')+'</div>'+verdict+ex+'</article>';
+}
+
+var curList=[];
+var loadError='';
+function render(){
+  refreshTopicOptions();
+  $('modeStudy').setAttribute('aria-pressed', S.mode==='study');
+  $('modePractice').setAttribute('aria-pressed', S.mode==='practice');
+  $('studyOpts').hidden = S.mode!=='study';
+  $('practiceOpts').hidden = S.mode!=='practice';
+  $('chkInstant').setAttribute('aria-pressed', S.check==='instant');
+  $('chkExam').setAttribute('aria-pressed', S.check==='exam');
+  $('revealBtn').hidden = S.check!=='exam';
+  $('revealBtn').textContent = S.revealed? 'Hide Answers Again' : 'Show Result / Check Answers';
+  $('explToggle').textContent = S.expl? 'Shown' : 'Hidden';
+  $('explToggle').classList.toggle('on', S.expl);
+  $('diffSel').value=S.diff; if($('hpSel')) $('hpSel').value=S.hp||''; if(BILI) $('langSel').value=S.lang; $('perSel').value=String(S.per);
+  if($('searchBox').value!==S.search) $('searchBox').value=S.search;
+  document.querySelectorAll('[data-review]').forEach(function(b){ b.classList.toggle('on', b.getAttribute('data-review')===S.review); });
+  $('list').className = 'lang-'+L();
+
+  var Q=currentQ();
+  if(!Q){
+    $('dayHead').innerHTML='';
+    $('list').innerHTML = loadError ? '<div class="empty">Could not load questions ('+esc(loadError)+'). Please refresh.</div>' : '<div class="loadmsg">Loading questions…'+(BILI?' · प्रश्न लोड होत आहेत…':'')+'</div>';
+    $('pager').innerHTML='';
+    $('liveStats').innerHTML='';
+    return;
+  }
+  fillSubSel();
+  var base=baseList();
+  curList=applyReview(base);
+  var pages=Math.max(1, Math.ceil(curList.length/S.per));
+  if(S.page>pages) S.page=pages; if(S.page<1) S.page=1;
+  var tm=topicMeta(S.topic);
+  var st=stats(base);
+  $('dayHead').innerHTML = '<h2>'+(tm? esc(tName(tm)) : (BILI?'All topics · सर्व विषय':'All topics'))+'</h2><p>'+
+    (S.sub? esc(S.sub)+' · ' : '')+'showing '+curList.length+' question'+(curList.length===1?'':'s')+
+    (S.review!=='all'? ' ('+(S.review==='wrong'?'wrong only':'unattempted only')+')':'')+' · solved '+st.att+'/'+st.total+'</p>';
+
+  var start=(S.page-1)*S.per, slice=curList.slice(start, start+S.per);
+  $('list').innerHTML = slice.length? slice.map(qHtml).join('') : '<div class="empty">No questions match these filters.'+(BILI?'<br>या फिल्टरसाठी प्रश्न नाहीत.':'')+'</div>';
+
+  var ph='<button class="btn" id="pgPrev"'+(S.page<=1?' disabled':'')+'>‹ Prev</button><span>Page '+S.page+' / '+pages+'</span><button class="btn" id="pgNext"'+(S.page>=pages?' disabled':'')+'>Next ›</button>';
+  var ti=topicIndex();
+  if(S.topic){ ph='<button class="btn" id="topicPrev"'+(ti<=0?' disabled':'')+'>‹ Topic</button>'+ph+'<button class="btn" id="topicNext"'+(ti>=TOPICS.length-1?' disabled':'')+'>Topic ›</button>'; }
+  $('pager').innerHTML=ph;
+  liveStats(st);
+  if($('modal').classList.contains('open')) renderResult();
+}
+function topicIndex(){ for(var i=0;i<TOPICS.length;i++) if(TOPICS[i].slug===S.topic) return i; return -1; }
+function liveStats(st){
+  $('liveStats').innerHTML='<span>Solved <b>'+st.att+'</b>/'+st.total+'</span><span class="ok">✓ <b>'+st.cor+'</b></span><span class="bad">✗ <b>'+st.wr+'</b></span>'+
+    '<span class="scorebig">Score <b id="liveScore">'+fmt(st.score)+'</b></span><span>('+CFG.markLabel+')</span>';
+}
+function cards(st){
+  return '<div class="kpi"><div class="v">'+st.att+'</div><div class="l">Solved (Attempted)</div></div>'+
+   '<div class="kpi"><div class="v" style="color:var(--ok)">'+st.cor+'</div><div class="l">Correct</div></div>'+
+   '<div class="kpi"><div class="v" style="color:var(--bad)">'+st.wr+'</div><div class="l">Wrong</div></div>'+
+   '<div class="kpi"><div class="v">'+st.un+'</div><div class="l">Unattempted</div></div>'+
+   '<div class="kpi"><div class="v">'+st.acc.toFixed(1)+'%</div><div class="l">Accuracy</div></div>'+
+   '<div class="kpi hl"><div class="v" data-score>'+fmt(st.score)+'</div><div class="l">Final Score / '+fmt(st.total*CFG.correct)+'</div></div>';
+}
+function loadedAll(){ var a=[]; TOPICS.forEach(function(t){ if(CACHE[t.slug]) a=a.concat(CACHE[t.slug]); }); return a; }
+function renderResult(){
+  var base=baseList();
+  $('scopeTitle').textContent='Current selection · '+scopeName();
+  $('scopeCards').innerHTML=cards(stats(base));
+  var la=loadedAll();
+  var tot=0; TOPICS.forEach(function(t){ tot+=t.count; });
+  $('allTitle').textContent='Overall · loaded topics ('+la.length.toLocaleString('en-IN')+' of '+tot.toLocaleString('en-IN')+' questions loaded)';
+  $('allCards').innerHTML=cards(stats(la));
+  var h='<tr><th>Topic</th><th>Qs</th><th>Solved</th><th>Correct</th><th>Wrong</th><th>Score</th></tr>';
+  TOPICS.forEach(function(t){
+    if(!CACHE[t.slug]){ h+='<tr><td>'+esc(tName(t))+'</td><td>'+t.count+'</td><td colspan="4" style="color:var(--mut)">not loaded yet</td></tr>'; return; }
+    var s=stats(CACHE[t.slug]);
+    h+='<tr><td>'+esc(tName(t))+'</td><td>'+s.total+'</td><td>'+s.att+'</td><td>'+s.cor+'</td><td>'+s.wr+'</td><td>'+fmt(s.score)+'</td></tr>'; });
+  $('subjTable').innerHTML=h;
+  $('formulaNote').textContent = CFG.markName+' Example: 50 solved, 30 correct, 20 wrong = '+fmt(30*CFG.correct+20*CFG.wrong)+'.';
+}
+function top(){ window.scrollTo({top:0, behavior:'auto'}); }
+function reload(){ loadError=''; render(); ensureLoaded().then(function(){ render(); }, function(e){ loadError=e.message||'error'; render(); }); }
+
+$('modeStudy').onclick=function(){ S.mode='study'; save(); render(); };
+$('modePractice').onclick=function(){ S.mode='practice'; save(); render(); };
+$('explToggle').onclick=function(){ S.expl=!S.expl; save(); render(); };
+$('chkInstant').onclick=function(){ S.check='instant'; save(); render(); };
+$('chkExam').onclick=function(){ S.check='exam'; S.revealed=false; save(); render(); };
+$('revealBtn').onclick=function(){ S.revealed=!S.revealed; render(); if(S.revealed){ $('modal').classList.add('open'); renderResult(); } };
+$('topicSel').onchange=function(){ S.topic=this.value; S.sub=''; S.sec=''; S.page=1; save(); reload(); top(); };
+$('subSel').onchange=function(){ S.sub=this.value; S.page=1; save(); render(); };
+if($('secSel')) $('secSel').onchange=function(){ S.sec=this.value; S.page=1; save(); render(); };
+$('hpSel').onchange=function(){ S.hp=this.value; S.page=1; save(); render(); };
+$('diffSel').onchange=function(){ S.diff=this.value; S.page=1; save(); render(); };
+if(BILI) $('langSel').onchange=function(){ S.lang=this.value; save(); render(); };
+$('perSel').onchange=function(){ S.per=+this.value; S.page=1; save(); render(); };
+var stimer=null;
+$('searchBox').oninput=function(){ var v=this.value; clearTimeout(stimer); stimer=setTimeout(function(){ S.search=v; S.page=1; save(); render(); },250); };
+document.querySelectorAll('[data-review]').forEach(function(b){ b.onclick=function(){ S.review=b.getAttribute('data-review'); S.page=1; render(); }; });
+$('list').addEventListener('click', function(e){
+  var b=e.target.closest('.opt'); if(!b || S.mode!=='practice') return;
+  var id=b.getAttribute('data-q'), i=+b.getAttribute('data-i');
+  if(S.ans[id]===i) delete S.ans[id]; else S.ans[id]=i;
+  save();
+  if(S.review!=='all'){ render(); return; }
+  var Q=currentQ()||[];
+  var q=null; for(var j=0;j<Q.length;j++) if(Q[j].id===id){ q=Q[j]; break; }
+  var art=document.getElementById('q-'+id); if(art && q){ art.outerHTML=qHtml(q); }
+  refreshTopicOptions();
+  liveStats(stats(baseList()));
+});
+$('pager').addEventListener('click', function(e){
+  var btn=e.target.closest('button'); var id=btn && btn.id; var ti=topicIndex();
+  if(id==='pgPrev') S.page--; else if(id==='pgNext') S.page++;
+  else if(id==='topicPrev' && ti>0){ S.topic=TOPICS[ti-1].slug; S.sub=''; S.page=1; save(); reload(); var h0=document.querySelector('.dayhead'); if(h0) h0.scrollIntoView(); return; }
+  else if(id==='topicNext' && ti>=0 && ti<TOPICS.length-1){ S.topic=TOPICS[ti+1].slug; S.sub=''; S.page=1; save(); reload(); var h1=document.querySelector('.dayhead'); if(h1) h1.scrollIntoView(); return; }
+  else return;
+  save(); render(); var h=document.querySelector('.dayhead'); if(h) h.scrollIntoView();
+});
+$('resultBtn').onclick=function(){ $('modal').classList.add('open'); renderResult(); };
+$('closeModal').onclick=function(){ $('modal').classList.remove('open'); };
+$('modal').addEventListener('click', function(e){ if(e.target===$('modal')) $('modal').classList.remove('open'); });
+function setReview(r){ S.review=r; S.page=1; $('modal').classList.remove('open'); render(); top(); }
+$('revWrong').onclick=function(){ setReview('wrong'); };
+$('revUnatt').onclick=function(){ setReview('unatt'); };
+$('revAll').onclick=function(){ setReview('all'); };
+$('resetScope').onclick=function(){
+  var base=baseList();
+  if(!confirm('Clear your answers for: '+scopeName()+' ('+stats(base).att+' solved)?')) return;
+  base.forEach(function(q){ delete S.ans[q.id]; }); S.revealed=false; save(); render(); renderResult();
+};
+$('resetAll').onclick=function(){
+  if(!confirm('Reset ALL saved practice answers for this question bank?')) return;
+  S.ans={}; S.revealed=false; save(); render(); renderResult();
+};
+
+function start(){
+  if(S.topic && !topicMeta(S.topic)) S.topic='';
+  if(!S.topic && TOPICS.length) S.topic=TOPICS[0].slug;
+  var params=new URLSearchParams(window.location.search);
+  var t=params.get('topic');
+  if(t && topicMeta(t)){
+    S.topic=t; S.sub=''; S.diff=''; S.search=''; S.review='all'; S.page=1;
+    var sb=params.get('subtopic');
+    if(sb){ var tm=topicMeta(t); if(/^\d+$/.test(sb) && tm.subtopics && tm.subtopics[+sb]!==undefined){ var x=tm.subtopics[+sb]; sb=typeof x==='string'?x:x.name; } S.sub=sb; }
+    if(params.get('from')==='planner') S.mode='practice';
+    save();
+  }
+  fillTopicSel();
+  reload();
+}
+function normTopics(list){
+  return list.map(function(t){ return {slug:t.slug, nameEn:t.nameEn||t.name||t.titleEn, nameMr:t.nameMr||t.titleMr||'', count:t.count,
+    subtopics:t.subtopics||[], file:t.file||null}; });
+}
+if(CFG.manifest){
+  fetch('./data/'+CFG.manifest).then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
+   .then(function(m){ TOPICS=normTopics(m.topics); start(); })
+   .catch(function(e){ loadError='manifest '+e.message; render(); });
+} else { start(); }
+
+window.__practice={get S(){return S;}, get CACHE(){return CACHE;}, get TOPICS(){return TOPICS;}, stats:stats, baseList:baseList};
+})();
+
+</script>
+<script id="theme-toggle-script">(function(){
+var root=document.documentElement,b=document.getElementById('themeToggle');
+function apply(t){
+ t=t==='dark'?'dark':'light';
+ root.setAttribute('data-theme',t);root.style.colorScheme=t;
+ var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t);
+ var label=t==='dark'?'Switch to light mode':'Switch to dark mode';
+ b.setAttribute('aria-label',label);b.setAttribute('title',label);
+}
+function saved(){try{return localStorage.getItem('mpsc_hub_theme')==='dark'?'dark':'light'}catch(e){return root.getAttribute('data-theme')||'light'}}
+apply(root.getAttribute('data-theme'));
+b.addEventListener('click',function(){
+ var t=root.getAttribute('data-theme')==='dark'?'light':'dark';
+ apply(t);try{localStorage.setItem('mpsc_hub_theme',t)}catch(e){}
+});
+window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key===null)apply(e.newValue)});
+window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
+})();</script>
+<link rel="stylesheet" href="../assets/phone-quiz.css?v=1">
+<script defer src="../assets/phone-quiz.js?v=1"></script>
+</body>
+</html>

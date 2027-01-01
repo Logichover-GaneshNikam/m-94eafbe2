@@ -1,0 +1,621 @@
+{
+  "exam": "MHT-CET 2027 (PCM & PCB)",
+  "conductingBody": "State Common Entrance Test Cell, Government of Maharashtra",
+  "lastVerifiedIST": "2026-12-31 08:00 IST",
+  "officialPattern": {
+    "syllabusBase": "SCERT Maharashtra HSC Curriculum — ~20% Class XI (selected chapters) + ~80% Class XII (full syllabus)",
+    "negativeMarking": "None (0 marks deducted for wrong or unattempted questions)",
+    "mediums": [
+      "English",
+      "Marathi",
+      "Urdu"
+    ],
+    "pcm": {
+      "totalQuestions": 150,
+      "totalMarks": 200,
+      "durationMinutes": 180,
+      "sections": [
+        {
+          "name": "Physics",
+          "class11": 10,
+          "class12": 40,
+          "questions": 50,
+          "marksPerQ": 1,
+          "totalMarks": 50,
+          "blockMinutes": 90,
+          "sharedBlockWith": "Chemistry"
+        },
+        {
+          "name": "Chemistry",
+          "class11": 10,
+          "class12": 40,
+          "questions": 50,
+          "marksPerQ": 1,
+          "totalMarks": 50,
+          "blockMinutes": 90,
+          "sharedBlockWith": "Physics"
+        },
+        {
+          "name": "Mathematics",
+          "class11": 10,
+          "class12": 40,
+          "questions": 50,
+          "marksPerQ": 2,
+          "totalMarks": 100,
+          "blockMinutes": 90
+        }
+      ]
+    },
+    "pcb": {
+      "totalQuestions": 200,
+      "totalMarks": 200,
+      "durationMinutes": 180,
+      "sections": [
+        {
+          "name": "Physics",
+          "class11": 10,
+          "class12": 40,
+          "questions": 50,
+          "marksPerQ": 1,
+          "totalMarks": 50,
+          "blockMinutes": 90,
+          "sharedBlockWith": "Chemistry"
+        },
+        {
+          "name": "Chemistry",
+          "class11": 10,
+          "class12": 40,
+          "questions": 50,
+          "marksPerQ": 1,
+          "totalMarks": 50,
+          "blockMinutes": 90,
+          "sharedBlockWith": "Physics"
+        },
+        {
+          "name": "Biology (Botany & Zoology)",
+          "class11": 20,
+          "class12": 80,
+          "questions": 100,
+          "marksPerQ": 1,
+          "totalMarks": 100,
+          "blockMinutes": 90
+        }
+      ]
+    },
+    "dates2027": {
+      "attempt1_pcb": "8–13 April 2027 (compulsory)",
+      "attempt1_pcm": "16–26 April 2027 (compulsory)",
+      "attempt2_pcb": "6–8 May 2027 (optional, best percentile counted)",
+      "attempt2_pcm": "10–15 May 2027 (optional, best percentile counted)"
+    }
+  },
+  "heldOut": {
+    "paper": "MHT-CET 2026 (April 2026 official shifts — PCM & PCB)",
+    "year": 2026,
+    "reason": "Most recent officially conducted MHT-CET examination held out from weightage calculation and question authoring so a separate worker can objectively measure concept coverage against unseen questions.",
+    "questionsReadDuringAuthoring": false
+  },
+  "backtestWindow": "Official SCERT Maharashtra HSC Class XI/XII syllabus + MHT-CET 2019–2025 shift weightage trends (excluding held-out MHT-CET 2026)",
+  "sources": [
+    {
+      "title": "State Common Entrance Test Cell — Technical Education Syllabus & Marking Scheme",
+      "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/Syllabus-Technical-2026.pdf"
+    },
+    {
+      "title": "State Common Entrance Test Cell — Syllabus of CETs for A.Y. 2027–2028",
+      "url": "https://cetcell.mahacet.org/cms-download/syllabus-of-various-cets-under-technical-education-department-for-a-y-2027-2028/"
+    },
+    {
+      "title": "MHT-CET 2027 Official Tentative Exam Schedule (Times of India, 17 Nov 2026)",
+      "url": "https://timesofindia.indiatimes.com/education/news/mht-cet-2027-dates-announced-check-complete-exam-schedule-here/articleshow/135913858.cms"
+    },
+    {
+      "title": "MHT-CET Chapter-Wise Weightage Analysis (Previous-Year Trends)",
+      "url": "https://competishun.com/mht-cet-2027-chapter-wise-weightage/"
+    }
+  ],
+  "subjects": {
+    "physics": {
+      "nameEn": "Physics",
+      "nameMr": "भौतिकशास्त्र",
+      "marksPerQ": 1,
+      "examQuestions": 50,
+      "class11SharePct": 20,
+      "class12SharePct": 80,
+      "chapters": [
+        {
+          "sub": "Kinetic Theory of Gases & Radiation",
+          "cls": 12,
+          "expectedQs": "5–6",
+          "weightPct": 12,
+          "hp": true
+        },
+        {
+          "sub": "Oscillations (SHM)",
+          "cls": 12,
+          "expectedQs": "4",
+          "weightPct": 8,
+          "hp": true
+        },
+        {
+          "sub": "Structure of Atoms & Nuclei",
+          "cls": 12,
+          "expectedQs": "4",
+          "weightPct": 8,
+          "hp": true
+        },
+        {
+          "sub": "Rotational Dynamics",
+          "cls": 12,
+          "expectedQs": "3–4",
+          "weightPct": 8,
+          "hp": true
+        },
+        {
+          "sub": "Electrostatics & Capacitors",
+          "cls": 12,
+          "expectedQs": "3–4",
+          "weightPct": 7,
+          "hp": true
+        },
+        {
+          "sub": "Magnetic Fields due to Electric Current",
+          "cls": 12,
+          "expectedQs": "3",
+          "weightPct": 6,
+          "hp": true
+        },
+        {
+          "sub": "Electromagnetic Induction & AC Circuits",
+          "cls": 12,
+          "expectedQs": "3",
+          "weightPct": 7,
+          "hp": true
+        },
+        {
+          "sub": "Semiconductor Devices",
+          "cls": 12,
+          "expectedQs": "3",
+          "weightPct": 6,
+          "hp": true
+        },
+        {
+          "sub": "Superposition of Waves",
+          "cls": 12,
+          "expectedQs": "2–3",
+          "weightPct": 5,
+          "hp": false
+        },
+        {
+          "sub": "Magnetic Materials",
+          "cls": 12,
+          "expectedQs": "2",
+          "weightPct": 4,
+          "hp": false
+        },
+        {
+          "sub": "Mechanical Properties of Fluids",
+          "cls": 12,
+          "expectedQs": "2",
+          "weightPct": 4,
+          "hp": false
+        },
+        {
+          "sub": "Wave Optics",
+          "cls": 12,
+          "expectedQs": "2",
+          "weightPct": 4,
+          "hp": false
+        },
+        {
+          "sub": "Current Electricity",
+          "cls": 12,
+          "expectedQs": "2",
+          "weightPct": 4,
+          "hp": false
+        },
+        {
+          "sub": "Dual Nature of Radiation & Matter",
+          "cls": 12,
+          "expectedQs": "2",
+          "weightPct": 3,
+          "hp": false
+        },
+        {
+          "sub": "Class XI: Vectors, Error Analysis & Motion in a Plane",
+          "cls": 11,
+          "expectedQs": "3",
+          "weightPct": 5,
+          "hp": false
+        },
+        {
+          "sub": "Class XI: Laws of Motion & Gravitation",
+          "cls": 11,
+          "expectedQs": "3",
+          "weightPct": 4,
+          "hp": false
+        },
+        {
+          "sub": "Class XI: Thermal Properties, Sound & Ray Optics",
+          "cls": 11,
+          "expectedQs": "4",
+          "weightPct": 5,
+          "hp": false
+        }
+      ]
+    },
+    "chemistry": {
+      "nameEn": "Chemistry",
+      "nameMr": "रसायनशास्त्र",
+      "marksPerQ": 1,
+      "examQuestions": 50,
+      "class11SharePct": 20,
+      "class12SharePct": 80,
+      "chapters": [
+        {
+          "sub": "Chemical Thermodynamics",
+          "cls": 12,
+          "expectedQs": "7–8",
+          "weightPct": 14,
+          "hp": true
+        },
+        {
+          "sub": "Elements of Groups 16, 17 & 18 (p-Block)",
+          "cls": 12,
+          "expectedQs": "4–5",
+          "weightPct": 9,
+          "hp": true
+        },
+        {
+          "sub": "Coordination Compounds",
+          "cls": 12,
+          "expectedQs": "4–5",
+          "weightPct": 8,
+          "hp": true
+        },
+        {
+          "sub": "Transition & Inner Transition Elements (d & f Block)",
+          "cls": 12,
+          "expectedQs": "4",
+          "weightPct": 7,
+          "hp": true
+        },
+        {
+          "sub": "Alcohols, Phenols & Ethers",
+          "cls": 12,
+          "expectedQs": "4",
+          "weightPct": 8,
+          "hp": true
+        },
+        {
+          "sub": "Amines (Organic Compounds Containing Nitrogen)",
+          "cls": 12,
+          "expectedQs": "3–4",
+          "weightPct": 7,
+          "hp": true
+        },
+        {
+          "sub": "Solid State",
+          "cls": 12,
+          "expectedQs": "3",
+          "weightPct": 6,
+          "hp": true
+        },
+        {
+          "sub": "Solutions & Colligative Properties",
+          "cls": 12,
+          "expectedQs": "3",
+          "weightPct": 6,
+          "hp": true
+        },
+        {
+          "sub": "Electrochemistry",
+          "cls": 12,
+          "expectedQs": "2–3",
+          "weightPct": 5,
+          "hp": false
+        },
+        {
+          "sub": "Chemical Kinetics",
+          "cls": 12,
+          "expectedQs": "2–3",
+          "weightPct": 5,
+          "hp": false
+        },
+        {
+          "sub": "Halogen Derivatives",
+          "cls": 12,
+          "expectedQs": "2–3",
+          "weightPct": 5,
+          "hp": false
+        },
+        {
+          "sub": "Aldehydes, Ketones & Carboxylic Acids",
+          "cls": 12,
+          "expectedQs": "2–3",
+          "weightPct": 5,
+          "hp": false
+        },
+        {
+          "sub": "Ionic Equilibria",
+          "cls": 12,
+          "expectedQs": "2",
+          "weightPct": 4,
+          "hp": false
+        },
+        {
+          "sub": "Biomolecules, Polymers & Green Chemistry",
+          "cls": 12,
+          "expectedQs": "3",
+          "weightPct": 5,
+          "hp": false
+        },
+        {
+          "sub": "Class XI: Basic Concepts, Atomic Structure & Bonding",
+          "cls": 11,
+          "expectedQs": "4",
+          "weightPct": 3,
+          "hp": false
+        },
+        {
+          "sub": "Class XI: Redox, States of Matter, s-Block & Surface Chem",
+          "cls": 11,
+          "expectedQs": "3",
+          "weightPct": 3,
+          "hp": false
+        },
+        {
+          "sub": "Class XI: Basic Organic, Hydrocarbons & Everyday Chemistry",
+          "cls": 11,
+          "expectedQs": "3",
+          "weightPct": 3,
+          "hp": false
+        }
+      ]
+    },
+    "mathematics": {
+      "nameEn": "Mathematics",
+      "nameMr": "गणित",
+      "marksPerQ": 2,
+      "examQuestions": 50,
+      "class11SharePct": 20,
+      "class12SharePct": 80,
+      "chapters": [
+        {
+          "sub": "Indefinite & Definite Integration",
+          "cls": 12,
+          "expectedQs": "5–6",
+          "weightPct": 12,
+          "hp": true
+        },
+        {
+          "sub": "Trigonometric Functions",
+          "cls": 12,
+          "expectedQs": "4",
+          "weightPct": 8,
+          "hp": true
+        },
+        {
+          "sub": "Line & Plane (3D Geometry)",
+          "cls": 12,
+          "expectedQs": "4",
+          "weightPct": 8,
+          "hp": true
+        },
+        {
+          "sub": "Probability & Binomial Distribution",
+          "cls": 12,
+          "expectedQs": "4",
+          "weightPct": 8,
+          "hp": true
+        },
+        {
+          "sub": "Differentiation",
+          "cls": 12,
+          "expectedQs": "3–4",
+          "weightPct": 8,
+          "hp": true
+        },
+        {
+          "sub": "Vectors",
+          "cls": 12,
+          "expectedQs": "3–4",
+          "weightPct": 7,
+          "hp": true
+        },
+        {
+          "sub": "Differential Equations",
+          "cls": 12,
+          "expectedQs": "3",
+          "weightPct": 6,
+          "hp": true
+        },
+        {
+          "sub": "Matrices",
+          "cls": 12,
+          "expectedQs": "2–3",
+          "weightPct": 6,
+          "hp": true
+        },
+        {
+          "sub": "Applications of Derivatives",
+          "cls": 12,
+          "expectedQs": "2–3",
+          "weightPct": 6,
+          "hp": false
+        },
+        {
+          "sub": "Applications of Definite Integration",
+          "cls": 12,
+          "expectedQs": "2",
+          "weightPct": 4,
+          "hp": false
+        },
+        {
+          "sub": "Pair of Straight Lines",
+          "cls": 12,
+          "expectedQs": "2–3",
+          "weightPct": 5,
+          "hp": false
+        },
+        {
+          "sub": "Mathematical Logic",
+          "cls": 12,
+          "expectedQs": "2",
+          "weightPct": 4,
+          "hp": false
+        },
+        {
+          "sub": "Linear Programming (LPP)",
+          "cls": 12,
+          "expectedQs": "1",
+          "weightPct": 2,
+          "hp": false
+        },
+        {
+          "sub": "Class XI: Straight Line, Circle & Conic Sections",
+          "cls": 11,
+          "expectedQs": "5",
+          "weightPct": 7,
+          "hp": false
+        },
+        {
+          "sub": "Class XI: Complex Numbers, P&C & Probability",
+          "cls": 11,
+          "expectedQs": "3",
+          "weightPct": 5,
+          "hp": false
+        },
+        {
+          "sub": "Class XI: Functions, Limits & Continuity",
+          "cls": 11,
+          "expectedQs": "3",
+          "weightPct": 4,
+          "hp": false
+        }
+      ]
+    },
+    "biology": {
+      "nameEn": "Biology (Botany & Zoology)",
+      "nameMr": "जीवशास्त्र (वनस्पती व प्राणीशास्त्र)",
+      "marksPerQ": 1,
+      "examQuestions": 100,
+      "class11SharePct": 20,
+      "class12SharePct": 80,
+      "chapters": [
+        {
+          "sub": "Inheritance and Variation",
+          "cls": 12,
+          "expectedQs": "8–9",
+          "weightPct": 9,
+          "hp": true
+        },
+        {
+          "sub": "Molecular Basis of Inheritance",
+          "cls": 12,
+          "expectedQs": "8–9",
+          "weightPct": 9,
+          "hp": true
+        },
+        {
+          "sub": "Biotechnology",
+          "cls": 12,
+          "expectedQs": "7–8",
+          "weightPct": 8,
+          "hp": true
+        },
+        {
+          "sub": "Respiration and Circulation",
+          "cls": 12,
+          "expectedQs": "8–9",
+          "weightPct": 9,
+          "hp": true
+        },
+        {
+          "sub": "Control and Co-ordination",
+          "cls": 12,
+          "expectedQs": "8–9",
+          "weightPct": 9,
+          "hp": true
+        },
+        {
+          "sub": "Reproduction in Lower & Higher Animals",
+          "cls": 12,
+          "expectedQs": "7–8",
+          "weightPct": 8,
+          "hp": true
+        },
+        {
+          "sub": "Reproduction in Lower & Higher Plants",
+          "cls": 12,
+          "expectedQs": "6–7",
+          "weightPct": 7,
+          "hp": true
+        },
+        {
+          "sub": "Human Health and Diseases",
+          "cls": 12,
+          "expectedQs": "6",
+          "weightPct": 6,
+          "hp": true
+        },
+        {
+          "sub": "Origin and Evolution of Life",
+          "cls": 12,
+          "expectedQs": "5",
+          "weightPct": 5,
+          "hp": false
+        },
+        {
+          "sub": "Plant Water Relations & Plant Growth",
+          "cls": 12,
+          "expectedQs": "5–6",
+          "weightPct": 6,
+          "hp": false
+        },
+        {
+          "sub": "Enhancement of Food Production",
+          "cls": 12,
+          "expectedQs": "4–5",
+          "weightPct": 5,
+          "hp": false
+        },
+        {
+          "sub": "Organisms, Ecosystems & Biodiversity",
+          "cls": 12,
+          "expectedQs": "6–7",
+          "weightPct": 6,
+          "hp": false
+        },
+        {
+          "sub": "Class XI: Biomolecules",
+          "cls": 11,
+          "expectedQs": "5",
+          "weightPct": 4,
+          "hp": false
+        },
+        {
+          "sub": "Class XI: Respiration and Energy Transfer",
+          "cls": 11,
+          "expectedQs": "5",
+          "weightPct": 3,
+          "hp": false
+        },
+        {
+          "sub": "Class XI: Human Nutrition",
+          "cls": 11,
+          "expectedQs": "5",
+          "weightPct": 3,
+          "hp": false
+        },
+        {
+          "sub": "Class XI: Excretion and Osmoregulation",
+          "cls": 11,
+          "expectedQs": "5",
+          "weightPct": 3,
+          "hp": false
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,253 @@
+/* exam-site.css — shared professional design for exam-prep NON-MCQ pages.
+   All rules are scoped to body[data-es-page], so this file has no effect on pages without class "es".
+   Theme: <html data-theme="dark"> (localStorage key mpsc_hub_theme). No external fonts, no backdrop-filter. */
+
+body[data-es-page]{
+  --es-bg:#f5f7fb;--es-surface:#ffffff;--es-surface-2:#eef2f8;--es-text:#1a2233;--es-muted:#56607a;
+  --es-border:#d9dfeb;--es-header:#14264a;--es-header-text:#ffffff;--es-header-muted:#c3cde3;
+  --es-accent:#1d4ed8;--es-accent-soft:#e7edfd;--es-ok:#157347;--es-bad:#b42318;--es-warn:#8a5a00;
+  --es-mark:#fff3bf;--es-mark-text:#1a2233;--es-shadow:0 1px 2px rgba(16,24,40,.06),0 1px 3px rgba(16,24,40,.05);
+  --es-radius:12px;
+  /* map legacy page variables onto the shared tokens */
+  --bg:var(--es-bg);--card:var(--es-surface);--tx:var(--es-text);--text:var(--es-text);--mut:var(--es-muted);--muted:var(--es-muted);
+  --bd:var(--es-border);--border:var(--es-border);--pri:var(--es-accent);--pri2:var(--es-accent-soft);--sh:var(--es-shadow);
+  --panel:var(--es-surface);--surface:var(--es-surface);--accent:var(--es-accent);
+  background:var(--es-bg);color:var(--es-text);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Nirmala UI",sans-serif;
+  font-size:15.5px;line-height:1.6;-webkit-text-size-adjust:100%;
+}
+:root[data-theme="dark"] body[data-es-page]{
+  --es-bg:#0e1320;--es-surface:#171f31;--es-surface-2:#1e2840;--es-text:#e8ecf5;--es-muted:#a3adc4;
+  --es-border:#2c3854;--es-header:#0b1530;--es-header-text:#f2f5fb;--es-header-muted:#aab6d1;
+  --es-accent:#8fb0ff;--es-accent-soft:#22304f;--es-ok:#5fd39a;--es-bad:#ff8a80;--es-warn:#f2c14e;
+  --es-mark:#5a4a12;--es-mark-text:#fff6d6;--es-shadow:none;
+}
+@media (min-width:768px){body[data-es-page]{font-size:16px}}
+body[data-es-page] [lang="mr"],body[data-es-page] .mr,body[data-es-page] .mr-line{line-height:1.75;letter-spacing:0}
+
+/* ---------- chrome: header + tabs + breadcrumb ---------- */
+body[data-es-page] .es-top{position:sticky;top:0;z-index:50;background:var(--es-header);color:var(--es-header-text);border-bottom:1px solid rgba(255,255,255,.08)}
+body[data-es-page] .es-bar{max-width:960px;margin:0 auto;display:flex;align-items:center;gap:12px;padding:8px 16px;min-height:56px}
+body[data-es-page] .es-brand{display:flex;align-items:center;gap:10px;min-width:0;flex:1;color:var(--es-header-text);text-decoration:none}
+body[data-es-page] .es-mark{flex:0 0 auto;width:34px;height:34px;border-radius:8px;background:#ffffff;color:#14264a;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:12.5px;letter-spacing:.02em}
+body[data-es-page] .es-brand-text{display:flex;flex-direction:column;min-width:0;line-height:1.25}
+body[data-es-page] .es-title{font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body[data-es-page] .es-sub{font-size:12.5px;color:var(--es-header-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.5}
+body[data-es-page] .es-actions{display:flex;align-items:center;gap:8px;flex:0 0 auto}
+body[data-es-page] .es-all{display:inline-flex;align-items:center;min-height:40px;padding:0 10px;border-radius:8px;color:var(--es-header-text);text-decoration:none;font-size:13.5px;font-weight:600;white-space:nowrap}
+body[data-es-page] .es-all:hover{background:rgba(255,255,255,.1)}
+body[data-es-page] .es-actions #themeToggle{min-height:40px;min-width:0;padding:5px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.08);color:#fff;font-size:13px;font-weight:600}
+:root[data-theme="dark"] body[data-es-page] .es-actions #themeToggle{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.35)}
+body[data-es-page] .es-tabs{background:var(--es-surface);border-bottom:1px solid var(--es-border)}
+body[data-es-page] .es-tabs-in{max-width:960px;margin:0 auto;display:flex;gap:2px;padding:0 8px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+body[data-es-page] .es-tabs-in::-webkit-scrollbar{display:none}
+body[data-es-page] .es-tabs a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:44px;padding:0 12px;color:var(--es-muted);text-decoration:none;font-size:14px;font-weight:600;border-bottom:3px solid transparent;white-space:nowrap}
+body[data-es-page] .es-tabs a:hover{color:var(--es-text);background:var(--es-surface-2)}
+body[data-es-page] .es-tabs a[aria-current="page"]{color:var(--es-accent);border-bottom-color:var(--es-accent)}
+body[data-es-page] .es-crumb{max-width:960px;margin:0 auto;padding:10px 16px 0;font-size:13px;color:var(--es-muted);display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+body[data-es-page] .es-crumb a{color:var(--es-accent);text-decoration:none;display:inline-flex;align-items:center;min-height:32px}
+body[data-es-page] .es-crumb a:hover{text-decoration:underline}
+body[data-es-page] .es-crumb .sep{color:var(--es-border)}
+body[data-es-page] a:focus-visible,body[data-es-page] button:focus-visible,body[data-es-page] input:focus-visible,body[data-es-page] select:focus-visible,body[data-es-page] summary:focus-visible{outline:3px solid var(--es-accent);outline-offset:2px}
+
+/* hide the old per-page top bars (their theme button is moved into the header) */
+body[data-es-page] .theme-topbar,body[data-es-page] .topbar,body[data-es-page] .topnav,body[data-es-page] nav.tabs,body[data-es-page] p.crumb{display:none!important}
+body[data-es-page] .theme-heading > a.back,body[data-es-page] .theme-heading-text > a.back{display:none!important}
+
+/* ---------- layout ---------- */
+body[data-es-page] .wrap{max-width:880px;padding:16px 16px 32px}
+body[data-es-page] main.wrap{padding-top:14px}
+body[data-es-page] header.top{background:transparent;border:0;box-shadow:none;padding:0}
+body[data-es-page] header.top .wrap{padding-top:14px;padding-bottom:0}
+body[data-es-page] header.top + main.wrap{padding-top:4px}
+body[data-es-page] h1{font-size:22px;line-height:1.3;font-weight:700;margin:4px 0 4px;text-align:left;letter-spacing:-.005em}
+body[data-es-page] h2{font-size:17px;line-height:1.35;font-weight:700}
+body[data-es-page] h3{font-size:15.5px;line-height:1.4}
+@media (min-width:768px){body[data-es-page] h1{font-size:26px}body[data-es-page] h2{font-size:18px}body[data-es-page] h3{font-size:16px}body[data-es-page] .wrap{padding-left:24px;padding-right:24px}body[data-es-page] .es-bar{padding-left:24px;padding-right:24px}}
+body[data-es-page] header:not(.top){text-align:left;margin-bottom:14px}
+body[data-es-page] .sub{color:var(--es-muted);font-size:14px}
+body[data-es-page] p{max-width:74ch}
+body[data-es-page] a:where(:not([class])){color:var(--es-accent)}
+
+/* ---------- cards ---------- */
+body[data-es-page] .card,body[data-es-page] section.card,body[data-es-page] a.card,body[data-es-page] .panel{background:var(--es-surface);border:1px solid var(--es-border);border-radius:var(--es-radius);box-shadow:var(--es-shadow)}
+body[data-es-page] .card{padding:16px 16px}
+body[data-es-page] .cards{display:grid;gap:12px}
+@media (min-width:720px){body[data-es-page] .cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+body[data-es-page] .cards > a.card,body[data-es-page] .cards > .card{margin-bottom:0}
+body[data-es-page] a.card{transition:border-color .15s ease}
+body[data-es-page] a.card:hover,body[data-es-page] a.card:focus-visible{border-color:var(--es-accent)}
+body[data-es-page] a.card h2{margin-top:2px}
+body[data-es-page] .badge{background:var(--es-accent-soft);color:var(--es-accent);font-size:12.5px;font-weight:600;border-radius:6px;padding:2px 8px}
+body[data-es-page] .open{background:var(--es-accent);border-radius:8px;padding:10px 16px;font-size:14.5px;min-height:44px}
+:root[data-theme="dark"] body[data-es-page] .open{color:#0e1320}
+body[data-es-page] ul li{margin:3px 0}
+body[data-es-page] a.card ul{font-size:14px;color:var(--es-text)}
+
+/* exam at a glance */
+body[data-es-page] .es-glance{border-top:3px solid var(--es-header)}
+:root[data-theme="dark"] body[data-es-page] .es-glance{border-top-color:var(--es-accent)}
+body[data-es-page] .es-glance-label{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--es-muted);margin-bottom:6px}
+body[data-es-page] .kv{font-size:14.5px}
+body[data-es-page] .kv div:nth-child(odd){color:var(--es-muted);font-weight:600}
+
+/* how questions are made */
+body[data-es-page] .es-trust h2{margin-top:0}
+body[data-es-page] .es-trust ul{padding-left:20px;font-size:14.5px;margin:6px 0 0}
+
+/* ---------- tables ---------- */
+body[data-es-page] .tablewrap,body[data-es-page] .tblwrap,body[data-es-page] .tw{overflow-x:auto;max-width:100%}
+body[data-es-page] table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.5;font-variant-numeric:tabular-nums;background:var(--es-surface)}
+body[data-es-page] th,body[data-es-page] td{border-bottom:1px solid var(--es-border);padding:8px 8px;text-align:left;vertical-align:top;overflow-wrap:break-word;word-break:normal}
+body[data-es-page] th{background:var(--es-surface-2);color:var(--es-text);font-weight:650;font-size:13px}
+body[data-es-page] tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--es-surface-2) 45%,transparent)}
+
+/* ---------- notes ---------- */
+body[data-es-page] details.topic,body[data-es-page] details{border-color:var(--es-border)}
+body[data-es-page] details.topic{background:var(--es-surface);border:1px solid var(--es-border);border-radius:10px}
+body[data-es-page] summary{min-height:44px}
+body[data-es-page] mark{background:var(--es-mark);color:var(--es-mark-text);padding:0 2px;border-radius:3px}
+body[data-es-page] input[type="search"],body[data-es-page] input[type="number"],body[data-es-page] input[type="date"],body[data-es-page] select{font-size:15px;min-height:44px;border-radius:8px;border:1px solid var(--es-border);background:var(--es-surface);color:var(--es-text)}
+body[data-es-page] .search input,body[data-es-page] .searchbox input{width:100%}
+body[data-es-page] .toc a,body[data-es-page] .tlink{font-size:14.5px}
+body[data-es-page] .btn,body[data-es-page] .small-btn,body[data-es-page] .prac{border-radius:8px}
+
+/* ---------- footer ---------- */
+body[data-es-page] footer{max-width:880px;margin:28px auto 0;padding:16px 16px 28px;border-top:1px solid var(--es-border);color:var(--es-muted);font-size:13px;line-height:1.6;text-align:left}
+body[data-es-page] main > footer{margin-left:0;margin-right:0;padding-left:0;padding-right:0}
+body[data-es-page] footer::before{content:"Disclaimer · अस्वीकरण";display:block;font-weight:700;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--es-muted);margin-bottom:4px}
+
+@media (max-width:420px){
+  body[data-es-page] .es-all{padding:0 6px}
+  body[data-es-page] .es-title{font-size:14.5px}
+}
+@media print{body[data-es-page] .es-top,body[data-es-page] .es-tabs,body[data-es-page] .es-crumb{display:none!important}}
+
+/* ======================= fixes after first pass ======================= */
+/* keep button text colours that page styles set (links styled as buttons) */
+body[data-es-page] a.btn.sec{color:var(--es-accent)}
+body[data-es-page] a.open{color:#fff}
+:root[data-theme="dark"] body[data-es-page] a.open{color:#0e1320}
+body[data-es-page] .toc a,body[data-es-page] a.tlink{color:var(--es-text)}
+/* all six tabs visible on phones: two rows of three instead of a hidden scroll */
+@media (max-width:600px){
+  body[data-es-page] .es-tabs-in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;padding:0 4px;overflow:visible}
+  body[data-es-page] .es-tabs a{justify-content:center;padding:0 4px;font-size:13.5px;min-height:42px}
+}
+
+/* ======================= MCQ pages (practice, model papers, previous-year practice) ======================= */
+body[data-es-page][data-es-page="practice"],body[data-es-page][data-es-page="model"],body[data-es-page][data-es-page="pyq"]{
+  --ok:#157347;--okbg:#e3f5ea;--bad:#b42318;--badbg:#fdecea;--chip:var(--es-surface-2);
+  --green:#157347;--greenbg:#e3f5ea;--red:#b42318;--redbg:#fdecea;--blue:#1d4ed8;--bluebg:#e7edfd;
+  --line:var(--es-border);--txt:var(--es-text);--navy:var(--es-header);--navy2:#1d4ed8;--saffron:#1d4ed8;
+  --amber:#8a5a00;--amberbg:#fff4d6;
+}
+:root[data-theme="dark"] body[data-es-page][data-es-page="practice"],:root[data-theme="dark"] body[data-es-page][data-es-page="model"],:root[data-theme="dark"] body[data-es-page][data-es-page="pyq"]{
+  --bg:#0e1320;--card:#171f31;--tx:#e8ecf5;--mut:#a3adc4;--bd:#2c3854;--pri:#8fb0ff;--pri2:#22304f;
+  --ok:#5fd39a;--okbg:#123524;--bad:#ff8a80;--badbg:#3d1d22;--chip:#1e2840;
+  --green:#5fd39a;--greenbg:#123524;--red:#ff8a80;--redbg:#3d1d22;--blue:#8fb0ff;--bluebg:#22304f;
+  --line:#2c3854;--txt:#e8ecf5;--navy:#e8ecf5;--navy2:#8fb0ff;--saffron:#8fb0ff;--amber:#f2c14e;--amberbg:#3b2f12;
+}
+body[data-es-page][data-es-page="practice"],body[data-es-page][data-es-page="model"],body[data-es-page][data-es-page="pyq"]{background:var(--es-bg);color:var(--es-text)}
+
+/* old page header becomes a plain title block; its own nav row is replaced by the shared tabs */
+body[data-es-page] header.top{background:transparent!important;color:var(--es-text)!important;border-bottom:0;padding:0}
+body[data-es-page] header.top .wrap{padding-top:4px;padding-bottom:8px}
+body[data-es-page] header.top h1{color:var(--es-text);font-size:20px;line-height:1.3}
+body[data-es-page] header.top .sub,body[data-es-page] header.top .theme-heading .sub{color:var(--es-muted);font-size:13.5px}
+body[data-es-page] header.top nav.navlinks,body[data-es-page] header.top .theme-topbar,body[data-es-page] header.top .brand-row .logo{display:none!important}
+body[data-es-page] header.top .theme-heading > #themeToggle{display:none!important}
+@media (min-width:768px){body[data-es-page] header.top h1{font-size:23px}}
+
+/* mode switch (Study / Practice) */
+body[data-es-page] .seg,body[data-es-page] .modes{background:var(--es-surface-2);border:1px solid var(--es-border);border-radius:10px;padding:3px;gap:3px}
+body[data-es-page] .seg button,body[data-es-page] .modes button{border-radius:8px;font-size:14.5px;font-weight:600;color:var(--es-text);min-height:46px}
+body[data-es-page] .seg button small,body[data-es-page] .modes button small{font-weight:500;font-size:12.5px;opacity:.85}
+body[data-es-page] .seg button[aria-pressed=true],body[data-es-page] .seg button[aria-pressed="true"]{background:var(--es-accent);color:#fff}
+body[data-es-page] .modes button[aria-pressed="true"]{background:var(--es-surface);color:var(--es-text);box-shadow:var(--es-shadow)}
+body[data-es-page] .modes button[data-mode="study"][aria-pressed="true"]{background:var(--es-accent);color:#fff}
+body[data-es-page] .modes button[data-mode="practice"][aria-pressed="true"]{background:var(--es-accent);color:#fff}
+:root[data-theme="dark"] body[data-es-page] .seg button[aria-pressed=true],:root[data-theme="dark"] body[data-es-page] .seg button[aria-pressed="true"],
+:root[data-theme="dark"] body[data-es-page] .modes button[data-mode="study"][aria-pressed="true"],:root[data-theme="dark"] body[data-es-page] .modes button[data-mode="practice"][aria-pressed="true"]{background:var(--es-accent);color:#0e1320}
+:root[data-theme="dark"] body[data-es-page] .modes button,:root[data-theme="dark"] body[data-es-page] .seg button{color:var(--es-text)}
+
+/* buttons */
+body[data-es-page] .btn{border-radius:8px;font-size:14px;border-color:var(--es-border)}
+body[data-es-page] .btn.pri,body[data-es-page] .btn.primary,body[data-es-page] .btn.dark{background:var(--es-accent);border-color:var(--es-accent);color:#fff}
+:root[data-theme="dark"] body[data-es-page] .btn.pri,:root[data-theme="dark"] body[data-es-page] .btn.primary,:root[data-theme="dark"] body[data-es-page] .btn.dark{background:var(--es-accent);border-color:var(--es-accent);color:#0e1320}
+body[data-es-page] .btn.on{background:var(--es-accent-soft);border-color:var(--es-accent);color:var(--es-accent)}
+body[data-es-page] .btn.danger{color:var(--es-bad)}
+
+/* score bar / sticky controls */
+body[data-es-page] .scorebar,body[data-es-page] .sticky{background:var(--es-surface)!important;border-bottom:1px solid var(--es-border);box-shadow:0 1px 2px rgba(16,24,40,.05)}
+body[data-es-page] .stats{font-size:13.5px}
+body[data-es-page] .scorebig{color:var(--es-accent)}
+
+/* question cards */
+body[data-es-page] .q,body[data-es-page] main .card.q,body[data-es-page] .card{border-radius:12px}
+body[data-es-page] .q{background:var(--es-surface);border:1px solid var(--es-border);box-shadow:var(--es-shadow);padding:14px 12px}
+body[data-es-page][data-es-page="model"] .card{background:var(--es-surface);border-color:var(--es-border)}
+body[data-es-page] .qmeta{font-size:12.5px;color:var(--es-muted)}
+body[data-es-page] .qmeta .no,body[data-es-page] .qno{color:var(--es-accent);font-weight:700}
+body[data-es-page] .tag,body[data-es-page] .chip{background:var(--es-surface-2);color:var(--es-muted);border-radius:6px;font-size:12.5px}
+body[data-es-page] .qtext,body[data-es-page] .qt{font-size:15.5px;line-height:1.6}
+body[data-es-page] .qtext .mr,body[data-es-page] .qt.m{line-height:1.75}
+@media (min-width:768px){body[data-es-page] .qtext,body[data-es-page] .qt{font-size:16px}}
+
+/* options */
+body[data-es-page] .opt{border-radius:10px;border:1.5px solid var(--es-border);background:var(--es-surface);color:var(--es-text);padding:10px 12px;min-height:48px;font-size:15px;line-height:1.55}
+body[data-es-page] .opt .k{border-radius:7px;background:var(--es-surface-2);font-weight:700;font-size:13.5px}
+body[data-es-page] .opt.sel,body[data-es-page] .opt.chosen{border-color:var(--es-accent);background:var(--es-accent-soft)}
+body[data-es-page] .opt.correct{border-color:var(--ok);background:var(--okbg)}
+body[data-es-page] .opt.wrong{border-color:var(--bad);background:var(--badbg)}
+
+/* explanation */
+body[data-es-page] .expl{border-left:3px solid var(--es-accent);background:var(--es-surface-2);border-radius:8px;font-size:14.5px;line-height:1.6;color:var(--es-text)}
+
+/* result panel */
+body[data-es-page] .modal .sheet{background:var(--es-surface);color:var(--es-text);border:1px solid var(--es-border)}
+body[data-es-page] .kpi{background:var(--es-surface-2);border:1px solid var(--es-border);border-radius:10px}
+body[data-es-page] .kpi .l{color:var(--es-muted);font-size:12.5px}
+body[data-es-page] .kpi .v{font-variant-numeric:tabular-nums}
+body[data-es-page] .panel{background:var(--es-surface);border-color:var(--es-border);border-radius:12px}
+body[data-es-page] .panel h2,body[data-es-page] .panel h3{color:var(--es-text)}
+
+/* model paper picker */
+body[data-es-page] .papers button{border-radius:10px;border-color:var(--es-border);background:var(--es-surface);color:var(--es-text)}
+body[data-es-page] .papers button[aria-pressed="true"]{background:var(--es-header);border-color:var(--es-header);color:#fff}
+:root[data-theme="dark"] body[data-es-page] .papers button[aria-pressed="true"]{background:var(--es-accent);border-color:var(--es-accent);color:#0e1320}
+
+/* MCQ pages: chrome scrolls away so the score bar / controls keep the top of the screen */
+body[data-es-page][data-es-page="practice"] .es-top,body[data-es-page][data-es-page="model"] .es-top,body[data-es-page][data-es-page="pyq"] .es-top{position:static}
+
+/* English-only disclaimers and practice-page disclaimers */
+body[data-es-page] footer[data-es-lang="en"]::before{content:"Disclaimer"}
+body[data-es-page] p.es-practice-footer{margin-top:28px;padding:16px 0 0;border-top:1px solid var(--es-border);color:var(--es-muted);font-size:13px;line-height:1.6;text-align:left}
+body[data-es-page] p.es-practice-footer::before{content:"Disclaimer · अस्वीकरण";display:block;font-weight:700;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--es-muted);margin-bottom:4px}
+body[data-es-page] p.es-practice-footer[data-es-lang="en"]::before{content:"Disclaimer"}
+
+/* Alternate answer-state classes used by the newer exam sites */
+body[data-es-page] .opt.ok,body[data-es-page] .opt.ans-hint,body[data-es-page] .opt.study-hi{border-color:var(--es-ok);background:var(--okbg)}
+body[data-es-page] .opt.bad{border-color:var(--es-bad);background:var(--badbg)}
+
+/* Keep the full exam title readable on phones */
+@media (max-width:600px){
+ body[data-es-page] .es-bar{gap:8px;padding-left:10px;padding-right:10px}
+ body[data-es-page] .es-brand{gap:8px}
+ body[data-es-page] .es-title,body[data-es-page] .es-sub{white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:break-word}
+ body[data-es-page] .es-actions{gap:2px}
+ body[data-es-page] .es-actions #themeToggle{padding:5px 8px}
+}
+@media (max-width:600px){
+ body[data-es-page] .es-brand-text .es-sub{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+}
+
+/* Public sample pages */
+body[data-es-page] .sample-strip{background:var(--es-surface-2);border-bottom:1px solid var(--es-border);color:var(--es-text);font-size:13.5px;line-height:1.5}
+body[data-es-page] .sample-strip-in{max-width:1120px;margin:0 auto;padding:8px 16px;display:flex;flex-wrap:wrap;gap:3px 16px;align-items:baseline}
+body[data-es-page] .sample-strip-in span{color:var(--es-muted)}
+body[data-es-page] .sample-locked{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin:12px 0;padding:12px 14px;border:1px solid var(--es-border);border-left:3px solid var(--es-header);border-radius:6px;background:var(--es-surface-2);color:var(--es-text)}
+body[data-es-page] .sample-locked strong{font-size:14.5px}
+body[data-es-page] .sample-locked p{margin:3px 0 0;font-size:13.5px;line-height:1.5;color:var(--es-muted)}
+body[data-es-page] .sample-lock-label{flex:none;font-size:12px;border:1px solid var(--es-border);border-radius:4px;padding:2px 7px;color:var(--es-muted)}
+@media print{.sample-strip,.sample-locked{display:none}}

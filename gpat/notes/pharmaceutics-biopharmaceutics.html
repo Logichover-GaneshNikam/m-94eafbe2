@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Pharmaceutics & Biopharmaceutics Notes · GPAT &amp; NIPER JEE</title>
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
+<style>
+
+:root{--navy:#12355b;--navy2:#1d4e89;--saffron:#f28c28;--bg:#f3f5f9;--card:#fff;--line:#e2e8f0;--txt:#0f172a;--mut:#526077;
+--green:#15803d;--greenbg:#dcfce7;--red:#b91c1c;--redbg:#fee2e2;--blue:#1d4ed8;--bluebg:#dbeafe;--amber:#b45309;--amberbg:#fef3c7;
+--soft:#f8fafc;--r:14px;--sh:0 1px 3px rgba(15,23,42,.08),0 1px 2px rgba(15,23,42,.04)}
+:root[data-theme="dark"]{--navy:#cfe0ff;--navy2:#1d4e89;--bg:#0f1420;--card:#182032;--line:#2b3650;--txt:#e7ebf5;--mut:#9aa4ba;
+--green:#4ade80;--greenbg:#14331f;--red:#f87171;--redbg:#3b1717;--blue:#8aafff;--bluebg:#1c2c52;--amber:#fbbf24;--amberbg:#3a2c0c;--soft:#1d2638;--sh:none}
+:root{color-scheme:light}:root[data-theme="dark"]{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;max-width:100%;overflow-x:clip}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;background:var(--bg);color:var(--txt);font-size:16px;line-height:1.55;-webkit-text-size-adjust:100%}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+a{color:var(--blue)}
+img,table{max-width:100%}
+.wrap{max-width:820px;margin:0 auto;padding:0 14px}
+header.top{background:linear-gradient(135deg,#12355b,#1d4e89);color:#fff;padding:14px 0 14px}
+header.top h1{font-size:20px;margin:0;line-height:1.3}
+header.top .sub{font-size:13.5px;opacity:.9;margin-top:3px}
+.toprow{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.toprow .tt{flex:1;min-width:0}
+.back{display:inline-flex;align-items:center;min-height:44px;color:#fff;text-decoration:none;font-size:14px;font-weight:600;margin-bottom:2px}
+nav.tabs{display:flex;flex-wrap:wrap;gap:6px;padding:8px 0 0;margin-top:6px}
+nav.tabs::-webkit-scrollbar{display:none}
+nav.tabs a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:40px;padding:4px 12px;border-radius:999px;background:rgba(255,255,255,.14);color:#fff;text-decoration:none;font-size:13.5px;font-weight:600;white-space:nowrap}
+nav.tabs a[aria-current="page"]{background:#fff;color:#12355b}
+#themeToggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:44px;min-width:84px;padding:5px 12px;border:1px solid rgba(255,255,255,.55);border-radius:999px;background:rgba(255,255,255,.14);color:#fff;font-size:13.5px;font-weight:600;white-space:nowrap;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#themeToggle:focus-visible{outline:3px solid #fbbf24;outline-offset:2px}
+#themeToggle .to-light{display:none}
+:root[data-theme="dark"] #themeToggle .to-light{display:inline}
+:root[data-theme="dark"] #themeToggle .to-dark{display:none}
+main{padding:16px 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--sh);margin:0 0 14px}
+.card h2{font-size:18px;margin:0 0 6px}
+.card h3{font-size:16px;margin:12px 0 4px}
+.muted{color:var(--mut)}
+.small{font-size:13.5px}
+p{margin:6px 0}
+ul,ol{margin:6px 0;padding-left:20px}
+li{margin:3px 0}
+.grid{display:grid;gap:12px}
+a.tile{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;color:inherit;text-decoration:none;box-shadow:var(--sh)}
+a.tile:hover,a.tile:focus-visible{border-color:var(--blue);outline:none}
+.badge{display:inline-block;background:var(--bluebg);color:var(--blue);font-weight:600;font-size:12.5px;border-radius:999px;padding:3px 10px;margin-bottom:6px}
+.tile h2{font-size:17px;margin:0 0 4px}
+.tile p{color:var(--mut);font-size:14.5px;margin:0 0 10px}
+.go{display:inline-flex;align-items:center;min-height:44px;background:#1d4e89;color:#fff;font-weight:600;border-radius:10px;padding:8px 16px;font-size:14.5px}
+:root[data-theme="dark"] .go{background:#2b5aa8}
+table{border-collapse:collapse;width:100%;font-size:14.5px;margin:8px 0}
+th,td{border:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{background:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--line);background:var(--card);border-radius:10px;min-height:44px;padding:6px 14px;font-weight:600;font-size:14.5px;text-decoration:none;color:var(--txt)}
+.btn.primary{background:#1d4e89;border-color:#1d4e89;color:#fff}
+.btn.accent{background:var(--saffron);border-color:var(--saffron);color:#1b2333}
+.btn.danger{color:var(--red);border-color:var(--red)}
+.btn:disabled{opacity:.5;cursor:default}
+.btnrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:2px 0 6px}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:0 0 auto;border:1px solid var(--line);background:var(--card);border-radius:999px;min-height:44px;padding:6px 14px;font-size:14px;font-weight:600;white-space:nowrap}
+.chips button[aria-pressed="true"]{background:#1d4e89;border-color:#1d4e89;color:#fff}
+.sticky{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:var(--sh)}
+.sticky .wrap{padding-top:8px;padding-bottom:8px}
+.scorebar{display:flex;gap:6px;align-items:stretch;flex-wrap:wrap}
+.pill{flex:1 1 0;min-width:58px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:3px 6px;text-align:center}
+.pill b{display:block;font-size:15px;line-height:1.25}
+.pill span{font-size:11px;color:var(--mut);white-space:nowrap}
+.pill.ok b{color:var(--green)} .pill.bad b{color:var(--red)} .pill.sc b{color:var(--amber)}
+.q{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;margin:0 0 12px;box-shadow:var(--sh)}
+.q .qh{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;color:var(--mut);font-weight:600;margin-bottom:4px}
+.q .qt{font-weight:600;margin:0 0 10px;white-space:pre-line}
+.opts{display:grid;gap:8px}
+.opt{display:flex;align-items:flex-start;gap:10px;width:100%;text-align:left;border:1px solid var(--line);background:var(--soft);border-radius:10px;min-height:46px;padding:9px 10px;font-size:15px;line-height:1.4}
+.opt .k{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:var(--line);font-weight:700;font-size:13px}
+.opt.correct{background:var(--greenbg);border-color:var(--green)}
+.opt.wrong{background:var(--redbg);border-color:var(--red)}
+.opt.chosen{background:var(--bluebg);border-color:var(--blue)}
+.opt.correct .k{background:var(--green);color:var(--card)}
+.opt.wrong .k{background:var(--red);color:var(--card)}
+.opt:disabled{cursor:default;opacity:1}
+.qfoot{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.expl{margin-top:10px;background:var(--soft);border-left:4px solid var(--blue);border-radius:8px;padding:8px 10px;font-size:14.5px}
+.tag{font-size:12.5px;font-weight:700;border-radius:999px;padding:2px 9px}
+.tag.ok{background:var(--greenbg);color:var(--green)} .tag.bad{background:var(--redbg);color:var(--red)}
+details.sub{background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin:0 0 10px;box-shadow:var(--sh)}
+details.sub>summary{cursor:pointer;list-style:none;padding:14px 16px;font-weight:700;font-size:16px;min-height:48px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::after{content:"▾";color:var(--mut)}
+details.sub[open]>summary::after{content:"▴"}
+details.sub>summary small{display:block;font-weight:500;color:var(--mut);font-size:13px}
+details.sub .body{padding:0 16px 14px}
+details.sub h3{font-size:15.5px;margin:12px 0 4px;color:var(--navy)}
+.note{background:var(--amberbg);border:1px solid var(--amber);border-radius:10px;padding:10px 12px;font-size:14px;margin:8px 0}
+.ok-link{color:var(--green);font-weight:700}
+.nolink{color:var(--mut);font-weight:600}
+footer{color:var(--mut);font-size:13px;text-align:center;padding:18px 14px 28px}
+.hidden{display:none!important}
+.timer{font-variant-numeric:tabular-nums;font-weight:700}
+input[type=search]{width:100%;min-height:44px;border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--card)}
+.navgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px;margin-top:8px}
+.navgrid button{min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--card);font-size:13.5px;font-weight:600;padding:0}
+.navgrid button.ans{background:var(--bluebg);border-color:var(--blue)}
+.navgrid button.cur{outline:2px solid var(--saffron)}
+.pager{display:flex;gap:8px;justify-content:space-between;margin:10px 0}
+.pager .btn{flex:1}
+@media (min-width:640px){.grid.two{grid-template-columns:1fr 1fr}}
+@media print{#themeToggle{display:none!important}}
+
+
+.toc{list-style:none;padding:0;margin:8px 0}
+.toc li{margin:0 0 8px}
+.toc a.t{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;color:inherit;text-decoration:none;box-shadow:var(--sh)}
+.toc a.t b{display:block;font-size:16px;color:var(--navy)}
+.toc a.t span{display:block;color:var(--mut);font-size:13.5px;margin-top:2px}
+.toc .subs{margin:4px 0 0 6px;padding:0;list-style:none;font-size:14px}
+.toc .subs li{margin:2px 0}
+details.topic{background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin:0 0 12px;box-shadow:var(--sh)}
+details.topic>summary{cursor:pointer;list-style:none;padding:14px 16px;font-weight:700;font-size:17px;min-height:48px;display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--navy)}
+details.topic>summary::-webkit-details-marker{display:none}
+details.topic>summary::after{content:"▾";color:var(--mut)}
+details.topic[open]>summary::after{content:"▴"}
+details.topic>summary small{display:block;font-weight:500;color:var(--mut);font-size:13px}
+details.topic>.body{padding:0 12px 12px}
+details.part{border:1px solid var(--line);border-radius:10px;margin:8px 0;background:var(--soft)}
+details.part>summary{cursor:pointer;padding:10px 12px;font-weight:600;font-size:15.5px;min-height:44px}
+details.part>.pb{padding:0 12px 10px}
+.callout{border-radius:10px;padding:8px 12px;margin:10px 0;font-size:14.5px;border:1px solid var(--line)}
+.callout b.lbl{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.03em;margin-bottom:2px}
+.callout ul{margin:4px 0;padding-left:18px}
+.co-rev{background:var(--greenbg);border-color:var(--green)} .co-rev b.lbl{color:var(--green)}
+.co-trap{background:var(--redbg);border-color:var(--red)} .co-trap b.lbl{color:var(--red)}
+.co-mnem{background:var(--amberbg);border-color:var(--amber)} .co-mnem b.lbl{color:var(--amber)}
+.co-faq{background:var(--bluebg);border-color:var(--blue)} .co-faq b.lbl{color:var(--blue)}
+.formula{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--soft);border:1px dashed var(--line);border-radius:8px;padding:6px 10px;margin:6px 0;font-size:14.5px;overflow-x:auto}
+.practice{display:inline-flex;align-items:center;min-height:44px;background:#1d4e89;color:#fff!important;font-weight:600;border-radius:10px;padding:8px 14px;font-size:14.5px;text-decoration:none;margin:4px 0 8px}
+:root[data-theme="dark"] .practice{background:#2b5aa8}
+.tw{overflow-x:auto}
+mark{background:var(--amberbg);color:inherit;padding:0 2px;border-radius:3px}
+.searchrow{margin:8px 0}
+#searchCount{font-size:13.5px;color:var(--mut);margin:4px 0}
+.crumb{font-size:14px;margin:0 0 8px}
+h4{font-size:15px;margin:10px 0 4px}
+
+</style>
+<link rel="stylesheet" href="../../assets/exam-site.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="es" data-es-page="notes">
+<!-- es:chrome start -->
+<div class="es-top"><div class="es-bar">
+<a class="es-brand" href="../index.html"><span class="es-mark" aria-hidden="true">GP</span><span class="es-brand-text"><span class="es-title">GPAT + NIPER JEE 2027 Prep</span><span class="es-sub" lang="mr">GPAT व NIPER JEE</span></span></a>
+<div class="es-actions"><a class="es-all" href="../../all-exams/index.html">All Exams</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark">Dark</span><span class="to-light">Light</span></button></div>
+</div></div>
+<nav class="es-tabs" aria-label="Site sections"><div class="es-tabs-in"><a href="../index.html">Home</a><a href="../practice.html">Practice</a><a href="../model-papers.html">Model Papers</a><a href="../pyq.html">Previous Papers</a><a href="../notes.html" aria-current="page">Notes</a><a href="../planner.html">Planner</a></div></nav>
+<nav class="es-crumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep" aria-hidden="true">›</span><a href="../notes.html">Notes</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">GPAT Notes</span></nav>
+<!-- es:chrome end -->
+<div class="sample-strip"><div class="sample-strip-in"><strong>505 sample questions</strong><span>Full bank: 8,030 questions</span></div></div>
+<header class="top"><div class="wrap">
+<div class="toprow"><div class="tt"><h1>GPAT Notes</h1><div class="sub">Pharmaceutics & Biopharmaceutics</div></div>
+</div>
+<nav class="tabs" aria-label="GPAT pages"><a href="../index.html">Home</a><a href="../notes.html" aria-current="page">Notes</a><a href="../practice.html">Practice MCQs</a><a href="../planner.html">Study Planner</a><a href="../model-papers.html">Model Papers</a><a href="../past-papers.html">Past Papers</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumb"><a href="../notes.html">← All notes</a></p>
+<section class="card"><h2>Pharmaceutics &amp; Biopharmaceutics</h2>
+<p class="small muted">Physical pharmacy &amp; micromeritics, dosage forms, biopharmaceutics, pharmacokinetics &amp; NDDS, engineering &amp; dispensing. About 38 of the 125 GPAT questions come from this area (indicative GPAT 2026 blueprint). Tap a heading to open it.</p>
+<a class="practice" href="../practice.html?topic=pharmaceutics-biopharmaceutics">Practise 136 sample questions on this topic →</a>
+<div class="searchrow"><input type="search" id="noteSearch" placeholder="Search in these notes (e.g. aspirin, HPLC, Schedule H)" aria-label="Search notes"></div>
+<div id="searchCount" aria-live="polite"></div>
+<div class="btnrow"><button type="button" class="btn" id="expandAll">Expand all</button><button type="button" class="btn" id="collapseAll">Collapse all</button></div>
+<details class="part"><summary>Contents of this page</summary><div class="pb"><ol class="toc"><li><a href="#1-physical-pharmacy-micromeritics">1. Physical Pharmacy &amp; Micromeritics</a><ul class="subs"><li><a href="#1-1-solubility-and-solutions">1.1 Solubility and solutions</a></li><li><a href="#1-2-states-of-matter-and-physicochemical-properties">1.2 States of matter and physicochemical properties</a></li><li><a href="#1-3-surface-and-interfacial-phenomena">1.3 Surface and interfacial phenomena</a></li><li><a href="#1-4-complexation-and-protein-binding">1.4 Complexation and protein binding</a></li><li><a href="#1-5-ph-buffers-and-isotonic-solutions">1.5 pH, buffers and isotonic solutions</a></li><li><a href="#1-6-colloids">1.6 Colloids</a></li><li><a href="#1-7-rheology-and-deformation-of-solids">1.7 Rheology and deformation of solids</a></li><li><a href="#1-8-coarse-dispersions-suspensions-and-emulsions">1.8 Coarse dispersions: suspensions and emulsions</a></li><li><a href="#1-9-micromeritics">1.9 Micromeritics</a></li><li><a href="#1-10-drug-stability-and-reaction-kinetics">1.10 Drug stability and reaction kinetics</a></li></ul></li><li><a href="#2-solid-liquid-semisolid-sterile-dosage-forms">2. Solid, Liquid, Semisolid &amp; Sterile Dosage Forms</a><ul class="subs"><li><a href="#2-1-preformulation">2.1 Preformulation</a></li><li><a href="#2-2-tablets">2.2 Tablets</a></li><li><a href="#2-3-tablet-coating">2.3 Tablet coating</a></li><li><a href="#2-4-capsules-and-pellets">2.4 Capsules and pellets</a></li><li><a href="#2-5-liquid-dosage-forms-monophasic-and-biphasic">2.5 Liquid dosage forms: monophasic and biphasic</a></li><li><a href="#2-6-powders-granules-and-semisolid-dosage-forms">2.6 Powders, granules and semisolid dosage forms</a></li><li><a href="#2-7-suppositories">2.7 Suppositories</a></li><li><a href="#2-8-parenteral-products">2.8 Parenteral products</a></li><li><a href="#2-9-sterilisation-sterility-testing-and-pyrogens">2.9 Sterilisation, sterility testing and pyrogens</a></li><li><a href="#2-10-ophthalmic-preparations">2.10 Ophthalmic preparations</a></li><li><a href="#2-11-pharmaceutical-aerosols">2.11 Pharmaceutical aerosols</a></li><li><a href="#2-12-cosmetics-and-packaging-materials">2.12 Cosmetics and packaging materials</a></li></ul></li><li><a href="#3-biopharmaceutics-pharmacokinetics-ndds">3. Biopharmaceutics, Pharmacokinetics &amp; NDDS</a><ul class="subs"><li><a href="#3-1-drug-absorption">3.1 Drug absorption</a></li><li><a href="#3-2-distribution-and-protein-binding">3.2 Distribution and protein binding</a></li><li><a href="#3-3-elimination-metabolism-and-excretion">3.3 Elimination: metabolism and excretion</a></li><li><a href="#3-4-bioavailability-and-bioequivalence">3.4 Bioavailability and bioequivalence</a></li><li><a href="#3-5-pharmacokinetic-models-and-one-compartment-kinetics">3.5 Pharmacokinetic models and one-compartment kinetics</a></li><li><a href="#3-6-multicompartment-models-multiple-dosing-and-nonlinear-ki">3.6 Multicompartment models, multiple dosing and nonlinear kinetics</a></li><li><a href="#3-7-controlled-drug-delivery-systems">3.7 Controlled drug delivery systems</a></li><li><a href="#3-8-microencapsulation-mucoadhesive-and-implantable-systems">3.8 Microencapsulation, mucoadhesive and implantable systems</a></li><li><a href="#3-9-transdermal-gastroretentive-and-nasopulmonary-delivery">3.9 Transdermal, gastroretentive and nasopulmonary delivery</a></li><li><a href="#3-10-targeted-ocular-and-intrauterine-delivery">3.10 Targeted, ocular and intrauterine delivery</a></li></ul></li><li><a href="#4-pharmaceutical-engineering-dispensing">4. Pharmaceutical Engineering &amp; Dispensing</a><ul class="subs"><li><a href="#4-1-fluid-flow">4.1 Fluid flow</a></li><li><a href="#4-2-size-reduction-and-size-separation">4.2 Size reduction and size separation</a></li><li><a href="#4-3-heat-transfer-evaporation-and-distillation">4.3 Heat transfer, evaporation and distillation</a></li><li><a href="#4-4-drying-and-mixing">4.4 Drying and mixing</a></li><li><a href="#4-5-filtration-and-centrifugation">4.5 Filtration and centrifugation</a></li><li><a href="#4-6-materials-of-construction-and-corrosion">4.6 Materials of construction and corrosion</a></li><li><a href="#4-7-dispensing-prescriptions-posology-and-pharmaceutical-cal">4.7 Dispensing: prescriptions, posology and pharmaceutical calculations</a></li><li><a href="#4-8-pharmaceutical-incompatibilities">4.8 Pharmaceutical incompatibilities</a></li><li><a href="#4-9-industrial-pharmacy-scale-up-technology-transfer-and-reg">4.9 Industrial pharmacy: scale-up, technology transfer and regulatory affairs</a></li></ul></li></ol></div></details>
+</section>
+<details class="topic" id="1-physical-pharmacy-micromeritics"><summary><span>1. Physical Pharmacy &amp; Micromeritics</span></summary><div class="body">
+
+<details class="part" id="1-1-solubility-and-solutions"><summary>1.1 Solubility and solutions</summary><div class="pb">
+<ul>
+<li><b>Solubility expressions (IP)</b>: very soluble — less than 1 part solvent; freely soluble — 1 to 10; soluble — 10 to 30; sparingly soluble — 30 to 100; slightly soluble — 100 to 1000; very slightly soluble — 1000 to 10,000; practically insoluble — more than 10,000 parts of solvent for 1 part of solute.</li>
+<li>Solute–solvent interactions: dipole–dipole, dipole–induced dipole, hydrogen bonding, ion–dipole. "Like dissolves like": polar solutes dissolve in polar solvents.</li>
+<li>Factors affecting solubility: temperature, particle size, pH (weak acids dissolve better at higher pH, weak bases at lower pH), polymorphism (metastable form more soluble), common-ion effect, complexation, cosolvents.</li>
+<li>Solubility of gases in liquids decreases with temperature and increases with pressure (<b>Henry's law</b>). Salting out reduces gas solubility.</li>
+<li><b>Raoult's law</b>: partial vapour pressure of a component = vapour pressure of pure component × its mole fraction. Ideal solutions obey Raoult's law over the whole range; real solutions show positive or negative deviation.</li>
+<li><b>Partially miscible liquids</b>: phenol–water system has an upper consolute (critical solution) temperature of about 66.8 °C; triethylamine–water has a lower CST (about 18.5 °C); nicotine–water has both. Above the upper CST the liquids are miscible in all proportions.</li>
+<li><b>Distribution law</b>: C<sub>1</sub>/C<sub>2</sub> = K at constant temperature, provided the solute is in the same molecular state in both solvents (no association or dissociation). Applications: extraction, preservation of emulsions and creams, drug absorption.</li>
+<li>Diffusion: <b>Fick's first law</b> J = −D (dC/dx); flux proportional to concentration gradient.</li>
+<li>Solubility enhancement: cosolvency, pH adjustment, surfactants (micellar solubilisation), complexation (cyclodextrins), solid dispersions, particle size reduction/nanosuspension, salt formation, hydrotrophy, co-crystals.</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-2-states-of-matter-and-physicochemical-properties"><summary>1.2 States of matter and physicochemical properties</summary><div class="pb">
+<ul>
+<li>Latent heat: heat absorbed or released during a change of state without temperature change. Sublimation: solid → vapour directly (iodine, camphor, naphthalene). Triple point: all three phases coexist.</li>
+<li>Relative humidity: ratio of actual water vapour pressure to saturation vapour pressure at the same temperature, in %.</li>
+<li>Polymorphism: different crystalline forms of the same compound differ in melting point, solubility, dissolution rate and stability (chloramphenicol palmitate, ritonavir, cocoa butter). Amorphous forms are usually more soluble but less stable. Pseudopolymorphism: solvates/hydrates.</li>
+<li><b>Refractive index</b> n = sin i / sin r; measured with Abbe refractometer; used for identification and purity. <b>Optical rotation</b>: measured with polarimeter; specific rotation [α] = 100α / (l × c). <b>Dielectric constant</b>: related to polarity; water about 80. <b>Dipole moment</b>: measure of polarity of a molecule. <b>Dissociation constant</b> pKa: determined by potentiometry, conductometry, spectrophotometry, solubility.</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-3-surface-and-interfacial-phenomena"><summary>1.3 Surface and interfacial phenomena</summary><div class="pb">
+<ul>
+<li>Surface tension: force per unit length acting on the surface of a liquid in contact with air/vapour; interfacial tension is between two immiscible liquids. Units: dyne/cm or mN/m. Measurement: capillary rise, Du Noüy ring, drop weight, Wilhelmy plate.</li>
+<li><b>Spreading coefficient</b> S = γ<sub>s</sub> − (γ<sub>L</sub> + γ<sub>LS</sub>); spreading occurs when S is positive.</li>
+<li><b>Adsorption</b>: accumulation at a surface. Physical adsorption (van der Waals, reversible, multilayer) vs chemical adsorption (chemical bonds, irreversible, monolayer). Freundlich isotherm: x/m = k p<sup>1/n</sup>. Langmuir isotherm: monolayer, x/m = abp/(1 + bp).</li>
+<li><b>Surfactants</b> have a hydrophilic head and lipophilic tail. Classification by head group: anionic (sodium lauryl sulphate, soaps), cationic (benzalkonium chloride, cetrimide — also antiseptic), non-ionic (polysorbates/Tweens, sorbitan esters/Spans), amphoteric (lecithin, betaines).</li>
+</ul>
+<div class="tw"><table>
+<tr><th>HLB range (Griffin)</th><th>Application</th></tr>
+<tr><td>1–3</td><td>Antifoaming agents</td></tr>
+<tr><td>3–6</td><td>w/o emulsifiers</td></tr>
+<tr><td>7–9</td><td>Wetting agents</td></tr>
+<tr><td>8–16</td><td>o/w emulsifiers</td></tr>
+<tr><td>13–16</td><td>Detergents</td></tr>
+<tr><td>15–18</td><td>Solubilising agents</td></tr>
+</table></div>
+<ul>
+<li>HLB of Spans is low (lipophilic, w/o); HLB of Tweens is high (hydrophilic, o/w). Required HLB can be achieved by mixing surfactants: HLB<sub>mix</sub> = f<sub>1</sub>HLB<sub>1</sub> + f<sub>2</sub>HLB<sub>2</sub>.</li>
+<li><b>Critical micelle concentration (CMC)</b>: concentration at which surfactant molecules start forming micelles; surface tension falls until CMC and then stays nearly constant. Micelles solubilise poorly soluble drugs.</li>
+<li>Detergency: removal of dirt by surfactants; wetting, emulsification and solubilisation are involved.</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-4-complexation-and-protein-binding"><summary>1.4 Complexation and protein binding</summary><div class="pb">
+<ul>
+<li>Complexes: <b>metal ion complexes</b> (coordination compounds, chelates — EDTA, haemoglobin), <b>organic molecular complexes</b> (quinhydrone, caffeine with drugs), <b>inclusion (occlusion) compounds</b> (cyclodextrins, channel lattice, clathrates).</li>
+<li>Cyclodextrins (α, β, γ with 6, 7, 8 glucose units) have a hydrophobic cavity and hydrophilic outer surface; used to increase solubility and stability.</li>
+<li>Methods of analysis: continuous variation (Job's method), solubility method, pH titration, distribution method, spectroscopy.</li>
+<li>Stability constant K = [complex]/([metal][ligand]); stepwise constants.</li>
+<li><b>Protein binding</b>: albumin binds acidic drugs; α<sub>1</sub>-acid glycoprotein binds basic drugs. Only free drug is active and can be eliminated. Highly bound drugs: warfarin, phenytoin, diazepam. Displacement can cause interactions (phenylbutazone displaces warfarin).</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-5-ph-buffers-and-isotonic-solutions"><summary>1.5 pH, buffers and isotonic solutions</summary><div class="pb">
+<ul>
+<li>pH = −log[H<sup>+</sup>] (Sørensen). pH + pOH = 14 at 25 °C. Measured by pH meter (glass electrode + calomel/Ag–AgCl reference) or colorimetrically (indicators).</li>
+<li>Buffer equation (weak acid): pH = pKa + log([salt]/[acid]); (weak base): pH = pKw − pKb + log([base]/[salt]).</li>
+<li>Buffer capacity β = ΔB/ΔpH; maximum at pH = pKa.</li>
+<li>Biological buffers: blood (bicarbonate, phosphate, proteins), lacrimal fluid, urine.</li>
+<li>Isotonic solutions: same osmotic pressure as body fluids. Methods to adjust tonicity: class I (cryoscopic/NaCl equivalent — add NaCl to make isotonic, then dilute), class II (White–Vincent, Sprowls — make isotonic with water first, then dilute with isotonic vehicle).</li>
+<div class="formula">Freezing point depression of blood and tears = 0.52 °C. NaCl equivalent E = 17 L<sub>iso</sub> / M (approx., for the drug).</div>
+</ul>
+
+</div></details>
+<details class="part" id="1-6-colloids"><summary>1.6 Colloids</summary><div class="pb">
+<ul>
+<li>Dispersed systems by size: molecular dispersion (&lt; 1 nm), colloidal dispersion (1 nm–0.5 µm), coarse dispersion (&gt; 0.5 µm).</li>
+<li><b>Lyophilic</b> (solvent-loving: gelatin, acacia, proteins) — thermodynamically stable, easily formed, high viscosity. <b>Lyophobic</b> (solvent-hating: gold, silver, sulphur sols) — unstable, need special methods, low viscosity. <b>Association</b> colloids — surfactant micelles.</li>
+<li>Optical properties: <b>Tyndall effect</b> (scattering of light), ultra-microscope. Kinetic: <b>Brownian motion</b>, diffusion, osmosis, sedimentation. Electrical: electrophoresis, electro-osmosis, sedimentation potential, streaming potential. <b>Zeta potential</b>: potential at the shear plane; higher magnitude (about ±30 mV or more) generally means more stable lyophobic sols.</li>
+<li>Schulze–Hardy rule: coagulating power of an ion increases strongly with its valency. Gold number: mg of protective colloid that prevents colour change of 10 mL gold sol on adding 1 mL 10% NaCl. <b>Coacervation</b>: separation of colloid-rich layer (used in microencapsulation). <b>Peptisation</b>: redispersion of coagulated colloid. Protective colloids prevent coagulation.</li>
+<li>Dialysis and ultrafiltration separate colloids from small molecules.</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-7-rheology-and-deformation-of-solids"><summary>1.7 Rheology and deformation of solids</summary><div class="pb">
+<div class="tw"><table>
+<tr><th>System</th><th>Behaviour</th><th>Examples</th></tr>
+<tr><td>Newtonian</td><td>Shear rate directly proportional to shear stress; constant viscosity</td><td>Water, glycerin, simple solutions</td></tr>
+<tr><td>Plastic (Bingham)</td><td>Needs a yield value before flow starts</td><td>Flocculated suspensions, some pastes</td></tr>
+<tr><td>Pseudoplastic</td><td>Shear-thinning; no yield value</td><td>Polymer solutions (tragacanth, methylcellulose, sodium alginate)</td></tr>
+<tr><td>Dilatant</td><td>Shear-thickening</td><td>Deflocculated suspensions with high solid content (&gt; 50%)</td></tr>
+</table></div>
+<ul>
+<li><b>Thixotropy</b>: isothermal, time-dependent decrease in viscosity on shearing and slow recovery on rest — desirable in suspensions and gels (hysteresis loop). <b>Rheopexy</b>: opposite, viscosity increases with time of shearing. <b>Antithixotropy</b>: rheogram shifted to higher viscosity.</li>
+<li>Viscosity units: poise (P), centipoise; SI Pa·s (1 P = 0.1 Pa·s). Kinematic viscosity = viscosity/density (stokes). Viscosity decreases with temperature for liquids.</li>
+<li>Viscometers: capillary (Ostwald, Ubbelohde) for Newtonian liquids; falling sphere (Hoeppler); rotational (cup and bob — Couette; cone and plate — Ferranti–Shirley; Brookfield) for non-Newtonian systems.</li>
+<li>Deformation of solids: elastic (reversible) and plastic (permanent). Stress = force/area; strain = change in length/original length; Young's modulus = stress/strain. <b>Heckel equation</b> relates relative density of a powder compact to compression pressure; used to study compaction behaviour.</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-8-coarse-dispersions-suspensions-and-emulsions"><summary>1.8 Coarse dispersions: suspensions and emulsions</summary><div class="pb">
+<div class="tw"><table>
+<tr><th>Property</th><th>Flocculated suspension</th><th>Deflocculated suspension</th></tr>
+<tr><td>Particles</td><td>Form loose aggregates (flocs)</td><td>Exist as separate particles</td></tr>
+<tr><td>Sedimentation</td><td>Fast</td><td>Slow</td></tr>
+<tr><td>Sediment</td><td>Large volume, loose</td><td>Small volume, compact cake</td></tr>
+<tr><td>Redispersion</td><td>Easy</td><td>Difficult (caking)</td></tr>
+<tr><td>Supernatant</td><td>Clear</td><td>Cloudy for a long time</td></tr>
+</table></div>
+<ul>
+<li>Controlled flocculation uses electrolytes, surfactants or polymers. Suspending agents increase viscosity (acacia, tragacanth, methylcellulose, sodium CMC, bentonite). Wetting agents: glycerin, alcohol, surfactants.</li>
+<li><b>Stokes' law</b>: v = d<sup>2</sup>(ρ<sub>s</sub> − ρ<sub>l</sub>) g / 18η. Sedimentation rate falls with smaller particle size, smaller density difference and higher viscosity. Sedimentation volume F = V<sub>u</sub>/V<sub>o</sub>; degree of flocculation β = F/F<sub>∞</sub>.</li>
+<li><b>Emulsions</b>: o/w, w/o, multiple (w/o/w, o/w/o), microemulsions (thermodynamically stable, transparent, 10–100 nm).</li>
+<li>Theories of emulsification: surface tension theory, oriented-wedge theory (Bancroft: the phase in which the emulsifier is more soluble becomes the continuous phase), interfacial film theory.</li>
+<li>Emulsifying agents: natural (acacia, tragacanth, gelatin, lecithin), synthetic surfactants, finely divided solids (bentonite, magnesium hydroxide). Acacia ratio for fixed oils 4:2:1 (oil:water:gum); for volatile oils 2:2:1; for mineral oil 3:2:1.</li>
+<li>Emulsion instability: <b>creaming</b> (reversible, upward or downward movement), flocculation, <b>coalescence</b>, <b>cracking/breaking</b> (irreversible), phase inversion, Ostwald ripening.</li>
+<li>Tests for emulsion type: dilution test (o/w dilutable with water), dye test (oil-soluble dye like Sudan III colours oil phase), conductivity test (o/w conducts), cobalt chloride paper (o/w turns it pink), fluorescence test.</li>
+<li>HLB method: choose emulsifier blend with the required HLB of the oil phase.</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-9-micromeritics"><summary>1.9 Micromeritics</summary><div class="pb">
+<ul>
+<li>Particle size methods: optical microscopy (about 0.2–100 µm; measures projected diameters), sieving (about 40 µm and above), sedimentation (Andreasen pipette, based on Stokes' law), Coulter counter (change in electrical resistance as particles pass through an orifice), laser light diffraction, gas adsorption (BET) and air permeability (surface area).</li>
+<li>Derived diameters: Martin's diameter (length of line bisecting projected area), Feret's diameter (distance between parallel tangents), projected area diameter.</li>
+<li>Mean diameters: arithmetic mean, surface mean d<sub>s</sub> = √(Σnd<sup>2</sup>/Σn), volume mean, volume-surface (Sauter) mean d<sub>vs</sub> = Σnd<sup>3</sup>/Σnd<sup>2</sup>.</li>
+<li>Particle size distribution: normal distribution (symmetric) or log-normal (plotted on log-probability paper gives a straight line); geometric mean diameter.</li>
+<li>Specific surface: surface area per unit weight (S<sub>w</sub>) or per unit volume (S<sub>v</sub>); S<sub>v</sub> = 6/d for spheres.</li>
+<li>Densities: true (particle) density, granule density, bulk density. Bulkiness = 1/bulk density.</li>
+<li>Porosity ε = (V<sub>b</sub> − V<sub>p</sub>)/V<sub>b</sub> = 1 − (bulk density/true density). Packing: closest packing porosity about 26%; loose packing about 48%.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Flow character</th><th>Carr's (compressibility) index (%)</th><th>Hausner ratio</th><th>Angle of repose (°)</th></tr>
+<tr><td>Excellent</td><td>≤ 10</td><td>1.00–1.11</td><td>25–30</td></tr>
+<tr><td>Good</td><td>11–15</td><td>1.12–1.18</td><td>31–35</td></tr>
+<tr><td>Fair</td><td>16–20</td><td>1.19–1.25</td><td>36–40</td></tr>
+<tr><td>Passable</td><td>21–25</td><td>1.26–1.34</td><td>41–45</td></tr>
+<tr><td>Poor</td><td>26–31</td><td>1.35–1.45</td><td>46–55</td></tr>
+<tr><td>Very poor</td><td>32–37</td><td>1.46–1.59</td><td>56–65</td></tr>
+<tr><td>Very, very poor</td><td>&gt; 38</td><td>&gt; 1.60</td><td>&gt; 66</td></tr>
+</table></div>
+<div class="formula">Carr's index = (tapped density − bulk density)/tapped density × 100 &nbsp;|&nbsp; Hausner ratio = tapped density / bulk density &nbsp;|&nbsp; tan θ = h/r</div>
+<ul>
+<li>Flow improved by glidants (colloidal silicon dioxide, talc), granulation, and reducing moisture.</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-10-drug-stability-and-reaction-kinetics"><summary>1.10 Drug stability and reaction kinetics</summary><div class="pb">
+<ul>
+<li>Order of reaction: determined by substitution method, graphical method (straight line for the correct order), half-life method.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Order</th><th>Rate equation (integrated)</th><th>Straight-line plot</th><th>Half-life</th><th>Unit of k</th></tr>
+<tr><td>Zero</td><td>C = C<sub>0</sub> − kt</td><td>C vs t</td><td>t<sub>1/2</sub> = C<sub>0</sub>/2k</td><td>mol L<sup>−1</sup> time<sup>−1</sup></td></tr>
+<tr><td>First</td><td>log C = log C<sub>0</sub> − kt/2.303</td><td>log C vs t</td><td>t<sub>1/2</sub> = 0.693/k</td><td>time<sup>−1</sup></td></tr>
+<tr><td>Second</td><td>1/C = 1/C<sub>0</sub> + kt</td><td>1/C vs t</td><td>t<sub>1/2</sub> = 1/(kC<sub>0</sub>)</td><td>L mol<sup>−1</sup> time<sup>−1</sup></td></tr>
+</table></div>
+<ul>
+<li>Shelf life t<sub>90</sub> (time for 10% degradation): zero order t<sub>90</sub> = 0.1 C<sub>0</sub>/k; first order t<sub>90</sub> = 0.1054/k.</li>
+<li>Factors affecting degradation: temperature, pH/solvent, ionic strength, dielectric constant, light, oxygen, moisture, specific acid–base catalysis and general acid–base catalysis (buffer species).</li>
+<li><b>Arrhenius equation</b>: log k = log A − E<sub>a</sub>/(2.303 RT). Used in accelerated stability testing to predict shelf life at room temperature.</li>
+<li>Degradation pathways: hydrolysis (esters, amides, lactams — aspirin, penicillins, procaine), oxidation (phenols, catecholamines, oils — adrenaline, ascorbic acid), photolysis (nifedipine, chlorpromazine, sodium nitroprusside), racemisation, decarboxylation.</li>
+<li>Stabilisation: pH control/buffers, antioxidants (ascorbic acid, sodium metabisulphite, BHA, BHT, tocopherol), chelating agents (EDTA), inert atmosphere (nitrogen), light-resistant containers (amber glass), refrigeration, coatings, complexation, solid dosage form instead of liquid.</li>
+<li>ICH stability conditions (climatic zone IV, India): long-term 30 °C ± 2 °C / 75% RH ± 5% RH; intermediate 30 °C / 65% RH; accelerated 40 °C ± 2 °C / 75% RH ± 5% RH.</li>
+</ul>
+
+<div class="callout co-rev"><b class="lbl">Quick revision</b>
+<ul>
+<li>HLB: w/o emulsifier 3–6, wetting 7–9, o/w emulsifier 8–16, solubiliser 15–18.</li>
+<li>Flocculated: fast settling, loose sediment, easy redispersion.</li>
+<li>Pseudoplastic = shear thinning; dilatant = shear thickening; plastic = yield value.</li>
+<li>Carr's index ≤ 10% excellent flow; angle of repose below about 30° good flow.</li>
+<li>First-order t<sub>1/2</sub> = 0.693/k; zero-order t<sub>1/2</sub> depends on C<sub>0</sub>.</li>
+</ul>
+</div>
+
+</div></details>
+</div></details>
+<details class="topic" id="2-solid-liquid-semisolid-sterile-dosage-forms"><summary><span>2. Solid, Liquid, Semisolid &amp; Sterile Dosage Forms</span></summary><div class="body">
+
+<details class="part" id="2-1-preformulation"><summary>2.1 Preformulation</summary><div class="pb">
+<ul>
+<li>Preformulation: study of physical and chemical properties of a drug before formulation. Goals: choose the best form, excipients and dosage form, and predict stability.</li>
+<li>Physical properties: organoleptic, physical form (crystalline/amorphous), polymorphism, particle size and shape, flow, hygroscopicity, solubility profile (pH–solubility, pKa, partition coefficient), dissolution rate.</li>
+<li>Chemical properties: hydrolysis, oxidation, reduction, photolysis, racemisation, polymerisation.</li>
+<li><b>BCS classification</b>: Class I — high solubility, high permeability (e.g. paracetamol, metoprolol); Class II — low solubility, high permeability (e.g. carbamazepine, ketoconazole, glibenclamide); Class III — high solubility, low permeability (e.g. cimetidine, ranitidine, atenolol); Class IV — low solubility, low permeability (e.g. furosemide, hydrochlorothiazide).</li>
+<li>A drug is highly soluble if its highest dose dissolves in 250 mL or less of aqueous media over pH 1.0–6.8; highly permeable if ≥ 85% (FDA, 2017; earlier 90%) of the dose is absorbed.</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-2-tablets"><summary>2.2 Tablets</summary><div class="pb">
+<ul>
+<li>Tablets: solid unit dosage forms made by compression. Types: compressed, coated (sugar, film, enteric), chewable, effervescent, buccal, sublingual, lozenges, dispersible, multilayer, sustained release, vaginal.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Excipient</th><th>Function</th><th>Examples</th></tr>
+<tr><td>Diluents (fillers)</td><td>Add bulk</td><td>Lactose, microcrystalline cellulose, starch, dicalcium phosphate, mannitol</td></tr>
+<tr><td>Binders</td><td>Hold granules together</td><td>Starch paste, PVP (povidone), HPMC, acacia, gelatin</td></tr>
+<tr><td>Disintegrants</td><td>Break tablet in fluid</td><td>Starch, microcrystalline cellulose</td></tr>
+<tr><td>Superdisintegrants</td><td>Fast disintegration (swelling, wicking)</td><td>Croscarmellose sodium, sodium starch glycolate, crospovidone</td></tr>
+<tr><td>Lubricants</td><td>Reduce friction between tablet and die wall</td><td>Magnesium stearate, stearic acid, talc</td></tr>
+<tr><td>Glidants</td><td>Improve flow of granules</td><td>Colloidal silicon dioxide, talc</td></tr>
+<tr><td>Antiadherents</td><td>Prevent sticking to punches</td><td>Talc, magnesium stearate, corn starch</td></tr>
+</table></div>
+<ul>
+<li>Granulation methods: <b>wet granulation</b> (most common; binder solution), <b>dry granulation</b> (slugging or roller compaction — for moisture- and heat-sensitive drugs), <b>direct compression</b> (no granulation; needs free-flowing, compressible diluents such as spray-dried lactose, MCC, directly compressible starch).</li>
+<li>Tablet press: hopper, feed frame, dies, upper and lower punches, cam tracks. Single-punch and rotary (multi-station) machines. Compression cycle: filling, compression, ejection.</li>
+<li>Processing problems: <b>capping</b> (top separates), <b>lamination</b> (splits into layers), <b>chipping</b>, <b>cracking</b>, <b>sticking</b> (to punch faces), <b>picking</b> (material removed from tablet surface by letters/logos), <b>mottling</b> (uneven colour), weight variation, hardness variation, double impression.</li>
+<li>Causes: too much fines or dry granules and air entrapment → capping/lamination; excess moisture or low melting ingredients → sticking; insufficient binder → chipping; migration of dyes → mottling.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Quality test</th><th>Method / limit</th></tr>
+<tr><td>Weight variation (IP)</td><td>20 tablets weighed; for tablets ≥ 250 mg, deviation allowed ±5%; 80–250 mg ±7.5%; ≤ 80 mg ±10%. Not more than 2 tablets may exceed, and none may exceed twice the limit.</td></tr>
+<tr><td>Hardness</td><td>Monsanto, Pfizer, Strong-Cobb testers; typical 4–8 kg/cm<sup>2</sup></td></tr>
+<tr><td>Friability</td><td>Roche friabilator: 100 revolutions at 25 rpm (4 min); weight loss not more than 1.0% is acceptable</td></tr>
+<tr><td>Disintegration</td><td>Disintegration apparatus, 37 ± 2 °C; uncoated tablets usually within 15 min; film-coated within 30 min; enteric tablets: no disintegration in 0.1 N HCl for 2 h (or 1 h), then in pH 6.8 buffer within 60 min</td></tr>
+<tr><td>Dissolution</td><td>USP apparatus I (basket), II (paddle), III (reciprocating cylinder), IV (flow-through cell), V (paddle over disc), VI (cylinder), VII (reciprocating holder)</td></tr>
+<tr><td>Content uniformity</td><td>Assay of individual tablets; important for low-dose drugs</td></tr>
+</table></div>
+
+</div></details>
+<details class="part" id="2-3-tablet-coating"><summary>2.3 Tablet coating</summary><div class="pb">
+<ul>
+<li><b>Sugar coating</b> steps: sealing, sub-coating, smoothing, colouring, polishing. Time-consuming, increases tablet weight by 30–50%.</li>
+<li><b>Film coating</b>: thin polymer film. Polymers: HPMC, HPC, ethyl cellulose, povidone. Plasticisers: PEG, propylene glycol, glycerin, dibutyl phthalate. Colourants, opacifiers (titanium dioxide), solvents (water or organic).</li>
+<li><b>Enteric coating</b>: resists gastric acid, dissolves in intestine. Materials: cellulose acetate phthalate (CAP), HPMC phthalate, polyvinyl acetate phthalate, methacrylic acid copolymers (Eudragit L dissolves above pH 6, Eudragit S above pH 7), shellac.</li>
+<li>Equipment: conventional coating pan, perforated pan (Accela-Cota), fluidised-bed (Wurster) coater — also used for pellets.</li>
+<li>Coating defects: picking, sticking, twinning, orange peel, bridging, cracking, peeling, blooming, blistering, colour variation, logo bridging.</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-4-capsules-and-pellets"><summary>2.4 Capsules and pellets</summary><div class="pb">
+<ul>
+<li><b>Hard gelatin capsules</b>: two pieces (body and cap). Shell made from gelatin by dipping pins; contains about 12–16% moisture. Sizes: 000 (largest, about 1.37 mL) to 5 (smallest, about 0.13 mL). Filling: manual (hand-operated) or semi-automatic/automatic machines (dosator, dosing disc). Finishing: cleaning, polishing.</li>
+<li>HPMC (vegetarian) capsules are an alternative to gelatin.</li>
+<li><b>Soft gelatin capsules</b>: one-piece, hermetically sealed; made by rotary die process. Shell: gelatin + plasticiser (glycerin, sorbitol) + water. Fill: liquids, solutions, suspensions (not water or water-miscible volatile liquids in large amounts). <b>Base adsorption</b>: grams of liquid base needed to make a paste that can be encapsulated with 1 g of solid. Minim per gram factor relates to capsule size.</li>
+<li>Capsule quality tests: disintegration, dissolution, weight variation, content uniformity, moisture. Gelatin defects: blooming, cross-linking (aldehydes).</li>
+<li><b>Pellets</b>: small, free-flowing spherical granules (about 0.5–1.5 mm). Made by extrusion–spheronisation, layering (powder or solution), balling, spray congealing/drying. Used for modified release and to fill capsules.</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-5-liquid-dosage-forms-monophasic-and-biphasic"><summary>2.5 Liquid dosage forms: monophasic and biphasic</summary><div class="pb">
+<ul>
+<li>Advantages: easy to swallow, flexible dose, faster absorption than solids. Disadvantages: bulky, less stable, dose accuracy depends on measuring device, taste masking needed.</li>
+<li>Excipients: vehicles (purified water, alcohol, glycerin, propylene glycol, syrup), co-solvents, buffers, preservatives (parabens, benzoic acid), antioxidants, sweeteners, flavours, colours, viscosity modifiers.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Preparation</th><th>Description</th></tr>
+<tr><td>Syrup</td><td>Concentrated aqueous solution of sugar (simple syrup IP: 66.7% w/w sucrose); self-preserving at high concentration</td></tr>
+<tr><td>Elixir</td><td>Clear, sweetened hydroalcoholic solution for oral use</td></tr>
+<tr><td>Linctus</td><td>Viscous sweet liquid for cough, sipped and swallowed slowly</td></tr>
+<tr><td>Gargle</td><td>Aqueous solution for throat, diluted before use</td></tr>
+<tr><td>Mouthwash</td><td>Aqueous solution for rinsing the mouth</td></tr>
+<tr><td>Throat paint</td><td>Viscous liquid applied to throat, often with glycerin</td></tr>
+<tr><td>Liniment</td><td>Liquid for rubbing on skin (alcoholic or oily); not applied to broken skin</td></tr>
+<tr><td>Lotion</td><td>Liquid applied to skin without friction</td></tr>
+<tr><td>Ear drops / nasal drops</td><td>Solutions for ear / nose; nasal drops should be isotonic</td></tr>
+<tr><td>Enema</td><td>Solution introduced into the rectum</td></tr>
+<tr><td>Draught</td><td>Liquid oral dose taken in one amount</td></tr>
+</table></div>
+<ul>
+<li>Suspensions and emulsions: see physical pharmacy (flocculation, Stokes' law, emulsifying agents, tests for emulsion type).</li>
+<li>Evaluation of liquid orals: appearance, pH, viscosity, sedimentation volume, redispersibility, assay, microbial limit, fill volume.</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-6-powders-granules-and-semisolid-dosage-forms"><summary>2.6 Powders, granules and semisolid dosage forms</summary><div class="pb">
+<ul>
+<li>Powders: simple and compound; bulk powders (oral), dusting powders (external, must be sterile for open wounds), insufflations, effervescent powders, dentifrices, douche powders. Problems: hygroscopic, deliquescent, efflorescent powders; <b>eutectic mixtures</b> liquefy (dispense with adsorbent such as light magnesium carbonate). <b>Geometric dilution</b> ensures uniform mixing of small amounts of potent drugs.</li>
+<li>Granules: effervescent granules contain citric acid, tartaric acid and sodium bicarbonate.</li>
+<li>Semisolids: ointments, creams, pastes, gels, poultices.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Ointment base</th><th>Examples</th><th>Features</th></tr>
+<tr><td>Hydrocarbon (oleaginous)</td><td>Petrolatum (soft paraffin), hard paraffin, liquid paraffin</td><td>Occlusive, emollient, greasy, not washable</td></tr>
+<tr><td>Absorption</td><td>Wool fat (anhydrous lanolin), hydrophilic petrolatum, wool alcohol ointment</td><td>Absorb water to form w/o emulsions</td></tr>
+<tr><td>Water-removable (emulsion)</td><td>Hydrophilic ointment (o/w), vanishing cream</td><td>Washable, non-greasy</td></tr>
+<tr><td>Water-soluble</td><td>Polyethylene glycol (macrogol) ointment</td><td>No oil, washable, greaseless</td></tr>
+</table></div>
+<ul>
+<li>Creams: semisolid emulsions — aqueous cream (o/w), oily cream (w/o). Pastes: high proportion of insoluble powder (zinc oxide paste), stiff, protective. Gels: semisolid systems with gelling agents (carbomer/carbopol, HPMC, sodium CMC, tragacanth, bentonite); hydrogels and organogels.</li>
+<li>Preparation of ointments: trituration, fusion, chemical reaction, emulsification.</li>
+<li>Percutaneous absorption: through stratum corneum (main barrier), hair follicles, sweat glands. Factors: drug (solubility, partition coefficient, molecular size), base, skin condition, hydration, penetration enhancers (DMSO, alcohols, oleic acid, surfactants).</li>
+<li>Evaluation: drug content, spreadability, extrudability, viscosity, pH, particle size, microbial limit, in-vitro release.</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-7-suppositories"><summary>2.7 Suppositories</summary><div class="pb">
+<ul>
+<li>Suppositories: solid dosage forms inserted into rectum, vagina (pessaries) or urethra (bougies). Shapes: torpedo (rectal), cone, oval (pessaries).</li>
+<li>Bases: fatty — cocoa butter (theobroma oil), melts at about 30–36 °C, shows polymorphism (overheating converts the stable β form into unstable forms that melt below 30 °C, so the mass may not set); semisynthetic hard fats. Water-soluble — glycerinated gelatin, polyethylene glycols (macrogols).</li>
+<li>Methods: hand moulding, compression, fusion (pour moulding) — most common.</li>
+<li><b>Displacement value</b>: number of parts by weight of drug that displace one part by weight of the base. Amount of base needed = total base for plain suppositories − (weight of drug / displacement value).</li>
+<li>Evaluation: appearance, uniformity of weight, melting point/liquefaction time, disintegration, mechanical strength, dissolution.</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-8-parenteral-products"><summary>2.8 Parenteral products</summary><div class="pb">
+<ul>
+<li>Parenterals: sterile preparations given by injection or infusion. Routes: intravenous (IV), intramuscular (IM), subcutaneous (SC), intradermal, intrathecal, intra-articular. Advantages: rapid action, useful for unconscious patients and drugs destroyed in GIT, 100% bioavailability for IV. Limitations: pain, trained person needed, cannot be reversed easily, strict sterility.</li>
+<li>Types: solutions, suspensions, emulsions, sterile powders for reconstitution, large-volume parenterals (LVP, &gt; 100 mL), small-volume parenterals (SVP, ≤ 100 mL), lyophilised products.</li>
+<li>Vehicles: Water for Injection, Sterile Water for Injection, Bacteriostatic Water for Injection (contains preservative; not for neonates or large volumes), oils (for IM depot). Additives: buffers, tonicity adjusters, antioxidants, preservatives (multi-dose only), solubilisers.</li>
+<li>Production: clean rooms, laminar airflow, aseptic processing or terminal sterilisation. Lyophilisation (freeze-drying): freezing → primary drying (sublimation) → secondary drying; for heat-sensitive drugs.</li>
+<li>Containers: glass ampoules (Type I), vials with rubber closures, plastic bags. Sealing of ampoules: pull sealing, tip sealing.</li>
+<li>Quality control tests: sterility, pyrogen/bacterial endotoxin test, clarity (particulate matter), leakage test, content uniformity, pH.</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-9-sterilisation-sterility-testing-and-pyrogens"><summary>2.9 Sterilisation, sterility testing and pyrogens</summary><div class="pb">
+<div class="tw"><table>
+<tr><th>Method</th><th>Conditions</th><th>Use</th></tr>
+<tr><td>Moist heat (autoclave)</td><td>121 °C, 15 psi, 15–20 min</td><td>Aqueous injections, surgical dressings, media; kills spores</td></tr>
+<tr><td>Heating with bactericide</td><td>98–100 °C, 30 min, with bactericide</td><td>Heat-sensitive injections (older method)</td></tr>
+<tr><td>Tyndallisation</td><td>80 °C, 1 h on 3 successive days</td><td>Media with gelatin</td></tr>
+<tr><td>Dry heat (hot air oven)</td><td>160 °C for 2 h (or 170 °C for 1 h, 180 °C for 30 min)</td><td>Glassware, oils, powders, metal instruments; also depyrogenation at higher temperatures</td></tr>
+<tr><td>Filtration</td><td>0.22 µm membrane</td><td>Heat-sensitive solutions</td></tr>
+<tr><td>Gaseous</td><td>Ethylene oxide</td><td>Heat- and moisture-sensitive plastics, devices</td></tr>
+<tr><td>Radiation</td><td>Gamma rays (Co-60), electron beam</td><td>Disposable syringes, catheters, sutures</td></tr>
+</table></div>
+<ul>
+<li>D-value: time to reduce microbial population by 90% (one log). Z-value: temperature change needed to change D-value by a factor of 10. F<sub>0</sub>: equivalent time at 121 °C.</li>
+<li>Biological indicators: <i>Geobacillus stearothermophilus</i> (moist heat), <i>Bacillus atrophaeus</i> (dry heat and ethylene oxide), <i>Bacillus pumilus</i> (ionising radiation).</li>
+<li>Sterility testing (IP): membrane filtration (preferred for filterable products) and direct inoculation. Media: fluid thioglycollate medium (bacteria, incubated at 30–35 °C) and soybean-casein digest medium (fungi and aerobic bacteria, 20–25 °C); incubation 14 days.</li>
+<li>Pyrogens: fever-producing substances, mainly bacterial endotoxins (lipopolysaccharide of Gram-negative bacteria). <b>Rabbit test</b> (rise in rectal temperature) and <b>LAL test</b> (Limulus amoebocyte lysate from horseshoe crab; gel-clot, turbidimetric, chromogenic). Depyrogenation: dry heat, e.g. 250 °C for 30 min; endotoxins are not removed by autoclaving.</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-10-ophthalmic-preparations"><summary>2.10 Ophthalmic preparations</summary><div class="pb">
+<ul>
+<li>Eye drops, eye lotions, eye ointments, contact lens solutions, ocular inserts. Requirements: sterility, clarity (for solutions), isotonicity, suitable pH (around 7.4; range tolerated about 3.5–9), viscosity, preservation (multi-dose).</li>
+<li>Buffers: boric acid/borate. Tonicity: equivalent to 0.9% NaCl. Viscosity enhancers: HPMC, PVA, methylcellulose — increase contact time. Preservatives: benzalkonium chloride, chlorobutanol, phenylmercuric nitrate.</li>
+<li>Eye ointments: sterile, prepared with soft paraffin base; evaluated for metal particles.</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-11-pharmaceutical-aerosols"><summary>2.11 Pharmaceutical aerosols</summary><div class="pb">
+<ul>
+<li>Aerosol: pressurised dosage form that releases contents as fine mist, spray, foam or solid stream by a propellant.</li>
+<li>Propellants: liquefied gases — CFCs (trichlorofluoromethane P-11, dichlorodifluoromethane P-12, dichlorotetrafluoroethane P-114) damage the ozone layer; replaced by HFAs (HFA-134a, HFA-227) and hydrocarbons (propane, butane, isobutane — flammable). Compressed gases: nitrogen, CO<sub>2</sub>, nitrous oxide.</li>
+<li>Containers: tin-plated steel, aluminium, glass (coated). Valves: continuous spray and metered valves; components — actuator, stem, gasket, spring, mounting cup, dip tube.</li>
+<li>Systems: solution, dispersion (suspension), emulsion, foam; two-phase and three-phase.</li>
+<li>Inhalation devices: metered-dose inhaler (MDI), dry powder inhaler (DPI), nebuliser. Particle size for lung deposition about 1–5 µm.</li>
+<li>Evaluation: leak test, spray pattern, valve discharge rate, dose uniformity, particle size, pressure, net content.</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-12-cosmetics-and-packaging-materials"><summary>2.12 Cosmetics and packaging materials</summary><div class="pb">
+<ul>
+<li>Cosmetics: lipsticks (castor oil, beeswax, carnauba wax, colour), shampoos (surfactants such as SLS, conditioning agents), cold cream (w/o, beeswax–borax), vanishing cream (o/w, stearic acid), toothpastes (abrasives, humectants, fluoride, detergents), hair dyes, sunscreens (physical — zinc oxide, titanium dioxide; chemical — PABA derivatives, benzophenones; SPF).</li>
+<li>Packaging: primary (in contact with product), secondary, tertiary. Materials: glass, plastics, metals, rubber, paper.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Glass type</th><th>Description</th><th>Use</th></tr>
+<tr><td>Type I</td><td>Borosilicate glass, highly resistant</td><td>Parenteral and other preparations</td></tr>
+<tr><td>Type II</td><td>Treated soda-lime glass (de-alkalised surface)</td><td>Acidic and neutral parenterals</td></tr>
+<tr><td>Type III</td><td>Soda-lime glass, moderate resistance</td><td>Non-parenteral and non-aqueous parenterals</td></tr>
+<tr><td>Type NP</td><td>General-purpose soda-lime glass</td><td>Oral and topical, not for parenterals</td></tr>
+</table></div>
+<ul>
+<li>Plastics: polyethylene (LDPE, HDPE), polypropylene, PVC, PET, polystyrene. Problems: permeation, leaching, sorption, chemical reactivity. Rubber closures: natural and synthetic (butyl); tested for fragmentation, self-sealability, penetrability.</li>
+<li>Blister packs: PVC, PVDC-coated PVC, aluminium foil (strip packs).</li>
+<li>Glass tests: powdered glass test, water attack test, hydrolytic resistance; light transmission for coloured glass.</li>
+</ul>
+
+<div class="callout co-rev"><b class="lbl">Quick revision</b>
+<ul>
+<li>Superdisintegrants: croscarmellose sodium, sodium starch glycolate, crospovidone.</li>
+<li>Friability: 100 revolutions at 25 rpm, loss ≤ 1%.</li>
+<li>Capsule sizes 000 (largest) to 5 (smallest).</li>
+<li>Displacement value = parts of drug displacing 1 part of base.</li>
+<li>Autoclave 121 °C, 15 psi, 15 min; dry heat 160 °C, 2 h; filtration 0.22 µm.</li>
+<li>Type I glass = borosilicate.</li>
+</ul>
+</div>
+<div class="callout co-trap"><b class="lbl">Common traps</b>
+<ul>
+<li>Capping = top of tablet separates; lamination = tablet splits into layers.</li>
+<li>Cocoa butter must not be overheated, or it forms a low-melting polymorph and fails to set.</li>
+<li>Bacteriostatic Water for Injection is not for neonates.</li>
+</ul>
+</div>
+
+</div></details>
+</div></details>
+<details class="topic" id="3-biopharmaceutics-pharmacokinetics-ndds"><summary><span>3. Biopharmaceutics, Pharmacokinetics &amp; NDDS</span></summary><div class="body">
+
+<details class="part" id="3-1-drug-absorption"><summary>3.1 Drug absorption</summary><div class="pb">
+<ul>
+<li>Biopharmaceutics: study of how physicochemical properties of the drug and dosage form affect absorption and bioavailability.</li>
+<li>Mechanisms of GIT absorption: <b>passive diffusion</b> (most common; down the concentration gradient, no energy, not saturable), <b>pore (convective) transport</b>, <b>facilitated diffusion</b> (carrier, no energy, saturable), <b>active transport</b> (carrier, energy, against gradient, saturable; e.g. levodopa, amino acids, 5-fluorouracil), <b>ion-pair transport</b>, <b>endocytosis</b> (pinocytosis, phagocytosis; e.g. vitamin B12 with intrinsic factor).</li>
+<li><b>pH-partition hypothesis</b>: absorption depends on the unionised fraction, which depends on pKa and pH. Weak acids are mainly unionised in stomach, weak bases in intestine; but the small intestine is the main absorption site for most drugs because of its large surface area.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Factor type</th><th>Factors</th></tr>
+<tr><td>Physicochemical</td><td>pKa and lipid solubility, dissolution rate, particle size, polymorphism, salt form, stability in GIT, complexation</td></tr>
+<tr><td>Dosage form</td><td>Disintegration, excipients, type of dosage form (solution &gt; suspension &gt; capsule &gt; tablet &gt; coated tablet, generally)</td></tr>
+<tr><td>Physiological</td><td>Gastric emptying, intestinal transit, GI pH, blood flow, disease, age, food (fatty meals delay emptying; grapefruit inhibits CYP3A4; milk reduces tetracycline absorption)</td></tr>
+</table></div>
+<ul>
+<li>Absorption from non-oral routes: buccal/sublingual (avoids first-pass), intramuscular and subcutaneous (affected by blood flow), rectal (partly avoids first-pass), transdermal, pulmonary, nasal.</li>
+<li><b>Noyes–Whitney equation</b>: dC/dt = k A (C<sub>s</sub> − C). Dissolution rate increases with surface area (smaller particles), solubility, and sink conditions.</li>
+</ul>
+
+</div></details>
+<details class="part" id="3-2-distribution-and-protein-binding"><summary>3.2 Distribution and protein binding</summary><div class="pb">
+<ul>
+<li>Distribution depends on tissue permeability, blood flow, lipid solubility, ionisation, and binding to plasma and tissue proteins.</li>
+<li><b>Apparent volume of distribution</b> V<sub>d</sub> = dose (IV) / plasma concentration. Large V<sub>d</sub> means extensive tissue distribution (chloroquine, digoxin); small V<sub>d</sub> means drug stays in plasma (heparin, warfarin). Plasma volume about 3 L, extracellular fluid about 15 L, total body water about 42 L.</li>
+<li>Plasma proteins: albumin (acidic drugs), α<sub>1</sub>-acid glycoprotein (basic drugs), lipoproteins. Binding is usually reversible. Clinical significance: bound drug is inactive; displacement interactions; low albumin (liver disease, nephrotic syndrome) increases free fraction.</li>
+<li>Barriers: blood–brain barrier (lipid-soluble, unionised drugs pass; levodopa uses a carrier), placental barrier.</li>
+</ul>
+
+</div></details>
+<details class="part" id="3-3-elimination-metabolism-and-excretion"><summary>3.3 Elimination: metabolism and excretion</summary><div class="pb">
+<ul>
+<li>Metabolism: mainly liver; phase I and phase II (see medicinal chemistry). First-pass (presystemic) metabolism reduces oral bioavailability (propranolol, lignocaine, nitroglycerin, morphine).</li>
+<li>Renal excretion = glomerular filtration + tubular secretion − tubular reabsorption. Glomerular filtration rate about 120 mL/min. Tubular secretion is active (organic anion and cation transporters; probenecid blocks penicillin secretion). Reabsorption is favoured for unionised, lipophilic drugs; ion trapping: alkaline urine increases excretion of weak acids (phenobarbitone, salicylate overdose treated with sodium bicarbonate); acidic urine increases excretion of weak bases.</li>
+<li><b>Renal clearance</b> CL<sub>R</sub> = (rate of urinary excretion) / plasma concentration. If CL<sub>R</sub> ≈ 120 mL/min, filtration only; &gt; 120 suggests secretion; &lt; 120 suggests reabsorption (compare unbound fraction).</li>
+<li>Non-renal excretion: bile (enterohepatic recycling prolongs action — morphine, oral contraceptives), saliva, milk, sweat, lungs.</li>
+</ul>
+
+</div></details>
+<details class="part" id="3-4-bioavailability-and-bioequivalence"><summary>3.4 Bioavailability and bioequivalence</summary><div class="pb">
+<ul>
+<li><b>Bioavailability (F)</b>: fraction of administered dose that reaches systemic circulation unchanged, and the rate at which it does so.</li>
+<div class="formula">Absolute bioavailability F = (AUC<sub>oral</sub> × Dose<sub>IV</sub>) / (AUC<sub>IV</sub> × Dose<sub>oral</sub>) &nbsp;|&nbsp; Relative bioavailability = (AUC<sub>test</sub> × Dose<sub>ref</sub>) / (AUC<sub>ref</sub> × Dose<sub>test</sub>)</div>
+<li>Parameters: AUC (extent), C<sub>max</sub> and t<sub>max</sub> (rate).</li>
+<li>Bioequivalence: two products with the same active ingredient are bioequivalent if their bioavailabilities are similar; 90% confidence interval for the ratio of AUC and C<sub>max</sub> within 80–125%.</li>
+<li>In-vitro dissolution models and <b>IVIVC</b> (in-vitro–in-vivo correlation): Level A (point-to-point), Level B, Level C, multiple Level C.</li>
+<li>Enhancing dissolution of poorly soluble drugs: micronisation, nanosuspension, salt formation, solid dispersion, complexation with cyclodextrins, surfactants, co-solvents, amorphous forms, lipid formulations (SEDDS).</li>
+</ul>
+
+</div></details>
+<details class="part" id="3-5-pharmacokinetic-models-and-one-compartment-kinetics"><summary>3.5 Pharmacokinetic models and one-compartment kinetics</summary><div class="pb">
+<ul>
+<li>Models: compartment models (body as one or more well-mixed compartments), physiological (perfusion) models, non-compartmental (model-independent) analysis using statistical moments — MRT = AUMC/AUC.</li>
+<li><b>One-compartment open model, IV bolus</b>: C = C<sub>0</sub> e<sup>−K<sub>E</sub>t</sup>; plot of log C vs t is a straight line with slope −K<sub>E</sub>/2.303.</li>
+<li><b>IV infusion</b>: concentration rises and approaches steady state; at steady state rate of infusion R = CL × C<sub>ss</sub>. After stopping infusion, decline is first order.</li>
+<li><b>Extravascular (oral)</b>: absorption and elimination; plasma curve rises to C<sub>max</sub> at t<sub>max</sub> then falls. <b>Method of residuals</b> separates absorption and elimination phases. Flip-flop kinetics: when absorption is slower than elimination, the terminal slope reflects absorption.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Parameter</th><th>Meaning</th><th>Formula</th></tr>
+<tr><td>K<sub>E</sub></td><td>Elimination rate constant</td><td>From slope of log C vs t</td></tr>
+<tr><td>t<sub>1/2</sub></td><td>Elimination half-life</td><td>0.693 / K<sub>E</sub></td></tr>
+<tr><td>V<sub>d</sub></td><td>Apparent volume of distribution</td><td>Dose<sub>IV</sub> / C<sub>0</sub></td></tr>
+<tr><td>AUC</td><td>Area under plasma concentration–time curve</td><td>Trapezoidal rule; = C<sub>0</sub>/K<sub>E</sub> (IV bolus)</td></tr>
+<tr><td>Cl<sub>T</sub></td><td>Total clearance</td><td>K<sub>E</sub> × V<sub>d</sub> = Dose / AUC</td></tr>
+<tr><td>K<sub>a</sub></td><td>Absorption rate constant</td><td>Method of residuals</td></tr>
+</table></div>
+
+</div></details>
+<details class="part" id="3-6-multicompartment-models-multiple-dosing-and-nonlinear-ki"><summary>3.6 Multicompartment models, multiple dosing and nonlinear kinetics</summary><div class="pb">
+<ul>
+<li><b>Two-compartment open model, IV bolus</b>: plasma curve is biexponential — distribution phase (α) and elimination phase (β). C = A e<sup>−αt</sup> + B e<sup>−βt</sup>. Central compartment: blood and well-perfused organs; peripheral: poorly perfused tissues.</li>
+<li><b>Multiple dosing</b>: drug accumulates until steady state is reached (about 4–5 half-lives). Accumulation depends on dosing interval relative to half-life.</li>
+<div class="formula">Loading dose = C<sub>ss</sub> × V<sub>d</sub> / F &nbsp;|&nbsp; Maintenance dose rate = C<sub>ss</sub> × Cl / F &nbsp;|&nbsp; Average C<sub>ss</sub> = (F × Dose) / (Cl × τ)</div>
+<li><b>Nonlinear (Michaelis–Menten) pharmacokinetics</b>: elimination becomes saturated at high doses; kinetics change from first order to zero order as dose increases. Causes: saturable metabolism, saturable absorption, saturable protein binding, saturable renal secretion. Examples: phenytoin, ethanol, salicylates (high dose), theophylline.</li>
+<div class="formula">Rate of elimination = V<sub>max</sub> × C / (K<sub>m</sub> + C)</div>
+</ul>
+
+</div></details>
+<details class="part" id="3-7-controlled-drug-delivery-systems"><summary>3.7 Controlled drug delivery systems</summary><div class="pb">
+<ul>
+<li>Terminology: sustained release (slow release over time), controlled release (release at a predetermined rate), prolonged release, repeat action, delayed release (enteric). Advantages: fewer doses, steady plasma levels, fewer side effects, better compliance. Disadvantages: dose dumping risk, higher cost, less flexibility.</li>
+<li>Drug candidates: moderate half-life, good absorption throughout GIT, moderate dose, wide therapeutic index. Not suitable: very short or very long half-life, large dose, narrow therapeutic index, poor absorption.</li>
+<li>Approaches: <b>diffusion-controlled</b> (reservoir — drug core surrounded by polymer membrane; matrix — drug dispersed in polymer), <b>dissolution-controlled</b> (slowly dissolving coating or matrix), <b>ion-exchange resins</b> (drug released by exchange with ions in GIT), osmotic pumps.</li>
+<li>Polymers: hydrophilic (HPMC, sodium alginate, carbopol), hydrophobic (ethyl cellulose, Eudragit), biodegradable (PLGA, polylactic acid), natural (chitosan, gelatin, alginate).</li>
+</ul>
+
+</div></details>
+<details class="part" id="3-8-microencapsulation-mucoadhesive-and-implantable-systems"><summary>3.8 Microencapsulation, mucoadhesive and implantable systems</summary><div class="pb">
+<ul>
+<li>Microencapsulation: coating small particles or droplets with a polymer to form microcapsules (core surrounded by shell) or microspheres (drug dispersed in matrix). Size: about 1–1000 µm.</li>
+<li>Methods: coacervation/phase separation, air suspension (Wurster), spray drying, spray congealing, solvent evaporation, pan coating, polymerisation.</li>
+<li>Applications: taste masking, sustained release, protection from environment, converting liquids to solids, separating incompatible ingredients.</li>
+<li><b>Mucoadhesive (buccal) delivery</b>: adheres to mucosa; avoids first-pass metabolism. Polymers: carbopol, sodium CMC, HPMC, chitosan, polycarbophil. Buccal tablets, patches, gels.</li>
+<li><b>Implants</b>: placed under skin for long-term release (levonorgestrel implants). <b>Osmotic pumps</b> (OROS): drug core with semipermeable membrane and delivery orifice; water enters by osmosis and pushes drug out at a constant (zero-order) rate; release independent of pH and agitation.</li>
+</ul>
+
+</div></details>
+<details class="part" id="3-9-transdermal-gastroretentive-and-nasopulmonary-delivery"><summary>3.9 Transdermal, gastroretentive and nasopulmonary delivery</summary><div class="pb">
+<ul>
+<li><b>Transdermal</b>: drug passes through skin into systemic circulation. Skin layers: stratum corneum (main barrier), epidermis, dermis. Routes: transepidermal (intercellular, transcellular) and transappendageal (hair follicles, sweat glands).</li>
+<li>Factors: drug (low molecular weight &lt; 500 Da, log P about 1–3, potent, low dose), skin hydration, enhancers (ethanol, DMSO, propylene glycol, oleic acid,azone, surfactants), occlusion.</li>
+<li>TDDS components: backing layer, drug reservoir, rate-controlling membrane, adhesive, release liner. Types: reservoir (membrane-controlled), matrix, drug-in-adhesive, microreservoir. Examples: scopolamine, nitroglycerin, nicotine, fentanyl, estradiol patches.</li>
+<li><b>Gastroretentive systems (GRDDS)</b>: stay in stomach longer. Approaches: floating (low density, effervescent or non-effervescent), high-density (sinking), expandable/inflatable, mucoadhesive. Useful for drugs absorbed in stomach or upper intestine, drugs unstable in intestine, and local treatment of <i>H. pylori</i>. Gastric residence increased by food.</li>
+<li><b>Nasal delivery</b>: rapid absorption, avoids first-pass; limited by mucociliary clearance and enzymes. <b>Pulmonary delivery</b>: large surface area; devices — MDI, DPI, nebuliser; particle size 1–5 µm for deep lung.</li>
+</ul>
+
+</div></details>
+<details class="part" id="3-10-targeted-ocular-and-intrauterine-delivery"><summary>3.10 Targeted, ocular and intrauterine delivery</summary><div class="pb">
+<ul>
+<li><b>Targeted delivery</b>: delivers drug selectively to the site of action, reducing dose and side effects. Passive targeting (EPR effect in tumours), active targeting (ligands, antibodies), physical targeting (magnetic).</li>
+<li><b>Liposomes</b>: vesicles of phospholipid bilayers with aqueous core; can carry hydrophilic (core) and lipophilic (bilayer) drugs. Classified by size and lamellarity: SUV, LUV, MLV. Prepared by thin-film hydration, reverse-phase evaporation, ether injection. Used for amphotericin B, doxorubicin (reduced cardiotoxicity).</li>
+<li><b>Niosomes</b>: vesicles of non-ionic surfactants (Spans, Tweens) with cholesterol; more stable and cheaper than liposomes. <b>Nanoparticles</b>: 1–1000 nm; polymeric, lipid (SLN), metallic. <b>Monoclonal antibodies</b>: targeted therapy (trastuzumab, rituximab); antibody–drug conjugates. <b>Phytosomes</b>: phospholipid complexes of plant extracts.</li>
+<li><b>Ocular delivery</b>: barriers — tear turnover, nasolacrimal drainage, corneal epithelium. Conventional drops have low bioavailability (&lt; 5%). Approaches: viscosity enhancers, in-situ gels, ocular inserts (ocuserts — pilocarpine), nanoparticles.</li>
+<li><b>Intrauterine devices (IUDs)</b>: copper-releasing (Cu-T) and hormone-releasing (levonorgestrel IUD) for contraception; long-acting.</li>
+</ul>
+
+<div class="callout co-rev"><b class="lbl">Quick revision</b>
+<ul>
+<li>Passive diffusion is the main absorption mechanism; active transport needs energy and is saturable.</li>
+<li>V<sub>d</sub> = Dose/C<sub>0</sub>; Cl = K<sub>E</sub> V<sub>d</sub>; t<sub>1/2</sub> = 0.693/K<sub>E</sub>.</li>
+<li>Bioequivalence: 90% CI within 80–125%.</li>
+<li>Steady state reached in about 4–5 half-lives.</li>
+<li>Phenytoin, ethanol: nonlinear kinetics.</li>
+<li>Liposomes = phospholipids; niosomes = non-ionic surfactants.</li>
+</ul>
+</div>
+<div class="callout co-trap"><b class="lbl">Common traps</b>
+<ul>
+<li>Loading dose depends on V<sub>d</sub>; maintenance dose depends on clearance.</li>
+<li>In flip-flop kinetics the terminal slope reflects the absorption rate, not elimination.</li>
+<li>Alkalinising urine increases excretion of acidic drugs such as phenobarbitone.</li>
+</ul>
+</div>
+
+</div></details>
+</div></details>
+<details class="topic" id="4-pharmaceutical-engineering-dispensing"><summary><span>4. Pharmaceutical Engineering &amp; Dispensing</span></summary><div class="body">
+
+<details class="part" id="4-1-fluid-flow"><summary>4.1 Fluid flow</summary><div class="pb">
+<ul>
+<li>Manometers: simple (U-tube), differential, inclined; measure pressure difference.</li>
+<li><b>Reynolds number</b> Re = D v ρ / η. Re &lt; 2000: laminar flow; 2000–4000: transitional; &gt; 4000: turbulent flow.</li>
+<li><b>Bernoulli's theorem</b>: total energy per unit mass (pressure + kinetic + potential) is constant along a streamline for an ideal fluid. Applications: orifice meter, venturi meter, pitot tube.</li>
+<li>Flow measurement: orifice meter, venturi meter (measures velocity/flow by pressure drop), pitot tube (measures point velocity), rotameter (variable area meter, float rises in tapered tube).</li>
+</ul>
+
+</div></details>
+<details class="part" id="4-2-size-reduction-and-size-separation"><summary>4.2 Size reduction and size separation</summary><div class="pb">
+<ul>
+<li>Objectives: increase surface area (faster dissolution, better absorption), aid mixing, improve extraction. Mechanisms: cutting, compression, impact, attrition, combined impact and attrition.</li>
+<li>Laws: <b>Kick's law</b> (coarse grinding; energy ∝ log of size reduction ratio), <b>Rittinger's law</b> (fine grinding; energy ∝ new surface area), <b>Bond's law</b> (intermediate; work index).</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Mill</th><th>Principle</th><th>Use / note</th></tr>
+<tr><td>Hammer mill</td><td>Impact</td><td>Brittle materials; high-speed hammers</td></tr>
+<tr><td>Ball mill</td><td>Impact and attrition</td><td>Fine grinding; balls occupy about 30–50% of mill volume; critical speed</td></tr>
+<tr><td>Fluid energy mill (jet mill)</td><td>Impact and attrition by high-velocity air/gas</td><td>Ultrafine (micronising), heat-sensitive materials (cooling by expansion)</td></tr>
+<tr><td>Edge runner mill</td><td>Crushing and shearing</td><td>Heavy wheels on a bed</td></tr>
+<tr><td>End runner mill</td><td>Crushing and shearing</td><td>Mortar rotates, pestle stationary</td></tr>
+</table></div>
+<ul>
+<li>Factors affecting size reduction: hardness, toughness, moisture, stickiness, abrasiveness, softening temperature, material structure.</li>
+<li>Size separation: sieving (standard sieves numbered by number of meshes per linear inch/25.4 mm), cyclone separator, air separator, bag filter, elutriation tank.</li>
+<li>IP powder grades: coarse, moderately coarse, moderately fine, fine, very fine — defined by sieve numbers through which all or most particles pass.</li>
+</ul>
+
+</div></details>
+<details class="part" id="4-3-heat-transfer-evaporation-and-distillation"><summary>4.3 Heat transfer, evaporation and distillation</summary><div class="pb">
+<ul>
+<li>Heat transfer mechanisms: conduction (through solids; <b>Fourier's law</b> q = k A ΔT/Δx), convection (through fluids), radiation (electromagnetic waves; Stefan–Boltzmann law).</li>
+<li>Heat interchangers/exchangers: double-pipe, shell-and-tube.</li>
+<li>Evaporation: removal of solvent as vapour to concentrate a solution. Factors: temperature, surface area, agitation, vapour pressure over liquid, viscosity, film formation. Difference from drying: evaporation gives a concentrated liquid, drying gives a dry solid.</li>
+<li>Evaporators: steam-jacketed kettle (open pan), horizontal tube evaporator, vertical tube (short tube) evaporator, climbing film evaporator, falling film evaporator, forced circulation evaporator, multiple-effect evaporator (vapour from one effect heats the next; improves steam economy).</li>
+<li>Distillation: simple (differential) distillation; flash distillation; fractional distillation (with rectifying column) for miscible liquids with close boiling points; distillation under reduced pressure (vacuum) for heat-sensitive liquids; steam distillation for immiscible liquids and volatile oils; molecular distillation (short path, high vacuum) for vitamins and oils.</li>
+</ul>
+
+</div></details>
+<details class="part" id="4-4-drying-and-mixing"><summary>4.4 Drying and mixing</summary><div class="pb">
+<ul>
+<li>Drying: removal of liquid (usually water) from solids by vaporisation. Equilibrium moisture content (EMC): moisture in solid in equilibrium with surrounding air. Free moisture = total moisture − EMC. Drying rate curve: constant-rate period followed by falling-rate period; critical moisture content is the point between them.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Dryer</th><th>Principle / use</th></tr>
+<tr><td>Tray dryer (hot air oven)</td><td>Hot air circulated over trays; batch; granules, crystals</td></tr>
+<tr><td>Drum dryer</td><td>Material dried as film on heated rotating drum; liquids, slurries</td></tr>
+<tr><td>Spray dryer</td><td>Liquid atomised into hot air; rapid drying; milk powder, detergents, extracts, spray-dried lactose</td></tr>
+<tr><td>Fluidised bed dryer (FBD)</td><td>Hot air suspends particles; fast, uniform; granules</td></tr>
+<tr><td>Vacuum dryer</td><td>Drying under reduced pressure; heat-sensitive materials</td></tr>
+<tr><td>Freeze dryer (lyophiliser)</td><td>Sublimation of ice under vacuum; heat-sensitive products, antibiotics, vaccines, proteins</td></tr>
+</table></div>
+<ul>
+<li>Mixing: solids — convective (bulk movement), shear, diffusive (random motion of particles); liquids — bulk transport, turbulent, laminar; semisolids — shear. Segregation (demixing) occurs when particles differ in size or density.</li>
+<li>Solid mixers: double-cone blender, twin-shell (V) blender, ribbon blender. Semisolid mixers: sigma-blade mixer, planetary mixer. Liquid mixers: propellers, turbines, paddles. Silverson emulsifier (rotor-stator) for emulsions and suspensions.</li>
+</ul>
+
+</div></details>
+<details class="part" id="4-5-filtration-and-centrifugation"><summary>4.5 Filtration and centrifugation</summary><div class="pb">
+<ul>
+<li>Filtration: separation of solids from fluids through a porous medium. Theory: Darcy's equation; rate depends on pressure difference, area, viscosity, cake and medium resistance. Kozeny–Carman equation relates permeability to bed properties.</li>
+<li>Factors: area, pressure drop, viscosity, particle size, cake resistance, temperature. <b>Filter aids</b> (kieselguhr, diatomite, perlite, talc) improve filtration by forming a porous cake. Filter media: filter paper, cloth, sintered glass, membranes.</li>
+<li>Filters: plate and frame filter press, filter leaf, rotary drum filter (continuous, vacuum), meta filter, cartridge filter, membrane filters (0.22 µm for sterilisation), sintered glass filter, Seitz filter (asbestos pad, older).</li>
+<li>Centrifugation: separation by centrifugal force. Perforated basket centrifuge (filtration), non-perforated basket centrifuge (sedimentation), semi-continuous centrifuge, supercentrifuge (high speed, separates emulsions and fine particles).</li>
+</ul>
+
+</div></details>
+<details class="part" id="4-6-materials-of-construction-and-corrosion"><summary>4.6 Materials of construction and corrosion</summary><div class="pb">
+<ul>
+<li>Requirements: inert, non-toxic, resistant to chemicals and cleaning agents, smooth, easy to clean, mechanically strong, economical.</li>
+<li>Ferrous metals: cast iron, stainless steel (304, 316 — most used; 316 contains molybdenum, better corrosion resistance). Non-ferrous: aluminium, copper, lead, nickel alloys. Non-metals: glass (borosilicate), plastics, rubber.</li>
+<li>Corrosion: deterioration of metal by chemical or electrochemical reaction. Types: uniform, galvanic (two dissimilar metals), pitting, stress corrosion, intergranular, erosion corrosion.</li>
+<li>Prevention: proper material selection, coatings (paint, galvanising, tinning), corrosion inhibitors, cathodic protection, design to avoid crevices.</li>
+</ul>
+
+</div></details>
+<details class="part" id="4-7-dispensing-prescriptions-posology-and-pharmaceutical-cal"><summary>4.7 Dispensing: prescriptions, posology and pharmaceutical calculations</summary><div class="pb">
+<ul>
+<li>Parts of a prescription: date; patient details; superscription (℞, "recipe" = take thou); inscription (names and quantities of ingredients); subscription (directions to the pharmacist); signatura/transcription (directions to the patient); prescriber's signature and registration number.</li>
+<li>Common Latin abbreviations: o.d. (once daily), b.d./b.i.d. (twice daily), t.d.s./t.i.d. (three times daily), q.i.d. (four times daily), h.s. (at bedtime), p.c. (after meals), a.c. (before meals), p.r.n. (when required), stat (immediately), s.o.s.</li>
+<li><b>Posology</b>: study of dosage. Factors: age, body weight, body surface area, sex, route, disease state, tolerance.</li>
+<div class="formula">Young's rule (child dose) = [Age (years) / (Age + 12)] × adult dose<br>Dilling's rule = [Age (years) / 20] × adult dose<br>Clark's rule = [Weight (lb) / 150] × adult dose<br>BSA rule = [BSA of child (m²) / 1.73] × adult dose</div>
+<li>Percentage solutions: % w/v = g per 100 mL; % w/w = g per 100 g; % v/v = mL per 100 mL.</li>
+<li><b>Alligation</b>: method to calculate proportions when mixing two strengths to get an intermediate strength. Alligation medial: average strength of a mixture. Alligation alternate: relative amounts of each.</li>
+<li><b>Proof spirit</b>: in India/UK, proof spirit is 57.1% v/v alcohol; over proof (O.P.) and under proof (U.P.) express strength relative to it. Alcohol (95%) is about 66° O.P.</li>
+<li>Isotonicity calculations: based on freezing-point depression (0.52 °C) and molecular weight, or sodium chloride equivalents.</li>
+<li>Weights and measures: metric (gram, litre), imperial (grain, ounce, pint, gallon). 1 grain = 64.8 mg; 1 ounce (avoirdupois) = 28.35 g.</li>
+</ul>
+
+</div></details>
+<details class="part" id="4-8-pharmaceutical-incompatibilities"><summary>4.8 Pharmaceutical incompatibilities</summary><div class="pb">
+<div class="tw"><table>
+<tr><th>Type</th><th>Description</th><th>Examples</th></tr>
+<tr><td>Physical</td><td>Change in appearance without chemical change: insolubility, immiscibility, liquefaction, precipitation</td><td>Oils and water immiscible; eutectic mixtures (camphor + menthol) liquefy; resins precipitated from tinctures by water</td></tr>
+<tr><td>Chemical</td><td>Chemical reaction: precipitation, effervescence, colour change, oxidation, hydrolysis</td><td>Alkaloidal salts with alkaline substances precipitate free alkaloid; sodium salicylate with acids precipitates salicylic acid; effervescence of carbonates with acids</td></tr>
+<tr><td>Therapeutic</td><td>Undesirable pharmacological effect due to drug interaction or prescribing error</td><td>Tetracycline with antacids/milk (reduced absorption); MAO inhibitors with sympathomimetics</td></tr>
+</table></div>
+<ul>
+<li>Correction: change order of mixing, add suspending agent or emulsifier, change solvent, dispense separately, consult prescriber.</li>
+</ul>
+
+</div></details>
+<details class="part" id="4-9-industrial-pharmacy-scale-up-technology-transfer-and-reg"><summary>4.9 Industrial pharmacy: scale-up, technology transfer and regulatory affairs</summary><div class="pb">
+<ul>
+<li><b>Pilot plant</b>: intermediate scale between laboratory and production; used to study scale-up, optimise process, produce batches for stability and clinical trials. Considerations: personnel, space, equipment, raw materials, documentation. SUPAC guidelines: scale-up and post-approval changes.</li>
+<li><b>Technology transfer</b>: transfer of process knowledge from R&amp;D to production or between sites. WHO guidance; documents — technology transfer protocol, report, confidentiality agreement, licensing agreement, MoU. Technology transfer agencies in India include NRDC.</li>
+<li>Regulatory affairs: regulatory authorities — CDSCO (Central Drugs Standard Control Organization) headed by the Drugs Controller General of India (DCGI); US FDA; EMA. Certificate of Pharmaceutical Product (COPP) issued under the WHO certification scheme.</li>
+<li>Drug development: discovery → preclinical (pharmacology, toxicology) → IND application → clinical trials → NDA → approval → post-marketing surveillance. Investigator's Brochure: summary of clinical and non-clinical data on the investigational product given to investigators.</li>
+</ul>
+
+<div class="callout co-rev"><b class="lbl">Quick revision</b>
+<ul>
+<li>Reynolds number &lt; 2000 laminar, &gt; 4000 turbulent.</li>
+<li>Fluid energy mill: micronising, heat-sensitive materials. Freeze dryer: sublimation.</li>
+<li>Multiple-effect evaporator improves steam economy.</li>
+<li>Kick's law — coarse; Rittinger's law — fine.</li>
+<li>Young's rule: age/(age + 12) × adult dose.</li>
+<li>Physical incompatibility: no chemical change; chemical: reaction occurs; therapeutic: unwanted effect.</li>
+</ul>
+</div>
+
+</div></details>
+</div></details>
+<p class="crumb"><a href="../notes.html">← All notes</a> · <a class="practice" href="../practice.html?topic=pharmaceutics-biopharmaceutics">Practise this topic →</a></p>
+</main>
+<footer>Independent practice material. Not affiliated with or endorsed by NBEMS, NIPER, NTA, PCI, AICTE or the Government of India. GPAT and NIPER JEE are named only to identify the exams. Always check the latest official information bulletin.<br lang="mr">ही स्वतंत्र सराव सामग्री आहे. NBEMS, NIPER, NTA, PCI, AICTE किंवा भारत सरकारशी संबंधित अथवा त्यांच्याकडून मान्यताप्राप्त नाही.</footer>
+<script>(function(){
+var topics=[].slice.call(document.querySelectorAll('details.topic'));
+var parts=[].slice.call(document.querySelectorAll('details.part'));
+document.getElementById('expandAll').onclick=function(){topics.concat(parts).forEach(function(x){x.open=true})};
+document.getElementById('collapseAll').onclick=function(){topics.concat(parts).forEach(function(x){x.open=false})};
+var box=document.getElementById('noteSearch'),cnt=document.getElementById('searchCount');
+function txt(el){return (el.textContent||'').toLowerCase()}
+function run(){
+ var q=box.value.trim().toLowerCase();
+ if(!q){topics.forEach(function(t){t.classList.remove('hidden');t.open=false});parts.forEach(function(p){p.classList.remove('hidden');p.open=false});cnt.textContent='';return}
+ var hits=0;
+ topics.forEach(function(t){
+  var tt=txt(t.querySelector('summary'));
+  var ps=[].slice.call(t.querySelectorAll('details.part'));
+  var tm=tt.indexOf(q)>=0, any=tm;
+  ps.forEach(function(p){
+   var pm=txt(p).indexOf(q)>=0;
+   var m=tm||pm;
+   p.classList.toggle('hidden',!m);p.open=m;if(pm&&!tm){hits++}
+   if(m)any=true;
+  });
+  if(tm)hits++;
+  if(!ps.length&&txt(t).indexOf(q)>=0)any=true;
+  t.classList.toggle('hidden',!any);t.open=any;
+ });
+ cnt.textContent=hits?hits+' matching section'+(hits>1?'s':''):'No matching section';
+}
+box.addEventListener('input',run);
+function openHash(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var p=el;while(p){if(p.tagName==='DETAILS')p.open=true;p=p.parentElement}el.scrollIntoView()}
+window.addEventListener('hashchange',openHash);openHash();
+})();</script>
+<script id="theme-toggle-script">(function(){
+var root=document.documentElement,b=document.getElementById('themeToggle');
+function apply(t){
+ t=t==='dark'?'dark':'light';
+ root.setAttribute('data-theme',t);root.style.colorScheme=t;
+ var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t);
+ var label=t==='dark'?'Switch to light mode':'Switch to dark mode';
+ b.setAttribute('aria-label',label);b.setAttribute('title',label);
+}
+function saved(){try{return localStorage.getItem('mpsc_hub_theme')==='dark'?'dark':'light'}catch(e){return root.getAttribute('data-theme')||'light'}}
+apply(root.getAttribute('data-theme'));
+b.addEventListener('click',function(){
+ var t=root.getAttribute('data-theme')==='dark'?'light':'dark';
+ apply(t);try{localStorage.setItem('mpsc_hub_theme',t)}catch(e){}
+});
+window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key===null)apply(e.newValue)});
+window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
+})();</script>
+</body>
+</html>

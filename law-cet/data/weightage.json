@@ -1,0 +1,275 @@
+{
+  "exam": "MH Law CET 2027 (LLB 3-Year & LLB 5-Year)",
+  "examMr": "एमएच लॉ सीईटी २०२७ (३ वर्षे व ५ वर्षे एलएलबी)",
+  "conductingBody": "State Common Entrance Test Cell, Government of Maharashtra (CET Cell)",
+  "lastVerifiedIST": "2026-12-31 23:55 IST",
+  "language": "Bilingual (English & Marathi)",
+  "officialPattern": {
+    "markingSchemeNotice": "No.HED-1124/C.R.32/Public Notice/141/2025 dated 28 Jan 2025 (reduced total from 150 to 120 marks from AY 2025-26 onwards)",
+    "negativeMarking": "None (0 marks deducted for wrong or unattempted questions)",
+    "durationMinutes": 120,
+    "totalQuestions": 120,
+    "totalMarks": 120,
+    "mode": "Online Computer-Based Test (CBT), 4 options per MCQ",
+    "mediums": [
+      "English",
+      "Marathi"
+    ],
+    "tentativeDates2027": {
+      "llb5yrAttempt1": "28–29 March 2027",
+      "llb5yrAttempt2": "24 May 2027 (better percentile considered)",
+      "llb3yr": "4–5 May 2027 (single attempt)"
+    },
+    "llb3yr": [
+      {
+        "id": "legal",
+        "name": "Legal Aptitude & Legal Reasoning",
+        "nameMr": "विधी अभियोग्यता व कायदेशीर तर्कशास्त्र",
+        "questions": 24,
+        "marks": 24,
+        "sharePct": 20
+      },
+      {
+        "id": "gk-ca",
+        "name": "General Knowledge with Current Affairs",
+        "nameMr": "सामान्य ज्ञान व चालू घडामोडी",
+        "questions": 32,
+        "marks": 32,
+        "sharePct": 26.7
+      },
+      {
+        "id": "reasoning",
+        "name": "Logical & Analytical Reasoning",
+        "nameMr": "तार्किक व विश्लेषणात्मक बुद्धिमत्ता",
+        "questions": 24,
+        "marks": 24,
+        "sharePct": 20
+      },
+      {
+        "id": "english",
+        "name": "English",
+        "nameMr": "इंग्रजी",
+        "questions": 40,
+        "marks": 40,
+        "sharePct": 33.3
+      }
+    ],
+    "llb5yr": [
+      {
+        "id": "legal",
+        "name": "Legal Aptitude & Legal Reasoning",
+        "nameMr": "विधी अभियोग्यता व कायदेशीर तर्कशास्त्र",
+        "questions": 32,
+        "marks": 32,
+        "sharePct": 26.7
+      },
+      {
+        "id": "gk-ca",
+        "name": "General Knowledge with Current Affairs",
+        "nameMr": "सामान्य ज्ञान व चालू घडामोडी",
+        "questions": 24,
+        "marks": 24,
+        "sharePct": 20
+      },
+      {
+        "id": "reasoning",
+        "name": "Logical & Analytical Reasoning",
+        "nameMr": "तार्किक व विश्लेषणात्मक बुद्धिमत्ता",
+        "questions": 32,
+        "marks": 32,
+        "sharePct": 26.7
+      },
+      {
+        "id": "english",
+        "name": "English",
+        "nameMr": "इंग्रजी",
+        "questions": 24,
+        "marks": 24,
+        "sharePct": 20
+      },
+      {
+        "id": "maths",
+        "name": "Basic Mathematics (Mathematical Aptitude)",
+        "nameMr": "मूलभूत गणित (गणितीय अभियोग्यता)",
+        "questions": 8,
+        "marks": 8,
+        "sharePct": 6.7
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "State CET Cell Public Notice — Change in Marking Scheme of LLB 3 Yrs & LLB 5 Yrs CET (28 Jan 2025)",
+      "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/Public-Notice_Change-in-Marking-Scheme-LLB-3-5-_2025.pdf"
+    },
+    {
+      "title": "State CET Cell Information Brochure — MAH-LL.B. 5 Year CET 2026-27 (Official Syllabus & Pattern)",
+      "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/Final_CET-IB-LLB-5-Yrs_2026.pdf"
+    },
+    {
+      "title": "State CET Cell Information Brochure — MAH-LL.B. 3 Year CET 2026-27 (Official Syllabus & Pattern)",
+      "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/CET-IB-3-Years-LLB-_2026.pdf"
+    },
+    {
+      "title": "State CET Cell Official Portal",
+      "url": "https://cetcell.mahacet.org/"
+    }
+  ],
+  "heldOut": {
+    "exam": "MAH-LL.B. 3-Year & 5-Year CET 2026",
+    "note": "CET Cell conducts MH Law CET as CBT and does not publish public PDF question papers. Official 2019–2025 syllabus specifications and historical topic frequency trends were used for weightage; the 2026 exam cycle is held out and no 2026 candidate-sheet questions were read while authoring this bank.",
+    "status": "Held out for independent coverage backtest"
+  },
+  "subtopicWeightage": {
+    "legal": [
+      {
+        "sub": "Principle & Fact Reasoning (Contracts, Torts, Crime, Constitution)",
+        "estSharePct": 35,
+        "highProb": true
+      },
+      {
+        "sub": "Constitutional Law, Fundamental Rights, Writs & Judiciary",
+        "estSharePct": 24,
+        "highProb": true
+      },
+      {
+        "sub": "Criminal Law (BNS 2023 / IPC) & Law of Torts",
+        "estSharePct": 16,
+        "highProb": true
+      },
+      {
+        "sub": "Legal Maxims & Latin Terms",
+        "estSharePct": 13,
+        "highProb": true
+      },
+      {
+        "sub": "Landmark Supreme Court Judgments, Family Law, IPR & General Legal GK",
+        "estSharePct": 12,
+        "highProb": false
+      }
+    ],
+    "gk-ca": [
+      {
+        "sub": "Current Affairs (Past 1 Year: 2025–2026 National, Legal, Maharashtra, Awards, Sports)",
+        "estSharePct": 28,
+        "highProb": true
+      },
+      {
+        "sub": "Indian Polity & Governance",
+        "estSharePct": 18,
+        "highProb": true
+      },
+      {
+        "sub": "Indian & Maharashtra History",
+        "estSharePct": 18,
+        "highProb": true
+      },
+      {
+        "sub": "Indian & Maharashtra Geography",
+        "estSharePct": 14,
+        "highProb": false
+      },
+      {
+        "sub": "Economics & Banking Basics",
+        "estSharePct": 11,
+        "highProb": false
+      },
+      {
+        "sub": "General Science, Environment & Static GK",
+        "estSharePct": 11,
+        "highProb": false
+      }
+    ],
+    "reasoning": [
+      {
+        "sub": "Statement, Assumptions, Conclusions & Arguments",
+        "estSharePct": 24,
+        "highProb": true
+      },
+      {
+        "sub": "Syllogisms & Deductive Logic",
+        "estSharePct": 16,
+        "highProb": true
+      },
+      {
+        "sub": "Seating Arrangements, Ranking & Puzzles",
+        "estSharePct": 15,
+        "highProb": true
+      },
+      {
+        "sub": "Number & Letter Series",
+        "estSharePct": 12,
+        "highProb": true
+      },
+      {
+        "sub": "Coding-Decoding & Analogies",
+        "estSharePct": 14,
+        "highProb": false
+      },
+      {
+        "sub": "Blood Relations & Direction Sense",
+        "estSharePct": 13,
+        "highProb": true
+      },
+      {
+        "sub": "Clocks, Calendars & Odd One Out",
+        "estSharePct": 6,
+        "highProb": false
+      }
+    ],
+    "english": [
+      {
+        "sub": "Vocabulary (Synonyms, Antonyms, One-Word Substitution)",
+        "estSharePct": 26,
+        "highProb": true
+      },
+      {
+        "sub": "Grammar (Error Spotting, Tenses, Prepositions, Sentence Correction)",
+        "estSharePct": 24,
+        "highProb": true
+      },
+      {
+        "sub": "Reading Comprehension",
+        "estSharePct": 18,
+        "highProb": true
+      },
+      {
+        "sub": "Idioms, Phrases & Legal/Foreign Terms",
+        "estSharePct": 14,
+        "highProb": true
+      },
+      {
+        "sub": "Fill in the Blanks, Para-jumbles, Active-Passive & Speech",
+        "estSharePct": 18,
+        "highProb": false
+      }
+    ],
+    "maths": [
+      {
+        "sub": "Percentages, Profit & Loss, Discount",
+        "estSharePct": 26,
+        "highProb": true
+      },
+      {
+        "sub": "Ratio, Proportion, Partnership & Averages",
+        "estSharePct": 22,
+        "highProb": true
+      },
+      {
+        "sub": "Simple & Compound Interest",
+        "estSharePct": 14,
+        "highProb": true
+      },
+      {
+        "sub": "Time & Work, Time-Speed-Distance",
+        "estSharePct": 18,
+        "highProb": true
+      },
+      {
+        "sub": "Number System, HCF-LCM, Basic Algebra, Mensuration & Probability",
+        "estSharePct": 20,
+        "highProb": false
+      }
+    ]
+  }
+}

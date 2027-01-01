@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Pharmacognosy & Phytochemistry Notes · GPAT &amp; NIPER JEE</title>
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
+<style>
+
+:root{--navy:#12355b;--navy2:#1d4e89;--saffron:#f28c28;--bg:#f3f5f9;--card:#fff;--line:#e2e8f0;--txt:#0f172a;--mut:#526077;
+--green:#15803d;--greenbg:#dcfce7;--red:#b91c1c;--redbg:#fee2e2;--blue:#1d4ed8;--bluebg:#dbeafe;--amber:#b45309;--amberbg:#fef3c7;
+--soft:#f8fafc;--r:14px;--sh:0 1px 3px rgba(15,23,42,.08),0 1px 2px rgba(15,23,42,.04)}
+:root[data-theme="dark"]{--navy:#cfe0ff;--navy2:#1d4e89;--bg:#0f1420;--card:#182032;--line:#2b3650;--txt:#e7ebf5;--mut:#9aa4ba;
+--green:#4ade80;--greenbg:#14331f;--red:#f87171;--redbg:#3b1717;--blue:#8aafff;--bluebg:#1c2c52;--amber:#fbbf24;--amberbg:#3a2c0c;--soft:#1d2638;--sh:none}
+:root{color-scheme:light}:root[data-theme="dark"]{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;max-width:100%;overflow-x:clip}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;background:var(--bg);color:var(--txt);font-size:16px;line-height:1.55;-webkit-text-size-adjust:100%}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+a{color:var(--blue)}
+img,table{max-width:100%}
+.wrap{max-width:820px;margin:0 auto;padding:0 14px}
+header.top{background:linear-gradient(135deg,#12355b,#1d4e89);color:#fff;padding:14px 0 14px}
+header.top h1{font-size:20px;margin:0;line-height:1.3}
+header.top .sub{font-size:13.5px;opacity:.9;margin-top:3px}
+.toprow{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.toprow .tt{flex:1;min-width:0}
+.back{display:inline-flex;align-items:center;min-height:44px;color:#fff;text-decoration:none;font-size:14px;font-weight:600;margin-bottom:2px}
+nav.tabs{display:flex;flex-wrap:wrap;gap:6px;padding:8px 0 0;margin-top:6px}
+nav.tabs::-webkit-scrollbar{display:none}
+nav.tabs a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:40px;padding:4px 12px;border-radius:999px;background:rgba(255,255,255,.14);color:#fff;text-decoration:none;font-size:13.5px;font-weight:600;white-space:nowrap}
+nav.tabs a[aria-current="page"]{background:#fff;color:#12355b}
+#themeToggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:44px;min-width:84px;padding:5px 12px;border:1px solid rgba(255,255,255,.55);border-radius:999px;background:rgba(255,255,255,.14);color:#fff;font-size:13.5px;font-weight:600;white-space:nowrap;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#themeToggle:focus-visible{outline:3px solid #fbbf24;outline-offset:2px}
+#themeToggle .to-light{display:none}
+:root[data-theme="dark"] #themeToggle .to-light{display:inline}
+:root[data-theme="dark"] #themeToggle .to-dark{display:none}
+main{padding:16px 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--sh);margin:0 0 14px}
+.card h2{font-size:18px;margin:0 0 6px}
+.card h3{font-size:16px;margin:12px 0 4px}
+.muted{color:var(--mut)}
+.small{font-size:13.5px}
+p{margin:6px 0}
+ul,ol{margin:6px 0;padding-left:20px}
+li{margin:3px 0}
+.grid{display:grid;gap:12px}
+a.tile{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;color:inherit;text-decoration:none;box-shadow:var(--sh)}
+a.tile:hover,a.tile:focus-visible{border-color:var(--blue);outline:none}
+.badge{display:inline-block;background:var(--bluebg);color:var(--blue);font-weight:600;font-size:12.5px;border-radius:999px;padding:3px 10px;margin-bottom:6px}
+.tile h2{font-size:17px;margin:0 0 4px}
+.tile p{color:var(--mut);font-size:14.5px;margin:0 0 10px}
+.go{display:inline-flex;align-items:center;min-height:44px;background:#1d4e89;color:#fff;font-weight:600;border-radius:10px;padding:8px 16px;font-size:14.5px}
+:root[data-theme="dark"] .go{background:#2b5aa8}
+table{border-collapse:collapse;width:100%;font-size:14.5px;margin:8px 0}
+th,td{border:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{background:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--line);background:var(--card);border-radius:10px;min-height:44px;padding:6px 14px;font-weight:600;font-size:14.5px;text-decoration:none;color:var(--txt)}
+.btn.primary{background:#1d4e89;border-color:#1d4e89;color:#fff}
+.btn.accent{background:var(--saffron);border-color:var(--saffron);color:#1b2333}
+.btn.danger{color:var(--red);border-color:var(--red)}
+.btn:disabled{opacity:.5;cursor:default}
+.btnrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:2px 0 6px}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:0 0 auto;border:1px solid var(--line);background:var(--card);border-radius:999px;min-height:44px;padding:6px 14px;font-size:14px;font-weight:600;white-space:nowrap}
+.chips button[aria-pressed="true"]{background:#1d4e89;border-color:#1d4e89;color:#fff}
+.sticky{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:var(--sh)}
+.sticky .wrap{padding-top:8px;padding-bottom:8px}
+.scorebar{display:flex;gap:6px;align-items:stretch;flex-wrap:wrap}
+.pill{flex:1 1 0;min-width:58px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:3px 6px;text-align:center}
+.pill b{display:block;font-size:15px;line-height:1.25}
+.pill span{font-size:11px;color:var(--mut);white-space:nowrap}
+.pill.ok b{color:var(--green)} .pill.bad b{color:var(--red)} .pill.sc b{color:var(--amber)}
+.q{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;margin:0 0 12px;box-shadow:var(--sh)}
+.q .qh{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;color:var(--mut);font-weight:600;margin-bottom:4px}
+.q .qt{font-weight:600;margin:0 0 10px;white-space:pre-line}
+.opts{display:grid;gap:8px}
+.opt{display:flex;align-items:flex-start;gap:10px;width:100%;text-align:left;border:1px solid var(--line);background:var(--soft);border-radius:10px;min-height:46px;padding:9px 10px;font-size:15px;line-height:1.4}
+.opt .k{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:var(--line);font-weight:700;font-size:13px}
+.opt.correct{background:var(--greenbg);border-color:var(--green)}
+.opt.wrong{background:var(--redbg);border-color:var(--red)}
+.opt.chosen{background:var(--bluebg);border-color:var(--blue)}
+.opt.correct .k{background:var(--green);color:var(--card)}
+.opt.wrong .k{background:var(--red);color:var(--card)}
+.opt:disabled{cursor:default;opacity:1}
+.qfoot{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.expl{margin-top:10px;background:var(--soft);border-left:4px solid var(--blue);border-radius:8px;padding:8px 10px;font-size:14.5px}
+.tag{font-size:12.5px;font-weight:700;border-radius:999px;padding:2px 9px}
+.tag.ok{background:var(--greenbg);color:var(--green)} .tag.bad{background:var(--redbg);color:var(--red)}
+details.sub{background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin:0 0 10px;box-shadow:var(--sh)}
+details.sub>summary{cursor:pointer;list-style:none;padding:14px 16px;font-weight:700;font-size:16px;min-height:48px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::after{content:"▾";color:var(--mut)}
+details.sub[open]>summary::after{content:"▴"}
+details.sub>summary small{display:block;font-weight:500;color:var(--mut);font-size:13px}
+details.sub .body{padding:0 16px 14px}
+details.sub h3{font-size:15.5px;margin:12px 0 4px;color:var(--navy)}
+.note{background:var(--amberbg);border:1px solid var(--amber);border-radius:10px;padding:10px 12px;font-size:14px;margin:8px 0}
+.ok-link{color:var(--green);font-weight:700}
+.nolink{color:var(--mut);font-weight:600}
+footer{color:var(--mut);font-size:13px;text-align:center;padding:18px 14px 28px}
+.hidden{display:none!important}
+.timer{font-variant-numeric:tabular-nums;font-weight:700}
+input[type=search]{width:100%;min-height:44px;border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--card)}
+.navgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px;margin-top:8px}
+.navgrid button{min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--card);font-size:13.5px;font-weight:600;padding:0}
+.navgrid button.ans{background:var(--bluebg);border-color:var(--blue)}
+.navgrid button.cur{outline:2px solid var(--saffron)}
+.pager{display:flex;gap:8px;justify-content:space-between;margin:10px 0}
+.pager .btn{flex:1}
+@media (min-width:640px){.grid.two{grid-template-columns:1fr 1fr}}
+@media print{#themeToggle{display:none!important}}
+
+
+.toc{list-style:none;padding:0;margin:8px 0}
+.toc li{margin:0 0 8px}
+.toc a.t{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;color:inherit;text-decoration:none;box-shadow:var(--sh)}
+.toc a.t b{display:block;font-size:16px;color:var(--navy)}
+.toc a.t span{display:block;color:var(--mut);font-size:13.5px;margin-top:2px}
+.toc .subs{margin:4px 0 0 6px;padding:0;list-style:none;font-size:14px}
+.toc .subs li{margin:2px 0}
+details.topic{background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin:0 0 12px;box-shadow:var(--sh)}
+details.topic>summary{cursor:pointer;list-style:none;padding:14px 16px;font-weight:700;font-size:17px;min-height:48px;display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--navy)}
+details.topic>summary::-webkit-details-marker{display:none}
+details.topic>summary::after{content:"▾";color:var(--mut)}
+details.topic[open]>summary::after{content:"▴"}
+details.topic>summary small{display:block;font-weight:500;color:var(--mut);font-size:13px}
+details.topic>.body{padding:0 12px 12px}
+details.part{border:1px solid var(--line);border-radius:10px;margin:8px 0;background:var(--soft)}
+details.part>summary{cursor:pointer;padding:10px 12px;font-weight:600;font-size:15.5px;min-height:44px}
+details.part>.pb{padding:0 12px 10px}
+.callout{border-radius:10px;padding:8px 12px;margin:10px 0;font-size:14.5px;border:1px solid var(--line)}
+.callout b.lbl{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.03em;margin-bottom:2px}
+.callout ul{margin:4px 0;padding-left:18px}
+.co-rev{background:var(--greenbg);border-color:var(--green)} .co-rev b.lbl{color:var(--green)}
+.co-trap{background:var(--redbg);border-color:var(--red)} .co-trap b.lbl{color:var(--red)}
+.co-mnem{background:var(--amberbg);border-color:var(--amber)} .co-mnem b.lbl{color:var(--amber)}
+.co-faq{background:var(--bluebg);border-color:var(--blue)} .co-faq b.lbl{color:var(--blue)}
+.formula{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--soft);border:1px dashed var(--line);border-radius:8px;padding:6px 10px;margin:6px 0;font-size:14.5px;overflow-x:auto}
+.practice{display:inline-flex;align-items:center;min-height:44px;background:#1d4e89;color:#fff!important;font-weight:600;border-radius:10px;padding:8px 14px;font-size:14.5px;text-decoration:none;margin:4px 0 8px}
+:root[data-theme="dark"] .practice{background:#2b5aa8}
+.tw{overflow-x:auto}
+mark{background:var(--amberbg);color:inherit;padding:0 2px;border-radius:3px}
+.searchrow{margin:8px 0}
+#searchCount{font-size:13.5px;color:var(--mut);margin:4px 0}
+.crumb{font-size:14px;margin:0 0 8px}
+h4{font-size:15px;margin:10px 0 4px}
+
+</style>
+<link rel="stylesheet" href="../../assets/exam-site.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="es" data-es-page="notes">
+<!-- es:chrome start -->
+<div class="es-top"><div class="es-bar">
+<a class="es-brand" href="../index.html"><span class="es-mark" aria-hidden="true">GP</span><span class="es-brand-text"><span class="es-title">GPAT + NIPER JEE 2027 Prep</span><span class="es-sub" lang="mr">GPAT व NIPER JEE</span></span></a>
+<div class="es-actions"><a class="es-all" href="../../all-exams/index.html">All Exams</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark">Dark</span><span class="to-light">Light</span></button></div>
+</div></div>
+<nav class="es-tabs" aria-label="Site sections"><div class="es-tabs-in"><a href="../index.html">Home</a><a href="../practice.html">Practice</a><a href="../model-papers.html">Model Papers</a><a href="../pyq.html">Previous Papers</a><a href="../notes.html" aria-current="page">Notes</a><a href="../planner.html">Planner</a></div></nav>
+<nav class="es-crumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep" aria-hidden="true">›</span><a href="../notes.html">Notes</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">GPAT Notes</span></nav>
+<!-- es:chrome end -->
+<div class="sample-strip"><div class="sample-strip-in"><strong>505 sample questions</strong><span>Full bank: 8,030 questions</span></div></div>
+<header class="top"><div class="wrap">
+<div class="toprow"><div class="tt"><h1>GPAT Notes</h1><div class="sub">Pharmacognosy & Phytochemistry</div></div>
+</div>
+<nav class="tabs" aria-label="GPAT pages"><a href="../index.html">Home</a><a href="../notes.html" aria-current="page">Notes</a><a href="../practice.html">Practice MCQs</a><a href="../planner.html">Study Planner</a><a href="../model-papers.html">Model Papers</a><a href="../past-papers.html">Past Papers</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumb"><a href="../notes.html">← All notes</a></p>
+<section class="card"><h2>Pharmacognosy &amp; Phytochemistry</h2>
+<p class="small muted">Alkaloids &amp; glycosides, volatile oils, tannins, resins, lipids &amp; carbohydrates, microscopy, cultivation, tissue culture &amp; biogenesis. About 10 of the 125 GPAT questions come from this area (indicative GPAT 2026 blueprint). Tap a heading to open it.</p>
+<a class="practice" href="../practice.html?topic=pharmacognosy-phytochemistry">Practise 54 sample questions on this topic →</a>
+<div class="searchrow"><input type="search" id="noteSearch" placeholder="Search in these notes (e.g. aspirin, HPLC, Schedule H)" aria-label="Search notes"></div>
+<div id="searchCount" aria-live="polite"></div>
+<div class="btnrow"><button type="button" class="btn" id="expandAll">Expand all</button><button type="button" class="btn" id="collapseAll">Collapse all</button></div>
+<details class="part"><summary>Contents of this page</summary><div class="pb"><ol class="toc"><li><a href="#1-alkaloids-glycosides">1. Alkaloids &amp; Glycosides</a><ul class="subs"><li><a href="#1-1-introduction-to-secondary-metabolites">1.1 Introduction to secondary metabolites</a></li><li><a href="#1-2-tropane-alkaloids-belladonna-and-related-drugs">1.2 Tropane alkaloids: Belladonna and related drugs</a></li><li><a href="#1-3-quinoline-and-isoquinoline-alkaloids-cinchona-opium-ipec">1.3 Quinoline and isoquinoline alkaloids: Cinchona, Opium, Ipecac</a></li><li><a href="#1-4-indole-alkaloids-rauwolfia-vinca-nux-vomica-ergot">1.4 Indole alkaloids: Rauwolfia, Vinca, Nux vomica, Ergot</a></li><li><a href="#1-5-pyridine-purine-steroidal-and-other-alkaloids">1.5 Pyridine, purine, steroidal and other alkaloids</a></li><li><a href="#1-6-glycosides-general">1.6 Glycosides: general</a></li><li><a href="#1-7-anthraquinone-glycosides">1.7 Anthraquinone glycosides</a></li><li><a href="#1-8-cardiac-glycosides">1.8 Cardiac glycosides</a></li><li><a href="#1-9-saponin-cyanogenetic-and-isothiocyanate-glycosides">1.9 Saponin, cyanogenetic and isothiocyanate glycosides</a></li><li><a href="#1-10-flavonoid-coumarin-and-other-glycosides">1.10 Flavonoid, coumarin and other glycosides</a></li></ul></li><li><a href="#2-volatile-oils-tannins-resins-lipids-carbohydrates">2. Volatile Oils, Tannins, Resins, Lipids &amp; Carbohydrates</a><ul class="subs"><li><a href="#2-1-volatile-oils-general">2.1 Volatile oils: general</a></li><li><a href="#2-2-volatile-oil-drugs">2.2 Volatile oil drugs</a></li><li><a href="#2-3-tannins">2.3 Tannins</a></li><li><a href="#2-4-resins-and-resin-combinations">2.4 Resins and resin combinations</a></li><li><a href="#2-5-lipids-fixed-oils-fats-and-waxes">2.5 Lipids: fixed oils, fats and waxes</a></li><li><a href="#2-6-carbohydrates-and-gums">2.6 Carbohydrates and gums</a></li><li><a href="#2-7-proteins-enzymes-fibres-and-other-natural-products">2.7 Proteins, enzymes, fibres and other natural products</a></li></ul></li><li><a href="#3-microscopy-cultivation-tissue-culture-biogenesis">3. Microscopy, Cultivation, Tissue Culture &amp; Biogenesis</a><ul class="subs"><li><a href="#3-1-pharmacognosy-definition-history-sources-and-classificat">3.1 Pharmacognosy: definition, history, sources and classification</a></li><li><a href="#3-2-adulteration-and-evaluation-of-crude-drugs">3.2 Adulteration and evaluation of crude drugs</a></li><li><a href="#3-3-quantitative-microscopy-and-leaf-constants">3.3 Quantitative microscopy and leaf constants</a></li><li><a href="#3-4-cultivation-collection-processing-and-storage">3.4 Cultivation, collection, processing and storage</a></li><li><a href="#3-5-plant-tissue-culture">3.5 Plant tissue culture</a></li><li><a href="#3-6-biogenesis-of-secondary-metabolites">3.6 Biogenesis of secondary metabolites</a></li><li><a href="#3-7-traditional-systems-of-medicine">3.7 Traditional systems of medicine</a></li><li><a href="#3-8-herbal-drug-technology">3.8 Herbal drug technology</a></li><li><a href="#3-9-isolation-industrial-production-and-analysis-of-phytocon">3.9 Isolation, industrial production and analysis of phytoconstituents</a></li></ul></li></ol></div></details>
+</section>
+<details class="topic" id="1-alkaloids-glycosides"><summary><span>1. Alkaloids &amp; Glycosides</span></summary><div class="body">
+
+<details class="part" id="1-1-introduction-to-secondary-metabolites"><summary>1.1 Introduction to secondary metabolites</summary><div class="pb">
+<ul>
+<li>Primary metabolites: needed for growth and life — carbohydrates, proteins, lipids, nucleic acids. Secondary metabolites: not directly needed for growth but often have biological activity — alkaloids, glycosides, volatile oils, tannins, resins, flavonoids, steroids.</li>
+<li><b>Alkaloids</b>: nitrogen-containing, basic organic compounds, mostly from plants, with marked physiological activity. Usually bitter. Names end in "-ine".</li>
+<li>Tests for alkaloids: <b>Mayer's reagent</b> (potassium mercuric iodide) — cream precipitate; <b>Dragendorff's reagent</b> (potassium bismuth iodide) — orange-red/brown precipitate; <b>Wagner's reagent</b> (iodine in potassium iodide) — reddish-brown precipitate; <b>Hager's reagent</b> (picric acid) — yellow precipitate.</li>
+<li>Classification by chemical structure: pyridine–piperidine, tropane, quinoline, isoquinoline, indole, imidazole, steroidal, purine (alkaloidal amines), diterpene.</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-2-tropane-alkaloids-belladonna-and-related-drugs"><summary>1.2 Tropane alkaloids: Belladonna and related drugs</summary><div class="pb">
+<div class="tw"><table>
+<tr><th>Drug</th><th>Biological source</th><th>Family</th><th>Main constituents</th><th>Uses</th></tr>
+<tr><td>Belladonna</td><td>Dried leaves and flowering tops of <i>Atropa belladonna</i></td><td>Solanaceae</td><td>Hyoscyamine, atropine (racemic)</td><td>Anticholinergic, antispasmodic, antidote to cholinesterase inhibitors</td></tr>
+<tr><td>Hyoscyamus (henbane)</td><td>Dried leaves and flowering tops of <i>Hyoscyamus niger</i></td><td>Solanaceae</td><td>Hyoscyamine, hyoscine</td><td>Antispasmodic, sedative</td></tr>
+<tr><td>Stramonium</td><td>Dried leaves and flowering tops of <i>Datura stramonium</i></td><td>Solanaceae</td><td>Hyoscyamine, hyoscine</td><td>Anticholinergic; formerly smoked for asthma</td></tr>
+<tr><td>Datura</td><td><i>Datura metel</i></td><td>Solanaceae</td><td>Hyoscine (scopolamine)</td><td>Source of hyoscine</td></tr>
+</table></div>
+<ul>
+<li>Tropane alkaloids are esters of tropic acid with tropine (atropine) or scopine (hyoscine).</li>
+<li><b>Vitali–Morin test</b>: tropane alkaloids treated with fuming nitric acid, evaporated, then alcoholic KOH → violet colour.</li>
+<li>Atropine: mydriatic, antispasmodic; antidote in organophosphate poisoning.</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-3-quinoline-and-isoquinoline-alkaloids-cinchona-opium-ipec"><summary>1.3 Quinoline and isoquinoline alkaloids: Cinchona, Opium, Ipecac</summary><div class="pb">
+<ul>
+<li><b>Cinchona</b>: dried bark of <i>Cinchona calisaya</i>, <i>C. officinalis</i>, <i>C. ledgeriana</i>, <i>C. succirubra</i> and hybrids; family Rubiaceae. Alkaloids: quinine, quinidine, cinchonine, cinchonidine. Uses: quinine — antimalarial; quinidine — antiarrhythmic. Tests: thalleioquin test (green with bromine water and ammonia); cinchona bark heated in a dry tube gives purple-red vapours.</li>
+<li><b>Opium</b>: dried latex from unripe capsules of <i>Papaver somniferum</i>; family Papaveraceae. Alkaloids: morphine (phenanthrene type), codeine, thebaine; benzylisoquinoline type — papaverine, noscapine. Uses: morphine — analgesic; codeine — antitussive; papaverine — smooth muscle relaxant; noscapine — antitussive. Tests: morphine gives deep reddish-orange with nitric acid; meconic acid in opium gives deep reddish-purple with ferric chloride.</li>
+<li><b>Ipecac</b>: dried roots and rhizomes of <i>Cephaelis ipecacuanha</i> (or <i>C. acuminata</i>); family Rubiaceae. Alkaloids: emetine, cephaeline. Uses: emetic, expectorant; emetine — amoebicide.</li>
+<li><b>Curare</b>: from <i>Chondrodendron tomentosum</i> (Menispermaceae); tubocurarine — skeletal muscle relaxant.</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-4-indole-alkaloids-rauwolfia-vinca-nux-vomica-ergot"><summary>1.4 Indole alkaloids: Rauwolfia, Vinca, Nux vomica, Ergot</summary><div class="pb">
+<ul>
+<li><b>Rauwolfia</b> (sarpagandha): dried roots of <i>Rauwolfia serpentina</i>; family Apocynaceae. Alkaloids: reserpine, rescinnamine, ajmaline, serpentine. Uses: reserpine — antihypertensive, tranquilliser; ajmaline — antiarrhythmic.</li>
+<li><b>Vinca</b>: dried whole plant of <i>Catharanthus roseus</i> (syn. <i>Vinca rosea</i>); family Apocynaceae. Alkaloids: vincristine, vinblastine (indole–indoline dimers). Uses: anticancer — vincristine in leukaemia, vinblastine in Hodgkin's lymphoma.</li>
+<li><b>Nux vomica</b>: dried ripe seeds of <i>Strychnos nux-vomica</i>; family Loganiaceae. Alkaloids: strychnine, brucine. Uses: bitter tonic, CNS stimulant (toxic). Test: strychnine gives violet colour with ammonium vanadate and sulphuric acid.</li>
+<li><b>Ergot</b>: sclerotium of the fungus <i>Claviceps purpurea</i> on rye; family Clavicipitaceae. Alkaloids: ergometrine (water-soluble), ergotamine, ergotoxine. Uses: ergometrine — postpartum haemorrhage; ergotamine — migraine. Test: Van Urk's reagent (p-dimethylaminobenzaldehyde) → blue.</li>
+<li><b>Physostigma</b> (calabar bean): <i>Physostigma venenosum</i>; physostigmine — cholinesterase inhibitor, glaucoma.</li>
+<li><b>Pilocarpus</b> (jaborandi): <i>Pilocarpus microphyllus</i> and related species; pilocarpine — imidazole alkaloid, glaucoma.</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-5-pyridine-purine-steroidal-and-other-alkaloids"><summary>1.5 Pyridine, purine, steroidal and other alkaloids</summary><div class="pb">
+<ul>
+<li><b>Tobacco</b>: <i>Nicotiana tabacum</i> (Solanaceae); nicotine — insecticide. <b>Lobelia</b>: <i>Lobelia inflata</i>; lobeline — respiratory stimulant.</li>
+<li><b>Areca nut</b>: <i>Areca catechu</i> (Arecaceae); arecoline — anthelmintic in veterinary use.</li>
+<li>Purine alkaloids: <b>caffeine</b> (tea — <i>Camellia sinensis</i>, Theaceae; coffee — <i>Coffea arabica</i>, Rubiaceae), <b>theophylline</b> (tea), <b>theobromine</b> (cocoa — <i>Theobroma cacao</i>, Malvaceae). Uses: CNS stimulant (caffeine), bronchodilator and diuretic (theophylline). Test: <b>murexide test</b> — purple colour with potassium chlorate and HCl followed by ammonia.</li>
+<li><b>Colchicum</b>: corm and seeds of <i>Colchicum autumnale</i> (Colchicaceae); colchicine — gout; induces polyploidy in plants.</li>
+<li><b>Aconite</b>: <i>Aconitum napellus</i>; aconitine — toxic. <b>Ephedra</b>: <i>Ephedra gerardiana</i> and others; ephedrine (alkaloidal amine) — bronchodilator. <b>Vasaka</b>: <i>Adhatoda vasica</i>; vasicine — expectorant, bronchodilator. <b>Ashwagandha</b>: <i>Withania somnifera</i>; withanolides (steroidal lactones) — adaptogen.</li>
+<li><b>Veratrum</b>, <b>Kurchi</b> (<i>Holarrhena antidysenterica</i>, conessine — amoebiasis), <b>Punarnava</b>.</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-6-glycosides-general"><summary>1.6 Glycosides: general</summary><div class="pb">
+<ul>
+<li>Glycosides: compounds that on hydrolysis give a sugar (glycone) and a non-sugar (aglycone or genin). The bond is a glycosidic linkage. α- and β-glycosides; most plant glycosides are β-glycosides, hydrolysed by emulsin.</li>
+<li>Classification by aglycone: anthraquinone, cardiac (steroidal), saponin, cyanogenetic, isothiocyanate, flavonoid, coumarin, phenolic, aldehyde.</li>
+<li>Classification by sugar: glucoside (glucose), rhamnoside, etc. By linkage: O-glycosides (most common), C-glycosides (e.g. aloin, cascaroside — resistant to acid hydrolysis), S-glycosides (isothiocyanate), N-glycosides (nucleosides).</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-7-anthraquinone-glycosides"><summary>1.7 Anthraquinone glycosides</summary><div class="pb">
+<div class="tw"><table>
+<tr><th>Drug</th><th>Biological source</th><th>Family</th><th>Constituents</th><th>Use</th></tr>
+<tr><td>Senna</td><td>Dried leaflets of <i>Cassia angustifolia</i> (Indian senna) and <i>Cassia acutifolia</i> (Alexandrian senna)</td><td>Leguminosae</td><td>Sennosides A, B, C, D</td><td>Stimulant laxative</td></tr>
+<tr><td>Cascara</td><td>Dried bark of <i>Rhamnus purshiana</i></td><td>Rhamnaceae</td><td>Cascarosides A–D</td><td>Laxative</td></tr>
+<tr><td>Rhubarb</td><td>Rhizomes of <i>Rheum palmatum</i>, <i>R. officinale</i></td><td>Polygonaceae</td><td>Rhein, emodin</td><td>Laxative, bitter</td></tr>
+<tr><td>Aloe</td><td>Dried juice of leaves of <i>Aloe barbadensis</i> (Curacao aloe), <i>Aloe ferox</i> (Cape aloe)</td><td>Liliaceae</td><td>Barbaloin (aloin), aloe-emodin</td><td>Laxative; aloe gel for skin</td></tr>
+</table></div>
+<ul>
+<li><b>Bornträger's test</b>: drug boiled with dilute acid, filtered, shaken with organic solvent (benzene/ether/chloroform), organic layer shaken with ammonia → pink to red colour in the ammonia layer (free anthraquinones). Modified Bornträger's test (with ferric chloride) for C-glycosides such as aloin.</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-8-cardiac-glycosides"><summary>1.8 Cardiac glycosides</summary><div class="pb">
+<ul>
+<li>Cardiac glycosides: steroidal aglycone with a lactone ring — five-membered unsaturated lactone (<b>cardenolides</b>: digitalis, strophanthus, oleander) or six-membered lactone (<b>bufadienolides</b>: squill). Sugar attached at C-3; OH at C-14 and C-3; the lactone ring and sugar are important for activity.</li>
+<li><b>Digitalis</b>: dried leaves of <i>Digitalis purpurea</i>; family Scrophulariaceae (now Plantaginaceae). Glycosides: purpurea glycoside A → digitoxin; purpurea glycoside B → gitoxin; purpurea glycoside C → gitaloxin. <i>Digitalis lanata</i>: lanatosides A, B, C; digoxin from lanatoside C. Use: congestive heart failure, atrial fibrillation.</li>
+<li>Tests: <b>Keller–Kiliani test</b> for deoxy sugars (digitoxose) — reddish-brown ring at the junction, bluish-green upper layer; <b>Legal's test</b> (sodium nitroprusside in pyridine + alkali) — pink/red for cardenolides; <b>Baljet test</b> (picric acid + alkali) — orange/yellow.</li>
+<li><b>Strophanthus</b>: seeds of <i>Strophanthus kombe</i> (Apocynaceae); strophanthin-K. <b>Squill</b>: <i>Urginea maritima</i> (Liliaceae); scillaren A, B (bufadienolides) — cardiotonic, expectorant. Indian squill: <i>Urginea indica</i>. <b>Thevetia</b>: <i>Thevetia peruviana</i>; <b>Oleander</b>: <i>Nerium oleander</i>.</li>
+<li><b>Arjuna</b>: bark of <i>Terminalia arjuna</i> (Combretaceae); arjunolic acid, arjunetin — cardiotonic in Ayurveda.</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-9-saponin-cyanogenetic-and-isothiocyanate-glycosides"><summary>1.9 Saponin, cyanogenetic and isothiocyanate glycosides</summary><div class="pb">
+<ul>
+<li><b>Saponins</b>: form froth with water; haemolyse red blood cells. Steroidal saponins (diosgenin) and triterpenoid saponins (glycyrrhizin).</li>
+<li><b>Dioscorea</b>: tubers of <i>Dioscorea deltoidea</i> and other species (Dioscoreaceae); diosgenin — precursor for synthesis of steroidal hormones (corticosteroids, oral contraceptives).</li>
+<li><b>Liquorice</b> (glycyrrhiza): dried roots and stolons of <i>Glycyrrhiza glabra</i> (Leguminosae); glycyrrhizin (glycyrrhizic acid, about 50 times sweeter than sucrose) → glycyrrhetinic acid. Uses: expectorant, demulcent, sweetener, peptic ulcer; long use can cause sodium retention and hypertension.</li>
+<li><b>Ginseng</b>: roots of <i>Panax ginseng</i> (Araliaceae); ginsenosides — adaptogen. <b>Shatavari</b>: <i>Asparagus racemosus</i>. <b>Brahmi</b>: <i>Bacopa monnieri</i> (bacosides). <b>Gokhru</b>: <i>Tribulus terrestris</i>.</li>
+<li><b>Cyanogenetic glycosides</b>: release hydrocyanic acid on hydrolysis. <b>Bitter almond</b>: seeds of <i>Prunus amygdalus</i> var. <i>amara</i> (Rosaceae); amygdalin. Wild cherry bark. Test: sodium picrate paper turns brick red with HCN.</li>
+<li><b>Isothiocyanate glycosides</b>: <b>black mustard</b> — seeds of <i>Brassica nigra</i> (Cruciferae); sinigrin → allyl isothiocyanate (by myrosin enzyme). White mustard: sinalbin. Use: counter-irritant, rubefacient.</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-10-flavonoid-coumarin-and-other-glycosides"><summary>1.10 Flavonoid, coumarin and other glycosides</summary><div class="pb">
+<ul>
+<li>Flavonoids: rutin (from buckwheat, <i>Fagopyrum</i>; and rue, <i>Ruta graveolens</i>) and hesperidin (citrus) — vitamin P, capillary fragility. Test: Shinoda test — pink/magenta with magnesium and HCl.</li>
+<li>Bitter glycosides (iridoids): <b>Gentian</b> — roots and rhizomes of <i>Gentiana lutea</i> (Gentianaceae); gentiopicrin — bitter tonic. Picrorhiza (kutki), chirata, quassia.</li>
+<li>Phenolic glycosides: <b>Bearberry</b> (uva ursi) — arbutin, urinary antiseptic. Salicin (willow bark).</li>
+<li>Coumarin glycosides: psoralen (bavchi) — vitiligo.</li>
+<li>Aldehyde glycoside: vanillin (from glucovanillin in vanilla).</li>
+</ul>
+
+<div class="callout co-rev"><b class="lbl">Quick revision</b>
+<ul>
+<li>Alkaloid reagents: Mayer's (cream), Dragendorff's (orange), Wagner's (reddish-brown), Hager's (yellow).</li>
+<li>Tropane alkaloids: Vitali–Morin test (violet).</li>
+<li>Anthraquinone glycosides: Bornträger's test (pink-red).</li>
+<li>Cardiac glycosides: Keller–Kiliani (deoxy sugar), Legal's test.</li>
+<li>Purine alkaloids: murexide test.</li>
+<li>Diosgenin from Dioscorea → steroidal hormone synthesis.</li>
+</ul>
+</div>
+<div class="callout co-trap"><b class="lbl">Common traps</b>
+<ul>
+<li>Vinca alkaloids come from <i>Catharanthus roseus</i>, family Apocynaceae.</li>
+<li>Opium is the dried latex of unripe capsules of <i>Papaver somniferum</i>.</li>
+<li>Aloin is a C-glycoside; it needs the modified Bornträger's test.</li>
+</ul>
+</div>
+
+</div></details>
+</div></details>
+<details class="topic" id="2-volatile-oils-tannins-resins-lipids-carbohydrates"><summary><span>2. Volatile Oils, Tannins, Resins, Lipids &amp; Carbohydrates</span></summary><div class="body">
+
+<details class="part" id="2-1-volatile-oils-general"><summary>2.1 Volatile oils: general</summary><div class="pb">
+<ul>
+<li>Volatile (essential) oils: odorous, volatile principles of plant origin, evaporate at room temperature, do not leave a permanent stain on paper (unlike fixed oils). Mostly mixtures of terpenes (mono- and sesquiterpenes) and phenylpropanoids.</li>
+<li>Occurrence: leaves (eucalyptus, tulsi), flowers (rose, clove buds), fruits (coriander, fennel), bark (cinnamon), wood (sandalwood), rhizome (ginger), seeds (cardamom).</li>
+<li>Isolation: steam distillation (most common), expression (citrus peel — sponge, ecuelle, machine), solvent extraction, enfleurage (flowers, using fats), supercritical fluid extraction.</li>
+<li>Storage: well-closed, filled containers, protected from light and air (oxidation, resinification).</li>
+<li>Uses: carminative (fennel, coriander), flavouring, antiseptic (clove, thyme), perfumery, counter-irritant (turpentine).</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-2-volatile-oil-drugs"><summary>2.2 Volatile oil drugs</summary><div class="pb">
+<div class="tw"><table>
+<tr><th>Drug</th><th>Biological source</th><th>Family</th><th>Main constituents</th><th>Uses</th></tr>
+<tr><td>Peppermint oil</td><td><i>Mentha piperita</i> (leaves)</td><td>Labiatae</td><td>Menthol (about 50–70%), menthone</td><td>Carminative, flavour, counter-irritant</td></tr>
+<tr><td>Clove</td><td>Dried flower buds of <i>Eugenia caryophyllus</i> (<i>Syzygium aromaticum</i>)</td><td>Myrtaceae</td><td>Eugenol (about 70–90%)</td><td>Dental analgesic, antiseptic, carminative</td></tr>
+<tr><td>Cinnamon</td><td>Dried inner bark of <i>Cinnamomum zeylanicum</i></td><td>Lauraceae</td><td>Cinnamaldehyde (about 60–75%), eugenol</td><td>Carminative, flavour</td></tr>
+<tr><td>Cassia</td><td><i>Cinnamomum cassia</i></td><td>Lauraceae</td><td>Cinnamaldehyde</td><td>Substitute for cinnamon</td></tr>
+<tr><td>Fennel</td><td>Dried ripe fruits of <i>Foeniculum vulgare</i></td><td>Umbelliferae</td><td>Anethole, fenchone</td><td>Carminative, flavour</td></tr>
+<tr><td>Coriander</td><td>Dried ripe fruits of <i>Coriandrum sativum</i></td><td>Umbelliferae</td><td>Linalool (coriandrol)</td><td>Carminative, flavour</td></tr>
+<tr><td>Caraway</td><td><i>Carum carvi</i></td><td>Umbelliferae</td><td>Carvone</td><td>Carminative</td></tr>
+<tr><td>Dill</td><td><i>Anethum graveolens</i> / <i>A. sowa</i></td><td>Umbelliferae</td><td>Carvone, dillapiole</td><td>Carminative</td></tr>
+<tr><td>Cardamom</td><td>Dried ripe fruits of <i>Elettaria cardamomum</i></td><td>Zingiberaceae</td><td>Cineole, terpinyl acetate</td><td>Carminative, flavour</td></tr>
+<tr><td>Eucalyptus oil</td><td><i>Eucalyptus globulus</i> (leaves)</td><td>Myrtaceae</td><td>Cineole (eucalyptol, about 70%)</td><td>Antiseptic, decongestant</td></tr>
+<tr><td>Lemon oil / orange oil</td><td>Peel of <i>Citrus limon</i> / <i>Citrus aurantium</i></td><td>Rutaceae</td><td>Limonene, citral</td><td>Flavour</td></tr>
+<tr><td>Lemongrass oil</td><td><i>Cymbopogon flexuosus</i></td><td>Gramineae</td><td>Citral</td><td>Flavour, perfumery; source of citral for vitamin A synthesis</td></tr>
+<tr><td>Sandalwood oil</td><td>Heartwood of <i>Santalum album</i></td><td>Santalaceae</td><td>Santalols</td><td>Perfumery, urinary antiseptic</td></tr>
+<tr><td>Tulsi</td><td><i>Ocimum sanctum</i></td><td>Labiatae</td><td>Eugenol</td><td>Expectorant, antimicrobial</td></tr>
+<tr><td>Nutmeg</td><td>Kernels of <i>Myristica fragrans</i></td><td>Myristicaceae</td><td>Myristicin, sabinene</td><td>Carminative, flavour</td></tr>
+<tr><td>Turpentine oil</td><td>Oleoresin of <i>Pinus</i> species</td><td>Pinaceae</td><td>α-pinene</td><td>Counter-irritant</td></tr>
+<tr><td>Chenopodium oil</td><td><i>Chenopodium ambrosioides</i></td><td>Chenopodiaceae</td><td>Ascaridole</td><td>Anthelmintic (obsolete)</td></tr>
+<tr><td>Garlic</td><td>Bulbs of <i>Allium sativum</i></td><td>Liliaceae</td><td>Allicin (from alliin by alliinase)</td><td>Antimicrobial, lipid-lowering</td></tr>
+</table></div>
+
+</div></details>
+<details class="part" id="2-3-tannins"><summary>2.3 Tannins</summary><div class="pb">
+<ul>
+<li>Tannins: polyphenolic compounds that precipitate proteins and convert animal hide into leather. Astringent taste. Give blue-black or green colour with ferric chloride; precipitate gelatin and alkaloids.</li>
+<li><b>Hydrolysable tannins</b> (pyrogallol tannins): esters of gallic or ellagic acid with glucose; hydrolysed by acids/enzymes; give blue-black colour with FeCl<sub>3</sub>. Examples: galls, myrobalan, bahera.</li>
+<li><b>Condensed tannins</b> (catechol tannins, phlobatannins): polymers of flavan-3-ols; not hydrolysed; give green colour with FeCl<sub>3</sub>; form phlobaphenes (red insoluble products) with acids. Examples: catechu, cinchona, tea.</li>
+<li><b>Black catechu</b> (cutch): heartwood of <i>Acacia catechu</i> (Leguminosae); catechin, catechutannic acid. <b>Pale catechu</b> (gambier): leaves and young shoots of <i>Uncaria gambier</i> (Rubiaceae). Uses: astringent.</li>
+<li><b>Pterocarpus</b> (kino): dried juice of <i>Pterocarpus marsupium</i> (Leguminosae); kinotannic acid — astringent; used in diabetes in traditional medicine.</li>
+<li>Others: galls (oak, <i>Quercus infectoria</i>) — tannic acid; myrobalan (<i>Terminalia chebula</i>), bahera (<i>Terminalia bellirica</i>), amla (<i>Emblica officinalis</i>) — Triphala; ashoka bark.</li>
+<li>Uses: astringent, antidote for alkaloid poisoning, leather industry, treatment of burns.</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-4-resins-and-resin-combinations"><summary>2.4 Resins and resin combinations</summary><div class="pb">
+<ul>
+<li>Resins: amorphous, brittle solids, insoluble in water, soluble in alcohol and organic solvents; burn with smoky flame. Often oxidation products of terpenes.</li>
+<li>Combinations: oleoresins (resin + volatile oil: ginger, turpentine, copaiba, capsicum), oleo-gum-resins (resin + gum + volatile oil: asafoetida, myrrh, guggul), gum-resins, balsams (resins with benzoic or cinnamic acid or their esters: benzoin, storax, tolu, Peru balsam), glycoresins (resin + sugar: jalap, podophyllum).</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Drug</th><th>Biological source</th><th>Family</th><th>Constituents</th><th>Uses</th></tr>
+<tr><td>Benzoin</td><td>Balsamic resin from <i>Styrax benzoin</i> (Sumatra) and <i>Styrax tonkinensis</i> (Siam)</td><td>Styraceae</td><td>Benzoic acid, cinnamic acid, esters</td><td>Antiseptic, expectorant, inhalant; compound benzoin tincture</td></tr>
+<tr><td>Guggul</td><td>Oleo-gum-resin from <i>Commiphora wightii</i> (<i>C. mukul</i>)</td><td>Burseraceae</td><td>Guggulsterones</td><td>Hypolipidaemic, anti-inflammatory</td></tr>
+<tr><td>Myrrh</td><td>Oleo-gum-resin from <i>Commiphora molmol</i></td><td>Burseraceae</td><td>Commiphoric acids, heerabomyrrhol</td><td>Antiseptic, mouthwash</td></tr>
+<tr><td>Asafoetida (hing)</td><td>Oleo-gum-resin from rhizomes and roots of <i>Ferula asafoetida</i> and other <i>Ferula</i> species</td><td>Umbelliferae</td><td>Ferulic acid, sulphur compounds</td><td>Carminative, antispasmodic, condiment</td></tr>
+<tr><td>Colophony (rosin)</td><td>Residue after distilling turpentine oil from oleoresin of <i>Pinus</i> species</td><td>Pinaceae</td><td>Abietic acid</td><td>Ointments, plasters; varnishes</td></tr>
+<tr><td>Ginger</td><td>Rhizomes of <i>Zingiber officinale</i></td><td>Zingiberaceae</td><td>Gingerols, shogaols, zingiberene</td><td>Carminative, antiemetic, stimulant</td></tr>
+<tr><td>Podophyllum</td><td>Rhizomes and roots of <i>Podophyllum hexandrum</i> (Indian) and <i>P. peltatum</i> (American)</td><td>Berberidaceae</td><td>Podophyllotoxin</td><td>Purgative; podophyllotoxin derivatives (etoposide, teniposide) — anticancer; warts</td></tr>
+<tr><td>Cannabis</td><td>Dried flowering tops of <i>Cannabis sativa</i></td><td>Cannabinaceae</td><td>Tetrahydrocannabinol (THC), cannabidiol</td><td>Sedative, analgesic; abuse</td></tr>
+<tr><td>Capsicum</td><td>Dried ripe fruits of <i>Capsicum annuum</i> / <i>C. frutescens</i></td><td>Solanaceae</td><td>Capsaicin</td><td>Counter-irritant</td></tr>
+<tr><td>Turmeric</td><td>Rhizomes of <i>Curcuma longa</i></td><td>Zingiberaceae</td><td>Curcumin (curcuminoids)</td><td>Anti-inflammatory, colouring, condiment</td></tr>
+<tr><td>Jalap</td><td>Tuberous roots of <i>Ipomoea purga</i></td><td>Convolvulaceae</td><td>Convolvulin</td><td>Purgative</td></tr>
+<tr><td>Shellac</td><td>Resinous secretion of lac insect <i>Laccifer lacca</i></td><td>—</td><td>—</td><td>Enteric coating</td></tr>
+</table></div>
+
+</div></details>
+<details class="part" id="2-5-lipids-fixed-oils-fats-and-waxes"><summary>2.5 Lipids: fixed oils, fats and waxes</summary><div class="pb">
+<div class="tw"><table>
+<tr><th>Lipid</th><th>Source</th><th>Key constituents</th><th>Uses</th></tr>
+<tr><td>Castor oil</td><td>Seeds of <i>Ricinus communis</i> (Euphorbiaceae)</td><td>Ricinoleic acid (about 80–90%)</td><td>Purgative; lubricant; ricin (toxic protein) in seed cake</td></tr>
+<tr><td>Arachis oil (peanut)</td><td>Seeds of <i>Arachis hypogaea</i> (Leguminosae)</td><td>Oleic, linoleic acids</td><td>Solvent for IM injections, edible oil</td></tr>
+<tr><td>Sesame oil (til)</td><td>Seeds of <i>Sesamum indicum</i> (Pedaliaceae)</td><td>Sesamol (antioxidant)</td><td>Solvent for injections, edible oil</td></tr>
+<tr><td>Olive oil</td><td>Fruits of <i>Olea europaea</i> (Oleaceae)</td><td>Oleic acid</td><td>Emollient, edible oil</td></tr>
+<tr><td>Linseed oil</td><td>Seeds of <i>Linum usitatissimum</i> (Linaceae)</td><td>Linolenic acid</td><td>Drying oil, paints</td></tr>
+<tr><td>Chaulmoogra oil</td><td>Seeds of <i>Hydnocarpus wightiana</i> (Flacourtiaceae)</td><td>Hydnocarpic, chaulmoogric acids</td><td>Leprosy (historical)</td></tr>
+<tr><td>Cocoa butter (theobroma oil)</td><td>Seeds of <i>Theobroma cacao</i> (Malvaceae; earlier Sterculiaceae)</td><td>Stearic, palmitic, oleic acids</td><td>Suppository base; polymorphism</td></tr>
+<tr><td>Coconut oil</td><td><i>Cocos nucifera</i></td><td>Lauric acid</td><td>Soaps, cosmetics</td></tr>
+<tr><td>Cod liver oil / shark liver oil</td><td>Liver of cod (<i>Gadus morrhua</i>) / shark</td><td>Vitamins A and D</td><td>Vitamin supplement</td></tr>
+<tr><td>Wool fat (lanolin)</td><td>Wool of sheep <i>Ovis aries</i></td><td>Cholesterol esters</td><td>Absorption ointment base</td></tr>
+<tr><td>Beeswax</td><td>Honeycomb of <i>Apis mellifera</i> and other <i>Apis</i> species</td><td>Myricyl palmitate</td><td>Ointments, cosmetics; yellow and white beeswax</td></tr>
+<tr><td>Spermaceti</td><td>Head of sperm whale</td><td>Cetyl palmitate</td><td>Cosmetics (historical)</td></tr>
+</table></div>
+<ul>
+<li>Fixed oils leave a permanent translucent stain on paper. Analytical constants: acid value, saponification value, iodine value, acetyl value, RM value (see chemistry notes).</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-6-carbohydrates-and-gums"><summary>2.6 Carbohydrates and gums</summary><div class="pb">
+<div class="tw"><table>
+<tr><th>Drug</th><th>Source</th><th>Key points / uses</th></tr>
+<tr><td>Acacia (gum arabic)</td><td>Dried gummy exudate from stems and branches of <i>Acacia senegal</i> and other <i>Acacia</i> species (Leguminosae)</td><td>Arabin; suspending and emulsifying agent; demulcent</td></tr>
+<tr><td>Tragacanth</td><td>Dried gummy exudate from <i>Astragalus gummifer</i> and other species (Leguminosae)</td><td>Tragacanthin (water-soluble) and bassorin (swells); suspending agent, thickener</td></tr>
+<tr><td>Guar gum</td><td>Endosperm of seeds of <i>Cyamopsis tetragonoloba</i> (Leguminosae)</td><td>Galactomannan; thickener, laxative, binder</td></tr>
+<tr><td>Sterculia (karaya)</td><td><i>Sterculia urens</i> (Malvaceae; earlier Sterculiaceae)</td><td>Bulk laxative</td></tr>
+<tr><td>Agar</td><td>Dried gelatinous substance from red algae <i>Gelidium amansii</i> and other <i>Gelidium</i> and <i>Gracilaria</i> species (Rhodophyceae)</td><td>Agarose + agaropectin; culture media, laxative, emulsifier</td></tr>
+<tr><td>Sodium alginate</td><td>Brown algae (<i>Laminaria</i>, <i>Macrocystis</i>, Phaeophyceae)</td><td>Thickener, suspending agent, raft-forming antacid</td></tr>
+<tr><td>Carrageenan</td><td>Red algae <i>Chondrus crispus</i></td><td>Thickener</td></tr>
+<tr><td>Starch</td><td>Maize (<i>Zea mays</i>), rice, wheat, potato</td><td>Amylose + amylopectin; disintegrant, binder, dusting powder; blue with iodine</td></tr>
+<tr><td>Pectin</td><td>Citrus peel, apple pomace</td><td>Antidiarrhoeal, gelling agent</td></tr>
+<tr><td>Honey</td><td>Saccharine secretion deposited by <i>Apis mellifera</i> in honeycomb</td><td>Invert sugar (glucose + fructose); demulcent, sweetener, vehicle</td></tr>
+<tr><td>Isabgol (psyllium)</td><td>Dried seeds/husk of <i>Plantago ovata</i> (Plantaginaceae)</td><td>Mucilage; bulk laxative</td></tr>
+<tr><td>Bael</td><td>Unripe fruits of <i>Aegle marmelos</i> (Rutaceae)</td><td>Mucilage; diarrhoea, dysentery</td></tr>
+</table></div>
+
+</div></details>
+<details class="part" id="2-7-proteins-enzymes-fibres-and-other-natural-products"><summary>2.7 Proteins, enzymes, fibres and other natural products</summary><div class="pb">
+<ul>
+<li>Gelatin: obtained by partial hydrolysis of collagen from animal skin, bones and connective tissue; used in capsule shells, suppository base, haemostatic sponges. Types: Type A (acid process, from pork skin), Type B (alkali process, from bones). Test: gelatin precipitates with tannic acid.</li>
+<li>Proteolytic enzymes: papain (<i>Carica papaya</i> latex), bromelain (pineapple), ficin (fig); serratiopeptidase (from <i>Serratia</i>), streptokinase, urokinase (fibrinolytics), pepsin.</li>
+<li>Fibres: cotton (epidermal trichomes of seeds of <i>Gossypium</i> species, Malvaceae; cellulose), jute (<i>Corchorus</i> species), hemp (<i>Cannabis sativa</i>), flax (linen), silk (animal fibre, protein). Absorbent cotton is cotton freed from fatty matter.</li>
+<li>Natural sweeteners: stevia (<i>Stevia rebaudiana</i>, stevioside), liquorice, honey.</li>
+<li>Hallucinogens: cannabis, peyote (mescaline), psilocybe (psilocybin). Teratogens: Veratrum (cyclopamine), lupins. Natural allergens: pollen, moulds, house dust.</li>
+<li>Marine drugs: sources of prostaglandins (gorgonian corals), anticancer agents (cytarabine-type nucleosides from sponges), carrageenan, agar, alginates, fish liver oils, chitosan.</li>
+</ul>
+
+<div class="callout co-rev"><b class="lbl">Quick revision</b>
+<ul>
+<li>Clove — eugenol; cinnamon — cinnamaldehyde; peppermint — menthol; fennel — anethole; coriander — linalool; eucalyptus — cineole.</li>
+<li>Hydrolysable tannins: blue-black with FeCl<sub>3</sub>; condensed tannins: green.</li>
+<li>Oleo-gum-resins: asafoetida, myrrh, guggul. Balsams: benzoin, storax, tolu.</li>
+<li>Castor oil: ricinoleic acid; chaulmoogra oil: leprosy.</li>
+<li>Agar: red algae; alginate: brown algae.</li>
+</ul>
+</div>
+
+</div></details>
+</div></details>
+<details class="topic" id="3-microscopy-cultivation-tissue-culture-biogenesis"><summary><span>3. Microscopy, Cultivation, Tissue Culture &amp; Biogenesis</span></summary><div class="body">
+
+<details class="part" id="3-1-pharmacognosy-definition-history-sources-and-classificat"><summary>3.1 Pharmacognosy: definition, history, sources and classification</summary><div class="pb">
+<ul>
+<li>Pharmacognosy: study of crude drugs from natural sources — plants, animals, minerals and microorganisms — including their identification, chemistry and evaluation. The term comes from Greek <i>pharmakon</i> (drug) and <i>gnosis</i> (knowledge); coined by Seydler (1815).</li>
+<li>Sources of drugs: plants (most crude drugs), animals (gelatin, wool fat, cochineal), minerals (kaolin, talc), marine organisms, microorganisms (antibiotics), tissue culture.</li>
+<li><b>Organised drugs</b>: have cellular structure — leaves, roots, bark, seeds, flowers (digitalis, cinchona, clove). <b>Unorganised drugs</b>: no cellular structure — dried latex (opium), dried juices (aloe, kino), dried extracts (agar, catechu, gelatin), gums and mucilages (acacia, tragacanth), resins, oleoresins, oleo-gum-resins, fixed and volatile oils.</li>
+<li>Classification of crude drugs: alphabetical, morphological (organised/unorganised), taxonomical (family, genus), chemical (alkaloids, glycosides), pharmacological (laxatives, cardiotonics), chemotaxonomical (based on chemical constituents and taxonomy), serotaxonomy (based on serological/protein similarities).</li>
+</ul>
+
+</div></details>
+<details class="part" id="3-2-adulteration-and-evaluation-of-crude-drugs"><summary>3.2 Adulteration and evaluation of crude drugs</summary><div class="pb">
+<ul>
+<li>Adulteration: substitution of the original drug with inferior, defective or useless material, or mixing with substandard substances. Types: substitution with inferior commercial varieties, adulteration with artificially manufactured substitutes, substitution by exhausted drugs, substitution by superficially similar but cheaper natural substances, adulteration with non-plant material (sand, stones), addition of synthetic principles.</li>
+<li>Evaluation methods: <b>organoleptic</b> (colour, odour, taste, size, shape, texture), <b>microscopic</b> (cell types, stomata, trichomes, starch grains), <b>physical</b> (moisture content, ash values, extractive values, refractive index, optical rotation, melting point, viscosity, solubility), <b>chemical</b> (chemical tests, assay, chromatographic profiles), <b>biological</b> (bioassay on animals or tissues).</li>
+<li>Ash values: total ash, acid-insoluble ash (silica, sand — detects earthy matter), water-soluble ash, sulphated ash. Extractive values: water-soluble, alcohol-soluble, ether-soluble — detect exhausted drugs.</li>
+<li>Moisture content: loss on drying; excess moisture causes microbial growth.</li>
+</ul>
+
+</div></details>
+<details class="part" id="3-3-quantitative-microscopy-and-leaf-constants"><summary>3.3 Quantitative microscopy and leaf constants</summary><div class="pb">
+<ul>
+<li><b>Lycopodium spore method</b>: lycopodium spores are uniform in size (about 25 µm) and 1 mg contains about 94,000 spores. Mixed in known quantity with the powdered drug; spores and characteristic particles are counted; used to find the proportion of adulterant or the content of a constituent when chemical assay is not possible.</li>
+<li><b>Leaf constants</b>: stomatal number (number of stomata per mm<sup>2</sup>), stomatal index (percentage of stomata among epidermal cells: I = S/(E + S) × 100), vein-islet number (number of vein-islets per mm<sup>2</sup>), veinlet termination number (number of veinlet terminations per mm<sup>2</sup>), palisade ratio (average number of palisade cells beneath one epidermal cell).</li>
+<li>Stomatal index is more constant for a species than stomatal number, so it is more useful for identification.</li>
+<li>Types of stomata: anomocytic (ranunculaceous), anisocytic (cruciferous), paracytic (rubiaceous), diacytic (caryophyllaceous), actinocytic.</li>
+<li>Camera lucida: draws microscopic objects to scale; stage and eyepiece micrometers measure size.</li>
+</ul>
+
+</div></details>
+<details class="part" id="3-4-cultivation-collection-processing-and-storage"><summary>3.4 Cultivation, collection, processing and storage</summary><div class="pb">
+<ul>
+<li>Factors affecting cultivation: altitude, temperature, rainfall, soil, fertilisers, light, pests. Example: cinchona and tea grow at higher altitudes; clove needs warm humid climate.</li>
+<li>Methods of propagation: seeds, vegetative (cuttings, grafting, budding, tubers, bulbs).</li>
+<li>Collection: at the time when the active constituent is highest — leaves and flowering tops at flowering, bark in spring, fruits when ripe or unripe depending on the drug, roots/rhizomes after the growing season.</li>
+<li>Processing: drying (natural — sun, shade; artificial — tray dryers), garbling (removal of extraneous matter), packaging.</li>
+<li>Storage: protected from moisture, light, insects and temperature extremes; well-closed containers.</li>
+<li>Plant hormones: auxins (cell elongation, rooting), gibberellins (stem elongation, break dormancy), cytokinins (cell division), ethylene (fruit ripening), abscisic acid (dormancy, stress).</li>
+<li>Plant breeding: <b>polyploidy</b> (more than two sets of chromosomes; colchicine induces polyploidy — larger plants, higher yield), mutation (radiation, chemicals), hybridisation.</li>
+<li>Conservation: in-situ (biosphere reserves, national parks, wildlife sanctuaries) and ex-situ (botanical gardens, seed banks, tissue culture gene banks).</li>
+<li>Good agricultural and collection practices (GACP) for medicinal plants; organic farming; biodynamic agriculture; biopesticides.</li>
+</ul>
+
+</div></details>
+<details class="part" id="3-5-plant-tissue-culture"><summary>3.5 Plant tissue culture</summary><div class="pb">
+<ul>
+<li>Plant tissue culture: growing plant cells, tissues or organs in sterile nutrient medium under controlled conditions. Totipotency: a single cell can develop into a whole plant.</li>
+<li>Types: callus culture, suspension culture, organ culture, meristem culture (virus-free plants), protoplast culture, anther/pollen culture (haploid plants), hairy root culture (high secondary metabolite production).</li>
+<li>Nutrient media: Murashige and Skoog (MS) medium, White's medium, Gamborg's B5. Components: macronutrients, micronutrients, vitamins, carbon source (sucrose), growth regulators (auxins, cytokinins), gelling agent (agar).</li>
+<li>Applications: micropropagation (clonal propagation), production of secondary metabolites (shikonin, berberine), germplasm conservation, virus-free plants, genetic engineering, biotransformation, hairy root cultures.</li>
+<li>Edible vaccines: antigens expressed in edible parts of plants (banana, tomato, potato) for oral immunisation.</li>
+</ul>
+
+</div></details>
+<details class="part" id="3-6-biogenesis-of-secondary-metabolites"><summary>3.6 Biogenesis of secondary metabolites</summary><div class="pb">
+<ul>
+<li><b>Shikimic acid pathway</b>: phosphoenolpyruvate + erythrose-4-phosphate → shikimic acid → chorismic acid → aromatic amino acids (phenylalanine, tyrosine, tryptophan). Leads to phenylpropanoids, lignans, flavonoids (partly), tannins (hydrolysable), coumarins, aromatic alkaloids (ephedrine).</li>
+<li><b>Acetate pathway</b> (acetate–malonate): acetyl-CoA → malonyl-CoA → polyketides. Leads to anthraquinones, fatty acids, some phenols, tetracyclines.</li>
+<li><b>Mevalonic acid pathway</b> (acetate–mevalonate) and methylerythritol phosphate (MEP) pathway: isopentenyl pyrophosphate → terpenoids — monoterpenes (volatile oils), sesquiterpenes, diterpenes (taxol, gibberellins), triterpenes, steroids, carotenoids.</li>
+<li><b>Amino acid pathway</b>: alkaloids derived from amino acids — ornithine (tropane, pyrrolizidine), lysine (piperidine, quinolizidine), phenylalanine/tyrosine (isoquinoline, benzylisoquinoline), tryptophan (indole, quinoline), histidine (imidazole), nicotinic acid (pyridine).</li>
+<li>Study of biogenesis: use of radioactive isotopes (<sup>14</sup>C, <sup>3</sup>H, <sup>32</sup>P) as tracers — precursor feeding, intermediate detection; isolated organs/tissues; grafting.</li>
+</ul>
+
+</div></details>
+<details class="part" id="3-7-traditional-systems-of-medicine"><summary>3.7 Traditional systems of medicine</summary><div class="pb">
+<ul>
+<li>Ayurveda: three doshas — vata, pitta, kapha; five elements (panchamahabhuta). Formulations: asava and arishta (fermented liquids), churna (powder), gutika/vati (pills), avaleha/lehya (semisolid), bhasma (calcined metals/minerals), taila (oils), ghrita.</li>
+<li>Siddha: South Indian system; three humours; uses metals and minerals. Unani: Greek–Arabic system; four humours — blood, phlegm, yellow bile, black bile. Homeopathy: "like cures like", potentisation; founded by Samuel Hahnemann. Chinese medicine: yin and yang, acupuncture.</li>
+</ul>
+
+</div></details>
+<details class="part" id="3-8-herbal-drug-technology"><summary>3.8 Herbal drug technology</summary><div class="pb">
+<ul>
+<li>Herbs as raw materials: selection, identification and authentication (macroscopic, microscopic, chemical, DNA barcoding).</li>
+<li>Evaluation and stability of herbal drugs: WHO guidelines on quality of herbal medicines; standardisation — markers, fingerprinting (HPTLC, HPLC), pesticide residues, heavy metals, microbial contamination, aflatoxins.</li>
+<li>Nutraceuticals: foods or food components with health benefits — alfalfa, chicory, ginger, fenugreek, garlic, honey, amla, ginseng, ashwagandha, spirulina.</li>
+<li>Herb–drug interactions: St John's wort (<i>Hypericum</i>) induces CYP3A4 and reduces levels of many drugs (oral contraceptives, cyclosporine, warfarin); ginkgo, garlic, ginseng increase bleeding risk with anticoagulants; kava — hepatotoxicity; ephedra — hypertension; pepper — increases bioavailability of some drugs.</li>
+<li>Herbal excipients: natural colours, sweeteners, binders, diluents, viscosity builders, disintegrants. Phytosomes: complexes of phytoconstituents with phospholipids for better absorption.</li>
+<li>Intellectual property: patent, farmers' rights, breeders' rights, bioprospecting, biopiracy. Case studies: turmeric (wound-healing patent revoked in the US) and neem (antifungal patent revoked by the European Patent Office) — traditional knowledge.</li>
+<li>Regulation in India: ASU drugs regulated under the Drugs and Cosmetics Act; Schedule T — GMP for Ayurvedic, Siddha and Unani medicines.</li>
+</ul>
+
+</div></details>
+<details class="part" id="3-9-isolation-industrial-production-and-analysis-of-phytocon"><summary>3.9 Isolation, industrial production and analysis of phytoconstituents</summary><div class="pb">
+<ul>
+<li>Extraction methods: maceration, percolation, Soxhlet (continuous hot extraction), decoction, infusion, supercritical fluid extraction, microwave-assisted extraction, ultrasound-assisted extraction.</li>
+<li>Isolation and identification: chromatography (TLC, column, HPLC, HPTLC), spectroscopy (UV, IR, NMR, MS), electrophoresis.</li>
+<li>Industrial phytoconstituents: forskolin (Coleus), sennosides (senna), artemisinin (Artemisia annua — antimalarial), diosgenin (Dioscorea), digoxin (Digitalis lanata), atropine (belladonna), podophyllotoxin (podophyllum), caffeine (tea, coffee), paclitaxel/taxol (Taxus brevifolia — anticancer), vincristine and vinblastine (Catharanthus), morphine (opium).</li>
+</ul>
+
+<div class="callout co-rev"><b class="lbl">Quick revision</b>
+<ul>
+<li>Organised drugs have cellular structure; unorganised drugs do not.</li>
+<li>Lycopodium spores: about 94,000 per mg, ~25 µm.</li>
+<li>Stomatal index is more reliable than stomatal number for identification.</li>
+<li>Shikimic acid pathway → aromatic amino acids; mevalonate → terpenoids; acetate → anthraquinones/fatty acids.</li>
+<li>Colchicine induces polyploidy.</li>
+<li>Schedule T: GMP for ASU medicines.</li>
+</ul>
+</div>
+<div class="callout co-faq"><b class="lbl">Frequently asked in past papers</b>
+Past GPAT papers often ask biological sources and families, chemical tests (Bornträger's, Vitali–Morin, Keller–Kiliani, murexide), leaf constants, tissue culture media, and biosynthetic pathways.
+</div>
+
+</div></details>
+</div></details>
+<p class="crumb"><a href="../notes.html">← All notes</a> · <a class="practice" href="../practice.html?topic=pharmacognosy-phytochemistry">Practise this topic →</a></p>
+</main>
+<footer>Independent practice material. Not affiliated with or endorsed by NBEMS, NIPER, NTA, PCI, AICTE or the Government of India. GPAT and NIPER JEE are named only to identify the exams. Always check the latest official information bulletin.<br lang="mr">ही स्वतंत्र सराव सामग्री आहे. NBEMS, NIPER, NTA, PCI, AICTE किंवा भारत सरकारशी संबंधित अथवा त्यांच्याकडून मान्यताप्राप्त नाही.</footer>
+<script>(function(){
+var topics=[].slice.call(document.querySelectorAll('details.topic'));
+var parts=[].slice.call(document.querySelectorAll('details.part'));
+document.getElementById('expandAll').onclick=function(){topics.concat(parts).forEach(function(x){x.open=true})};
+document.getElementById('collapseAll').onclick=function(){topics.concat(parts).forEach(function(x){x.open=false})};
+var box=document.getElementById('noteSearch'),cnt=document.getElementById('searchCount');
+function txt(el){return (el.textContent||'').toLowerCase()}
+function run(){
+ var q=box.value.trim().toLowerCase();
+ if(!q){topics.forEach(function(t){t.classList.remove('hidden');t.open=false});parts.forEach(function(p){p.classList.remove('hidden');p.open=false});cnt.textContent='';return}
+ var hits=0;
+ topics.forEach(function(t){
+  var tt=txt(t.querySelector('summary'));
+  var ps=[].slice.call(t.querySelectorAll('details.part'));
+  var tm=tt.indexOf(q)>=0, any=tm;
+  ps.forEach(function(p){
+   var pm=txt(p).indexOf(q)>=0;
+   var m=tm||pm;
+   p.classList.toggle('hidden',!m);p.open=m;if(pm&&!tm){hits++}
+   if(m)any=true;
+  });
+  if(tm)hits++;
+  if(!ps.length&&txt(t).indexOf(q)>=0)any=true;
+  t.classList.toggle('hidden',!any);t.open=any;
+ });
+ cnt.textContent=hits?hits+' matching section'+(hits>1?'s':''):'No matching section';
+}
+box.addEventListener('input',run);
+function openHash(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var p=el;while(p){if(p.tagName==='DETAILS')p.open=true;p=p.parentElement}el.scrollIntoView()}
+window.addEventListener('hashchange',openHash);openHash();
+})();</script>
+<script id="theme-toggle-script">(function(){
+var root=document.documentElement,b=document.getElementById('themeToggle');
+function apply(t){
+ t=t==='dark'?'dark':'light';
+ root.setAttribute('data-theme',t);root.style.colorScheme=t;
+ var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t);
+ var label=t==='dark'?'Switch to light mode':'Switch to dark mode';
+ b.setAttribute('aria-label',label);b.setAttribute('title',label);
+}
+function saved(){try{return localStorage.getItem('mpsc_hub_theme')==='dark'?'dark':'light'}catch(e){return root.getAttribute('data-theme')||'light'}}
+apply(root.getAttribute('data-theme'));
+b.addEventListener('click',function(){
+ var t=root.getAttribute('data-theme')==='dark'?'light':'dark';
+ apply(t);try{localStorage.setItem('mpsc_hub_theme',t)}catch(e){}
+});
+window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key===null)apply(e.newValue)});
+window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
+})();</script>
+</body>
+</html>

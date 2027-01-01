@@ -1,0 +1,167 @@
+{
+  "exam": "AIBE (All India Bar Examination)",
+  "heldOut": {
+    "paper": "AIBE XXII",
+    "date": "29 November 2026",
+    "reason": "Most recent officially held AIBE paper. Its questions were not read or used while writing this bank.",
+    "note": "AIBE XXI (7 June 2026) is present in aibe/data/pyq because a separate previous-year worker stored it. This bank was written from the official syllabus subject counts and standard bare-act structure, not by copying that paper."
+  },
+  "method": "Subject weights follow the official BCI subject-wise question distribution for AIBE XXII, which is the latest published syllabus and matches the XIX/XXI distribution of 19 subjects and 100 questions. Historical shares from secondary analyses of AIBE III to XXI are consistent with the same leading subjects. The held-out AIBE XXII question paper was not used.",
+  "officialSubjectCounts": [
+    {
+      "slug": "constitutional-law",
+      "subject": "Constitutional Law",
+      "questionsPerPaper": 10,
+      "sharePercent": 10
+    },
+    {
+      "slug": "ipc-bns",
+      "subject": "IPC and Bharatiya Nyaya Sanhita (BNS)",
+      "questionsPerPaper": 8,
+      "sharePercent": 8
+    },
+    {
+      "slug": "crpc-bnss",
+      "subject": "CrPC and Bharatiya Nagarik Suraksha Sanhita (BNSS)",
+      "questionsPerPaper": 10,
+      "sharePercent": 10
+    },
+    {
+      "slug": "cpc",
+      "subject": "Code of Civil Procedure (CPC)",
+      "questionsPerPaper": 10,
+      "sharePercent": 10
+    },
+    {
+      "slug": "evidence-bsa",
+      "subject": "Evidence Act and Bharatiya Sakshya Adhiniyam (BSA)",
+      "questionsPerPaper": 8,
+      "sharePercent": 8
+    },
+    {
+      "slug": "adr",
+      "subject": "Alternative Dispute Resolution, including Arbitration Act",
+      "questionsPerPaper": 4,
+      "sharePercent": 4
+    },
+    {
+      "slug": "family-law",
+      "subject": "Family Law",
+      "questionsPerPaper": 8,
+      "sharePercent": 8
+    },
+    {
+      "slug": "pil",
+      "subject": "Public Interest Litigation",
+      "questionsPerPaper": 4,
+      "sharePercent": 4
+    },
+    {
+      "slug": "administrative-law",
+      "subject": "Administrative Law",
+      "questionsPerPaper": 3,
+      "sharePercent": 3
+    },
+    {
+      "slug": "professional-ethics",
+      "subject": "Professional Ethics and Professional Misconduct",
+      "questionsPerPaper": 4,
+      "sharePercent": 4
+    },
+    {
+      "slug": "company-law",
+      "subject": "Company Law",
+      "questionsPerPaper": 2,
+      "sharePercent": 2
+    },
+    {
+      "slug": "environmental-law",
+      "subject": "Environmental Law",
+      "questionsPerPaper": 2,
+      "sharePercent": 2
+    },
+    {
+      "slug": "cyber-law",
+      "subject": "Cyber Law",
+      "questionsPerPaper": 2,
+      "sharePercent": 2
+    },
+    {
+      "slug": "labour-law",
+      "subject": "Labour and Industrial Law",
+      "questionsPerPaper": 4,
+      "sharePercent": 4
+    },
+    {
+      "slug": "tort-consumer",
+      "subject": "Law of Tort, Motor Vehicles Act and Consumer Protection Law",
+      "questionsPerPaper": 5,
+      "sharePercent": 5
+    },
+    {
+      "slug": "taxation",
+      "subject": "Taxation Law",
+      "questionsPerPaper": 4,
+      "sharePercent": 4
+    },
+    {
+      "slug": "contract-property-ni",
+      "subject": "Contract, Specific Relief, Property and Negotiable Instruments",
+      "questionsPerPaper": 8,
+      "sharePercent": 8
+    },
+    {
+      "slug": "land-acquisition",
+      "subject": "Land Acquisition Act",
+      "questionsPerPaper": 2,
+      "sharePercent": 2
+    },
+    {
+      "slug": "ipr",
+      "subject": "Intellectual Property Laws",
+      "questionsPerPaper": 2,
+      "sharePercent": 2
+    }
+  ],
+  "sources": [
+    {
+      "label": "Bar Council of India, AIBE page (syllabus table of 19 subjects)",
+      "url": "https://www.barcouncilofindia.org/info/aibe"
+    },
+    {
+      "label": "Bar Council of India, AIBE notifications, including Syllabus for All India Bar Exam-XXII",
+      "url": "https://www.barcouncilofindia.org/info/notifications/aibe-noty"
+    },
+    {
+      "label": "Indian Express, AIBE XXII syllabus subject-wise question distribution, 16 Oct 2026",
+      "url": "https://indianexpress.com/article/education/aibe-22-bar-council-of-india-exam-syllabus-topic-wise-weightage-allindiabarexam-com-10923989/"
+    },
+    {
+      "label": "Careers360, AIBE 22 pattern: 100 questions, 3 hours 30 minutes, no negative marking, 45% / 40%",
+      "url": "https://law.careers360.com/articles/aibe-22-all-india-bar-examination-2026"
+    }
+  ],
+  "bankCounts": {
+    "constitutional-law": 187,
+    "ipc-bns": 125,
+    "crpc-bnss": 129,
+    "cpc": 97,
+    "evidence-bsa": 95,
+    "adr": 44,
+    "family-law": 79,
+    "pil": 25,
+    "administrative-law": 28,
+    "professional-ethics": 34,
+    "company-law": 41,
+    "environmental-law": 30,
+    "cyber-law": 32,
+    "labour-law": 52,
+    "tort-consumer": 43,
+    "taxation": 29,
+    "contract-property-ni": 76,
+    "land-acquisition": 34,
+    "ipr": 32
+  },
+  "bankTotal": 1212,
+  "highProbabilityRule": "Questions tagged hp=true are on provisions, cases or mappings that recur in the official syllabus weight and in commonly repeated AIBE areas (constitutional remedies, procedure, evidence, family, contract and property, and new criminal-law section mapping)."
+}

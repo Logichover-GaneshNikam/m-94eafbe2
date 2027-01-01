@@ -1,0 +1,112 @@
+{
+ "exam": "MAH B.Ed CET 2027 (General & Special)",
+ "conductingBody": "State Common Entrance Test Cell, Maharashtra (CET Cell)",
+ "lastVerifiedIST": "31 Dec 2026 IST",
+ "tentativeDates2027": "8–10 June 2027 (B.Ed General & Special, and B.Ed ELCT)",
+ "officialPattern": {
+  "sections": [
+   {
+    "name": "Mental Ability",
+    "questions": 40,
+    "marks": 40
+   },
+   {
+    "name": "General Knowledge",
+    "questions": 30,
+    "marks": 30
+   },
+   {
+    "name": "Teacher Aptitude",
+    "questions": 30,
+    "marks": 30
+   }
+  ],
+  "totalQuestions": 100,
+  "totalMarks": 100,
+  "durationMin": 90,
+  "negativeMarking": false,
+  "options": 4,
+  "medium": "English and Marathi",
+  "mode": "Online CBT",
+  "note": "The main B.Ed CET has no separate language section; English and Marathi are the medium. Candidates for English-medium B.Ed colleges also take the separate ELCT (50 questions, 60 min, English, no negative marking).",
+  "sources": [
+   "https://cetcell.mahacet.org/wp-content/uploads/2023/12/Final_CET-IB-BEd-ELCT_2026.pdf",
+   "https://cetcell.mahacet.org/cms-download/information-brochure-for-mah-bed-cet-a-y-2026-27/"
+  ]
+ },
+ "heldOut": {
+  "paper": null,
+  "reason": "CET Cell conducts B.Ed CET as an online CBT and does not publish official previous-year question papers (response sheets appear only in candidate logins during the objection window). No official paper could be held out. Memory-based or coaching reconstructions were not used, because they are not official and their wording is not free to reuse."
+ },
+ "method": "Section weights follow the official brochure (Mental Ability 40%, General Knowledge 30%, Teacher Aptitude 30%). Within each section, areas named in the official syllabus are tagged High probability. Because no official previous-year papers are published, subtopic shares are syllabus-based, not counted from past papers.",
+ "sections": [
+  {
+   "section": "Mental Ability",
+   "share": 40,
+   "syllabusAreas": [
+    "Series",
+    "Syllogism",
+    "Coding-Decoding",
+    "Relationship (blood relations)",
+    "Analogies",
+    "Classification",
+    "Problems on Dice",
+    "Verbal and non-verbal forms"
+   ],
+   "highProbability": [
+    "Number & Letter Series",
+    "Coding-Decoding",
+    "Analogy & Classification",
+    "Blood Relations & Directions",
+    "Syllogism & Statements",
+    "Dice, Cubes & Non-Verbal"
+   ]
+  },
+  {
+   "section": "General Knowledge",
+   "share": 30,
+   "syllabusAreas": [
+    "Local, national and international happenings",
+    "Past events",
+    "Current affairs",
+    "Science and Technology",
+    "History",
+    "Geography",
+    "Civics",
+    "Political Science",
+    "Literature in general"
+   ],
+   "highProbability": [
+    "History & Social Reformers",
+    "Geography (Maharashtra & India)",
+    "Science & Technology",
+    "Civics, Constitution & Economy",
+    "Current Affairs, Awards, Sports & Schemes"
+   ]
+  },
+  {
+   "section": "Teacher Aptitude",
+   "share": 30,
+   "syllabusAreas": [
+    "Keenness to update knowledge",
+    "Leadership qualities",
+    "Awareness about changes in education and society",
+    "Communication",
+    "Professional commitment"
+   ],
+   "highProbability": [
+    "Teaching Methods & Classroom Practice",
+    "Professional Values, Motivation & Society",
+    "Education System, Policies & Leadership",
+    "Learning Theories & Child Development"
+   ]
+  }
+ ],
+ "bankCounts": {
+  "mental-ability": 189,
+  "general-knowledge": 1713,
+  "teacher-aptitude": 249
+ },
+ "bankTotal": 2151,
+ "dedupeNote": "General Knowledge was reduced from 1,968 to 1,713 by removing reverse-worded repeats of the same fact, repeated division and tributary templates, and number-swap numerical clones. Mental Ability and Teacher Aptitude were already distinct."
+}

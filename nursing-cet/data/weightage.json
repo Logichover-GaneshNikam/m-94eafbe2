@@ -1,0 +1,58 @@
+{
+ "exam": "Maharashtra B.Sc Nursing CET and GNM CET",
+ "heldOut": {
+  "paper": "MH Nursing CET 2026",
+  "reason": "Most recent Nursing CET. Its questions were not read or used while writing this bank.",
+  "availability": "The State CET Cell does not publish Nursing CET question papers publicly; response sheets are shown only in candidate logins during the objection window."
+ },
+ "method": "The official brochures for MH-Nursing CET 2025 and 2026 fix the section split: five sections of 20 questions each (Nursing Aptitude, Physics, Chemistry, Biology, English). No official previous-year papers are published, so section weights follow this official split rather than a question-level frequency count. Within each section, subtopics follow the Maharashtra State Board Class XII syllabus named in the brochure, and core syllabus areas are tagged High probability.",
+ "sections": [
+  {
+   "slug": "nursing-aptitude",
+   "section": "Nursing Aptitude",
+   "questionsPerPaper": 20,
+   "sharePercent": 20,
+   "bankCount": 171
+  },
+  {
+   "slug": "physics",
+   "section": "Physics",
+   "questionsPerPaper": 20,
+   "sharePercent": 20,
+   "bankCount": 220
+  },
+  {
+   "slug": "chemistry",
+   "section": "Chemistry",
+   "questionsPerPaper": 20,
+   "sharePercent": 20,
+   "bankCount": 231
+  },
+  {
+   "slug": "biology",
+   "section": "Biology",
+   "questionsPerPaper": 20,
+   "sharePercent": 20,
+   "bankCount": 242
+  },
+  {
+   "slug": "english",
+   "section": "English",
+   "questionsPerPaper": 20,
+   "sharePercent": 20,
+   "bankCount": 180
+  }
+ ],
+ "extraTopic": {
+  "slug": "gnm-foundation",
+  "name": "GNM Foundation (preparatory)",
+  "bankCount": 49,
+  "note": "Not an official section. Added as preparatory material for GNM aspirants; the GNM CET 2027 syllabus has not yet been published."
+ },
+ "sources": [
+  "https://cetcell.mahacet.org/wp-content/uploads/2023/12/Nursing-CET-2026-brochure-1.pdf",
+  "https://cetcell.mahacet.org/wp-content/uploads/2023/12/InfoBSc-Nursing-_GNM-CET-2025.pdf",
+  "https://cetcell.mahacet.org/"
+ ],
+ "lastVerified": "31 Dec 2026 IST"
+}

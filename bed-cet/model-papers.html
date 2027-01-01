@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>MAH B.Ed CET 2027 · Sample Model Paper</title>
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--tx:#1b2333;--mut:#5b6478;--bd:#dde2ec;--pri:#1f4fd1;--pri2:#e8eeff;--ok:#15803d;--okbg:#e3f7ea;--bad:#c0262d;--badbg:#fde8e9;--chip:#eef1f7;--sh:0 1px 3px rgba(20,30,60,.08)}
+:root[data-theme="dark"]{--bg:#0f1420;--card:#182032;--tx:#e7ebf5;--mut:#9aa4ba;--bd:#2b3650;--pri:#7aa2ff;--pri2:#22304f;--ok:#4ade80;--okbg:#123524;--bad:#f87171;--badbg:#3b1a1e;--chip:#222c42;--sh:none}
+*{box-sizing:border-box}
+[hidden]{display:none !important}
+html,body{margin:0;padding:0;max-width:100%;overflow-x:hidden}
+body{background:var(--bg);color:var(--tx);font-family:"Noto Sans","Noto Sans Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.5}
+button,select{font:inherit;color:inherit;cursor:pointer}
+.wrap{max-width:980px;margin:0 auto;padding:0 10px}
+header.top{background:var(--card);border-bottom:1px solid var(--bd);padding:10px 0 8px}
+h1{font-size:1.12rem;margin:0 0 2px}
+.sub{color:var(--mut);font-size:.82rem;margin:0 0 8px}
+.seg{display:flex;gap:4px;background:var(--chip);border-radius:12px;padding:4px}
+.seg button{flex:1;border:0;background:transparent;border-radius:9px;padding:9px 6px;font-weight:600;min-height:42px;font-size:.9rem}
+.seg button[aria-pressed=true]{background:var(--pri);color:#fff}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px}
+.btn{border:1px solid var(--bd);background:var(--card);border-radius:10px;padding:8px 12px;min-height:40px}
+.btn.on{background:var(--pri2);border-color:var(--pri);color:var(--pri);font-weight:600}
+.btn.pri{background:var(--pri);color:#fff;border-color:var(--pri);font-weight:600}
+.btn.danger{color:var(--bad)}
+select{border:1px solid var(--bd);background:var(--card);border-radius:10px;padding:8px 10px;min-height:42px}
+.scorebar{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1px solid var(--bd);box-shadow:var(--sh)}
+.sb-in{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;padding:8px 0}
+.stat{font-size:.86rem;white-space:nowrap}
+.stat.ok b{color:var(--ok)} .stat.bad b{color:var(--bad)}
+.timer{font-weight:700;font-variant-numeric:tabular-nums;background:var(--pri2);color:var(--pri);padding:4px 10px;border-radius:8px}
+.sb-acts{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}
+.sb-acts .btn{min-height:36px;padding:5px 10px;font-size:.84rem}
+.qcard{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px;margin:10px 0;box-shadow:var(--sh);overflow-wrap:anywhere}
+.qhead{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-bottom:6px;font-size:.76rem}
+.qnum{font-weight:700;color:var(--pri)}
+.tag{background:var(--chip);color:var(--mut);border-radius:999px;padding:2px 8px}
+.qmr{font-weight:600;margin:0 0 4px;white-space:pre-line}
+.qen{color:var(--mut);margin:0 0 10px;font-size:.92rem;white-space:pre-line}
+.lang-en .qen{color:var(--tx);font-weight:600}
+.opts{display:grid;gap:7px}
+.opt{display:flex;gap:8px;align-items:flex-start;text-align:left;width:100%;border:1.5px solid var(--bd);background:var(--card);border-radius:11px;padding:9px 10px;min-height:44px}
+.opt .k{flex:0 0 auto;font-weight:700;min-width:26px;color:var(--mut)}
+.opt .t{flex:1;min-width:0}
+.opt .oe{display:block;font-size:.86rem;color:var(--mut);margin-top:2px}
+.lang-en .opt .oe{font-size:.95rem;color:var(--tx);margin-top:0}
+.opt.sel{border-color:var(--pri);background:var(--pri2)}
+.opt.ok,.opt.ans-hint{border-color:var(--ok);background:var(--okbg)}
+.opt.bad{border-color:var(--bad);background:var(--badbg)}
+.expl{margin-top:9px;padding:9px 10px;border-radius:10px;background:var(--chip);border-left:3px solid var(--pri);font-size:.88rem}
+.res{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px;margin:10px 0}
+.tbl{width:100%;border-collapse:collapse;font-size:.85rem}
+.tbl th,.tbl td{border-bottom:1px solid var(--bd);padding:6px 4px;text-align:left}
+.theme-topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.theme-topbar .back{color:var(--pri);text-decoration:none;font-weight:600;font-size:.9rem}
+#themeToggle{min-height:40px;padding:5px 12px;border:1px solid #c8d0df;border-radius:999px;background:#fff;color:#1b2333;font-size:13px;font-weight:600}
+#themeToggle .to-light{display:none}
+:root[data-theme="dark"] #themeToggle .to-light{display:inline}
+:root[data-theme="dark"] #themeToggle .to-dark{display:none}
+:root[data-theme="dark"] #themeToggle{background:#222c42;color:#e7ebf5;border-color:#53617e}
+footer{text-align:center;color:var(--mut);font-size:.82rem;margin:20px 0 28px;padding-top:12px;border-top:1px solid var(--bd)}
+</style>
+<link rel="stylesheet" href="../assets/exam-site.css">
+</head>
+<body data-es-page="model">
+<!-- es:chrome start -->
+<div class="es-top"><div class="es-bar">
+<a class="es-brand" href="index.html"><span class="es-mark" aria-hidden="true">BE</span><span class="es-brand-text"><span class="es-title">MAH B.Ed CET 2027 Prep</span><span class="es-sub" lang="mr">एमएएच बी.एड सीईटी २०२७ सराव (जनरल व स्पेशल)</span></span></a>
+<div class="es-actions"><a class="es-all" href="../all-exams/index.html">All Exams</a><button type="button" id="themeToggle" aria-label="Switch to dark mode"><span class="to-dark">Dark</span><span class="to-light">Light</span></button></div>
+</div></div>
+<nav class="es-tabs" aria-label="Site sections"><div class="es-tabs-in"><a href="index.html">Home</a><a href="practice.html">Practice</a><a href="model-papers.html" aria-current="page">Model Papers</a><a href="pyq.html">Previous Papers</a><a href="notes.html">Notes</a><a href="planner.html">Planner</a></div></nav>
+<nav class="es-crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">Model Papers</span></nav>
+<!-- es:chrome end -->
+<div class="sample-strip"><div class="sample-strip-in"><strong>500 sample questions</strong><span>Full bank: 2,151 questions</span><span lang="mr">५०० नमुना प्रश्न उपलब्ध</span></div></div>
+<header class="top"><div class="wrap">
+  <div class="theme-topbar">
+    <a class="back" href="./index.html">← B.Ed CET Home</a>
+    <a class="back" href="../all-exams/index.html" style="margin-left:auto;margin-right:8px;font-weight:500">All Exams</a>
+
+  </div>
+  <h1>MAH B.Ed CET 2027 · Full-Length Model Papers (8)</h1>
+  <p class="sub" id="paperDesc">Official pattern · 100 Questions · 100 Marks · 90 Minutes · No Negative Marking</p>
+
+  <div class="row">
+    <select id="pSel" aria-label="Select model paper" style="flex:1 1 220px"></select>
+    <select id="secSel" aria-label="Filter section" style="flex:0 1 180px"><option value="all">All Sections</option></select>
+  </div>
+
+  <div class="row">
+    <div class="seg" style="flex:1 1 220px" role="group">
+      <button type="button" id="mStudy" aria-pressed="false">📖 Study</button>
+      <button type="button" id="mPrac" aria-pressed="true">✏️ Exam Mode</button>
+    </div>
+    <div class="seg" style="flex:1 1 200px" role="group">
+      <button type="button" data-lang="both" aria-pressed="true">मराठी+EN</button>
+      <button type="button" data-lang="mr" aria-pressed="false">मराठी</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</div></header>
+
+<div class="scorebar"><div class="wrap"><div class="sb-in">
+  <span class="timer" id="tDisp">90:00</span>
+  <button type="button" class="btn" id="tBtn" style="min-height:34px;padding:4px 10px;font-size:.82rem">Start Timer</button>
+  <span class="stat">Solved: <b id="sSol">0</b>/<b id="sTot">0</b></span>
+  <span class="stat ok">✓ <b id="sOk">0</b></span>
+  <span class="stat bad">✗ <b id="sBad">0</b></span>
+  <span class="stat">Marks: <b id="sMarks">0</b>/100</span>
+  <div class="sb-acts">
+    <button type="button" class="btn pri" id="bSub">Submit Paper</button>
+    <button type="button" class="btn danger" id="bClr">Reset</button>
+  </div>
+</div></div></div>
+
+<main class="wrap"><section class="sample-locked" aria-label="Other model papers">
+<div><strong>Full version coming soon</strong>
+<p>7 more model papers are available only in the full version. You can solve the sample paper on this page now.</p>
+<p lang="mr">संपूर्ण आवृत्ती लवकरच उपलब्ध होईल.</p></div>
+<span class="sample-lock-label">Locked</span>
+</section>
+  <section class="res" id="resBox" hidden>
+    <h2 style="margin:0 0 8px;font-size:1.05rem">Paper Score Breakdown · विषयनिहाय निकाल</h2>
+    <table class="tbl" id="resTbl"></table>
+  </section>
+  <div id="qList"><div style="padding:28px;text-align:center;color:var(--mut)">Loading model papers...</div></div>
+  <footer>
+<p>Independent study resource for MAH B.Ed CET 2027 (General &amp; Special). Not affiliated with, endorsed by, or connected to the State Common Entrance Test Cell, Government of Maharashtra. The name is used solely to identify the examination.</p>
+<p lang="mr">हे एमएएच बी.एड सीईटी २०२७ (जनरल व स्पेशल) साठी स्वतंत्र सराव संसाधन आहे. याचा महाराष्ट्र राज्य सामाईक प्रवेश परीक्षा कक्ष (CET Cell) किंवा महाराष्ट्र शासनाशी कोणताही अधिकृत संबंध नाही.</p>
+</footer>
+</main>
+
+<script>(function(){var b=document.getElementById('themeToggle');if(!b)return;function set(t){document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t);try{localStorage.setItem('mpsc_hub_theme',t)}catch(e){}b.setAttribute('aria-label',t==='dark'?'Switch to light mode':'Switch to dark mode');}b.addEventListener('click',function(){set(document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark');});})();</script>
+<script>
+(function(){
+"use strict";
+var KEY = "bed_model_v1_sample_v2";
+var D = null;
+var S = {paper:0, mode:'practice', lang:'both', sec:'all', ans:{}, sub:{}};
+try{ var sv=JSON.parse(localStorage.getItem(KEY)||'null'); if(sv) Object.assign(S, sv); }catch(e){}
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} }
+var $ = function(id){ return document.getElementById(id); };
+function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+var tSec = 90*60, tRun = false, tId = null;
+function drawTimer(){
+  var m = Math.floor(tSec/60), s = tSec%60;
+  $('tDisp').textContent = String(m).padStart(2,'0') + ':' + String(s).padStart(2,'0');
+}
+$('tBtn').onclick = function(){
+  if(tRun){ clearInterval(tId); tRun=false; this.textContent='Resume'; }
+  else { tRun=true; this.textContent='Pause'; tId=setInterval(function(){ if(tSec>0){ tSec--; drawTimer(); } else { clearInterval(tId); tRun=false; S.sub[S.paper]=true; save(); render(); } }, 1000); }
+};
+
+function updateSections(){
+  var qs = D.p[S.paper];
+  var present = {};
+  qs.forEach(function(q){ present[q.s] = (present[q.s]||0) + 1; });
+  var html = '<option value="all">All Sections ('+qs.length+')</option>';
+  Object.keys(present).forEach(function(si){ html += '<option value="'+si+'">'+D.s[si]+' ('+present[si]+')</option>'; });
+  $('secSel').innerHTML = html;
+  $('secSel').value = S.sec;
+}
+
+function render(){
+  if(!D) return;
+  document.body.className = 'lang-' + S.lang;
+  $('mStudy').setAttribute('aria-pressed', S.mode==='study');
+  $('mPrac').setAttribute('aria-pressed', S.mode==='practice');
+  document.querySelectorAll('[data-lang]').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.lang===S.lang); });
+  var meta = D.meta[S.paper];
+  $('paperDesc').textContent = meta.name + ' · ' + meta.desc;
+  var qs = D.p[S.paper];
+  var graded = (S.mode==='study') || !!S.sub[S.paper];
+  var sol=0, ok=0, bad=0, marks=0;
+  var secStat = {};
+  qs.forEach(function(q, i){
+    if(!secStat[q.s]) secStat[q.s] = {tot:0, maxM:0, ok:0, bad:0, m:0};
+    secStat[q.s].tot++; secStat[q.s].maxM += q.m;
+    var a = S.ans[S.paper+'-'+i];
+    if(a !== undefined){
+      sol++;
+      if(graded){
+        if(a===q.a){ ok++; marks+=q.m; secStat[q.s].ok++; secStat[q.s].m+=q.m; }
+        else { bad++; secStat[q.s].bad++; }
+      }
+    }
+  });
+  $('sSol').textContent = sol; $('sTot').textContent = qs.length;
+  $('sOk').textContent = ok; $('sBad').textContent = bad;
+  $('sMarks').textContent = marks;
+
+  if(graded && S.sub[S.paper]){
+    var rows = '<thead><tr><th>Section</th><th>Questions</th><th>Correct</th><th>Wrong</th><th>Marks</th></tr></thead><tbody>';
+    Object.keys(secStat).forEach(function(si){ var r=secStat[si]; rows+='<tr><td>'+D.s[si]+'</td><td>'+r.tot+'</td><td>'+r.ok+'</td><td>'+r.bad+'</td><td><b>'+r.m+' / '+r.maxM+'</b></td></tr>'; });
+    rows += '<tr><td><b>Total</b></td><td><b>'+qs.length+'</b></td><td><b>'+ok+'</b></td><td><b>'+bad+'</b></td><td><b>'+marks+' / 100</b></td></tr></tbody>';
+    $('resTbl').innerHTML = rows;
+    $('resBox').hidden = false;
+  } else $('resBox').hidden = true;
+
+  var LET = ['A','B','C','D'];
+  var out = '';
+  qs.forEach(function(q, i){
+    if(S.sec !== 'all' && String(q.s) !== S.sec) return;
+    var sel = S.ans[S.paper+'-'+i];
+    var qh = (S.lang!=='en'?'<p class="qmr" lang="mr">'+esc(q.qm)+'</p>':'') + (S.lang!=='mr'?'<p class="qen">'+esc(q.qe)+'</p>':'');
+    var oh = '';
+    for(var k=0;k<4;k++){
+      var cls = 'opt';
+      if(S.mode==='study' && k===q.a) cls += ' ans-hint';
+      if(sel !== undefined){
+        if(!graded && sel===k) cls += ' sel';
+        else if(graded){ if(k===q.a) cls+=' ok'; else if(sel===k) cls+=' bad'; }
+      }
+      var ot = (S.lang!=='en'?'<span lang="mr">'+esc(q.om[k])+'</span>':'') + (S.lang!=='mr'?'<span class="oe">'+esc(q.oe[k])+'</span>':'');
+      oh += '<button type="button" class="'+cls+'" data-i="'+i+'" data-k="'+k+'"><span class="k">'+LET[k]+'</span><span class="t">'+ot+'</span></button>';
+    }
+    var ex = graded ? '<div class="expl">'+(S.lang!=='en'?'<div lang="mr">'+esc(q.xm)+'</div>':'')+(S.lang!=='mr'?'<div>'+esc(q.xe)+'</div>':'')+'</div>' : '';
+    out += '<article class="qcard"><div class="qhead"><span class="qnum">Q'+(i+1)+'</span><span class="tag">'+D.s[q.s]+' (+'+q.m+'m)</span><span class="tag">'+esc(q.sub)+'</span></div>'+qh+'<div class="opts">'+oh+'</div>'+ex+'</article>';
+  });
+  $('qList').innerHTML = out;
+}
+
+$('qList').addEventListener('click', function(e){
+  var b = e.target.closest('button.opt'); if(!b) return;
+  S.ans[S.paper+'-'+b.dataset.i] = parseInt(b.dataset.k, 10);
+  save(); render();
+});
+$('pSel').onchange = function(){ S.paper=parseInt(this.value,10); S.sec='all'; tSec=90*60; clearInterval(tId); tRun=false; $('tBtn').textContent='Start Timer'; drawTimer(); updateSections(); save(); render(); };
+$('secSel').onchange = function(){ S.sec=this.value; render(); };
+$('mStudy').onclick = function(){ S.mode='study'; save(); render(); };
+$('mPrac').onclick = function(){ S.mode='practice'; save(); render(); };
+document.querySelectorAll('[data-lang]').forEach(function(b){ b.onclick=function(){ S.lang=b.dataset.lang; save(); render(); }; });
+$('bSub').onclick = function(){ S.sub[S.paper]=true; clearInterval(tId); tRun=false; $('tBtn').textContent='Start Timer'; save(); render(); window.scrollTo(0,0); };
+$('bClr').onclick = function(){ if(!confirm('Reset answers for this paper?')) return; D.p[S.paper].forEach(function(_,i){ delete S.ans[S.paper+'-'+i]; }); delete S.sub[S.paper]; tSec=90*60; drawTimer(); save(); render(); };
+
+fetch('./data/model-papers.json').then(function(r){ return r.json(); }).then(function(d){
+  D = d;
+  var opts = '';
+  D.meta.forEach(function(m, i){ opts += '<option value="'+i+'">'+esc(m.name)+' ('+D.p[i].length+' Qs · '+m.totalMarks+' marks)</option>'; });
+  $('pSel').innerHTML = opts;
+  $('pSel').value = String(S.paper);
+  drawTimer();
+  updateSections();
+  render();
+});
+})();
+</script>
+<link rel="stylesheet" href="../assets/phone-quiz.css?v=1">
+<script defer src="../assets/phone-quiz.js?v=1"></script>
+</body>
+</html>

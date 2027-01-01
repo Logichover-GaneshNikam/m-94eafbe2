@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Logical Reasoning (Intelligence Test) Notes · MPSC Group-B Prelims</title>
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
+<style>
+
+:root{--bg:#f4f6fb;--card:#fff;--tx:#1b2333;--mut:#5b6478;--bd:#dde2ec;--pri:#1f4fd1;--pri2:#e8eeff;--ok:#137a3a;--okbg:#e6f6ec;--bad:#b42318;--badbg:#fdecea;--sh:0 1px 3px rgba(20,30,60,.08);color-scheme:light}
+:root[data-theme="dark"]{--bg:#0f1420;--card:#182032;--tx:#e7ebf5;--mut:#9aa4ba;--bd:#2b3650;--pri:#7aa2ff;--pri2:#22304f;--ok:#5fd38a;--okbg:#16301f;--bad:#ff8a80;--badbg:#3a1d1d;--sh:none;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;overflow-x:hidden}
+body{background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;line-height:1.55;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:12px 14px 40px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.back{display:inline-flex;align-items:center;min-height:44px;color:var(--pri);text-decoration:none;font-weight:600;font-size:.95rem}
+#themeToggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:44px;min-width:84px;padding:5px 12px;border:1px solid #c8d0df;border-radius:999px;background:#fff;color:#1b2333;font:600 13px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;white-space:nowrap;cursor:pointer;touch-action:manipulation}
+#themeToggle .to-light{display:none}
+:root[data-theme="dark"] #themeToggle .to-light{display:inline}
+:root[data-theme="dark"] #themeToggle .to-dark{display:none}
+:root[data-theme="dark"] #themeToggle{background:#222c42;color:#e7ebf5;border-color:#53617e}
+:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+h1{font-size:1.4rem;margin:4px 0 4px;line-height:1.3}
+h2{font-size:1.12rem;margin:0 0 6px}
+h3{font-size:1rem;margin:12px 0 4px}
+.sub{color:var(--mut);margin:0 0 14px;font-size:.96rem}
+.mr{color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px;box-shadow:var(--sh);margin-bottom:14px}
+a.card{display:block;color:inherit;text-decoration:none}
+a.card:hover{border-color:var(--pri)}
+.badge{display:inline-block;background:var(--pri2);color:var(--pri);font-weight:600;font-size:.78rem;border-radius:999px;padding:3px 10px;margin-bottom:8px}
+.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 16px;border-radius:10px;border:1px solid var(--pri);background:var(--pri);color:#fff;font:600 .95rem inherit;font-family:inherit;cursor:pointer;text-decoration:none;touch-action:manipulation}
+.btn.sec{background:transparent;color:var(--pri)}
+:root[data-theme="dark"] .btn{color:#0f1420}
+:root[data-theme="dark"] .btn.sec{color:var(--pri);background:transparent}
+.btn:disabled{opacity:.5;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+ul{padding-left:20px;margin:6px 0}
+li{margin:4px 0}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{border-bottom:1px solid var(--bd);padding:9px 6px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+th{color:var(--mut);font-weight:600}
+.kv{display:grid;grid-template-columns:minmax(110px,38%) 1fr;gap:6px 10px;font-size:.95rem}
+.kv div:nth-child(odd){color:var(--mut)}
+footer{color:var(--mut);font-size:.86rem;text-align:center;margin-top:26px}
+a{color:var(--pri)}
+.note{font-size:.9rem;color:var(--mut)}
+/* topics */
+details.topic{background:var(--card);border:1px solid var(--bd);border-radius:14px;margin-bottom:10px;box-shadow:var(--sh)}
+details.topic>summary{cursor:pointer;list-style:none;padding:14px 16px;min-height:44px;font-weight:600;display:flex;flex-direction:column;gap:2px}
+details.topic>summary::-webkit-details-marker{display:none}
+details.topic>summary small{font-weight:400;color:var(--mut);font-size:.88rem}
+details.topic .body{padding:0 16px 14px}
+details.topic .body p.mr{margin-top:4px}
+/* questions */
+.q{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;margin-bottom:12px}
+.qn{font-size:.8rem;color:var(--mut);font-weight:600;margin-bottom:4px}
+.qt{white-space:pre-line;font-weight:600}
+.qt.en{font-weight:500;color:var(--mut);margin-top:4px}
+.opts{display:grid;gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;min-height:44px;padding:10px 12px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);font:inherit;cursor:pointer;touch-action:manipulation}
+.opt .k{font-weight:700;color:var(--pri);flex:0 0 auto}
+.opt .en{display:block;color:var(--mut);font-size:.92rem}
+.opt.sel{border-color:var(--pri);box-shadow:inset 0 0 0 1px var(--pri)}
+.opt.correct{border-color:var(--ok);background:var(--okbg)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.opt:disabled{cursor:default}
+.exp{margin-top:10px;padding:10px 12px;border-left:3px solid var(--pri);background:var(--pri2);border-radius:8px;font-size:.94rem}
+.exp .en{color:var(--mut)}
+.small-btn{min-height:44px;padding:8px 14px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--pri);font:600 .92rem inherit;font-family:inherit;cursor:pointer}
+.sticky{position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--bd);margin-bottom:12px}
+.score{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.92rem;font-weight:600}
+.score span b{color:var(--pri)}
+.sets{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.setbtn{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:64px;padding:10px 12px;border-radius:12px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:inherit;cursor:pointer;text-align:left}
+.setbtn small{color:var(--mut)}
+.setbtn.done{border-color:var(--ok)}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.05rem}
+.timer.low{color:var(--bad)}
+label.chk{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
+label.chk input{width:20px;height:20px}
+.pager{display:flex;justify-content:space-between;gap:8px;margin:10px 0}
+.pal{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin:8px 0 12px}
+.pal button{min-height:36px;border-radius:8px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:600 .8rem inherit;font-family:inherit;cursor:pointer;padding:0}
+.pal button.ans{background:var(--pri2);border-color:var(--pri);color:var(--pri)}
+.pal button.cur{outline:2px solid var(--pri)}
+.res{font-size:1rem}
+.res .big{font-size:1.6rem;font-weight:700;color:var(--pri)}
+.hidden{display:none!important}
+.tag{display:inline-block;font-size:.78rem;border-radius:999px;padding:2px 8px;background:var(--pri2);color:var(--pri);font-weight:600}
+.np{color:var(--mut);font-style:italic}
+@media (max-width:380px){.sets{grid-template-columns:1fr}.pal{grid-template-columns:repeat(8,1fr)}}
+
+/* notes */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.search{width:100%;min-height:44px;padding:10px 12px;border:1px solid var(--bd);border-radius:12px;background:var(--card);color:var(--tx);font:inherit;margin:0 0 12px}
+details.topic[open]>summary{border-bottom:1px solid var(--bd)}
+.toc{list-style:none;padding-left:0;margin:6px 0 10px}
+.toc li{margin:0;border-bottom:1px solid var(--bd)}
+.toc li:last-child{border-bottom:0}
+.toc a{display:block;padding:10px 2px;min-height:44px;text-decoration:none;color:var(--tx)}
+ol.toc{padding-left:0}
+.note h3{font-size:1.05rem;margin:20px 0 8px;padding:6px 0 6px 10px;border-left:4px solid var(--pri);line-height:1.4}
+.note h4{font-size:1rem;margin:14px 0 6px;color:var(--pri)}
+.note p{margin:8px 0}
+.note blockquote{margin:10px 0;padding:8px 12px;border-left:4px solid var(--bd);background:var(--bg);border-radius:0 8px 8px 0}
+.note blockquote p{margin:0}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:10px 0;border:1px solid var(--bd);border-radius:8px}
+.tw table{border-collapse:collapse;width:100%;font-size:.92rem}
+.tw th,.tw td{border:1px solid var(--bd);padding:6px 8px;text-align:left;vertical-align:top}
+.tw th{background:var(--pri2);color:var(--tx)}
+mark{background:#fff27a;padding:0 2px;border-radius:2px}
+:root[data-theme="dark"] mark{background:#5b4b12;color:#fff6c7}
+pre.ascii{overflow-x:auto;background:var(--bg);border:1px solid var(--bd);border-radius:8px;padding:8px;font-size:.85rem;line-height:1.3}
+.callout{margin:12px 0;border-radius:8px;border:1px solid var(--bd);border-left:4px solid var(--bd);background:var(--bg);padding:8px 10px}
+.co-title{font-weight:700;font-size:.95rem;margin-bottom:4px}
+.co-body>:first-child{margin-top:0}.co-body>:last-child{margin-bottom:0}
+.co-key{background:#fffbe0;border-left-color:#d4a800}.co-key .co-title{color:#7a5b00}
+.co-trap{background:#fdecec;border-left-color:#c62828}.co-trap .co-title{color:#a31d1d}
+.co-mnem{background:#f3ecfb;border-left-color:#6a3fb0}.co-mnem .co-title{color:#5b2a86}
+.co-ex{background:#eaf6ee;border-left-color:#2e7d32}.co-ex .co-title{color:#1b5e20}
+.co-ca{background:#fff3e6;border-left-color:#e65100}.co-ca .co-title{color:#bf360c}
+.co-tip{background:#e6f6f6;border-left-color:#00796b}
+:root[data-theme="dark"] .co-key{background:#38321b;border-left-color:#e5c451}:root[data-theme="dark"] .co-key .co-title{color:#ffe58a}
+:root[data-theme="dark"] .co-trap{background:#431e25;border-left-color:#ff8a8a}:root[data-theme="dark"] .co-trap .co-title{color:#ffb3b3}
+:root[data-theme="dark"] .co-mnem{background:#302447;border-left-color:#b99af0}:root[data-theme="dark"] .co-mnem .co-title{color:#ddc8ff}
+:root[data-theme="dark"] .co-ex{background:#153526;border-left-color:#6ee7a0}:root[data-theme="dark"] .co-ex .co-title{color:#a7f3c5}
+:root[data-theme="dark"] .co-ca{background:#422b1b;border-left-color:#ffab66}:root[data-theme="dark"] .co-ca .co-title{color:#ffc99c}
+.pager a{flex:1 1 auto}
+</style>
+<link rel="stylesheet" href="../../assets/exam-site.css">
+</head>
+<body class="es" data-es-page="notes">
+<!-- es:chrome start -->
+<div class="es-top"><div class="es-bar">
+<a class="es-brand" href="../index.html"><span class="es-mark" aria-hidden="true">GB</span><span class="es-brand-text"><span class="es-title">MPSC Group-B 2027 Prep</span><span class="es-sub" lang="mr">एमपीएससी गट-ब (PSI / STI / ASO)</span></span></a>
+<div class="es-actions"><a class="es-all" href="../../all-exams/index.html">All Exams</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark">Dark</span><span class="to-light">Light</span></button></div>
+</div></div>
+<nav class="es-tabs" aria-label="Site sections"><div class="es-tabs-in"><a href="../index.html">Home</a><a href="../practice.html">Practice</a><a href="../model-papers.html">Model Papers</a><a href="../pyq.html">Previous Papers</a><a href="../notes.html" aria-current="page">Notes</a><a href="../planner.html">Planner</a></div></nav>
+<nav class="es-crumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep" aria-hidden="true">›</span><a href="../notes.html">Notes</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">Logical Reasoning (Intelligence Test)</span></nav>
+<!-- es:chrome end -->
+<div class="sample-strip"><div class="sample-strip-in"><strong>500 sample questions</strong><span>Full bank: 7,015 questions</span><span lang="mr">५०० नमुना प्रश्न उपलब्ध</span></div></div>
+<main class="wrap">
+<div class="topbar"><a class="back" href="../notes.html">← All Notes</a></div>
+<h1>Logical Reasoning (Intelligence Test)</h1>
+<p class="sub" lang="mr">बुद्धिमत्ता चाचणी · मराठी + English</p>
+<div class="row" style="margin-bottom:12px"><a class="btn" href="../practice.html?topic=reasoning">Practise 43 sample questions · सराव करा</a><button type="button" class="small-btn" id="toggleAll">Expand all</button></div>
+<label class="sr" for="q">Search in this topic</label>
+<input type="search" id="q" class="search" placeholder="Search in this topic · या विषयात शोधा" autocomplete="off">
+<p class="note" id="qinfo" hidden></p>
+<ul class="toc"><li><a href="#s1" data-open="s1">Series, Analogy &amp; Odd One Out <span class="mr" lang="mr">· मालिका, सादृश्य व गटात न बसणारा</span></a></li><li><a href="#s2" data-open="s2">Coding-Decoding &amp; Blood Relations <span class="mr" lang="mr">· सांकेतिक भाषा व नातेसंबंध</span></a></li><li><a href="#s3" data-open="s3">Direction, Ranking, Seating &amp; Puzzles <span class="mr" lang="mr">· दिशा, क्रम, बैठक व्यवस्था व कोडी</span></a></li><li><a href="#s4" data-open="s4">Syllogism, Venn &amp; Statements <span class="mr" lang="mr">· विधाने, व्हेन आकृती व निष्कर्ष</span></a></li><li><a href="#s5" data-open="s5">Clocks, Calendar &amp; Non-Verbal <span class="mr" lang="mr">· घड्याळ, दिनदर्शिका व अशाब्दिक</span></a></li></ul>
+<details class="topic sub" id="s1"><summary><span>1. Series, Analogy &amp; Odd One Out</span><small lang="mr">मालिका, सादृश्य व गटात न बसणारा</small></summary><div class="body note">
+<h3>1. Number series | संख्यामालिका</h3>
+<p><strong>Method — check in this order (30 seconds max):</strong></p>
+<ol>
+<li><strong>Differences</strong> (1st, then 2nd differences).</li>
+<li><strong>Ratios</strong> (×2, ×3, ×1.5…).</li>
+<li><strong>Squares / cubes</strong> (n², n³, n² ± 1).</li>
+<li><strong>Primes</strong> (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31…).</li>
+<li><strong>Alternate series</strong> (two series mixed — odd and even positions).</li>
+<li><strong>Mixed operations</strong> (×2 + 1, ×3 − 2, + n², etc.).</li>
+</ol>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><p><strong>E1.</strong> 3, 7, 13, 21, 31, ? → differences 4, 6, 8, 10, <strong>12</strong> → <strong>43</strong>.<br />
+<strong>E2.</strong> 2, 6, 18, 54, ? → ×3 → <strong>162</strong>.<br />
+<strong>E3.</strong> 1, 4, 9, 16, 25, ? → squares → <strong>36</strong>.<br />
+<strong>E4.</strong> 2, 5, 10, 17, 26, ? → n² + 1 → <strong>37</strong>.<br />
+<strong>E5.</strong> 5, 11, 23, 47, 95, ? → ×2 + 1 → <strong>191</strong>.<br />
+<strong>E6.</strong> 2, 3, 5, 7, 11, 13, ? → primes → <strong>17</strong>.<br />
+<strong>E7.</strong> 4, 9, 6, 11, 8, 13, ? → alternate: 4, 6, 8, <strong>10</strong> and 9, 11, 13 → <strong>10</strong>.<br />
+<strong>E8.</strong> 1, 2, 6, 24, 120, ? → ×2, ×3, ×4, ×5, ×6 → <strong>720</strong> (factorials).<br />
+<strong>E9 (wrong-term type).</strong> 3, 8, 15, 24, 34, 48 → n² − 1 gives 3, 8, 15, 24, <strong>35</strong>, 48 → <strong>34 is wrong</strong>.<br />
+<strong>E10.</strong> 0, 7, 26, 63, 124, ? → n³ − 1 → <strong>215</strong>.</p></div></div>
+<h3>2. Letter series | अक्षरमालिका</h3>
+<p><strong>Positions (memorise):</strong> A1 B2 C3 D4 E5 F6 G7 H8 I9 J10 K11 L12 M13 N14 O15 P16 Q17 R18 S19 T20 U21 V22 W23 X24 Y25 Z26.<br />
+<strong>Reverse position</strong> = 27 − position (A↔Z, B↔Y, C↔X, … M↔N).<br />
+Trick words: "<strong>EJOTY</strong>" → E5, J10, O15, T20, Y25.</p>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><p><strong>E11.</strong> A, C, F, J, O, ? → +2, +3, +4, +5, <strong>+6</strong> → <strong>U</strong>.<br />
+<strong>E12.</strong> Z, X, V, T, ? → −2 → <strong>R</strong>.<br />
+<strong>E13.</strong> AZ, BY, CX, ? → <strong>DW</strong> (opposite pairs).<br />
+<strong>E14.</strong> BDF, HJL, NPR, ? → each +2 within, next group starts +6 → <strong>TVX</strong>.<br />
+<strong>E15.</strong> Pattern series: <strong>ab_ba_ab_ba</strong> type — fill letters so the block repeats (try each option quickly).</p></div></div>
+<h3>4. Analogies | सादृश्य</h3>
+<p><strong>Common relationships:</strong> worker–tool (carpenter : saw), product–raw material (paper : wood), animal–young one (cow : calf; lion : cub; frog : tadpole), animal–sound (lion : roar; elephant : trumpet), unit–quantity (ampere : current), country–capital, instrument–measurement (barometer : pressure), synonym/antonym, part–whole, male–female (horse : mare), animal–home (bee : apiary/hive; horse : stable; lion : den).</p>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><p><strong>E22.</strong> Doctor : Hospital :: Teacher : ? → <strong>School</strong>.<br />
+<strong>E23.</strong> 3 : 27 :: 4 : ? → cube → <strong>64</strong>.<br />
+<strong>E24.</strong> 8 : 63 :: 9 : ? → n² − 1 → <strong>80</strong>.<br />
+<strong>E25.</strong> ACE : BDF :: GIK : ? → +1 each → <strong>HJL</strong>.<br />
+<strong>E26.</strong> 25 : 37 :: 49 : ? → 5² : 6² + 1 ; 7² : 8² + 1 → <strong>65</strong>.<br />
+<strong>E27.</strong> Thermometer : Temperature :: Hygrometer : ? → <strong>Humidity</strong>.</p></div></div>
+<h3>5. Classification / odd one out | वर्गीकरण (वेगळा पर्याय)</h3>
+<p>Look for: prime vs composite, even/odd, squares/cubes, vowels/consonants, letter gaps, category (fruit vs vegetable, planet vs star), divisibility, sum of digits.</p>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><p><strong>E28.</strong> 17, 23, 29, 33, 37 → <strong>33</strong> (not prime).<br />
+<strong>E29.</strong> 64, 125, 216, 343, 400 → <strong>400</strong> (not a cube).<br />
+<strong>E30.</strong> Mercury, Venus, Moon, Mars, Jupiter → <strong>Moon</strong> (a satellite).<br />
+<strong>E31.</strong> ACE, GIK, MOQ, RTV, SUW → gaps +2; RTV starts from R… all are +2 — check first letters: A, G, M, S (+6) → <strong>RTV</strong> breaks the +6 pattern.<br />
+<strong>E32.</strong> Rose, Lotus, Jasmine, Marigold, Mango → <strong>Mango</strong> (a fruit; others flowers).<br />
+<strong>E33.</strong> 121, 144, 169, 196, 210 → <strong>210</strong> (not a perfect square).</p></div></div>
+<blockquote>
+<p><strong>बुद्धिमत्ता चाचणी (मराठी सारांश):</strong> संख्यामालिकेत आधी फरक, मग गुणोत्तर, नंतर वर्ग/घन, मूळ संख्या आणि एकाआड मालिका तपासा. इंग्रजी वर्णमालेतील क्रमांक पाठ करा — "EJOTY" (५, १०, १५, २०, २५); विरुद्ध अक्षराचा क्रमांक = २७ − क्रमांक. सांकेतिक भाषेत अक्षर पुढे/मागे सरकवणे, उलटा क्रम, संख्येत रूपांतर हे प्रकार. "पांढऱ्याला काळा म्हणतात…" प्रकारात नव्या नावाचे उत्तर द्या. सादृश्यात पहिल्या जोडीचा संबंध ओळखून दुसऱ्या जोडीला लावा. वेगळा पर्याय शोधताना मूळ संख्या, वर्ग, घन, सम/विषम, गट तपासा.</p>
+</blockquote>
+<div class="callout co-mnem"><div class="co-title"><span class="co-ico" aria-hidden="true">💡</span> <span class="t-en">Memory tricks</span> <span class="t-sep">·</span> <span class="t-mr">स्मरणयुक्ती</span></div><div class="co-body"><ul>
+<li><strong>EJOTY</strong> — 5, 10, 15, 20, 25. Also "<strong>CFILORUX</strong>" = 3, 6, 9, 12, 15, 18, 21, 24.</li>
+<li>Opposite letters: "<strong>AZ BY CX DW EV FU GT HS IR JQ KP LO MN</strong>" — chant "<strong>बाय-सीएक्स-डीडब्ल्यू</strong>"; or remember pairs by words: <strong>BY</strong>e, <strong>DW</strong>ell(D-W), <strong>GT</strong> (gate), <strong>HS</strong> (high school), <strong>LO</strong>ve, <strong>MN</strong>.</li>
+<li>Series checklist: "<strong>D-R-S-P-A-M</strong>" = Difference, Ratio, Squares/cubes, Primes, Alternate, Mixed.</li>
+</ul></div></div>
+<div class="callout co-trap"><div class="co-title"><span class="co-ico" aria-hidden="true">⚠</span> <span class="t-en">Traps</span> <span class="t-sep">·</span> <span class="t-mr">सापळे</span></div><div class="co-body"><ul>
+<li>In "called" questions, answer with the <strong>new name</strong>, not the real one.</li>
+<li>Check <strong>all terms</strong> of a series — a pattern fitting only 3 terms is a trap.</li>
+<li>1 is <strong>not</strong> a prime number; 2 is the only even prime.</li>
+<li>In letter analogies, count positions <strong>carefully</strong> — write the alphabet on rough paper once at the start of the exam.</li>
+</ul></div></div>
+</div></details>
+<details class="topic sub" id="s2"><summary><span>2. Coding-Decoding &amp; Blood Relations</span><small lang="mr">सांकेतिक भाषा व नातेसंबंध</small></summary><div class="body note">
+<h3>3. Coding–decoding | सांकेतिक भाषा</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Rule example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Letter shift</td>
+<td>each letter +1: CAT → DBU</td>
+</tr>
+<tr>
+<td>Reverse alphabet</td>
+<td>A↔Z: GOD → TLW</td>
+</tr>
+<tr>
+<td>Reversed word + shift</td>
+<td>write backwards then shift</td>
+</tr>
+<tr>
+<td>Number coding</td>
+<td>letters → positions: BAD = 2-1-4; sum: BAD = 7</td>
+</tr>
+<tr>
+<td>Substitution</td>
+<td>"sky is called sea, sea is called water…" — answer with the <strong>new name</strong></td>
+</tr>
+<tr>
+<td>Sentence coding</td>
+<td>find common words between two coded sentences</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><p><strong>E16.</strong> If MANGO is coded NBOHP, how is APPLE coded? Each +1 → <strong>BQQMF</strong>.<br />
+<strong>E17.</strong> If DELHI = 73541 and CALCUTTA = 82589662, then CALICUT = ? Match letters: C8, A2, L5, U9, T6, and I = 1 (from DELHI) → <strong>8251896</strong>.<br />
+<strong>E18.</strong> If ROSE = 6821, CHAIR = 73456, PREACH = 961473, then SEARCH = ? S2, E1, A4, R6, C7, H3 → <strong>214673</strong>.<br />
+<strong>E19.</strong> In a code, "pit na sa" = "you are good", "na ho pit" = "they are good", "ka ja ho" = "they come here". Code for "you"? Common "pit na" = "are good" → "you" = <strong>sa</strong>.<br />
+<strong>E20.</strong> If "white" is called "black", "black" is called "red", "red" is called "yellow" — what is the colour of blood? Blood is red, and red is called <strong>yellow</strong>.<br />
+<strong>E21 (number sum).</strong> If CAT = 24 (3 + 1 + 20), then DOG = 4 + 15 + 7 = <strong>26</strong>.</p></div></div>
+<h3>1. Blood relations | रक्तसंबंध</h3>
+<p><strong>Key vocabulary (English ↔ Marathi)</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Relation</th>
+<th>मराठी</th>
+<th>Relation</th>
+<th>मराठी</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Father's brother</td>
+<td>काका</td>
+<td>Mother's brother</td>
+<td>मामा</td>
+</tr>
+<tr>
+<td>Father's sister</td>
+<td>आत्या</td>
+<td>Mother's sister</td>
+<td>मावशी</td>
+</tr>
+<tr>
+<td>Father's sister's husband</td>
+<td>मामा (आत्याचे पती)</td>
+<td>Mother's sister's husband</td>
+<td>काका (मावशीचे पती)</td>
+</tr>
+<tr>
+<td>Brother's wife</td>
+<td>वहिनी</td>
+<td>Sister's husband</td>
+<td>मेहुणा / दाजी</td>
+</tr>
+<tr>
+<td>Wife's brother</td>
+<td>मेहुणा</td>
+<td>Husband's sister</td>
+<td>नणंद</td>
+</tr>
+<tr>
+<td>Son's wife</td>
+<td>सून</td>
+<td>Daughter's husband</td>
+<td>जावई</td>
+</tr>
+<tr>
+<td>Grandfather (father's side)</td>
+<td>आजोबा</td>
+<td>Grandson</td>
+<td>नातू</td>
+</tr>
+<tr>
+<td>Father-in-law</td>
+<td>सासरे</td>
+<td>Mother-in-law</td>
+<td>सासू</td>
+</tr>
+<tr>
+<td>Nephew (brother's son)</td>
+<td>पुतण्या</td>
+<td>Nephew (sister's son)</td>
+<td>भाचा</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Method:</strong> draw a <strong>family tree</strong>. Use <strong>+</strong> for male, <strong>−</strong> for female (or □ male, ○ female), <strong>horizontal line =</strong> married couple, <strong>vertical line =</strong> parent–child, <strong>dash</strong> = siblings. Start from the <strong>last person mentioned</strong> in "pointing to a photograph" questions.</p>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><p><strong>E1.</strong> Pointing to a man, Rita says, "He is the son of my grandfather's only son." How is the man related to Rita? Grandfather's only son = Rita's father → his son = <strong>Rita's brother</strong>.<br />
+<strong>E2.</strong> A is B's sister. C is B's mother. D is C's father. E is D's mother. How is A related to D? A is a daughter of C; C is D's daughter → A is D's <strong>granddaughter</strong>.<br />
+<strong>E3.</strong> Introducing a woman, Ramesh says, "She is the daughter of my mother's only son." The woman is Ramesh's <strong>daughter</strong> (mother's only son = Ramesh himself).<br />
+<strong>E4 (coded).</strong> P + Q means P is the father of Q; P − Q means P is the wife of Q; P × Q means P is the brother of Q. What does A + B × C mean? A is father of B; B is brother of C → A is <strong>father of C</strong>.<br />
+<strong>E5 (MPSC style, Q100 type).</strong> "A's mother is the only daughter of B's mother. B is a man." How is B related to A? B's mother's only daughter = B's sister = A's mother → B is A's <strong>maternal uncle (मामा)</strong>.</p></div></div>
+</div></details>
+<details class="topic sub" id="s3"><summary><span>3. Direction, Ranking, Seating &amp; Puzzles</span><small lang="mr">दिशा, क्रम, बैठक व्यवस्था व कोडी</small></summary><div class="body note">
+<h3>2. Direction sense and distance | दिशाज्ञान व अंतर</h3>
+<ul>
+<li><strong>8 directions:</strong> N, S, E, W, NE, NW, SE, SW. <strong>Right turn = clockwise 90°; left turn = anticlockwise 90°.</strong></li>
+<li>Facing <strong>North</strong>: right = East, left = West. Facing <strong>East</strong>: right = South, left = North.</li>
+<li><strong>Shortest distance</strong> = √(x² + y²) (Pythagoras). Common triplets: <strong>3-4-5, 6-8-10, 5-12-13, 8-15-17</strong>.</li>
+<li><strong>Shadows:</strong> in the <strong>morning</strong> the Sun is in the East → shadow falls to the <strong>West</strong>; in the <strong>evening</strong> the shadow falls to the <strong>East</strong>; at noon there is (almost) no shadow.</li>
+</ul>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><p><strong>E6.</strong> Ravi walks 4 km north, turns right and walks 3 km. Distance from start? √(16 + 9) = <strong>5 km</strong>, direction <strong>North-East</strong>.<br />
+<strong>E7.</strong> A man walks 10 m south, turns left 6 m, turns left 18 m, turns right 2 m. Net: south 10, then north 18 → 8 m north; east 6 + 2 = 8 m east → √(64 + 64) = <strong>8√2 m ≈ 11.3 m</strong>, North-East.<br />
+<strong>E8.</strong> One morning after sunrise, Sita faced a pole whose shadow fell exactly to her right. Which direction was she facing? Shadow falls West (morning) → West is her right → she faces <strong>South</strong>.<br />
+<strong>E9.</strong> Facing North-East, a person turns 135° clockwise. New direction? NE (45°) + 135° = 180° → <strong>South</strong>.</p></div></div>
+<h3>3. Linear and circular seating (basic) | बैठक व्यवस्था</h3>
+<ul>
+<li><strong>Linear (facing North):</strong> your left = observer's left. "<strong>Immediate</strong> left/right" = next seat. Fix the most definite clue first (ends, middle).</li>
+<li><strong>Circular (facing centre):</strong> left = <strong>clockwise</strong>, right = <strong>anticlockwise</strong>. If facing <strong>outside</strong>, it reverses.</li>
+</ul>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><p><strong>E10.</strong> Five friends A, B, C, D, E sit in a row facing North. C is in the middle. A is at the left end. B is to the immediate right of A. D is at the right end. Arrangement (left → right): <strong>A B C E D</strong>. Who is second from the right? <strong>E</strong>.<br />
+<strong>E11.</strong> Six people P, Q, R, S, T, U sit around a circular table facing the centre. P is opposite S. Q is to the immediate left of P. R sits between Q and S. T is to the immediate left of S. Who is to the immediate right of P? Number seats 1–6 clockwise: P = 1, S = 4; left = clockwise → Q = 2; R = 3; T = 5; U = 6. Immediate right of P (anticlockwise) = seat 6 = <strong>U</strong>.</p></div></div>
+<h3>4. Ordering, ranking and simple puzzles | क्रम व स्थान</h3>
+<ul>
+<li><strong>Rank formula:</strong> total = (rank from top) + (rank from bottom) − 1.</li>
+<li>Persons between two ranks = difference − 1.</li>
+<li>Comparison puzzles: write people in a line from tallest to shortest using "&gt;" signs.</li>
+</ul>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><p><strong>E12.</strong> Raju is 12th from the top and 18th from the bottom in a class. Total = 12 + 18 − 1 = <strong>29</strong>.<br />
+<strong>E13.</strong> In a row of 40, Asha is 15th from the left. Her position from the right = 40 − 15 + 1 = <strong>26th</strong>.<br />
+<strong>E14.</strong> A is taller than B; C is shorter than B; D is taller than A. Who is the shortest? D &gt; A &gt; B &gt; C → <strong>C</strong>.<br />
+<strong>E15.</strong> In a queue, Amit is 10th from the front and Bina is 25th from the front. How many between them? 25 − 10 − 1 = <strong>14</strong>.</p></div></div>
+<blockquote>
+<p><strong>रक्तसंबंध, दिशा व क्रम (मराठी सारांश):</strong> रक्तसंबंधाच्या प्रश्नांत कुटुंबवृक्ष काढा; "फोटोकडे बोट दाखवून" प्रश्नात शेवटच्या व्यक्तीपासून सुरुवात करा. "माझ्या आईचा एकुलता एक मुलगा" म्हणजे मी स्वतः (बोलणारा पुरुष असल्यास). दिशा: उजवीकडे वळणे म्हणजे घड्याळाच्या दिशेने ९०°. सकाळी सावली पश्चिमेकडे, सायंकाळी पूर्वेकडे. सर्वात कमी अंतर = √(x² + y²); ३-४-५ त्रिकूट. वर्तुळाकार बैठकीत केंद्राकडे तोंड असल्यास डावीकडे = घड्याळाच्या दिशेने. क्रमांक: एकूण = वरून क्रमांक + खालून क्रमांक − १.</p>
+</blockquote>
+<div class="callout co-mnem"><div class="co-title"><span class="co-ico" aria-hidden="true">💡</span> <span class="t-en">Memory tricks</span> <span class="t-sep">·</span> <span class="t-mr">स्मरणयुक्ती</span></div><div class="co-body"><ul>
+<li>"<strong>N</strong>ever <strong>E</strong>at <strong>S</strong>oggy <strong>W</strong>affles" — N, E, S, W clockwise.</li>
+<li>Shadows: "<strong>Morning West, Evening East</strong>" — "सकाळी पश्चिम, संध्याकाळी पूर्व".</li>
+<li>Rank: "<strong>Top + Bottom − 1</strong>".</li>
+<li>Triplets: "<strong>3-4-5, 5-12-13, 8-15-17</strong>".</li>
+</ul></div></div>
+<div class="callout co-trap"><div class="co-title"><span class="co-ico" aria-hidden="true">⚠</span> <span class="t-en">Traps</span> <span class="t-sep">·</span> <span class="t-mr">सापळे</span></div><div class="co-body"><ul>
+<li>Gender is not always given — "child" or "sibling" may be male or female; choose "cannot be determined" only if truly ambiguous.</li>
+<li>In circular seating facing the centre, <strong>left = clockwise</strong>.</li>
+<li>In direction questions, after several turns recompute the <strong>net displacement</strong>, not the total walked.</li>
+<li>"Only son" of the speaker's parent = the speaker himself (if male).</li>
+</ul></div></div>
+</div></details>
+<details class="topic sub" id="s4"><summary><span>4. Syllogism, Venn &amp; Statements</span><small lang="mr">विधाने, व्हेन आकृती व निष्कर्ष</small></summary><div class="body note">
+<h3>1. Syllogism (Venn method) | न्यायवाक्य</h3>
+<p><strong>Four statement types</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Statement</th>
+<th>Venn picture</th>
+<th>मराठी</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A (universal affirmative)</td>
+<td>All A are B</td>
+<td>circle A inside B</td>
+<td>सर्व A हे B आहेत</td>
+</tr>
+<tr>
+<td>E (universal negative)</td>
+<td>No A is B</td>
+<td>two separate circles</td>
+<td>एकही A हा B नाही</td>
+</tr>
+<tr>
+<td>I (particular affirmative)</td>
+<td>Some A are B</td>
+<td>overlapping circles</td>
+<td>काही A हे B आहेत</td>
+</tr>
+<tr>
+<td>O (particular negative)</td>
+<td>Some A are not B</td>
+<td>part of A outside B</td>
+<td>काही A हे B नाहीत</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Rules of thumb</strong></p>
+<ul>
+<li>Draw the <strong>minimum</strong> overlap that satisfies each statement; a conclusion is true only if it holds in <strong>every</strong> possible diagram.</li>
+<li>"All A are B" ⇒ "Some A are B" and "Some B are A" are <strong>true</strong>; but "All B are A" is <strong>not</strong> necessarily true.</li>
+<li>"No A is B" ⇒ "No B is A" is true; "Some A are not B" is true.</li>
+<li><strong>Either–or</strong> case: when two conclusions are about the same pair, one is "Some X are Y" and the other "No X is Y" (complementary), and neither follows individually → answer "<strong>Either I or II follows</strong>".</li>
+</ul>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><p><strong>E1.</strong> Statements: All pens are books. All books are tables.<br />
+Conclusions: I. All pens are tables. II. Some tables are pens.<br />
+Pens ⊂ Books ⊂ Tables → I ✓, II ✓ → <strong>Both follow</strong>.</p>
+<p><strong>E2.</strong> Statements: Some cats are dogs. All dogs are rats.<br />
+Conclusions: I. Some cats are rats. II. All rats are cats.<br />
+The cats that are dogs are also rats → I ✓; II not necessary → <strong>Only I follows</strong>.</p>
+<p><strong>E3.</strong> Statements: No flower is a tree. All trees are plants.<br />
+Conclusions: I. No flower is a plant. II. Some plants are not flowers.<br />
+Flowers may or may not be plants → I ✗; the trees (which are plants) are not flowers → II ✓ → <strong>Only II follows</strong>.</p>
+<p><strong>E4.</strong> Statements: Some boys are girls. Some girls are teachers.<br />
+Conclusions: I. Some boys are teachers. II. No boy is a teacher.<br />
+Neither is certain, but they are complementary → <strong>Either I or II follows</strong>.</p></div></div>
+<h3>2. Statement–conclusion and statement–assumption | विधान–निष्कर्ष, विधान–गृहीतक</h3>
+<ul>
+<li><strong>Conclusion:</strong> must follow <strong>directly</strong> from the statement — no outside knowledge, no extreme words (only, always, all).</li>
+<li><strong>Assumption:</strong> something <strong>taken for granted</strong> by the speaker (implicit). Test: if the assumption were false, would the statement still make sense? If not, it is assumed.</li>
+<li><strong>Course of action:</strong> practical, feasible, solves/reduces the problem; avoid drastic actions (ban all, shut down).</li>
+</ul>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><p><strong>E5.</strong> Statement: "The government has decided to give free bicycles to girls studying in Class 9 in rural areas."<br />
+Assumptions: I. Bicycles will help girls attend school regularly. II. All rural families are poor.<br />
+→ I is implicit (purpose of scheme) ✓; II is extreme ✗ → <strong>Only I is implicit</strong>.</p>
+<p><strong>E6.</strong> Statement: "Use Brand X toothpaste for strong teeth" — an advertisement.<br />
+Assumptions: I. People want strong teeth. II. Advertisements influence people.<br />
+→ <strong>Both</strong> are implicit.</p>
+<p><strong>E7.</strong> Statement: "Most students who scored above 90% attended regular coaching."<br />
+Conclusions: I. Coaching guarantees above 90%. II. Some students who scored above 90% attended coaching.<br />
+→ I is too strong ✗; II ✓ → <strong>Only II follows</strong>.</p></div></div>
+<h3>4. Test-taking: which reasoning questions to attempt first | प्रश्न सोडवण्याचा क्रम</h3>
+<p>In a <strong>60-minute, 100-question</strong> paper with <strong>0.25 negative marking</strong>:</p>
+<ol>
+<li><strong>First (≈ 30 s each):</strong> odd-one-out, analogy, simple series, coding with a visible rule, ranking.</li>
+<li><strong>Second (≈ 45 s each):</strong> blood relations, directions, syllogism (2 statements).</li>
+<li><strong>Last / skip if stuck:</strong> long seating puzzles, multi-condition arrangements, 3-statement syllogisms.</li>
+<li>Never spend more than <strong>90 seconds</strong> on one reasoning item in the first pass. Mark it and return.</li>
+<li>Reasoning answers are definite — if you solved it, <strong>don't second-guess</strong>.</li>
+</ol>
+<blockquote>
+<p><strong>न्यायवाक्य व तर्क (मराठी सारांश):</strong> "सर्व A हे B" — A वर्तुळ B च्या आत; "एकही A हा B नाही" — वेगळी वर्तुळे; "काही A हे B" — छेदणारी वर्तुळे. निष्कर्ष सर्व शक्य आकृत्यांत खरा असेल तरच तो लागू होतो. दोन निष्कर्ष परस्परपूरक असल्यास "I किंवा II" उत्तर. गृहीतक म्हणजे बोलणाऱ्याने गृहीत धरलेली गोष्ट; टोकाचे शब्द (सर्व, नेहमी, फक्त) असलेले पर्याय बहुधा चूक. परीक्षेत सोपे तर्काचे प्रश्न आधी, लांब कोडी शेवटी.</p>
+</blockquote>
+<div class="callout co-mnem"><div class="co-title"><span class="co-ico" aria-hidden="true">💡</span> <span class="t-en">Memory tricks</span> <span class="t-sep">·</span> <span class="t-mr">स्मरणयुक्ती</span></div><div class="co-body"><ul>
+<li>Statement types: "<strong>A</strong>ll, <strong>E</strong>mpty (no), <strong>I</strong>ntersect (some), <strong>O</strong>utside (some not)" → <strong>A-E-I-O</strong>.</li>
+<li>"<strong>Some + Some = No conclusion</strong>" (two particular statements give no definite conclusion).</li>
+<li>"<strong>All + All = All</strong>", "<strong>All + No = No</strong>", "<strong>Some + All = Some</strong>".</li>
+</ul></div></div>
+<div class="callout co-trap"><div class="co-title"><span class="co-ico" aria-hidden="true">⚠</span> <span class="t-en">Traps</span> <span class="t-sep">·</span> <span class="t-mr">सापळे</span></div><div class="co-body"><ul>
+<li>"All A are B" does <strong>not</strong> mean "All B are A".</li>
+<li>Two "some" statements → <strong>no definite conclusion</strong> (but check for the either–or pair).</li>
+<li>Do not use <strong>real-world knowledge</strong> in syllogisms ("All cats are dogs" is accepted as given).</li>
+<li>Assumptions with words like "only", "all", "best" are usually <strong>not</strong> implicit.</li>
+</ul></div></div>
+</div></details>
+<details class="topic sub" id="s5"><summary><span>5. Clocks, Calendar &amp; Non-Verbal</span><small lang="mr">घड्याळ, दिनदर्शिका व अशाब्दिक</small></summary><div class="body note">
+<h3>5. Calendar and clock (short) | दिनदर्शिका व घड्याळ</h3>
+<ul>
+<li><strong>Odd days:</strong> ordinary year = 1 odd day; leap year = 2. 100 years = 5; 200 = 3; 300 = 1; <strong>400 = 0</strong>. Leap year: divisible by 4; century years by 400 (2000 leap, 1900 not).</li>
+<li><strong>Clock angle = |30H − 5.5M|</strong> degrees. Hands coincide <strong>11 times in 12 hours</strong> (22 times a day); are opposite 11 times in 12 hours; at right angles <strong>44 times a day</strong>.</li>
+</ul>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><p><strong>E20.</strong> Angle at 3:40 → |90 − 220| = <strong>130°</strong>.<br />
+<strong>E21.</strong> If 1 Jan 2027 is a Friday, what day is 1 Jan 2028? 2027 is ordinary → +1 → <strong>Saturday</strong>.<br />
+<strong>E22.</strong> 24 January 2027 (exam day) — 1 Jan 2027 Friday + 23 days = 3 weeks + 2 days → <strong>Sunday</strong> ✓ (matches the schedule).</p></div></div>
+<blockquote>
+<p><strong>काळ-काम, वेग-अंतर (मराठी सारांश):</strong> A एखादे काम n दिवसांत करतो तर एका दिवसात १/n काम. दोघे एकत्र — AB/(A+B) दिवस. LCM पद्धतीने एकूण काम घेऊन प्रत्येकाचे दैनिक एकक काढा. नळ-टाकीत गळती म्हणजे ऋण काम. अंतर = वेग × काळ; किमी/तास ते मी/से — ५/१८ ने गुणा. एकाच दिशेत सापेक्ष वेग = फरक; विरुद्ध दिशेत = बेरीज. आगगाडी खांब ओलांडते तेव्हा अंतर = गाडीची लांबी; फलाट ओलांडताना = गाडी + फलाट. प्रवाहाच्या दिशेने वेग = B + S, विरुद्ध = B − S; होडीचा वेग = (D+U)/२, प्रवाहाचा = (D−U)/२. घड्याळ कोन = |३०H − ५.५M|.</p>
+</blockquote>
+<div class="callout co-mnem"><div class="co-title"><span class="co-ico" aria-hidden="true">💡</span> <span class="t-en">Memory tricks</span> <span class="t-sep">·</span> <span class="t-mr">स्मरणयुक्ती</span></div><div class="co-body"><ul>
+<li>"<strong>5/18 = km to m</strong>" — "<strong>Five-Eighteen makes it Metre</strong>".</li>
+<li>Relative speed: "<strong>S</strong>ame direction <strong>S</strong>ubtract; <strong>O</strong>pposite <strong>O</strong>-add".</li>
+<li>Boats: "<strong>D</strong>own = <strong>D</strong>ouble help (B + S), <strong>U</strong>p = <strong>U</strong>phill (B − S)".</li>
+<li>Clock: "<strong>30H minus 11M/2</strong>".</li>
+</ul></div></div>
+<div class="callout co-trap"><div class="co-title"><span class="co-ico" aria-hidden="true">⚠</span> <span class="t-en">Traps</span> <span class="t-sep">·</span> <span class="t-mr">सापळे</span></div><div class="co-body"><ul>
+<li>Convert units <strong>before</strong> calculating (km/h vs m/s; minutes vs hours).</li>
+<li>For a platform, <strong>add</strong> the platform length to the train length.</li>
+<li>Wages are shared by <strong>work done</strong>, not by days taken (faster worker → bigger share).</li>
+<li>Average speed is <strong>not</strong> the simple average.</li>
+</ul></div></div>
+<h3>Non-verbal reasoning | अशाब्दिक बुद्धिमत्ता</h3>
+<p>Non-verbal questions use figures instead of words or numbers. The common types are mirror and water images, paper folding and cutting, embedded figures, figure counting, and figure series.</p>
+<blockquote><p>अशाब्दिक प्रश्नांत शब्द किंवा संख्यांऐवजी आकृत्या असतात. आरशातील प्रतिमा, पाण्यातील प्रतिमा, कागद घडी व कापणे, दडलेल्या आकृत्या, आकृत्या मोजणे व आकृतीमालिका हे प्रमुख प्रकार आहेत.</p></blockquote>
+<div class="tw"><table>
+<thead><tr><th>Type | प्रकार</th><th>Rule | नियम</th></tr></thead>
+<tbody>
+<tr><td>Mirror image | आरशातील प्रतिमा</td><td>Mirror on the right or left swaps <strong>left and right</strong>; top and bottom stay the same. Letters like A, H, M, O, T, U, V, W, X, Y look the same in a vertical mirror. / डावी–उजवी बाजू बदलते.</td></tr>
+<tr><td>Water image | पाण्यातील प्रतिमा</td><td>Reflection in water swaps <strong>top and bottom</strong>; left and right stay the same. Letters like B, C, D, E, H, I, O, X look the same in water. / वर–खाली बदलते.</td></tr>
+<tr><td>Paper folding | कागदाची घडी</td><td>Fold the paper as shown, punch holes, then unfold in reverse order. Each fold <strong>doubles</strong> the holes, and the new holes are mirror images across the fold line. / प्रत्येक घडीने छिद्रे दुप्पट होतात.</td></tr>
+<tr><td>Paper cutting | कागद कापणे</td><td>A cut on a folded edge opens into a symmetric shape; count the layers of paper that the cut passes through. / घडीच्या कडेवरील काप सममित आकार देतो.</td></tr>
+<tr><td>Embedded figures | दडलेली आकृती</td><td>Look for the given small figure inside the answer figures with the <strong>same size and orientation</strong>; rotation may or may not be allowed, so read the question. / आकार व दिशा तपासा.</td></tr>
+<tr><td>Counting figures | आकृत्या मोजणे</td><td>Count single triangles/squares first, then those made of 2, 3, 4 … parts. In a triangle divided into smaller triangles, do not forget the larger combined ones. / लहान आकृत्या आधी, नंतर एकत्रित मोठ्या.</td></tr>
+<tr><td>Figure series | आकृतीमालिका</td><td>Track one element at a time: rotation (clockwise/anticlockwise by 45° or 90°), number of sides, shading, or movement of a dot. / एक घटक एका वेळी तपासा: फिरणे, बाजूंची संख्या, रंग.</td></tr>
+<tr><td>Figure analogy and classification | आकृती सादृश्य व वर्गीकरण</td><td>Find how the first figure changes into the second (rotation, reflection, addition or removal of a part) and apply the same change. / पहिल्या आकृतीतील बदल दुसऱ्या जोडीला लावा.</td></tr>
+</tbody></table></div>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><ul>
+<li>In a vertical mirror, the letter <strong>b</strong> looks like <strong>d</strong>, and <strong>p</strong> looks like <strong>q</strong>; the word is also seen in reverse order. / उभ्या आरशात b हे d सारखे दिसते.</li>
+<li>Squares in a 2 × 2 grid: 4 small squares + 1 big square = <strong>5</strong>. In a 3 × 3 grid: 9 + 4 + 1 = <strong>14</strong>. In an n × n grid: n² + (n−1)² + … + 1. / ३ × ३ चौरसात १४ चौरस.</li>
+<li>A square sheet folded once in half and punched with one hole shows <strong>2</strong> holes when opened; folded twice and punched once shows <strong>4</strong> holes. / एक घडी – २ छिद्रे; दोन घड्या – ४ छिद्रे.</li>
+<li>Clockwise rotation by 90° four times brings a figure back to its start. / ९०° ने चार वेळा फिरवल्यास आकृती पूर्वस्थितीत येते.</li>
+</ul></div></div>
+<div class="callout co-trap"><div class="co-title"><span class="co-ico" aria-hidden="true">⚠</span> <span class="t-en">Traps</span> <span class="t-sep">·</span> <span class="t-mr">सापळे</span></div><div class="co-body"><ul>
+<li>Mirror image ≠ water image: a mirror reverses left–right, water reverses top–bottom. / आरसा डावी–उजवी, पाणी वर–खाली उलट करते.</li>
+<li>While counting squares or triangles, missing the bigger shapes made of smaller ones is the most common mistake. / मोठ्या एकत्रित आकृत्या मोजायच्या राहतात.</li>
+</ul></div></div>
+
+<h3>3. Revision: series, coding, analogies, blood relations, directions | उजळणी</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Topic</th>
+<th>One-line method</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Number series</td>
+<td>difference → ratio → squares/cubes → primes → alternate → mixed</td>
+</tr>
+<tr>
+<td>Letter series</td>
+<td>positions; EJOTY; opposite = 27 − n</td>
+</tr>
+<tr>
+<td>Coding</td>
+<td>find rule on given word; "called" → new name</td>
+</tr>
+<tr>
+<td>Analogy</td>
+<td>state relation in words</td>
+</tr>
+<tr>
+<td>Odd one out</td>
+<td>prime/square/cube/category</td>
+</tr>
+<tr>
+<td>Blood relation</td>
+<td>family tree; start from last person</td>
+</tr>
+<tr>
+<td>Direction</td>
+<td>right = clockwise; Pythagoras; morning shadow → west</td>
+</tr>
+<tr>
+<td>Ranking</td>
+<td>total = top + bottom − 1</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<div class="pager"><a class="btn sec" href="./arithmetic.html">‹ Arithmetic & Quantitative Aptitude</a><span></span></div>
+<footer><span lang="en">Independent practice material. Not affiliated with or endorsed by MPSC or the Government of Maharashtra. MPSC is named only to identify the exam.</span><br><span lang="mr">हे स्वतंत्र सराव साहित्य आहे. MPSC किंवा महाराष्ट्र शासनाशी याचा कोणताही संबंध किंवा मान्यता नाही.</span></footer>
+</main>
+<script id="theme-toggle-script">(function(){
+var root=document.documentElement,b=document.getElementById('themeToggle');
+function apply(t){t=t==='dark'?'dark':'light';root.setAttribute('data-theme',t);root.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t);var label=t==='dark'?'Switch to light mode':'Switch to dark mode';b.setAttribute('aria-label',label);b.setAttribute('title',label);}
+function saved(){try{return localStorage.getItem('mpsc_hub_theme')==='dark'?'dark':'light'}catch(e){return root.getAttribute('data-theme')||'light'}}
+apply(root.getAttribute('data-theme'));
+b.addEventListener('click',function(){var t=root.getAttribute('data-theme')==='dark'?'light':'dark';apply(t);try{localStorage.setItem('mpsc_hub_theme',t)}catch(e){}});
+window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key===null)apply(e.newValue)});
+window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
+})();</script>
+<script>
+(function(){
+  var q=document.getElementById('q'), info=document.getElementById('qinfo');
+  var subs=[].slice.call(document.querySelectorAll('details.sub'));
+  var toc=[].slice.call(document.querySelectorAll('.toc li'));
+  function openHash(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(el&&el.tagName==='DETAILS'){el.open=true;el.scrollIntoView();}}
+  window.addEventListener('hashchange',openHash);openHash();
+  toc.forEach(function(li){li.querySelector('a').addEventListener('click',function(){var el=document.getElementById(this.getAttribute('data-open'));if(el)el.open=true;});});
+  var all=document.getElementById('toggleAll');
+  all.addEventListener('click',function(){var any=subs.some(function(d){return !d.open});subs.forEach(function(d){d.open=any});all.textContent=any?'Collapse all':'Expand all';});
+  function norm(s){return s.toLowerCase().replace(/\s+/g,' ');}
+  q.addEventListener('input',function(){
+    var v=norm(q.value.trim());
+    if(!v){subs.forEach(function(d,i){d.hidden=false;d.open=false;toc[i].hidden=false;});info.hidden=true;return;}
+    var n=0;
+    subs.forEach(function(d,i){
+      var hit=norm(d.textContent).indexOf(v)>-1;
+      d.hidden=!hit;toc[i].hidden=!hit;if(hit){d.open=true;n++;}
+    });
+    info.hidden=false;info.textContent=n?n+' subtopic(s) contain "'+q.value.trim()+'"':'No match in this topic · या विषयात सापडले नाही';
+  });
+})();
+</script>
+</body>
+</html>

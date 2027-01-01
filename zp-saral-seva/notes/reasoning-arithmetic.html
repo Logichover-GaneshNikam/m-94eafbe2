@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Reasoning &amp; Arithmetic Notes · ZP Bharti &amp; Saral Seva</title>
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
+<style>
+:root{--navy:#12355b;--navy2:#1d4e89;--saffron:#f28c28;--bg:#f3f5f9;--card:#fff;--line:#e2e8f0;--txt:#0f172a;--mut:#64748b;
+--green:#15803d;--greenbg:#dcfce7;--blue:#1d4ed8;--bluebg:#dbeafe;--amber:#b45309;--amberbg:#fef3c7;--red:#b91c1c;--redbg:#fee2e2;
+--r:14px;--sh:0 1px 3px rgba(15,23,42,.08);color-scheme:light}
+:root[data-theme="dark"]{--bg:#0f1420;--card:#182032;--line:#3b4863;--txt:#e7ebf5;--mut:#b0bad0;--green:#6ee7a0;--greenbg:#123524;--blue:#8aafff;--bluebg:#22304f;--amber:#fbbf24;--amberbg:#3d3014;--red:#ff9b9b;--redbg:#431e25;--sh:none;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;max-width:100%;overflow-x:clip}
+body{font-family:"Noto Sans","Noto Sans Devanagari","Mukta","Nirmala UI","Mangal",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--txt);font-size:16px;line-height:1.6;-webkit-text-size-adjust:100%}
+button,input{font:inherit;color:inherit}
+a{color:var(--blue)}
+.wrap{max-width:820px;margin:0 auto;padding:0 14px}
+header.top{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;padding:10px 0 14px}
+header.top h1{font-size:19px;margin:0;line-height:1.3}
+header.top .sub{font-size:13.5px;opacity:.9;margin-top:3px}
+.theme-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.theme-heading-text{flex:1;min-width:0}
+.back{display:inline-flex;align-items:center;min-height:44px;color:#fff;text-decoration:none;font-size:14px;font-weight:600}
+#themeToggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:44px;min-width:80px;padding:5px 12px;border:1px solid #c8d0df;border-radius:999px;background:#fff;color:#1b2333;font-size:13px;font-weight:600;cursor:pointer}
+#themeToggle .to-light{display:none}
+:root[data-theme="dark"] #themeToggle .to-light{display:inline}
+:root[data-theme="dark"] #themeToggle .to-dark{display:none}
+:root[data-theme="dark"] #themeToggle{background:#222c42;color:#e7ebf5;border-color:#53617e}
+main{padding:14px 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;box-shadow:var(--sh);margin:0 0 12px}
+.card h2{font-size:1.08rem;margin:0 0 6px}
+p{margin:6px 0}
+ul,ol{margin:6px 0 8px;padding-left:20px}
+li{margin:3px 0}
+.muted{color:var(--mut)}
+.small{font-size:.88rem}
+.search{position:sticky;top:0;z-index:10;background:var(--bg);padding:8px 0}
+.search input{width:100%;min-height:46px;border:1.5px solid var(--line);border-radius:12px;padding:8px 12px;background:var(--card);font-size:16px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.grp{font-size:.82rem;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.04em;margin:14px 2px 6px}
+a.tlink{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 8px;color:inherit;text-decoration:none;min-height:56px;box-shadow:var(--sh)}
+a.tlink b{display:block}
+a.tlink small{display:block;color:var(--mut);font-weight:500}
+a.tlink::after{content:"›";color:var(--mut);font-size:22px}
+.results{margin:6px 0}
+.results a{display:block;padding:9px 12px;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}
+.results a small{display:block;color:var(--mut)}
+details.topic{background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin:0 0 10px;box-shadow:var(--sh)}
+details.topic>summary{cursor:pointer;padding:13px 16px;font-weight:700;min-height:48px;list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:center}
+details.topic>summary::-webkit-details-marker{display:none}
+details.topic>summary::after{content:"▾";color:var(--mut)}
+details.topic[open]>summary::after{content:"▴"}
+details.topic>summary small{display:block;font-weight:500;color:var(--mut)}
+details.topic .body{padding:0 16px 14px}
+details.topic h3{font-size:1rem;margin:14px 0 4px;color:var(--navy2)}
+:root[data-theme="dark"] details.topic h3{color:#a9c5ff}
+.tablewrap{overflow-x:auto;max-width:100%}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:6px 0}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--bluebg)}
+.box{border-radius:10px;padding:9px 12px;font-size:.93rem;margin:8px 0;border:1px solid var(--line)}
+.tip{background:var(--greenbg)} .trap{background:var(--redbg)} .rev{background:var(--amberbg)} .mne{background:var(--bluebg)}
+.mr{border-left:3px solid var(--saffron);padding:4px 10px;margin:8px 0;color:var(--txt);background:var(--bg);border-radius:6px;font-size:.95rem}
+.prac{display:inline-flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:10px;background:var(--saffron);color:#fff;font-weight:600;text-decoration:none;margin:6px 0}
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.toc a{display:inline-block;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 12px;font-size:.88rem;text-decoration:none;color:var(--txt)}
+.nav2{display:flex;justify-content:space-between;gap:8px;margin:12px 0}
+.nav2 a{min-height:44px;display:inline-flex;align-items:center;padding:6px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);text-decoration:none;color:var(--txt);font-weight:600;font-size:.92rem}
+mark{background:#fde68a;color:#111;border-radius:3px;padding:0 2px}
+footer{color:var(--mut);font-size:.86rem;text-align:center;padding:16px 14px 28px}
+.hidden{display:none!important}
+</style>
+<link rel="stylesheet" href="../../assets/exam-site.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="es" data-es-page="notes">
+<!-- es:chrome start -->
+<div class="es-top"><div class="es-bar">
+<a class="es-brand" href="../index.html"><span class="es-mark" aria-hidden="true">ZP</span><span class="es-brand-text"><span class="es-title">ZP Bharti &amp; Saral Seva 2027 Prep</span><span class="es-sub" lang="mr">जिल्हा परिषद भरती व सरळसेवा</span></span></a>
+<div class="es-actions"><a class="es-all" href="../../all-exams/index.html">All Exams</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark">Dark</span><span class="to-light">Light</span></button></div>
+</div></div>
+<nav class="es-tabs" aria-label="Site sections"><div class="es-tabs-in"><a href="../index.html">Home</a><a href="../practice.html">Practice</a><a href="../model-papers.html">Model Papers</a><a href="../pyq.html">Previous Papers</a><a href="../notes.html" aria-current="page">Notes</a><a href="../planner.html">Planner</a></div></nav>
+<nav class="es-crumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep" aria-hidden="true">›</span><a href="../notes.html">Notes</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">Reasoning &amp; Arithmetic · बुद्धिमत्ता व अंकगणित</span></nav>
+<!-- es:chrome end -->
+<div class="sample-strip"><div class="sample-strip-in"><strong>500 sample questions</strong><span>Full bank: 5,000 questions</span><span lang="mr">५०० नमुना प्रश्न उपलब्ध</span></div></div>
+<header class="top"><div class="wrap">
+<div class="theme-heading"><div class="theme-heading-text"><a class="back" href="../notes.html">← All Notes · सर्व नोट्स</a><h1>Reasoning &amp; Arithmetic · <span lang="mr">बुद्धिमत्ता व अंकगणित</span></h1><div class="sub">ZP Bharti &amp; Saral Seva study notes · अभ्यास नोट्स</div></div></div>
+</div></header>
+<main class="wrap">
+<div class="search"><label class="sr" for="q">Search</label><input type="search" id="q" placeholder="Search in this topic · या विषयात शोधा" autocomplete="off"></div>
+<p class="small muted" id="msg">14 sections · विभाग. Tap a section to open it. · विभाग उघडण्यासाठी टॅप करा.</p>
+<nav class="toc" aria-label="Sections"><a href="#s1">1. Number &amp; letter series</a> <a href="#s2">2. Coding–decoding</a> <a href="#s3">3. Blood relations</a> <a href="#s4">4. Direction &amp; distance</a> <a href="#s5">5. Ranking, analogy &amp; odd one out</a> <a href="#s6">6. Puzzles, seating arrangement &amp; syllogism</a> <a href="#s7">7. Calendar &amp; clock</a> <a href="#s8">8. Simplification, HCF–LCM &amp; number system</a> <a href="#s9">9. Percentage, profit–loss, discount</a> <a href="#s10">10. Ratio, proportion, average, partnership, mixture</a> <a href="#s11">11. Time &amp; work, pipes</a> <a href="#s12">12. Time, speed &amp; distance</a> <a href="#s13">13. Simple &amp; compound interest</a> <a href="#s14">14. Mensuration &amp; data interpretation</a></nav>
+<p><a class="prac" href="../practice.html?topic=reasoning-arithmetic">Practice General questions · सराव →</a></p>
+<details class="topic" id="s1"><summary><span>1. Number &amp; letter series · संख्या व अक्षर मालिका<small>Patterns, alphabet positions</small></span></summary><div class="body">
+<ul>
+<li><b>Difference pattern</b>: 20, 23, 26, 29, 32, ? → +3 each → <mark>35</mark>.</li>
+<li><b>Increasing difference</b>: 2, 3, 5, 8, 12, 17, ? → +1, +2, +3, +4, +5 → next +6 → <mark>23</mark>.</li>
+<li><b>Ratio / multiply</b>: 3, 6, 12, 24, ? → ×2 → 48. 2, 6, 18, 54 → ×3.</li>
+<li><b>Squares</b>: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, 169, 196, 225. <b>Cubes</b>: 1, 8, 27, 64, 125, 216, 343, 512, 729, 1000.</li>
+<li><b>Square ± n</b>: 2, 5, 10, 17, 26 → 1²+1, 2²+1, 3²+1…</li>
+<li><b>Prime numbers</b>: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47.</li>
+<li><b>Two alternating series</b>: 5, 10, 7, 12, 9, 14, ? → odd positions 5, 7, 9, (11); even 10, 12, 14 → answer 11.</li>
+<li><b>Fibonacci type</b>: each term = sum of previous two: 1, 1, 2, 3, 5, 8, 13, 21.</li>
+</ul>
+<h3>Letter series · अक्षर मालिका</h3>
+<p>Write positions: A=1, B=2 … Z=26. Reverse: Z=1, A=26 (or use reverse pairs A–Z, B–Y, C–X…).</p>
+<ul>
+<li>E, G, I, K, ? → +2 each → <mark>M</mark>.</li>
+<li>AZ, BY, CX, ? → first letter +1, second −1 → <mark>DW</mark>.</li>
+<li>AB, DE, GH, ? → groups move +3 → JK.</li>
+</ul>
+<div class="mne box"><b>Alphabet tip:</b> EJOTY = 5, 10, 15, 20, 25. Reverse position = 27 − position (A ↔ Z: 1 + 26 = 27).</div>
+<div class="mr" lang="mr">मालिकेत फरक, गुणोत्तर, वर्ग, घन किंवा एकाआड एक चालणारी दोन मालिका तपासा. अक्षरांसाठी A=1 ते Z=26 स्थाने लिहा.</div>
+</div></details>
+
+<details class="topic" id="s2"><summary><span>2. Coding–decoding · सांकेतिक भाषा<small>Letter shifting, reverse, number codes</small></span></summary><div class="body">
+<ul>
+<li><b>Letter shifting</b>: if CAT → DBU, each letter +1, so PIG → <mark>QJH</mark>.</li>
+<li><b>Reverse order</b>: DELHI → IHLED.</li>
+<li><b>Reverse letter</b>: A→Z, B→Y… (opposite letter).</li>
+<li><b>Position numbers</b>: CAT = 3, 1, 20 or sum 24.</li>
+<li><b>Word coding in sentences</b>: compare two sentences and find the common word and common code.</li>
+<li>In "+1 / −1" mixed codes, check odd and even positions separately.</li>
+</ul>
+<div class="mr" lang="mr">संकेतनात प्रत्येक अक्षर किती स्थाने पुढे/मागे सरकले, क्रम उलट झाला का, किंवा विरुद्ध अक्षर वापरले का ते तपासा.</div>
+</div></details>
+
+<details class="topic" id="s3"><summary><span>3. Blood relations · नातेसंबंध<small>Family tree method</small></span></summary><div class="body">
+<div class="tablewrap"><table>
+<tr><th>Relation</th><th>Marathi</th><th>Relation</th><th>Marathi</th></tr>
+<tr><td>Father's brother</td><td>काका</td><td>Mother's brother</td><td>मामा</td></tr>
+<tr><td>Father's sister</td><td>आत्या</td><td>Mother's sister</td><td>मावशी</td></tr>
+<tr><td>Brother's / sister's son</td><td>पुतण्या / भाचा</td><td>Brother's / sister's daughter</td><td>पुतणी / भाची</td></tr>
+<tr><td>Son's wife</td><td>सून</td><td>Daughter's husband</td><td>जावई</td></tr>
+<tr><td>Wife's brother</td><td>मेहुणा</td><td>Husband's sister</td><td>नणंद</td></tr>
+<tr><td>Grandfather</td><td>आजोबा</td><td>Grandmother</td><td>आजी</td></tr>
+</table></div>
+<ul>
+<li>Draw a family tree: generations on different lines; use + for male, − for female, = for married couple.</li>
+<li>"Pointing to a photograph" type: start from the speaker and move step by step.</li>
+<li>Example: "He is the son of my mother's only brother." → mother's brother = maternal uncle; his son = cousin.</li>
+</ul>
+</div></details>
+
+<details class="topic" id="s4"><summary><span>4. Direction &amp; distance · दिशा व अंतर<small>Turns, Pythagoras, shadow</small></span></summary><div class="body">
+<ul>
+<li>Four main directions: North, East, South, West (clockwise). Facing north, a <b>right turn</b> faces east; a <b>left turn</b> faces west. Two right turns = facing opposite direction.</li>
+<li>Morning: sun rises in the east, so shadow falls to the <b>west</b>. Evening: shadow falls to the east. At noon shadow is shortest.</li>
+<li>If a person walks east then north, distance from start = √(east² + north²). E.g., 3 km east + 4 km north → 5 km.</li>
+<li>Draw a diagram with arrows for every move.</li>
+</ul>
+<div class="mr" lang="mr">उत्तरेकडे तोंड असताना उजवीकडे वळल्यास पूर्व, डावीकडे वळल्यास पश्चिम. सकाळी सावली पश्चिमेकडे पडते. काटकोनात चालल्यास अंतर पायथागोरसने काढा.</div>
+</div></details>
+
+<details class="topic" id="s5"><summary><span>5. Ranking, analogy &amp; odd one out · क्रमवारी, साधर्म्य व गटात न बसणारा<small>Position formulas</small></span></summary><div class="body">
+<ul>
+<li><b>Total persons</b> = position from left + position from right − 1. E.g., 7th from left and 9th from right → 7 + 9 − 1 = <mark>15</mark>.</li>
+<li>If two people exchange places: new position of A from left = old position of B from left.</li>
+<li><b>Analogy</b>: find the relation first. Bird : Nest :: Bee : Hive; Doctor : Hospital :: Teacher : School; Pen : Write :: Knife : Cut.</li>
+<li><b>Odd one out</b>: look for a shared property (prime numbers, mammals, capitals). E.g., 2, 3, 5, 9 → 9 is not prime.</li>
+<li><b>Classification</b> of letters/numbers: check pattern like +1, +2.</li>
+</ul>
+</div></details>
+
+<details class="topic" id="s6"><summary><span>6. Puzzles, seating arrangement &amp; syllogism · कोडी, बैठक व्यवस्था व अनुमान<small>Linear, circular, floor; Venn diagrams</small></span></summary><div class="body">
+<h3>Seating arrangement · बैठक व्यवस्था</h3>
+<ul>
+<li>Read all conditions first; start with the most definite clue (e.g., "A sits at the extreme end").</li>
+<li><b>Linear row facing north</b>: left and right are as seen by us. If facing south, left-right reverse.</li>
+<li><b>Circular facing centre</b>: right is clockwise, left is anticlockwise. Facing outside: opposite.</li>
+<li>"Second to the left of A" – count two places.</li>
+<li>Floor puzzles: draw floors 1 to n and fill from fixed clues; "lives above/below" gives relative positions.</li>
+<li>Check every condition at the end.</li>
+</ul>
+<h3>Syllogism · अनुमान</h3>
+<ul>
+<li>Statements like "All A are B", "Some A are B", "No A is B", "Some A are not B".</li>
+<li>Draw Venn diagrams. "All A are B" → circle A inside B. "Some A are B" → overlapping circles. "No A is B" → separate circles.</li>
+<li>A conclusion follows only if it is true in <b>all</b> possible diagrams.</li>
+<li>All A are B + All B are C → All A are C; Some A are C.</li>
+<li>All A are B + No B is C → No A is C.</li>
+<li>Some A are B + All B are C → Some A are C.</li>
+<li>"Either–or" applies when both conclusions are individually false but together cover all possibilities (same subject-predicate pair, one positive one negative).</li>
+</ul>
+<div class="mr" lang="mr">बैठक व्यवस्थेत निश्चित संकेत आधी मांडा. वर्तुळात केंद्राकडे तोंड असल्यास उजवी = घड्याळाच्या दिशेने. अनुमानात वेन आकृत्या काढा; सर्व शक्यतांत खरे असेल तरच निष्कर्ष निघतो.</div>
+</div></details>
+
+<details class="topic" id="s7"><summary><span>7. Calendar &amp; clock · दिनदर्शिका व घड्याळ<small>Odd days, angles</small></span></summary><div class="body">
+<ul>
+<li><b>Odd days</b>: extra days beyond complete weeks. Ordinary year = 365 days = 52 weeks + <mark>1 odd day</mark>; leap year = 366 = +2 odd days.</li>
+<li>A century has 5 odd days; 400 years have 0 odd days.</li>
+<li>Leap year: divisible by 4; century years only if divisible by 400 (2000 leap, 1900 not).</li>
+<li><b>Clock</b>: angle = |30H − 5.5M|. At h o'clock angle = 30° × h (take 360° − angle if more than 180°). Hands coincide 22 times in 12 hours; at right angles 22 times; opposite 11 times.</li>
+</ul>
+</div></details>
+
+<details class="topic" id="s8"><summary><span>8. Simplification, HCF–LCM &amp; number system · सुलभीकरण, मसावि-लसावि<small>BODMAS, divisibility</small></span></summary><div class="body">
+<ul>
+<li><b>BODMAS / VBODMAS</b>: Vinculum (bar) → Brackets → Of → Division → Multiplication → Addition → Subtraction.</li>
+<li>Example: 8 + 4 × 3 − 6 ÷ 2 = 8 + 12 − 3 = 17.</li>
+<li><b>HCF × LCM = product of two numbers</b>. E.g., HCF 6, LCM 72 → product 432.</li>
+<li>LCM of fractions = LCM of numerators ÷ HCF of denominators; HCF of fractions = HCF of numerators ÷ LCM of denominators.</li>
+<li>Divisibility: by 3 – sum of digits divisible by 3; by 4 – last two digits; by 9 – sum of digits divisible by 9; by 11 – difference of alternate digit sums 0 or multiple of 11.</li>
+<li>Squares: 11²=121, 12²=144, 13²=169, 14²=196, 15²=225, 16²=256, 17²=289, 18²=324, 19²=361, 20²=400, 25²=625.</li>
+</ul>
+</div></details>
+
+<details class="topic" id="s9"><summary><span>9. Percentage, profit–loss, discount · टक्केवारी, नफा-तोटा, सूट<small>Formulas and shortcuts</small></span></summary><div class="body">
+<ul>
+<li>x% of N = x/100 × N. 20% of 150 = 30.</li>
+<li>Fraction to %: 1/2 = 50%, 1/3 = 33⅓%, 1/4 = 25%, 1/5 = 20%, 1/8 = 12.5%, 3/4 = 75%, 2/3 = 66⅔%.</li>
+<li>Percentage change = change ÷ original × 100.</li>
+<li>If price rises by r%, consumption must fall by r/(100 + r) × 100 to keep spending same.</li>
+<li>Successive change a% and b%: net = a + b + ab/100.</li>
+<li><b>Profit %</b> = Profit ÷ CP × 100; <b>Loss %</b> = Loss ÷ CP × 100.</li>
+<li>SP = CP × (100 + P%)/100; CP = SP × 100/(100 + P%).</li>
+<li>Discount % = Discount ÷ MP × 100; SP = MP − Discount.</li>
+<li>If an article is sold at gain of x% and another at loss of x%, overall loss = (x/10)² %.</li>
+<li>Marked price and two successive discounts a% and b%: single equivalent discount = a + b − ab/100.</li>
+</ul>
+<p><b>Example:</b> CP ₹400, SP ₹500 → profit ₹100 → 100/400 × 100 = <mark>25%</mark>.</p>
+<div class="mr" lang="mr">नफा % = नफा ÷ खरेदी किंमत × १००. सूट नेहमी छापील किमतीवर (MP) मोजली जाते. नफा-तोटा खरेदी किमतीवर मोजला जातो.</div>
+</div></details>
+
+<details class="topic" id="s10"><summary><span>10. Ratio, proportion, average, partnership, mixture · प्रमाण, सरासरी, भागीदारी, मिश्रण<small>Formulas</small></span></summary><div class="body">
+<ul>
+<li><b>Ratio</b>: divide total by sum of ratio parts. ₹600 in 2 : 3 → parts 5 → ₹120 each → ₹240 and ₹360.</li>
+<li>If a : b and b : c given, make b common to get a : b : c.</li>
+<li><b>Proportion</b>: a : b = c : d → a × d = b × c. Mean proportional of a and b = √(ab).</li>
+<li><b>Average</b> = sum ÷ count; sum = average × count. Average of first n natural numbers = (n + 1)/2.</li>
+<li>If a new member joins and average changes by d, new member's value = new average ± n × d.</li>
+<li><b>Partnership</b>: profit shared in ratio of (capital × time).</li>
+<li><b>Mixture</b>: alligation – cheaper : dearer = (dearer − mean) : (mean − cheaper).</li>
+<li><b>Ages</b>: ratio now and after/before years → form equations.</li>
+</ul>
+</div></details>
+
+<details class="topic" id="s11"><summary><span>11. Time &amp; work, pipes · काळ, काम व नळ<small>Work rates</small></span></summary><div class="body">
+<ul>
+<li>If A does a work in n days, A's one day work = 1/n.</li>
+<li>A and B together: A × B ÷ (A + B) days.</li>
+<li>LCM method: take LCM of days as total work; find efficiency per day.</li>
+<li>If A is twice as efficient as B, A takes half the time of B.</li>
+<li>Work = men × days × hours (if efficiency same): M₁D₁H₁ = M₂D₂H₂.</li>
+<li>Pipes: inlet fills (+), outlet empties (−). If inlet fills in 6 h and outlet empties in 12 h → together 1/6 − 1/12 = 1/12 → 12 h.</li>
+<li>Wages shared in ratio of work done (efficiency × days).</li>
+</ul>
+<p><b>Example:</b> A 10 days, B 15 days → together 10 × 15 ÷ 25 = <mark>6 days</mark>.</p>
+</div></details>
+
+<details class="topic" id="s12"><summary><span>12. Time, speed &amp; distance · वेळ, वेग व अंतर<small>Units, trains, boats</small></span></summary><div class="body">
+<ul>
+<li>Distance = speed × time; speed = distance ÷ time; time = distance ÷ speed.</li>
+<li>km/h to m/s: multiply by <mark>5/18</mark>; m/s to km/h: multiply by 18/5.</li>
+<li>Average speed for equal distances at x and y = 2xy/(x + y).</li>
+<li><b>Trains</b>: time to cross a pole = length of train ÷ speed; to cross a platform = (train + platform length) ÷ speed. Relative speed: opposite directions → sum; same direction → difference.</li>
+<li><b>Boats</b>: downstream = b + s; upstream = b − s. Boat speed = (down + up)/2; stream speed = (down − up)/2.</li>
+</ul>
+</div></details>
+
+<details class="topic" id="s13"><summary><span>13. Simple &amp; compound interest · सरळव्याज व चक्रवाढ व्याज<small>Formulas and difference</small></span></summary><div class="body">
+<ul>
+<li><b>SI</b> = P × R × T ÷ 100. Amount = P + SI.</li>
+<li><b>CI</b>: Amount = P(1 + R/100)ⁿ; CI = Amount − P.</li>
+<li>Difference between CI and SI for 2 years = P(R/100)².</li>
+<li>For 2 years, CI = P × R/100 × (2 + R/100)... equivalently SI + difference.</li>
+<li>Half-yearly compounding: rate R/2, periods 2n.</li>
+</ul>
+<p><b>Example:</b> P ₹1,000, R 10%, 2 years → SI = 200; CI = 1,000 × 1.1² − 1,000 = 210; difference = ₹10.</p>
+</div></details>
+
+<details class="topic" id="s14"><summary><span>14. Mensuration &amp; data interpretation · क्षेत्रफळ, घनफळ व माहितीचे विश्लेषण<small>Formulas, tables, charts</small></span></summary><div class="body">
+<div class="tablewrap"><table>
+<tr><th>Shape</th><th>Area</th><th>Perimeter / volume</th></tr>
+<tr><td>Square (side a)</td><td>a²</td><td>Perimeter 4a; diagonal a√2</td></tr>
+<tr><td>Rectangle (l × b)</td><td>l × b</td><td>2(l + b)</td></tr>
+<tr><td>Triangle</td><td>½ × base × height</td><td>Equilateral: (√3/4)a²</td></tr>
+<tr><td>Circle (radius r)</td><td>πr²</td><td>Circumference 2πr</td></tr>
+<tr><td>Cube (side a)</td><td>Surface 6a²</td><td>Volume a³</td></tr>
+<tr><td>Cuboid (l, b, h)</td><td>2(lb + bh + hl)</td><td>Volume l × b × h</td></tr>
+<tr><td>Cylinder (r, h)</td><td>Curved 2πrh</td><td>Volume πr²h</td></tr>
+<tr><td>Sphere (r)</td><td>4πr²</td><td>Volume (4/3)πr³</td></tr>
+<tr><td>Cone (r, h)</td><td>Curved πrl (l = √(r² + h²))</td><td>Volume (1/3)πr²h</td></tr>
+</table></div>
+<p>π = 22/7 or 3.14. 1 m³ = 1,000 litres.</p>
+<h3>Data interpretation · माहितीचे विश्लेषण</h3>
+<ul>
+<li>Read the title, units and labels first. Answer only from the given data.</li>
+<li>Percentage share = part ÷ total × 100. Growth % = (new − old) ÷ old × 100.</li>
+<li>Ratio of two values: simplify by dividing by common factor.</li>
+<li>Bar graphs compare quantities; pie charts show shares (whole = 360° = 100%; 1% = 3.6°); line graphs show trends.</li>
+</ul>
+<div class="rev box"><b>Quick revision:</b> Total = left + right − 1 · A+B together = AB/(A+B) · km/h × 5/18 = m/s · SI = PRT/100 · CI − SI (2 yrs) = P(R/100)² · profit % on CP · discount % on MP.</div>
+<p><a class="prac" href="../practice.html?topic=reasoning-arithmetic">Practice Reasoning &amp; Arithmetic · बुद्धिमत्ता व अंकगणित सराव →</a></p>
+</div></details>
+<p><a class="prac" href="../practice.html?topic=reasoning-arithmetic">Practice questions · सराव प्रश्न →</a></p>
+<div class="nav2"><a href="./gk.html">‹ General Knowledge</a><a href="./marathi.html">Marathi ›</a></div>
+</main>
+<footer><span lang="en">Independent practice material. Not affiliated with or endorsed by any Zilla Parishad, the Rural Development &amp; Panchayat Raj Department or the Government of Maharashtra. These bodies are named only to identify the exams.</span><br><span lang="mr">हे स्वतंत्र सराव साहित्य आहे. कोणत्याही जिल्हा परिषदेशी, ग्रामविकास व पंचायत राज विभागाशी किंवा महाराष्ट्र शासनाशी याचा कोणताही संबंध किंवा मान्यता नाही.</span></footer>
+<script id="theme-toggle-script">(function(){
+var root=document.documentElement,b=document.getElementById('themeToggle');
+function apply(t){t=t==='dark'?'dark':'light';root.setAttribute('data-theme',t);root.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t);var label=t==='dark'?'Switch to light mode':'Switch to dark mode';b.setAttribute('aria-label',label);b.setAttribute('title',label);}
+function saved(){try{return localStorage.getItem('mpsc_hub_theme')==='dark'?'dark':'light'}catch(e){return root.getAttribute('data-theme')||'light'}}
+apply(root.getAttribute('data-theme'));
+b.addEventListener('click',function(){var t=root.getAttribute('data-theme')==='dark'?'light':'dark';apply(t);try{localStorage.setItem('mpsc_hub_theme',t)}catch(e){}});
+window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key===null)apply(e.newValue)});
+window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
+})();</script>
+<script>(function(){
+var q=document.getElementById('q'),msg=document.getElementById('msg'),toc=document.querySelector('.toc');
+var ds=[].slice.call(document.querySelectorAll('details.topic'));
+var base=msg.textContent;
+function openHash(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var d=el.closest('details');if(d)d.open=true;setTimeout(function(){el.scrollIntoView();},30);}
+window.addEventListener('hashchange',openHash);openHash();
+toc.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)return;var d=document.getElementById(a.getAttribute('href').slice(1));if(d)d.open=true;});
+q.addEventListener('input',function(){
+var s=q.value.trim().toLowerCase();
+if(!s){ds.forEach(function(d){d.classList.remove('hidden');d.open=false;});msg.textContent=base;toc.classList.remove('hidden');return;}
+toc.classList.add('hidden');var n=0;
+ds.forEach(function(d){var hit=d.textContent.toLowerCase().indexOf(s)!==-1;d.classList.toggle('hidden',!hit);d.open=hit;if(hit)n++;});
+msg.textContent=n?n+' section(s) found · विभाग सापडले':'No match · काही सापडले नाही';
+});
+var pq=new URLSearchParams(location.search).get('q');if(pq){q.value=pq;q.dispatchEvent(new Event('input'));}
+})();</script>
+</body>
+</html>

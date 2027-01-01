@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Chemistry Notes · Nursing &amp; GNM CET</title>
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
+<style>
+
+:root{--bg:#f4f6fb;--card:#fff;--tx:#1b2333;--mut:#5b6478;--bd:#dde2ec;--pri:#1f4fd1;--pri2:#e8eeff;--ok:#137a3a;--okbg:#e6f6ec;--bad:#b42318;--badbg:#fdecea;--sh:0 1px 3px rgba(20,30,60,.08);color-scheme:light}
+:root[data-theme="dark"]{--bg:#0f1420;--card:#182032;--tx:#e7ebf5;--mut:#9aa4ba;--bd:#2b3650;--pri:#7aa2ff;--pri2:#22304f;--ok:#5fd38a;--okbg:#16301f;--bad:#ff8a80;--badbg:#3a1d1d;--sh:none;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;overflow-x:hidden}
+body{background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;line-height:1.55;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:12px 14px 40px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.back{display:inline-flex;align-items:center;min-height:44px;color:var(--pri);text-decoration:none;font-weight:600;font-size:.95rem}
+#themeToggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:44px;min-width:84px;padding:5px 12px;border:1px solid #c8d0df;border-radius:999px;background:#fff;color:#1b2333;font:600 13px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;white-space:nowrap;cursor:pointer;touch-action:manipulation}
+#themeToggle .to-light{display:none}
+:root[data-theme="dark"] #themeToggle .to-light{display:inline}
+:root[data-theme="dark"] #themeToggle .to-dark{display:none}
+:root[data-theme="dark"] #themeToggle{background:#222c42;color:#e7ebf5;border-color:#53617e}
+:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+h1{font-size:1.4rem;margin:4px 0 4px;line-height:1.3}
+h2{font-size:1.12rem;margin:0 0 6px}
+h3{font-size:1rem;margin:12px 0 4px}
+.sub{color:var(--mut);margin:0 0 14px;font-size:.96rem}
+.mr{color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px;box-shadow:var(--sh);margin-bottom:14px}
+a.card{display:block;color:inherit;text-decoration:none}
+a.card:hover{border-color:var(--pri)}
+.badge{display:inline-block;background:var(--pri2);color:var(--pri);font-weight:600;font-size:.78rem;border-radius:999px;padding:3px 10px;margin-bottom:8px}
+.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 16px;border-radius:10px;border:1px solid var(--pri);background:var(--pri);color:#fff;font:600 .95rem inherit;font-family:inherit;cursor:pointer;text-decoration:none;touch-action:manipulation}
+.btn.sec{background:transparent;color:var(--pri)}
+:root[data-theme="dark"] .btn{color:#0f1420}
+:root[data-theme="dark"] .btn.sec{color:var(--pri);background:transparent}
+.btn:disabled{opacity:.5;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+ul{padding-left:20px;margin:6px 0}
+li{margin:4px 0}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{border-bottom:1px solid var(--bd);padding:9px 6px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+th{color:var(--mut);font-weight:600}
+.kv{display:grid;grid-template-columns:minmax(110px,38%) 1fr;gap:6px 10px;font-size:.95rem}
+.kv div:nth-child(odd){color:var(--mut)}
+footer{color:var(--mut);font-size:.86rem;text-align:center;margin-top:26px}
+a{color:var(--pri)}
+.note{font-size:.9rem;color:var(--mut)}
+/* topics */
+details.topic{background:var(--card);border:1px solid var(--bd);border-radius:14px;margin-bottom:10px;box-shadow:var(--sh)}
+details.topic>summary{cursor:pointer;list-style:none;padding:14px 16px;min-height:44px;font-weight:600;display:flex;flex-direction:column;gap:2px}
+details.topic>summary::-webkit-details-marker{display:none}
+details.topic>summary small{font-weight:400;color:var(--mut);font-size:.88rem}
+details.topic .body{padding:0 16px 14px}
+details.topic .body p.mr{margin-top:4px}
+/* questions */
+.q{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;margin-bottom:12px}
+.qn{font-size:.8rem;color:var(--mut);font-weight:600;margin-bottom:4px}
+.qt{white-space:pre-line;font-weight:600}
+.qt.en{font-weight:500;color:var(--mut);margin-top:4px}
+.opts{display:grid;gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;min-height:44px;padding:10px 12px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);font:inherit;cursor:pointer;touch-action:manipulation}
+.opt .k{font-weight:700;color:var(--pri);flex:0 0 auto}
+.opt .en{display:block;color:var(--mut);font-size:.92rem}
+.opt.sel{border-color:var(--pri);box-shadow:inset 0 0 0 1px var(--pri)}
+.opt.correct{border-color:var(--ok);background:var(--okbg)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.opt:disabled{cursor:default}
+.exp{margin-top:10px;padding:10px 12px;border-left:3px solid var(--pri);background:var(--pri2);border-radius:8px;font-size:.94rem}
+.exp .en{color:var(--mut)}
+.small-btn{min-height:44px;padding:8px 14px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--pri);font:600 .92rem inherit;font-family:inherit;cursor:pointer}
+.sticky{position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--bd);margin-bottom:12px}
+.score{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.92rem;font-weight:600}
+.score span b{color:var(--pri)}
+.sets{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.setbtn{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:64px;padding:10px 12px;border-radius:12px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:inherit;cursor:pointer;text-align:left}
+.setbtn small{color:var(--mut)}
+.setbtn.done{border-color:var(--ok)}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.05rem}
+.timer.low{color:var(--bad)}
+label.chk{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
+label.chk input{width:20px;height:20px}
+.pager{display:flex;justify-content:space-between;gap:8px;margin:10px 0}
+.pal{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin:8px 0 12px}
+.pal button{min-height:36px;border-radius:8px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:600 .8rem inherit;font-family:inherit;cursor:pointer;padding:0}
+.pal button.ans{background:var(--pri2);border-color:var(--pri);color:var(--pri)}
+.pal button.cur{outline:2px solid var(--pri)}
+.res{font-size:1rem}
+.res .big{font-size:1.6rem;font-weight:700;color:var(--pri)}
+.hidden{display:none!important}
+.tag{display:inline-block;font-size:.78rem;border-radius:999px;padding:2px 8px;background:var(--pri2);color:var(--pri);font-weight:600}
+.np{color:var(--mut);font-style:italic}
+@media (max-width:380px){.sets{grid-template-columns:1fr}.pal{grid-template-columns:repeat(8,1fr)}}
+
+/* notes */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.search{width:100%;min-height:44px;padding:10px 12px;border:1px solid var(--bd);border-radius:12px;background:var(--card);color:var(--tx);font:inherit;margin:0 0 12px}
+details.topic[open]>summary{border-bottom:1px solid var(--bd)}
+.toc{list-style:none;padding-left:0;margin:6px 0 10px}
+.toc li{margin:0;border-bottom:1px solid var(--bd)}
+.toc li:last-child{border-bottom:0}
+.toc a{display:block;padding:10px 2px;min-height:44px;text-decoration:none;color:var(--tx)}
+ol.toc{padding-left:0}
+.note h3{font-size:1.05rem;margin:20px 0 8px;padding:6px 0 6px 10px;border-left:4px solid var(--pri);line-height:1.4}
+.note h4{font-size:1rem;margin:14px 0 6px;color:var(--pri)}
+.note p{margin:8px 0}
+.note blockquote{margin:10px 0;padding:8px 12px;border-left:4px solid var(--bd);background:var(--bg);border-radius:0 8px 8px 0}
+.note blockquote p{margin:0}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:10px 0;border:1px solid var(--bd);border-radius:8px}
+.tw table{border-collapse:collapse;width:100%;font-size:.92rem}
+.tw th,.tw td{border:1px solid var(--bd);padding:6px 8px;text-align:left;vertical-align:top}
+.tw th{background:var(--pri2);color:var(--tx)}
+mark{background:#fff27a;padding:0 2px;border-radius:2px}
+:root[data-theme="dark"] mark{background:#5b4b12;color:#fff6c7}
+pre.ascii{overflow-x:auto;background:var(--bg);border:1px solid var(--bd);border-radius:8px;padding:8px;font-size:.85rem;line-height:1.3}
+.callout{margin:12px 0;border-radius:8px;border:1px solid var(--bd);border-left:4px solid var(--bd);background:var(--bg);padding:8px 10px}
+.co-title{font-weight:700;font-size:.95rem;margin-bottom:4px}
+.co-body>:first-child{margin-top:0}.co-body>:last-child{margin-bottom:0}
+.co-key{background:#fffbe0;border-left-color:#d4a800}.co-key .co-title{color:#7a5b00}
+.co-trap{background:#fdecec;border-left-color:#c62828}.co-trap .co-title{color:#a31d1d}
+.co-mnem{background:#f3ecfb;border-left-color:#6a3fb0}.co-mnem .co-title{color:#5b2a86}
+.co-ex{background:#eaf6ee;border-left-color:#2e7d32}.co-ex .co-title{color:#1b5e20}
+.co-ca{background:#fff3e6;border-left-color:#e65100}.co-ca .co-title{color:#bf360c}
+.co-tip{background:#e6f6f6;border-left-color:#00796b}
+:root[data-theme="dark"] .co-key{background:#38321b;border-left-color:#e5c451}:root[data-theme="dark"] .co-key .co-title{color:#ffe58a}
+:root[data-theme="dark"] .co-trap{background:#431e25;border-left-color:#ff8a8a}:root[data-theme="dark"] .co-trap .co-title{color:#ffb3b3}
+:root[data-theme="dark"] .co-mnem{background:#302447;border-left-color:#b99af0}:root[data-theme="dark"] .co-mnem .co-title{color:#ddc8ff}
+:root[data-theme="dark"] .co-ex{background:#153526;border-left-color:#6ee7a0}:root[data-theme="dark"] .co-ex .co-title{color:#a7f3c5}
+:root[data-theme="dark"] .co-ca{background:#422b1b;border-left-color:#ffab66}:root[data-theme="dark"] .co-ca .co-title{color:#ffc99c}
+.pager a{flex:1 1 auto}
+</style>
+<link rel="stylesheet" href="../../assets/exam-site.css">
+</head>
+<body class="es" data-es-page="notes">
+<!-- es:chrome start -->
+<div class="es-top"><div class="es-bar">
+<a class="es-brand" href="../index.html"><span class="es-mark" aria-hidden="true">NC</span><span class="es-brand-text"><span class="es-title">Nursing &amp; GNM CET 2027 Prep</span></span></a>
+<div class="es-actions"><a class="es-all" href="../../all-exams/index.html">All Exams</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark">Dark</span><span class="to-light">Light</span></button></div>
+</div></div>
+<nav class="es-tabs" aria-label="Site sections"><div class="es-tabs-in"><a href="../index.html">Home</a><a href="../practice.html">Practice</a><a href="../model-papers.html">Model Papers</a><a href="../pyq.html">Previous Papers</a><a href="../notes.html" aria-current="page">Notes</a><a href="../planner.html">Planner</a></div></nav>
+<nav class="es-crumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep" aria-hidden="true">›</span><a href="../notes.html">Notes</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">Chemistry</span></nav>
+<!-- es:chrome end -->
+<div class="sample-strip"><div class="sample-strip-in"><strong>500 sample questions</strong><span>Full bank: 1,093 questions</span></div></div>
+<main class="wrap">
+<header><h1>Chemistry</h1><p class="sub">Nursing &amp; GNM CET notes · 106 practice questions</p></header>
+
+<p><a href="../notes.html">← All notes</a> · <a href="../practice.html?topic=chemistry">Practise this topic →</a></p>
+<nav class="card" aria-label="Contents"><h2>Contents</h2><p><a href="#0">Biomolecules</a> · <a href="#1">Solid State</a> · <a href="#2">Solutions</a> · <a href="#3">Ionic Equilibria</a> · <a href="#4">Aldehydes, Ketones and Carboxylic Acids</a> · <a href="#5">Electrochemistry</a> · <a href="#6">Chemical Kinetics</a> · <a href="#7">p-Block Elements</a> · <a href="#8">Alcohols, Phenols and Ethers</a> · <a href="#9">Chemical Thermodynamics</a> · <a href="#10">Coordination Compounds</a> · <a href="#11">d- and f-Block Elements</a> · <a href="#12">Halogen Derivatives</a> · <a href="#13">Polymers</a> · <a href="#14">Amines</a> · <a href="#15">Green Chemistry and Nanochemistry</a></p></nav>
+<section class="card" id="0"><h2>Biomolecules</h2><p class="note">26 questions in this bank</p><ul class="keypoints"><li><strong>aldohexose</strong> — Glucose has an aldehyde group and six carbon atoms.</li>
+<li><strong>ketohexose</strong> — Fructose has a ketone group at C-2 and six carbons.</li>
+<li><strong>glucose and fructose</strong> — Sucrose is a disaccharide of glucose and fructose.</li>
+<li><strong>glucose and galactose</strong> — Lactose, milk sugar, is glucose linked to galactose.</li>
+<li><strong>two glucose units</strong> — Maltose consists of two α-D-glucose units.</li>
+<li><strong>the anomeric carbons of both monosaccharides are involved in the glycosidic bond</strong> — Both reducing groups are locked in the glycosidic linkage.</li>
+<li><strong>α-D-glucose</strong> — Starch consists of amylose and amylopectin, both polymers of α-D-glucose.</li>
+<li><strong>β-D-glucose</strong> — Cellulose is a linear polymer of β-D-glucose.</li>
+<li><strong>α-amino acids</strong> — Proteins are polypeptides made of α-amino acids.</li>
+<li><strong>peptide bond</strong> — Amino acids join through −CO−NH− peptide bonds.</li>
+<li><strong>hydrogen bonds</strong> — α-Helix and β-sheet are held by hydrogen bonds.</li>
+<li><strong>loss of secondary and tertiary structure</strong> — Denaturation disrupts the folding but the primary sequence remains intact.</li>
+<li><strong>a nitrogenous base, a pentose sugar and a phosphate group</strong> — Nucleosides (base + sugar) plus phosphate form nucleotides.</li>
+<li><strong>thymine</strong> — A pairs with T by two hydrogen bonds.</li>
+<li><strong>uracil</strong> — RNA contains uracil instead of thymine.</li>
+<li><strong>ascorbic acid</strong> — Vitamin C is ascorbic acid.</li>
+<li><strong>scurvy</strong> — Lack of vitamin C causes bleeding gums and scurvy.</li>
+<li><strong>rickets</strong> — Vitamin D deficiency causes rickets in children.</li>
+<li><strong>beriberi</strong> — Thiamine deficiency causes beriberi.</li>
+<li><strong>night blindness</strong> — Vitamin A is needed for vision in dim light.</li>
+<li><strong>pernicious anaemia</strong> — Lack of cobalamin causes pernicious (megaloblastic) anaemia.</li>
+<li><strong>Vitamin D</strong> — UV light converts 7-dehydrocholesterol in skin to vitamin D₃.</li>
+<li><strong>Vitamin C</strong> — Vitamins B and C are water soluble; A, D, E and K are fat soluble.</li>
+<li><strong>biological catalysts made of proteins</strong> — Enzymes are proteins (some RNA) that catalyse biochemical reactions.</li>
+<li><strong>2-deoxyribose</strong> — DNA contains 2-deoxyribose, lacking an oxygen at C-2.</li>
+<li><strong>ribose</strong> — RNA contains ribose.</li></ul><p><a href="../practice.html?topic=chemistry">Practise Chemistry →</a></p></section>
+<section class="card" id="1"><h2>Solid State</h2><p class="note">18 questions in this bank</p><ul class="keypoints"><li><strong>1</strong> — A simple cubic cell has 8 corner atoms, each shared by 8 cells, so 8 × 1/8 = 1.</li>
+<li><strong>2</strong> — A bcc cell has 8 corner atoms contributing 1, plus 1 atom at the body centre, giving 2.</li>
+<li><strong>4</strong> — Eight corners contribute 1 atom and six face centres contribute 3, giving 4.</li>
+<li><strong>12</strong> — In fcc (ccp) each atom touches 12 nearest neighbours.</li>
+<li><strong>8</strong> — In bcc the central atom touches 8 corner atoms.</li>
+<li><strong>74%</strong> — ccp/fcc and hcp have the highest packing efficiency, 74%.</li>
+<li><strong>68%</strong> — bcc packing efficiency is 68%.</li>
+<li><strong>52.4%</strong> — Simple cubic packing efficiency is π/6 ≈ 52.4%.</li>
+<li><strong>four spheres touch each other</strong> — A tetrahedral void is surrounded by four spheres.</li>
+<li><strong>2N</strong> — There are 2 tetrahedral voids per sphere.</li>
+<li><strong>N</strong> — There is one octahedral void per sphere.</li>
+<li><strong>Frenkel defect</strong> — In a Frenkel defect the ion moves to an interstitial position, so density is unchanged.</li>
+<li><strong>decreases the density of the crystal</strong> — Equal numbers of cations and anions are missing, so density decreases.</li>
+<li><strong>the cation is much smaller than the anion</strong> — A small cation, as in AgBr, can easily fit into interstitial sites.</li>
+<li><strong>metal excess defect caused by extra Zn²⁺ ions in interstitial sites</strong> — On heating, ZnO loses oxygen and the extra Zn²⁺ ions and trapped electrons give it a yellow colour.</li>
+<li><strong>amorphous solids</strong> — Amorphous solids such as glass have only short-range order.</li>
+<li><strong>nλ = 2d sinθ</strong> — Bragg&#x27;s law: nλ = 2d sinθ.</li>
+<li><strong>Ice</strong> — Ice consists of water molecules held by hydrogen bonds, so it is a molecular solid.</li></ul><p><a href="../practice.html?topic=chemistry">Practise Chemistry →</a></p></section>
+<section class="card" id="2"><h2>Solutions</h2><p class="note">18 questions in this bank</p><ul class="keypoints"><li><strong>the ratio of its moles to the total moles of all components</strong> — Mole fraction x_i = n_i / Σn.</li>
+<li><strong>kilogram of solvent</strong> — Molality m = moles of solute / mass of solvent in kg.</li>
+<li><strong>litre of solution</strong> — Molarity M = moles of solute / volume of solution in litres.</li>
+<li><strong>Molality</strong> — Molality depends on mass, which does not change with temperature, unlike volume.</li>
+<li><strong>the partial pressure of the gas above the liquid</strong> — p = K_H x; higher pressure dissolves more gas.</li>
+<li><strong>proportional to its mole fraction</strong> — p_i = p_i° x_i.</li>
+<li><strong>the entire range of concentration</strong> — Ideal solutions obey Raoult&#x27;s law at all concentrations, with ΔH_mix = 0 and ΔV_mix = 0.</li>
+<li><strong>ethanol and acetone</strong> — Ethanol–acetone mixtures have weaker solute–solvent interactions than the pure components, so vapour pressure is higher.</li>
+<li><strong>chloroform and acetone</strong> — Hydrogen bonding between chloroform and acetone lowers the vapour pressure below the ideal value.</li>
+<li><strong>an azeotrope</strong> — Azeotropes are constant-boiling mixtures that cannot be separated by fractional distillation.</li>
+<li><strong>directly proportional to the molality of the solution</strong> — ΔT_b = K_b m.</li>
+<li><strong>2</strong> — i = number of particles after dissociation / number before, so for NaCl i = 2.</li>
+<li><strong>π = CRT</strong> — van&#x27;t Hoff equation π = CRT.</li>
+<li><strong>desalination of sea water</strong> — Applying pressure greater than osmotic pressure forces pure water through a semipermeable membrane.</li>
+<li><strong>the mole fraction of the solute</strong> — (p° − p)/p° = x_solute.</li>
+<li><strong>isotonic solutions</strong> — Isotonic solutions have equal osmotic pressure.</li>
+<li><strong>blood plasma</strong> — Normal saline (0.9% NaCl) matches the osmotic pressure of blood and body fluids.</li>
+<li><strong>0.5</strong> — Two molecules associate into one, so i = 1/2.</li></ul><p><a href="../practice.html?topic=chemistry">Practise Chemistry →</a></p></section>
+<section class="card" id="3"><h2>Ionic Equilibria</h2><p class="note">15 questions in this bank</p><ul class="keypoints"><li><strong>gives H⁺ ions in aqueous solution</strong> — Arrhenius acids release hydrogen ions in water.</li>
+<li><strong>accepts a proton</strong> — Bronsted–Lowry bases are proton acceptors.</li>
+<li><strong>accepts an electron pair</strong> — Lewis acids are electron-pair acceptors, such as BF₃.</li>
+<li><strong>HSO₄⁻</strong> — Removing one proton from H₂SO₄ gives HSO₄⁻.</li>
+<li><strong>7</strong> — At 25 °C, [H⁺] = 10⁻⁷ M in pure water, so pH = 7.</li>
+<li><strong>pH + pOH = 14</strong> — Since K_w = 10⁻¹⁴, pH + pOH = 14.</li>
+<li><strong>3</strong> — HCl is fully ionised, so [H⁺] = 10⁻³ M and pH = 3.</li>
+<li><strong>12</strong> — [OH⁻] = 10⁻² M, pOH = 2, so pH = 12.</li>
+<li><strong>pH</strong> — Buffers contain a weak acid and its salt (or weak base and its salt) and resist pH change on adding small amounts of acid or base.</li>
+<li><strong>pH = pKa + log([salt]/[acid])</strong> — pH = pKa + log([salt]/[acid]).</li>
+<li><strong>K_sp = [A]^x [B]^y</strong> — K_sp is the product of ion concentrations raised to their stoichiometric powers.</li>
+<li><strong>basic</strong> — The anion of the weak acid hydrolyses to release OH⁻, making the solution basic.</li>
+<li><strong>suppress the ionisation of a weak electrolyte</strong> — Adding a common ion shifts equilibrium to reduce ionisation, e.g. NH₄Cl suppressing NH₄OH in group III.</li>
+<li><strong>7.4</strong> — Blood pH is tightly regulated near 7.35–7.45 by buffer systems such as bicarbonate.</li>
+<li><strong>1 × 10⁻¹⁴</strong> — K_w = [H⁺][OH⁻] = 1.0 × 10⁻¹⁴.</li></ul><p><a href="../practice.html?topic=chemistry">Practise Chemistry →</a></p></section>
+<section class="card" id="4"><h2>Aldehydes, Ketones and Carboxylic Acids</h2><p class="note">15 questions in this bank</p><ul class="keypoints"><li><strong>a carbon double bonded to oxygen</strong> — The carbonyl group is C=O.</li>
+<li><strong>ammoniacal silver nitrate</strong> — Tollens&#x27; reagent [Ag(NH₃)₂]⁺ is reduced by aldehydes to a silver mirror.</li>
+<li><strong>a silver mirror</strong> — Aldehydes are oxidised and Ag⁺ is reduced to metallic silver.</li>
+<li><strong>aliphatic aldehydes</strong> — Aliphatic aldehydes reduce Fehling&#x27;s solution to red Cu₂O; aromatic aldehydes do not.</li>
+<li><strong>Cannizzaro reaction</strong> — Cannizzaro reaction is a disproportionation of aldehydes lacking α-hydrogen.</li>
+<li><strong>at least one α-hydrogen</strong> — α-Hydrogen is needed to form the enolate for aldol condensation.</li>
+<li><strong>CH₂ using Zn–Hg and concentrated HCl</strong> — Zn–Hg/HCl reduces C=O to CH₂.</li>
+<li><strong>hydrazine and KOH</strong> — Hydrazone formed with hydrazine is heated with KOH to give CH₂.</li>
+<li><strong>esters</strong> — Esterification: RCOOH + R&#x27;OH ⇌ RCOOR&#x27; + H₂O.</li>
+<li><strong>acid chlorides</strong> — PCl₅ converts −COOH to −COCl.</li>
+<li><strong>40% aqueous solution of formaldehyde</strong> — Formalin is used as a preservative for biological specimens.</li>
+<li><strong>acetic acid</strong> — Vinegar contains about 5–8% acetic acid.</li>
+<li><strong>formic acid</strong> — Alkyl groups are electron donating and reduce acidity; formic acid has no alkyl group.</li>
+<li><strong>α-halogenation of carboxylic acids</strong> — Carboxylic acids with α-hydrogen react with halogen and red phosphorus to give α-halo acids.</li>
+<li><strong>acid chlorides to aldehydes</strong> — Acid chlorides are hydrogenated over Pd/BaSO₄ to aldehydes.</li></ul><p><a href="../practice.html?topic=chemistry">Practise Chemistry →</a></p></section>
+<section class="card" id="5"><h2>Electrochemistry</h2><p class="note">14 questions in this bank</p><ul class="keypoints"><li><strong>anode</strong> — Oxidation always occurs at the anode, which is negative in a galvanic cell.</li>
+<li><strong>0.00 V</strong> — The SHE is the reference electrode, assigned 0.00 V.</li>
+<li><strong>electrode potential at non-standard concentrations</strong> — E = E° − (RT/nF) ln(Q) gives the potential when concentrations are not 1 M.</li>
+<li><strong>E°_cell = (0.059/n) log K_c</strong> — At equilibrium E_cell = 0, giving E° = (0.0591/n) log K at 298 K.</li>
+<li><strong>S cm² mol⁻¹</strong> — Molar conductivity Λ_m = κ/c has units S cm² mol⁻¹.</li>
+<li><strong>each ion contributes independently to the molar conductivity</strong> — Λ°_m is the sum of the limiting ionic conductivities of the cation and anion.</li>
+<li><strong>the quantity of electricity passed</strong> — m = ZIt = ZQ.</li>
+<li><strong>96500 C</strong> — 1 F = 96500 C, the charge of one mole of electrons.</li>
+<li><strong>chlorine</strong> — Chloride ions are oxidised at the anode to chlorine gas.</li>
+<li><strong>a paste of NH₄Cl and ZnCl₂</strong> — The Leclanché dry cell uses a moist paste of ammonium chloride and zinc chloride.</li>
+<li><strong>maintains electrical neutrality of the two half-cells</strong> — Ions from the salt bridge balance the charges built up in each half-cell.</li>
+<li><strong>electrochemical process</strong> — Rusting involves oxidation of iron and reduction of oxygen in the presence of water, like a tiny cell.</li>
+<li><strong>dilute sulphuric acid</strong> — Lead–acid batteries use about 38% sulphuric acid.</li>
+<li><strong>increases with dilution</strong> — On dilution, ions move more freely and degree of dissociation rises, so molar conductivity increases.</li></ul><p><a href="../practice.html?topic=chemistry">Practise Chemistry →</a></p></section>
+<section class="card" id="6"><h2>Chemical Kinetics</h2><p class="note">14 questions in this bank</p><ul class="keypoints"><li><strong>mol L⁻¹ s⁻¹</strong> — Rate is change in concentration per unit time.</li>
+<li><strong>can be zero or fractional</strong> — Order is determined experimentally and may be zero, fractional or integral.</li>
+<li><strong>cannot be zero or fractional</strong> — Molecularity is the number of reacting species in an elementary step, a positive integer.</li>
+<li><strong>s⁻¹</strong> — For first order, k = (2.303/t) log([A]₀/[A]), so units are time⁻¹.</li>
+<li><strong>mol L⁻¹ s⁻¹</strong> — For zero order, rate = k, so k has units of concentration per time.</li>
+<li><strong>independent of initial concentration</strong> — t½ = 0.693/k for first-order reactions.</li>
+<li><strong>directly proportional to initial concentration</strong> — t½ = [A]₀/2k for zero order.</li>
+<li><strong>temperature</strong> — k = A e^(−E_a/RT).</li>
+<li><strong>lowering the activation energy</strong> — A catalyst provides an alternative path with lower activation energy.</li>
+<li><strong>0.693/k</strong> — t½ = ln2 / k = 0.693/k.</li>
+<li><strong>first-order kinetics</strong> — The rate of decay is proportional to the number of undecayed nuclei, a first-order process.</li>
+<li><strong>order of the reaction</strong> — Since log(rate) = log k + n log[A], the slope is the order n.</li>
+<li><strong>2</strong> — Temperature coefficient = rate at (T+10)/rate at T = 2.</li>
+<li><strong>log k versus 1/T</strong> — From log k = log A − E_a/(2.303 RT), slope = −E_a/2.303R.</li></ul><p><a href="../practice.html?topic=chemistry">Practise Chemistry →</a></p></section>
+<section class="card" id="7"><h2>p-Block Elements</h2><p class="note">14 questions in this bank</p><ul class="keypoints"><li><strong>oxygen</strong> — Oxygen makes up about 46% of the Earth&#x27;s crust by mass.</li>
+<li><strong>ozone</strong> — Ozone in the stratosphere absorbs UV radiation.</li>
+<li><strong>Contact process</strong> — The Contact process oxidises SO₂ to SO₃ over V₂O₅ catalyst.</li>
+<li><strong>V₂O₅</strong> — Vanadium pentoxide catalyses the oxidation of SO₂ to SO₃.</li>
+<li><strong>oxidation</strong> — Chlorine forms hypochlorous acid with water, which releases nascent oxygen that oxidises coloured matter.</li>
+<li><strong>Bromine</strong> — Bromine is a reddish-brown liquid; fluorine and chlorine are gases and iodine is a solid.</li>
+<li><strong>fluorine</strong> — Fluorine is the most electronegative element.</li>
+<li><strong>completely filled valence shells</strong> — Noble gases have ns²np⁶ configuration (helium 1s²), making them very stable.</li>
+<li><strong>XePtF₆</strong> — Bartlett prepared xenon hexafluoroplatinate in 1962.</li>
+<li><strong>neon</strong> — Neon discharge tubes emit a characteristic red-orange glow.</li>
+<li><strong>light and non-inflammable</strong> — Helium is much lighter than air and does not burn, unlike hydrogen.</li>
+<li><strong>octahedral</strong> — Sulphur in SF₆ has six bond pairs and no lone pairs, giving an octahedral shape.</li>
+<li><strong>NO₂</strong> — Nitrogen dioxide is a brown gas.</li>
+<li><strong>N₂O</strong> — Nitrous oxide is called laughing gas and is used as an anaesthetic.</li></ul><p><a href="../practice.html?topic=chemistry">Practise Chemistry →</a></p></section>
+<section class="card" id="8"><h2>Alcohols, Phenols and Ethers</h2><p class="note">14 questions in this bank</p><ul class="keypoints"><li><strong>the carbon atom to which the −OH group is attached</strong> — The type depends on whether the carbon bearing OH is attached to one, two or three carbons.</li>
+<li><strong>fermentation of molasses</strong> — Molasses is fermented by yeast to produce ethanol.</li>
+<li><strong>concentrated HCl and anhydrous ZnCl₂</strong> — Lucas reagent distinguishes 1°, 2° and 3° alcohols by the rate of turbidity formation.</li>
+<li><strong>gives turbidity immediately</strong> — Tertiary alcohols react fastest with Lucas reagent, giving turbidity at once.</li>
+<li><strong>the phenoxide ion is stabilised by resonance</strong> — The negative charge on phenoxide is delocalised over the ring.</li>
+<li><strong>2,4,6-tribromophenol</strong> — The −OH group strongly activates the ring, giving a white precipitate of 2,4,6-tribromophenol.</li>
+<li><strong>salicylaldehyde</strong> — Phenol with chloroform and alkali gives salicylaldehyde.</li>
+<li><strong>salicylic acid</strong> — Kolbe&#x27;s reaction introduces a carboxyl group ortho to OH, forming salicylic acid.</li>
+<li><strong>ethers</strong> — Sodium alkoxide reacts with an alkyl halide to give an ether.</li>
+<li><strong>alkyl iodides</strong> — Ethers are cleaved by HI to give alkyl iodides.</li>
+<li><strong>trihydric alcohol</strong> — Glycerol (propane-1,2,3-triol) has three −OH groups.</li>
+<li><strong>ethanol mixed with methanol</strong> — Methylated spirit is ethanol denatured with methanol, making it unfit to drink.</li>
+<li><strong>an aldehyde</strong> — Primary alcohols oxidise to aldehydes and then to carboxylic acids.</li>
+<li><strong>a ketone</strong> — Secondary alcohols are oxidised to ketones.</li></ul><p><a href="../practice.html?topic=chemistry">Practise Chemistry →</a></p></section>
+<section class="card" id="9"><h2>Chemical Thermodynamics</h2><p class="note">13 questions in this bank</p><ul class="keypoints"><li><strong>an open system</strong> — Open systems exchange both matter and energy.</li>
+<li><strong>exchanges neither energy nor matter with surroundings</strong> — An isolated system, like a sealed thermos flask ideally, exchanges nothing.</li>
+<li><strong>Enthalpy</strong> — State functions depend only on the initial and final states; enthalpy is one, while heat and work are path functions.</li>
+<li><strong>ΔH = ΔU + Δn_g RT</strong> — H = U + PV, so ΔH = ΔU + Δn_g RT.</li>
+<li><strong>ΔH is negative</strong> — Exothermic reactions release heat, so the enthalpy of products is lower and ΔH &lt; 0.</li>
+<li><strong>is the same whether it occurs in one step or several steps</strong> — Enthalpy is a state function, so the total ΔH depends only on initial and final states.</li>
+<li><strong>zero</strong> — By convention, elements in their standard states have zero enthalpy of formation.</li>
+<li><strong>occurs by itself without external help</strong> — Spontaneity means the process can occur on its own, though it may need initiation.</li>
+<li><strong>positive</strong> — The second law: ΔS_total &gt; 0 for a spontaneous process.</li>
+<li><strong>ΔG = ΔH − TΔS</strong> — ΔG = ΔH − TΔS; a negative ΔG indicates spontaneity at constant T and P.</li>
+<li><strong>zero</strong> — Perfectly ordered crystals have zero entropy at 0 K.</li>
+<li><strong>break one mole of a particular bond in the gaseous state</strong> — Bond enthalpy is the average energy to break one mole of a given bond in gas-phase molecules.</li>
+<li><strong>spontaneous at all temperatures</strong> — Both terms make ΔG = ΔH − TΔS negative at every temperature.</li></ul><p><a href="../practice.html?topic=chemistry">Practise Chemistry →</a></p></section>
+<section class="card" id="10"><h2>Coordination Compounds</h2><p class="note">13 questions in this bank</p><ul class="keypoints"><li><strong>coordination number</strong> — Secondary valencies are satisfied by ligands and equal the coordination number.</li>
+<li><strong>6</strong> — Six ammonia ligands are bonded to cobalt.</li>
+<li><strong>bidentate</strong> — Bidentate ligands such as ethylenediamine attach at two points.</li>
+<li><strong>hexadentate ligand</strong> — EDTA⁴⁻ binds through two nitrogen and four oxygen atoms.</li>
+<li><strong>hexaamminecobalt(III) chloride</strong> — Ligands are named first, then the metal with oxidation state, then the anion.</li>
+<li><strong>stereoisomers</strong> — Stereoisomers include geometrical and optical isomers.</li>
+<li><strong>square planar</strong> — Ni²⁺ with strong-field CN⁻ ligands forms a dsp² square planar complex.</li>
+<li><strong>tetrahedral</strong> — With weak-field Cl⁻ ligands, [NiCl₄]²⁻ is sp³ tetrahedral.</li>
+<li><strong>t₂g and e_g sets</strong> — In octahedral complexes, d orbitals split into lower t₂g (3) and higher e_g (2).</li>
+<li><strong>magnesium</strong> — Chlorophyll has Mg²⁺ at the centre of a porphyrin ring.</li>
+<li><strong>iron</strong> — Haemoglobin has Fe²⁺ in a porphyrin ring that binds oxygen.</li>
+<li><strong>cobalt</strong> — Vitamin B₁₂ (cyanocobalamin) contains cobalt.</li>
+<li><strong>platinum</strong> — Cisplatin is cis-[Pt(NH₃)₂Cl₂].</li></ul><p><a href="../practice.html?topic=chemistry">Practise Chemistry →</a></p></section>
+<section class="card" id="11"><h2>d- and f-Block Elements</h2><p class="note">12 questions in this bank</p><ul class="keypoints"><li><strong>partially filled d orbitals in the atomic or ionic state</strong> — Transition elements have incompletely filled d subshells.</li>
+<li><strong>ns¹⁻² (n−1)d¹⁻¹⁰</strong> — d-block elements fill the (n−1)d orbitals.</li>
+<li><strong>their d orbitals are completely filled in the atomic and common ionic states</strong> — Zn, Cd and Hg have d¹⁰ configuration in atoms and M²⁺ ions.</li>
+<li><strong>2</strong> — Most transition metals form M²⁺ ions by losing the ns² electrons.</li>
+<li><strong>d–d transitions</strong> — Unpaired d electrons absorb visible light and jump between split d orbitals.</li>
+<li><strong>variable oxidation states and ability to adsorb reactants</strong> — They provide surfaces and alternate oxidation states for reaction pathways.</li>
+<li><strong>58 to 71</strong> — Lanthanoids run from cerium (58) to lutetium (71).</li>
+<li><strong>lanthanoid contraction</strong> — Poor shielding by 4f electrons causes lanthanoid contraction.</li>
+<li><strong>radioactive</strong> — All actinoids are radioactive.</li>
+<li><strong>7 to 2</strong> — In acidic medium MnO₄⁻ is reduced to Mn²⁺.</li>
+<li><strong>orange</strong> — Potassium dichromate is orange.</li>
+<li><strong>lanthanoid metals</strong> — Misch metal contains about 95% lanthanoids with iron and traces of other metals.</li></ul><p><a href="../practice.html?topic=chemistry">Practise Chemistry →</a></p></section>
+<section class="card" id="12"><h2>Halogen Derivatives</h2><p class="note">12 questions in this bank</p><ul class="keypoints"><li><strong>thionyl chloride</strong> — SOCl₂ converts alcohols to alkyl chlorides, with gaseous by-products.</li>
+<li><strong>an alcohol</strong> — Aqueous KOH causes nucleophilic substitution to form alcohols.</li>
+<li><strong>an alkene</strong> — Alcoholic KOH causes dehydrohalogenation (elimination) to form alkenes.</li>
+<li><strong>inversion of configuration</strong> — Backside attack in SN2 inverts the configuration (Walden inversion).</li>
+<li><strong>a racemic mixture</strong> — The planar carbocation intermediate is attacked from both sides, giving racemisation.</li>
+<li><strong>SN1 mechanism</strong> — Tertiary carbocations are stable, favouring the SN1 pathway.</li>
+<li><strong>the more substituted alkene</strong> — The alkene with more alkyl groups on the double bond carbons is preferred.</li>
+<li><strong>RMgX</strong> — Grignard reagents are alkyl or aryl magnesium halides.</li>
+<li><strong>phosgene</strong> — Chloroform is oxidised to carbonyl chloride (phosgene), COCl₂.</li>
+<li><strong>CH₃CO− or CH₃CH(OH)−</strong> — Methyl ketones and alcohols with the CH₃CH(OH) group give a yellow iodoform precipitate.</li>
+<li><strong>chlorofluorocarbons</strong> — Freons are chlorofluorocarbons such as CCl₂F₂.</li>
+<li><strong>an insecticide</strong> — DDT (dichlorodiphenyltrichloroethane) was widely used as an insecticide.</li></ul><p><a href="../practice.html?topic=chemistry">Practise Chemistry →</a></p></section>
+<section class="card" id="13"><h2>Polymers</h2><p class="note">12 questions in this bank</p><ul class="keypoints"><li><strong>polymerisation</strong> — Polymerisation links monomers into long chains.</li>
+<li><strong>isoprene</strong> — Natural rubber is cis-1,4-polyisoprene.</li>
+<li><strong>sulphur</strong> — Sulphur forms cross-links that make rubber stronger and more elastic.</li>
+<li><strong>polyamide</strong> — Nylon-6,6 is made from hexamethylenediamine and adipic acid, linked by amide bonds.</li>
+<li><strong>polyester</strong> — Terylene is made from ethylene glycol and terephthalic acid.</li>
+<li><strong>phenol and formaldehyde</strong> — Bakelite is a phenol–formaldehyde resin.</li>
+<li><strong>vinyl chloride</strong> — Polyvinyl chloride is made from vinyl chloride.</li>
+<li><strong>tetrafluoroethylene</strong> — PTFE is made from tetrafluoroethene and is used for non-stick coatings.</li>
+<li><strong>butadiene and styrene</strong> — Buna-S contains butadiene and styrene.</li>
+<li><strong>thermoplastics</strong> — Thermoplastics like polythene soften on heating and harden on cooling.</li>
+<li><strong>squeeze bottles and flexible pipes</strong> — LDP is flexible and chemically inert, used for packaging films and squeeze bottles.</li>
+<li><strong>PHBV</strong> — PHBV (poly-β-hydroxybutyrate-co-β-hydroxyvalerate) is biodegradable.</li></ul><p><a href="../practice.html?topic=chemistry">Practise Chemistry →</a></p></section>
+<section class="card" id="14"><h2>Amines</h2><p class="note">11 questions in this bank</p><ul class="keypoints"><li><strong>ammonia</strong> — Amines are formed by replacing hydrogen atoms of NH₃ with alkyl or aryl groups.</li>
+<li><strong>the lone pair of electrons on nitrogen</strong> — Amines accept protons using the lone pair on nitrogen.</li>
+<li><strong>secondary &gt; primary &gt; tertiary &gt; ammonia</strong> — For methyl amines in water, (CH₃)₂NH &gt; CH₃NH₂ &gt; (CH₃)₃N &gt; NH₃.</li>
+<li><strong>primary amines</strong> — Primary amines react with chloroform and alcoholic KOH to give foul-smelling isocyanides.</li>
+<li><strong>a primary amine with one carbon less</strong> — RCONH₂ + Br₂ + 4KOH → RNH₂ + K₂CO₃ + 2KBr + 2H₂O.</li>
+<li><strong>primary aliphatic amines</strong> — Phthalimide is alkylated and hydrolysed to give pure primary aliphatic amines.</li>
+<li><strong>benzene diazonium chloride</strong> — Diazotisation of aniline gives benzene diazonium chloride.</li>
+<li><strong>benzene sulphonyl chloride</strong> — Hinsberg&#x27;s reagent distinguishes primary, secondary and tertiary amines.</li>
+<li><strong>the lone pair on nitrogen is delocalised into the benzene ring</strong> — Resonance reduces availability of the lone pair in aniline.</li>
+<li><strong>aniline</strong> — Nitrobenzene is reduced to aniline by Sn/HCl.</li>
+<li><strong>diazotisation followed by coupling</strong> — Diazonium salts couple with phenols to form azo dyes.</li></ul><p><a href="../practice.html?topic=chemistry">Practise Chemistry →</a></p></section>
+<section class="card" id="15"><h2>Green Chemistry and Nanochemistry</h2><p class="note">10 questions in this bank</p><ul class="keypoints"><li><strong>reduce or eliminate the use and generation of hazardous substances</strong> — Green chemistry designs products and processes that minimise hazards.</li>
+<li><strong>maximising the incorporation of all reactant atoms into the product</strong> — Atom economy = (molar mass of desired product / total molar mass of reactants) × 100.</li>
+<li><strong>Water</strong> — Water is non-toxic and safe, a preferred green solvent.</li>
+<li><strong>are used in small amounts and reduce waste</strong> — Catalysts are not consumed and improve selectivity, reducing by-products.</li>
+<li><strong>1 to 100 nm</strong> — Nanomaterials have at least one dimension between 1 and 100 nm.</li>
+<li><strong>their size</strong> — Surface plasmon resonance shifts with particle size, changing the colour.</li>
+<li><strong>nanomaterials</strong> — Sol–gel converts a solution into a gel and then a solid nanomaterial.</li>
+<li><strong>cylindrical structures of carbon atoms</strong> — Carbon nanotubes are rolled graphene sheets.</li>
+<li><strong>scanning electron microscope</strong> — Electron microscopes such as SEM and TEM resolve nanometre-scale structures.</li>
+<li><strong>more reactive</strong> — More atoms are exposed on the surface, increasing reactivity.</li></ul><p><a href="../practice.html?topic=chemistry">Practise Chemistry →</a></p></section>
+
+<footer data-es-lang="en"><span lang="en">Independent practice material. Not affiliated with or endorsed by the State Common Entrance Test Cell, Maharashtra. The State CET Cell is named only to identify the exam.</span></footer>
+</main>
+<script id="theme-toggle-script">(function(){
+var root=document.documentElement,b=document.getElementById('themeToggle');
+function apply(t){t=t==='dark'?'dark':'light';root.setAttribute('data-theme',t);root.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t);var label=t==='dark'?'Switch to light mode':'Switch to dark mode';b.setAttribute('aria-label',label);b.setAttribute('title',label);}
+function saved(){try{return localStorage.getItem('mpsc_hub_theme')==='dark'?'dark':'light'}catch(e){return root.getAttribute('data-theme')||'light'}}
+apply(root.getAttribute('data-theme'));
+b.addEventListener('click',function(){var t=root.getAttribute('data-theme')==='dark'?'light':'dark';apply(t);try{localStorage.setItem('mpsc_hub_theme',t)}catch(e){}});
+window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key===null)apply(e.newValue)});
+window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
+})();</script>
+</body>
+</html>

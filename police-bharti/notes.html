@@ -82,90 +82,90 @@ details p{margin:4px 0 8px}
 .na{color:var(--mut)}
 .pill{display:inline-block;border-radius:999px;padding:1px 8px;font-size:.78rem;font-weight:700;background:var(--pri2);color:var(--pri)}
 @media print{#themeToggle{display:none!important}}
+
+
+/* notes additions */
+.searchbox{display:flex;gap:8px;align-items:center;margin:0 0 12px}
+.searchbox input{flex:1;min-height:44px;border:1px solid var(--bd);border-radius:10px;background:var(--card);padding:8px 12px;width:100%}
+.toc{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:12px 14px;margin:0 0 14px}
+.toc h2{font-size:1.02rem;margin:0 0 6px}
+.toc ol{margin:0;padding-left:22px}
+.toc li{margin:4px 0}
+.toc a{text-decoration:none;font-weight:600}
+.toc .en{color:var(--mut);font-weight:400;font-size:.9rem}
+.topic{border:1px solid var(--bd);border-radius:16px;background:var(--card);margin:0 0 12px;padding:2px 12px 4px;box-shadow:var(--sh)}
+.topic>summary{font-size:1.05rem;gap:8px}
+.topic>summary .cnt{margin-left:auto;font-weight:600;font-size:.8rem;color:var(--mut)}
+details.sub{border-radius:12px;background:var(--bg);margin:8px 0}
+details.sub>summary{font-weight:600}
+.topic h3,.sub h4{font-size:1rem;margin:12px 0 4px;color:var(--pri)}
+.sub h4{font-size:.98rem}
+.en{color:var(--mut)}
+p.en,li .en{font-size:.92rem}
+.tw{overflow-x:auto;margin:6px 0 10px;-webkit-overflow-scrolling:touch}
+table{min-width:0}
+td .en{display:block;font-size:.86rem}
+.callout{margin:10px 0;border-radius:10px;border:1px solid var(--bd);border-left:4px solid var(--mut);background:var(--chip);padding:8px 10px}
+.callout .ct{font-weight:700;font-size:.93rem;margin-bottom:3px}
+.callout p,.callout ul{margin:3px 0}
+.co-key{border-left-color:#d4a800}
+.co-trap{border-left-color:#c62828}
+.co-mnem{border-left-color:#6a3fb0}
+.co-pyq{border-left-color:var(--pri)}
+.co-ex{border-left-color:var(--ok)}
+.prac{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:10px;background:var(--pri);color:#fff;text-decoration:none;font-weight:600;margin:6px 0 10px}
+:root[data-theme="dark"] .prac{color:#0f1420}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.tools button{min-height:40px;border:1px solid var(--bd);border-radius:10px;background:var(--card);padding:4px 12px;font-weight:600;font-size:.9rem}
+.nores{color:var(--mut);padding:8px 2px}
+.formula{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.92rem}
+.plist{display:grid;gap:10px}
+a.pcard{display:block;background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:14px 16px;text-decoration:none;color:inherit;box-shadow:var(--sh)}
+a.pcard b{display:block;font-size:1.08rem}
+a.pcard .en{display:block}
+a.pcard .go{float:right;color:var(--pri);font-weight:700}
+@media print{#themeToggle,.tools,.searchbox{display:none!important}}
 </style>
+<link rel="stylesheet" href="../assets/exam-site.css">
+<link rel="icon" href="data:,">
 </head>
-<body>
+<body class="es" data-es-page="notes">
+<!-- es:chrome start -->
+<div class="es-top"><div class="es-bar">
+<a class="es-brand" href="index.html"><span class="es-mark" aria-hidden="true">PB</span><span class="es-brand-text"><span class="es-title">Maharashtra Police Bharti 2027 Prep</span><span class="es-sub" lang="mr">महाराष्ट्र पोलीस भरती</span></span></a>
+<div class="es-actions"><a class="es-all" href="../all-exams/index.html">All Exams</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark">Dark</span><span class="to-light">Light</span></button></div>
+</div></div>
+<nav class="es-tabs" aria-label="Site sections"><div class="es-tabs-in"><a href="index.html">Home</a><a href="practice.html">Practice</a><a href="model-papers.html">Model Papers</a><a href="pyq.html">Previous Papers</a><a href="notes.html" aria-current="page">Notes</a><a href="planner.html">Planner</a></div></nav>
+<nav class="es-crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">Notes</span></nav>
+<!-- es:chrome end -->
+<div class="sample-strip"><div class="sample-strip-in"><strong>500 sample questions</strong><span>Full bank: 4,016 questions</span><span lang="mr">५०० नमुना प्रश्न उपलब्ध</span></div></div>
 <main class="wrap">
-<div class="topbar"><a class="back" href="./index.html">← मुख्य पान · Home</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark"><span aria-hidden="true">🌙</span> Dark</span><span class="to-light"><span aria-hidden="true">☀️</span> Light</span></button></div>
+<div class="topbar"><a class="back" href="./index.html">← मुख्य पान · Home</a></div>
 <h1>अभ्यास नोट्स · Study Notes</h1>
-<p class="sub">विषय निवडण्यासाठी शीर्षकावर टॅप करा · Tap a heading to open a subject</p>
-
-<details open><summary>१. मराठी व्याकरण · Marathi Grammar</summary>
-<h3>शब्दांच्या जाती · Parts of speech</h3>
-<p><b>नाम</b> (Noun): व्यक्ती, वस्तू, स्थळ किंवा भाव यांचे नाव. उदा. राम, पुस्तक, पुणे, आनंद.<br><b>सर्वनाम</b> (Pronoun): नामाऐवजी येणारा शब्द. उदा. मी, तू, तो, ती, आपण.<br><b>विशेषण</b> (Adjective): नामाबद्दल अधिक माहिती. उदा. गोड आंबा, मोठे घर.<br><b>क्रियापद</b> (Verb): क्रिया दर्शवते. उदा. जाणे, वाचणे, लिहिणे.<br><b>क्रियाविशेषण</b> (Adverb): क्रिया कशी/केव्हा/कोठे होते ते सांगते. उदा. जलद, काल, येथे.<br><b>शब्दयोगी अव्यय</b>: नामाच्या किंवा सर्वनामाच्या पुढे येऊन संबंध दाखवते. उदा. वर, खाली, साठी.<br><b>उभयान्वयी अव्यय</b> (Conjunction): शब्द किंवा वाक्ये जोडते. उदा. आणि, पण, किंवा.<br><b>केवलप्रयोगी अव्यय</b> (Interjection): भावना व्यक्त करते. उदा. अरे!, वाह!, छान!</p>
-<p class="note-sm">Noun names; pronoun replaces a noun; adjective describes a noun; verb shows action; adverb tells how, when or where; conjunction joins; interjection expresses feeling.</p>
-<h3>लिंग व वचन · Gender and number</h3>
-<p>मराठीत तीन लिंगे: <b>पुल्लिंग</b> (मुलगा, राजा, बैल), <b>स्त्रीलिंग</b> (मुलगी, नदी, गाय), <b>नपुंसकलिंग</b> (झाड, पुस्तक, घर, फूल).<br>वचन दोन: <b>एकवचन</b> व <b>अनेकवचन</b>. उदा. मुलगा–मुलगे, मुलगी–मुली, पुस्तक–पुस्तके, नदी–नद्या, घर–घरे.</p>
-<p class="note-sm">Three genders: masculine, feminine, neuter. Two numbers: singular and plural.</p>
-<h3>विभक्ती · Cases</h3>
-<p>आठ विभक्ती: प्रथमा, द्वितीया, तृतीया, चतुर्थी, पंचमी, षष्ठी, सप्तमी, संबोधन. प्रत्यय अनुक्रमे: — / स, ला, ते / ने, शी / स, ला, ते / ऊन, हून / चा, ची, चे / त, ई / —.<br>उदा. “रामाने” – तृतीया; “घरात” – सप्तमी; “रामाचा” – षष्ठी.</p>
-<h3>काळ · Tense</h3>
-<p><b>वर्तमानकाळ</b>: तो वाचतो, तो वाचत आहे. <b>भूतकाळ</b>: त्याने वाचले, तो वाचत होता. <b>भविष्यकाळ</b>: तो वाचेल, तो वाचणार आहे.</p>
-<p class="note-sm">Present, past and future tense.</p>
-<h3>संधी · Sandhi</h3>
-<p>दोन वर्ण एकत्र आल्यावर होणारा बदल म्हणजे संधी.<br>सूर्य + उदय = सूर्योदय · हिम + आलय = हिमालय · विद्या + आलय = विद्यालय · महा + ईश = महेश · सत् + जन = सज्जन · जगत् + नाथ = जगन्नाथ · निः + आशा = निराशा · पुनः + जन्म = पुनर्जन्म.</p>
-<p class="note-sm">Sandhi is the change that occurs when two sounds join.</p>
-<h3>समास · Compounds</h3>
-<p><b>अव्ययीभाव</b>: यथाशक्ती (शक्तीप्रमाणे), प्रतिदिन.<br><b>तत्पुरुष</b>: राजपुत्र (राजाचा पुत्र), देशभक्ती.<br><b>कर्मधारय</b>: नीलकमल (निळे कमळ).<br><b>द्विगू</b>: त्रिभुवन (तीन भुवनांचा समूह).<br><b>द्वंद्व</b>: आईवडील (आई आणि वडील).<br><b>बहुव्रीही</b>: चक्रपाणी (चक्र आहे हातात ज्याच्या – विष्णू), दशानन (दहा आहेत तोंडे ज्याला – रावण).</p>
-<h3>अलंकार · Figures of speech</h3>
-<p><b>उपमा</b>: साम्य ‘जसा/सारखा’ ने दाखवणे. <b>रूपक</b>: उपमेय व उपमान एकरूप दाखवणे. <b>उत्प्रेक्षा</b>: ‘जणू’ ने कल्पना करणे. <b>अनुप्रास</b>: एकाच वर्णाची पुनरावृत्ती. <b>यमक</b>: तोच शब्द/अक्षरे वेगळ्या अर्थाने पुन्हा येणे. <b>श्लेष</b>: एका शब्दाला अनेक अर्थ. <b>अतिशयोक्ती</b>: खूप वाढवून सांगणे.</p>
-<h3>समानार्थी व विरुद्धार्थी · Synonyms and antonyms</h3>
-<p>सूर्य–रवी, चंद्र–शशी, पाणी–जल, पृथ्वी–धरा, आकाश–नभ, फूल–पुष्प, घर–गृह, समुद्र–सागर, पर्वत–गिरी, सोने–सुवर्ण.<br>दिवस × रात्र, सुख × दुःख, गरम × थंड, प्रकाश × अंधार, जय × पराजय, लाभ × हानी, आयात × निर्यात, साक्षर × निरक्षर, उदार × कृपण.</p>
-<h3>म्हणी व वाक्प्रचार · Proverbs and idioms</h3>
-<p><b>अति तेथे माती</b> – अतिरेक वाईट. <b>थेंबे थेंबे तळे साचे</b> – थोडे थोडे साठवून मोठा साठा. <b>नाचता येईना अंगण वाकडे</b> – स्वतःची चूक झाकण्यासाठी दुसऱ्याला दोष. <b>अंथरूण पाहून पाय पसरावे</b> – ऐपतीप्रमाणे खर्च. <b>उथळ पाण्याला खळखळाट फार</b> – कमी ज्ञान असलेला जास्त बडबडतो.<br><b>कंबर कसणे</b> – सज्ज होणे. <b>हात टेकणे</b> – हार मानणे. <b>डोळ्यांत तेल घालणे</b> – सावध राहणे. <b>कानाडोळा करणे</b> – दुर्लक्ष करणे. <b>हातपाय गाळणे</b> – धीर सोडणे.</p>
-<h3>शुद्धलेखन · Spelling</h3>
-<p>शुद्ध रूपे: आशीर्वाद, महाराष्ट्र, विद्यार्थी, परीक्षा, उत्साह, कौशल्य, स्वातंत्र्य, महत्त्व, दुःख, निबंध, कार्यक्रम.</p>
+<p class="sub">विषय निवडा · Choose a subject. प्रत्येक विषयात सर्व उपघटकांच्या सविस्तर नोट्स आहेत · Each subject has full notes for every subtopic.</p>
+<div class="searchbox"><input type="search" id="nq" placeholder="विषय / उपघटक शोधा · Search subjects" aria-label="Search notes" autocomplete="off"></div>
+<p class="nores" id="nores" hidden>काही सापडले नाही · No match</p>
+<details class="topic" data-find="सामान्य ज्ञान व चालू घडामोडी GK &amp; Current Affairs (Maharashtra &amp; Police)" open><summary>1. सामान्य ज्ञान व चालू घडामोडी · GK &amp; Current Affairs (Maharashtra &amp; Police)</summary><ol><li data-find="सामान्य ज्ञान व चालू घडामोडी GK &amp; Current Affairs (Maharashtra &amp; Police) १. महाराष्ट्राचा भूगोल व जिल्हे · Maharashtra Geography &amp; Districts"><a href="./notes/gk.html#geo">१. महाराष्ट्राचा भूगोल व जिल्हे · Maharashtra Geography &amp; Districts</a></li><li data-find="सामान्य ज्ञान व चालू घडामोडी GK &amp; Current Affairs (Maharashtra &amp; Police) २. इतिहास व समाजसुधारक · History &amp; Social Reformers"><a href="./notes/gk.html#history">२. इतिहास व समाजसुधारक · History &amp; Social Reformers</a></li><li data-find="सामान्य ज्ञान व चालू घडामोडी GK &amp; Current Affairs (Maharashtra &amp; Police) ३. राज्यघटना, शासन व पोलीस प्रशासन · Polity, Constitution &amp; Police Administration"><a href="./notes/gk.html#polity">३. राज्यघटना, शासन व पोलीस प्रशासन · Polity, Constitution &amp; Police Administration</a></li><li data-find="सामान्य ज्ञान व चालू घडामोडी GK &amp; Current Affairs (Maharashtra &amp; Police) ४. सामान्य विज्ञान व मूलभूत संगणक · General Science &amp; Basic Computers"><a href="./notes/gk.html#science">४. सामान्य विज्ञान व मूलभूत संगणक · General Science &amp; Basic Computers</a></li><li data-find="सामान्य ज्ञान व चालू घडामोडी GK &amp; Current Affairs (Maharashtra &amp; Police) ५. चालू घडामोडी, पुरस्कार व क्रीडा · Current Affairs, Awards &amp; Sports"><a href="./notes/gk.html#current">५. चालू घडामोडी, पुरस्कार व क्रीडा · Current Affairs, Awards &amp; Sports</a></li></ol><p><a class="prac" href="./notes/gk.html">नोट्स वाचा · Read notes</a> <a class="prac" href="./practice.html?topic=gk">सराव · Practice</a></p></details>
+<details class="topic" data-find="मराठी व्याकरण व शब्दसंग्रह Marathi Grammar &amp; Vocabulary"><summary>2. मराठी व्याकरण व शब्दसंग्रह · Marathi Grammar &amp; Vocabulary</summary><ol><li data-find="मराठी व्याकरण व शब्दसंग्रह Marathi Grammar &amp; Vocabulary १. वर्णमाला, संधी व शब्दांच्या जाती · Varnamala, Sandhi &amp; Shabda Jati"><a href="./notes/marathi.html#varna">१. वर्णमाला, संधी व शब्दांच्या जाती · Varnamala, Sandhi &amp; Shabda Jati</a></li><li data-find="मराठी व्याकरण व शब्दसंग्रह Marathi Grammar &amp; Vocabulary २. विभक्ती, लिंग, वचन व प्रयोग · Vibhakti, Ling, Vachan &amp; Prayog"><a href="./notes/marathi.html#vibhakti">२. विभक्ती, लिंग, वचन व प्रयोग · Vibhakti, Ling, Vachan &amp; Prayog</a></li><li data-find="मराठी व्याकरण व शब्दसंग्रह Marathi Grammar &amp; Vocabulary ३. समास, काळ व वाक्यांचे प्रकार · Samas, Kaal &amp; Vakya Prakar"><a href="./notes/marathi.html#samas">३. समास, काळ व वाक्यांचे प्रकार · Samas, Kaal &amp; Vakya Prakar</a></li><li data-find="मराठी व्याकरण व शब्दसंग्रह Marathi Grammar &amp; Vocabulary ४. अलंकार, वृत्त व शुद्धलेखन · Alankar, Vritta &amp; Shuddha Lekhan"><a href="./notes/marathi.html#alankar">४. अलंकार, वृत्त व शुद्धलेखन · Alankar, Vritta &amp; Shuddha Lekhan</a></li><li data-find="मराठी व्याकरण व शब्दसंग्रह Marathi Grammar &amp; Vocabulary ५. समानार्थी, विरुद्धार्थी, म्हणी व वाक्प्रचार · Samanarthi, Viruddharthi, Mhani &amp; Vakprachar"><a href="./notes/marathi.html#shabda">५. समानार्थी, विरुद्धार्थी, म्हणी व वाक्प्रचार · Samanarthi, Viruddharthi, Mhani &amp; Vakprachar</a></li></ol><p><a class="prac" href="./notes/marathi.html">नोट्स वाचा · Read notes</a> <a class="prac" href="./practice.html?topic=marathi">सराव · Practice</a></p></details>
+<details class="topic" data-find="अंकगणित Arithmetic"><summary>3. अंकगणित · Arithmetic</summary><ol><li data-find="अंकगणित Arithmetic १. संख्या पद्धती, लसावि/मसावि व सरळरूप · Number System, LCM/HCF &amp; Simplification"><a href="./notes/arithmetic.html#number">१. संख्या पद्धती, लसावि/मसावि व सरळरूप · Number System, LCM/HCF &amp; Simplification</a></li><li data-find="अंकगणित Arithmetic २. टक्केवारी, नफा-तोटा व व्याज · Percentage, Profit-Loss &amp; Interest"><a href="./notes/arithmetic.html#percent">२. टक्केवारी, नफा-तोटा व व्याज · Percentage, Profit-Loss &amp; Interest</a></li><li data-find="अंकगणित Arithmetic ३. गुणोत्तर, सरासरी, वय व भागीदारी · Ratio, Average, Ages &amp; Partnership"><a href="./notes/arithmetic.html#ratio">३. गुणोत्तर, सरासरी, वय व भागीदारी · Ratio, Average, Ages &amp; Partnership</a></li><li data-find="अंकगणित Arithmetic ४. काम-वेळ व वेग-अंतर-वेळ · Time-Work &amp; Time-Speed-Distance"><a href="./notes/arithmetic.html#timework">४. काम-वेळ व वेग-अंतर-वेळ · Time-Work &amp; Time-Speed-Distance</a></li><li data-find="अंकगणित Arithmetic ५. क्षेत्रफळ, घनफळ व मूलभूत भूमिती · Mensuration &amp; Basic Geometry"><a href="./notes/arithmetic.html#mensuration">५. क्षेत्रफळ, घनफळ व मूलभूत भूमिती · Mensuration &amp; Basic Geometry</a></li></ol><p><a class="prac" href="./notes/arithmetic.html">नोट्स वाचा · Read notes</a> <a class="prac" href="./practice.html?topic=arithmetic">सराव · Practice</a></p></details>
+<details class="topic" data-find="बुद्धिमत्ता चाचणी Intelligence &amp; Reasoning"><summary>4. बुद्धिमत्ता चाचणी · Intelligence &amp; Reasoning</summary><ol><li data-find="बुद्धिमत्ता चाचणी Intelligence &amp; Reasoning १. मालिका, साधर्म्य व गटात न बसणारा · Series, Analogy &amp; Odd One Out"><a href="./notes/reasoning.html#series">१. मालिका, साधर्म्य व गटात न बसणारा · Series, Analogy &amp; Odd One Out</a></li><li data-find="बुद्धिमत्ता चाचणी Intelligence &amp; Reasoning २. सांकेतिक भाषा व वर्णमाला चाचणी · Coding-Decoding &amp; Alphabet"><a href="./notes/reasoning.html#coding">२. सांकेतिक भाषा व वर्णमाला चाचणी · Coding-Decoding &amp; Alphabet</a></li><li data-find="बुद्धिमत्ता चाचणी Intelligence &amp; Reasoning ३. नातेसंबंध व दिशा · Blood Relations &amp; Directions"><a href="./notes/reasoning.html#blood">३. नातेसंबंध व दिशा · Blood Relations &amp; Directions</a></li><li data-find="बुद्धिमत्ता चाचणी Intelligence &amp; Reasoning ४. बैठक व्यवस्था, क्रमवारी, दिनदर्शिका व घड्याळ · Seating, Ranking, Calendar &amp; Clock"><a href="./notes/reasoning.html#seating">४. बैठक व्यवस्था, क्रमवारी, दिनदर्शिका व घड्याळ · Seating, Ranking, Calendar &amp; Clock</a></li><li data-find="बुद्धिमत्ता चाचणी Intelligence &amp; Reasoning ५. विधाने-निष्कर्ष, व्हेन आकृती व अशाब्दिक कोडी · Syllogism, Venn &amp; Non-Verbal Puzzles"><a href="./notes/reasoning.html#syllogism">५. विधाने-निष्कर्ष, व्हेन आकृती व अशाब्दिक कोडी · Syllogism, Venn &amp; Non-Verbal Puzzles</a></li></ol><p><a class="prac" href="./notes/reasoning.html">नोट्स वाचा · Read notes</a> <a class="prac" href="./practice.html?topic=reasoning">सराव · Practice</a></p></details>
+<details class="topic" data-find="परीक्षेची माहिती exam pattern तयारी tips"><summary>परीक्षेची माहिती व तयारी · Exam pattern &amp; tips</summary>
+<div class="tw"><table>
+<tr><th>बाब · Item</th><th>माहिती · Detail</th></tr>
+<tr><td>प्रश्न · Questions</td><td>१०० बहुपर्यायी प्रश्न · 100 MCQs</td></tr>
+<tr><td>गुण · Marks</td><td>१०० · 100</td></tr>
+<tr><td>वेळ · Time</td><td>९० मिनिटे · 90 minutes</td></tr>
+<tr><td>माध्यम · Medium</td><td>मराठी · Marathi</td></tr>
+<tr><td>नकारात्मक गुण · Negative marking</td><td>नाही (१५ मार्च २०२६ च्या प्रश्नपत्रिकेवरील सूचनांनुसार) · None (as per instructions on the 15 March 2026 paper)</td></tr>
+<tr><td>विषय · Subjects</td><td>शासन निर्णयानुसार चार विषय प्रत्येकी २५ प्रश्न: मराठी, अंकगणित, बुद्धिमत्ता, सामान्य ज्ञान; जिल्ह्यानुसार प्रमाण थोडे बदलू शकते · As per the GR, four subjects of 25 questions each; districts may vary the mix</td></tr>
+</table></div>
+<ul>
+<li>दररोज प्रत्येक विषयाचा थोडा सराव करा. चुकीच्या प्रश्नांची नोंद ठेवा आणि पुन्हा सोडवा.<br><span class="en">Practise a little of every subject daily; note mistakes and solve them again.</span></li>
+<li>नमुना प्रश्नपत्रिका ९० मिनिटांत वेळेचे नियोजन करून सोडवा; सोपे प्रश्न आधी सोडवा.<br><span class="en">Attempt model papers within 90 minutes; do the easy questions first.</span></li>
+<li>अंकगणित व बुद्धिमत्ता यांसाठी सूत्रे व पद्धती रोज उजळा; मराठीसाठी शब्दसंग्रह व नियम; सामान्य ज्ञानासाठी तक्ते.<br><span class="en">Revise formulas daily for arithmetic and reasoning, vocabulary and rules for Marathi, and tables for GK.</span></li>
+<li>दिवसांचे नियोजन करण्यासाठी <a href="./planner.html">अभ्यास नियोजक · Planner</a> वापरा.<br><span class="en">Use the planner to split practice across your available days.</span></li>
+</ul>
 </details>
-
-<details><summary>२. अंकगणित · Arithmetic</summary>
-<h3>टक्केवारी · Percentage</h3>
-<p>x% = x/100. A च्या p% = A × p/100. एखादी संख्या p% ने वाढल्यास × (100+p)/100; कमी झाल्यास × (100−p)/100.</p>
-<h3>नफा-तोटा व सूट · Profit, loss and discount</h3>
-<p>नफा = वि.किं. − ख.किं. · तोटा = ख.किं. − वि.किं.<br>नफा % = (नफा / ख.किं.) × 100 · तोटा % = (तोटा / ख.किं.) × 100.<br>सूट = छापील किंमत × सूट % / 100; वि.किं. = छापील किंमत − सूट.</p>
-<h3>सरळव्याज · Simple interest</h3>
-<p>सरळव्याज = (मुद्दल × दर × काळ) / 100. रास = मुद्दल + व्याज.</p>
-<h3>गुणोत्तर व प्रमाण · Ratio and proportion</h3>
-<p>A:B = x:y असल्यास A चा वाटा = एकूण × x/(x+y). a:b = c:d असल्यास a × d = b × c.</p>
-<h3>सरासरी · Average</h3>
-<p>सरासरी = संख्यांची बेरीज ÷ संख्यांची संख्या. बेरीज = सरासरी × संख्या.</p>
-<h3>काम आणि वेळ · Time and work</h3>
-<p>A काम n दिवसांत करतो तर एका दिवसात 1/n काम. A व B मिळून दिवस = (a × b)/(a + b).</p>
-<h3>वेग, अंतर, वेळ · Speed, distance, time</h3>
-<p>अंतर = वेग × वेळ. किमी/तास → मी/से: × 5/18. मी/से → किमी/तास: × 18/5.</p>
-<h3>लसावि व मसावि · LCM and HCF</h3>
-<p>दोन संख्यांचा गुणाकार = त्यांचा लसावि × मसावि. लसावि: दोन्हींनी भाग जाणारी सर्वांत लहान संख्या. मसावि: दोन्हींना भागणारी सर्वांत मोठी संख्या.</p>
-<h3>अपूर्णांक · Fractions</h3>
-<p>बेरीज/वजाबाकीसाठी समान छेद घ्या. गुणाकार: अंश × अंश / छेद × छेद. भागाकार: दुसऱ्या अपूर्णांकाचा व्यस्त घेऊन गुणा.</p>
-<h3>वर्ग व घन · Squares and cubes</h3>
-<p>11²=121, 12²=144, 13²=169, 14²=196, 15²=225, 16²=256, 17²=289, 18²=324, 19²=361, 20²=400, 25²=625.<br>2³=8, 3³=27, 4³=64, 5³=125, 6³=216, 7³=343, 8³=512, 9³=729, 10³=1000.</p>
-</details>
-
-<details><summary>३. बुद्धिमत्ता चाचणी · Intelligence / Reasoning</summary>
-<p><b>मालिका</b>: पदांमधील फरक, गुणोत्तर किंवा वर्ग/घन तपासा.<br><b>अक्षर मालिका</b>: A=1 … Z=26 क्रमांक लक्षात ठेवा.<br><b>संकेत लिपी</b>: प्रत्येक अक्षर किती स्थाने पुढे/मागे सरकले ते शोधा.<br><b>साधर्म्य</b>: पहिल्या जोडीतील संबंध ओळखून दुसऱ्यावर लागू करा.<br><b>गटवेगळा</b>: तीन पर्यायांतील सामाईक गुण शोधा.<br><b>क्रमवारी</b>: एकूण = डावीकडील क्रमांक + उजवीकडील क्रमांक − 1.<br><b>दिशा</b>: उत्तरेकडे तोंड → उजवीकडे वळल्यास पूर्व; डावीकडे वळल्यास पश्चिम.<br><b>नातेसंबंध</b>: पिढ्यांचा आकृतीबंध काढा.<br><b>दिनदर्शिका</b>: दिवस ÷ 7 ची बाकी मोजा.<br><b>घड्याळ</b>: प्रत्येक तासाचा कोन ३०°; h:00 वाजता कोन = ३०° × h (१८०° पेक्षा मोठा असल्यास ३६०° मधून वजा करा).</p>
-<p class="note-sm">Check differences, ratios, squares; know letter positions; total in a row = left rank + right rank − 1; clock angle at h:00 is 30° × h.</p>
-</details>
-
-<details><summary>४. सामान्य ज्ञान · General Knowledge</summary>
-<h3>महाराष्ट्र · Maharashtra</h3>
-<p>स्थापना: १ मे १९६० · राजधानी: मुंबई · उपराजधानी: नागपूर (हिवाळी अधिवेशन) · विभाग: ६ · जिल्हे: ३६.<br>गोदावरी उगम: त्र्यंबकेश्वर (नाशिक) · कृष्णा उगम: महाबळेश्वर · भीमा उगम: भीमाशंकर · सर्वोच्च शिखर: कळसूबाई · पश्चिम घाट: सह्याद्री.<br>राज्य प्राणी: शेकरू · राज्य पक्षी: हरियाल · राज्य फूल: ताम्हण (जारुळ) · राज्य वृक्ष: आंबा.<br>अजिंठा-वेरूळ: छत्रपती संभाजीनगर जिल्हा · गेटवे ऑफ इंडिया व एलिफंटा: मुंबई.</p>
-<h3>इतिहास · History</h3>
-<p>छत्रपती शिवाजी महाराज: जन्म शिवनेरी, १९ फेब्रुवारी १६३० · राज्याभिषेक रायगड, १६७४ · अफझलखानाचा वध प्रतापगड, १६५९ · पुरंदरचा तह १६६५.<br>फुले दाम्पत्य: १८४८, पुणे, मुलींची शाळा · १८५७ चा उठाव: मेरठ · काँग्रेस स्थापना १८८५, पहिले अधिवेशन मुंबई · बंगाल फाळणी १९०५ · जलियांवाला बाग १९१९ · दांडी यात्रा १९३० · चले जाव १९४२ · स्वातंत्र्य १५ ऑगस्ट १९४७.</p>
-<h3>राज्यघटना · Polity</h3>
-<p>स्वीकार: २६ नोव्हेंबर १९४९ · लागू: २६ जानेवारी १९५०.<br>मूलभूत हक्क: भाग ३ · मार्गदर्शक तत्त्वे: भाग ४ · मूलभूत कर्तव्ये: भाग ४अ.<br>लोकसभा कार्यकाळ ५ वर्षे · राज्यसभा सदस्य ६ वर्षे · मतदान वय १८ · उपराष्ट्रपती = राज्यसभेचे पदसिद्ध सभापती.<br>७३ वी दुरुस्ती: पंचायत राज · ७४ वी: नगरपालिका · ६१ वी: मतदान वय १८ · ८६ वी: शिक्षणाचा हक्क (कलम २१अ).<br>संसद: लोकसभा + राज्यसभा · महाराष्ट्र विधानमंडळ: विधानसभा + विधानपरिषद · मुंबई उच्च न्यायालय: मुंबई.</p>
-<h3>भूगोल व विज्ञान · Geography and science</h3>
-<p>भारतातील सर्वांत लांब नदी: गंगा · प्रमाणवेळ: ८२°३०' पूर्व · क्षेत्रफळानुसार सर्वांत मोठे राज्य: राजस्थान · नर्मदा पश्चिमेकडे वाहते.<br>प्रकाशसंश्लेषण: CO₂ घेतात, O₂ सोडतात · सर्वांत मोठा अवयव: त्वचा · सर्वांत मोठी ग्रंथी: यकृत · रक्ताचा pH सुमारे ७.४ · प्रौढ शरीरात २०६ हाडे.<br>व्हिटॅमिन C अभाव: स्कर्वी · D अभाव: मुडदूस · पाणी: H₂O · प्रकाशाचा वेग सुमारे ३×10⁸ मी/से · ध्वनी निर्वातात प्रवास करत नाही.<br>SI एकके: धारा – अँपिअर, बल – न्यूटन.</p>
-</details>
-
-<details><summary>५. चालू घडामोडी · Current affairs basics</summary>
-<p>चांद्रयान-३: २३ ऑगस्ट २०२३ रोजी विक्रम लँडर चंद्राच्या दक्षिण ध्रुवाजवळ उतरले; रोव्हर: प्रज्ञान.<br>आदित्य-L1: भारताची पहिली सौर अभ्यास मोहीम (२०२३).<br>G20: भारताचे अध्यक्षपद १ डिसेंबर २०२२ – ३० नोव्हेंबर २०२३; शिखर परिषद नवी दिल्ली, सप्टेंबर २०२३.<br>नवे फौजदारी कायदे (१ जुलै २०२४ पासून): भारतीय न्याय संहिता (IPC ऐवजी), भारतीय नागरिक सुरक्षा संहिता (CrPC ऐवजी), भारतीय साक्ष अधिनियम (Evidence Act ऐवजी).<br>महत्त्वाचे दिन: प्रजासत्ताक दिन २६ जानेवारी · मतदार दिन २५ जानेवारी · पोलीस स्मृती दिन २१ ऑक्टोबर · महाराष्ट्र दिन १ मे · संविधान दिन २६ नोव्हेंबर.</p>
-<p class="note-sm">Current affairs change often. For the latest events, check reliable news and official sources before the exam. · चालू घडामोडी सतत बदलतात; परीक्षेपूर्वी ताज्या घडामोडी विश्वसनीय स्रोतांतून तपासा.</p>
-</details>
-
-<details><summary>६. परीक्षेची तयारी · Exam tips</summary>
-<p>दररोज प्रत्येक विषयाचा थोडा सराव करा. चुकीच्या प्रश्नांची नोंद ठेवा आणि पुन्हा सोडवा. नमुना प्रश्नपत्रिका ९० मिनिटांत वेळेचे नियोजन करून सोडवा. या परीक्षेत चुकीच्या उत्तरासाठी गुण वजा होत नाहीत (१५ मार्च २०२६ च्या प्रश्नपत्रिकेवरील सूचनांनुसार), तरी अंदाजाने उत्तरे घाईने भरू नका.</p>
-<p class="note-sm">Practise a little of every subject daily, review mistakes, and attempt model papers within 90 minutes.</p>
-</details>
-
 <footer>महाराष्ट्र पोलीस भरती · लेखी परीक्षा सराव · Written exam practice<br><span class="disc-en" lang="en">Independent practice material. Not affiliated with or endorsed by Maharashtra Police or the Government of Maharashtra. Maharashtra Police is named only to identify the exam.</span><br><span class="disc-mr" lang="mr">हे स्वतंत्र सराव साहित्य आहे. महाराष्ट्र पोलीस किंवा महाराष्ट्र शासनाशी याचा कोणताही संबंध किंवा मान्यता नाही.</span></footer>
 </main>
 <script id="theme-toggle-script">(function(){
@@ -187,5 +187,37 @@ window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key
 window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
 })();</script>
 
+<script id="notes-search">(function(){
+var q=document.getElementById('nq'),nores=document.getElementById('nores');
+var items=[].slice.call(document.querySelectorAll('[data-find]'));
+function norm(s){return (s||'').toLowerCase().replace(/\s+/g,' ').trim()}
+items.forEach(function(el){el._t=norm(el.getAttribute('data-find')+' '+[].slice.call(el.querySelectorAll('summary,h2,h3,h4')).map(function(h){return h.textContent}).join(' ')+(el.tagName==='LI'?el.textContent:''))});
+function run(){
+ var v=norm(q.value), shown=0;
+ items.forEach(function(el){
+  var ok=!v||el._t.indexOf(v)>=0;
+  el.classList.toggle('hidden',!ok);
+  if(ok){shown++; if(v&&el.tagName==='DETAILS')el.open=true;
+  if(el.tagName==='LI'){var d=el.closest('details');if(d&&ok&&v)d.open=true;}}
+ });
+ // hide parent topic if all its subs hidden and topic itself doesn't match
+ [].slice.call(document.querySelectorAll('details.topic')).forEach(function(t){
+  var subs=[].slice.call(t.querySelectorAll('details.sub'));
+  var any=subs.some(function(s){return !s.classList.contains('hidden')});
+  var lis=[].slice.call(t.querySelectorAll('li[data-find]'));
+  if(lis.length){any=lis.some(function(s){return !s.classList.contains('hidden')});}
+  var self=!v||norm(t.getAttribute('data-find')).indexOf(v)>=0;
+  if(lis.length||subs.length)t.classList.toggle('hidden',!(any||self));
+  if(v&&any)t.open=true;
+ });
+ if(nores)nores.hidden=shown>0;
+}
+if(q){q.addEventListener('input',run);}
+var ea=document.getElementById('expandAll'),ca=document.getElementById('collapseAll');
+if(ea)ea.addEventListener('click',function(){document.querySelectorAll('details').forEach(function(d){d.open=true})});
+if(ca)ca.addEventListener('click',function(){document.querySelectorAll('details').forEach(function(d){d.open=false})});
+function openHash(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var d=el;while(d){if(d.tagName==='DETAILS')d.open=true;d=d.parentElement}el.scrollIntoView();}
+window.addEventListener('hashchange',openHash);openHash();
+})();</script>
 </body>
 </html>

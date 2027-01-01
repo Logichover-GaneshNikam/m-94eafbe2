@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Study Notes · MAHA TET</title>
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
+<style>
+
+:root{--bg:#f4f6fb;--card:#fff;--tx:#1b2333;--mut:#5b6478;--bd:#dde2ec;--pri:#1f4fd1;--pri2:#e8eeff;--ok:#137a3a;--okbg:#e6f6ec;--bad:#b42318;--badbg:#fdecea;--sh:0 1px 3px rgba(20,30,60,.08);color-scheme:light}
+:root[data-theme="dark"]{--bg:#0f1420;--card:#182032;--tx:#e7ebf5;--mut:#9aa4ba;--bd:#2b3650;--pri:#7aa2ff;--pri2:#22304f;--ok:#5fd38a;--okbg:#16301f;--bad:#ff8a80;--badbg:#3a1d1d;--sh:none;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;overflow-x:hidden}
+body{background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;line-height:1.55;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:12px 14px 40px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.back{display:inline-flex;align-items:center;min-height:44px;color:var(--pri);text-decoration:none;font-weight:600;font-size:.95rem}
+#themeToggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:44px;min-width:84px;padding:5px 12px;border:1px solid #c8d0df;border-radius:999px;background:#fff;color:#1b2333;font:600 13px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;white-space:nowrap;cursor:pointer;touch-action:manipulation}
+#themeToggle .to-light{display:none}
+:root[data-theme="dark"] #themeToggle .to-light{display:inline}
+:root[data-theme="dark"] #themeToggle .to-dark{display:none}
+:root[data-theme="dark"] #themeToggle{background:#222c42;color:#e7ebf5;border-color:#53617e}
+:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+h1{font-size:1.4rem;margin:4px 0 4px;line-height:1.3}
+h2{font-size:1.12rem;margin:0 0 6px}
+h3{font-size:1rem;margin:12px 0 4px}
+.sub{color:var(--mut);margin:0 0 14px;font-size:.96rem}
+.mr{color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px;box-shadow:var(--sh);margin-bottom:14px}
+a.card{display:block;color:inherit;text-decoration:none}
+a.card:hover{border-color:var(--pri)}
+.badge{display:inline-block;background:var(--pri2);color:var(--pri);font-weight:600;font-size:.78rem;border-radius:999px;padding:3px 10px;margin-bottom:8px}
+.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 16px;border-radius:10px;border:1px solid var(--pri);background:var(--pri);color:#fff;font:600 .95rem inherit;font-family:inherit;cursor:pointer;text-decoration:none;touch-action:manipulation}
+.btn.sec{background:transparent;color:var(--pri)}
+:root[data-theme="dark"] .btn{color:#0f1420}
+:root[data-theme="dark"] .btn.sec{color:var(--pri);background:transparent}
+.btn:disabled{opacity:.5;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+ul{padding-left:20px;margin:6px 0}
+li{margin:4px 0}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{border-bottom:1px solid var(--bd);padding:9px 6px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+th{color:var(--mut);font-weight:600}
+.kv{display:grid;grid-template-columns:minmax(110px,38%) 1fr;gap:6px 10px;font-size:.95rem}
+.kv div:nth-child(odd){color:var(--mut)}
+footer{color:var(--mut);font-size:.86rem;text-align:center;margin-top:26px}
+a{color:var(--pri)}
+.note{font-size:.9rem;color:var(--mut)}
+/* topics */
+details.topic{background:var(--card);border:1px solid var(--bd);border-radius:14px;margin-bottom:10px;box-shadow:var(--sh)}
+details.topic>summary{cursor:pointer;list-style:none;padding:14px 16px;min-height:44px;font-weight:600;display:flex;flex-direction:column;gap:2px}
+details.topic>summary::-webkit-details-marker{display:none}
+details.topic>summary small{font-weight:400;color:var(--mut);font-size:.88rem}
+details.topic .body{padding:0 16px 14px}
+details.topic .body p.mr{margin-top:4px}
+/* questions */
+.q{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;margin-bottom:12px}
+.qn{font-size:.8rem;color:var(--mut);font-weight:600;margin-bottom:4px}
+.qt{white-space:pre-line;font-weight:600}
+.qt.en{font-weight:500;color:var(--mut);margin-top:4px}
+.opts{display:grid;gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;min-height:44px;padding:10px 12px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);font:inherit;cursor:pointer;touch-action:manipulation}
+.opt .k{font-weight:700;color:var(--pri);flex:0 0 auto}
+.opt .en{display:block;color:var(--mut);font-size:.92rem}
+.opt.sel{border-color:var(--pri);box-shadow:inset 0 0 0 1px var(--pri)}
+.opt.correct{border-color:var(--ok);background:var(--okbg)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.opt:disabled{cursor:default}
+.exp{margin-top:10px;padding:10px 12px;border-left:3px solid var(--pri);background:var(--pri2);border-radius:8px;font-size:.94rem}
+.exp .en{color:var(--mut)}
+.small-btn{min-height:44px;padding:8px 14px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--pri);font:600 .92rem inherit;font-family:inherit;cursor:pointer}
+.sticky{position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--bd);margin-bottom:12px}
+.score{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.92rem;font-weight:600}
+.score span b{color:var(--pri)}
+.sets{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.setbtn{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:64px;padding:10px 12px;border-radius:12px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:inherit;cursor:pointer;text-align:left}
+.setbtn small{color:var(--mut)}
+.setbtn.done{border-color:var(--ok)}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.05rem}
+.timer.low{color:var(--bad)}
+label.chk{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
+label.chk input{width:20px;height:20px}
+.pager{display:flex;justify-content:space-between;gap:8px;margin:10px 0}
+.pal{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin:8px 0 12px}
+.pal button{min-height:36px;border-radius:8px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:600 .8rem inherit;font-family:inherit;cursor:pointer;padding:0}
+.pal button.ans{background:var(--pri2);border-color:var(--pri);color:var(--pri)}
+.pal button.cur{outline:2px solid var(--pri)}
+.res{font-size:1rem}
+.res .big{font-size:1.6rem;font-weight:700;color:var(--pri)}
+.hidden{display:none!important}
+.tag{display:inline-block;font-size:.78rem;border-radius:999px;padding:2px 8px;background:var(--pri2);color:var(--pri);font-weight:600}
+.np{color:var(--mut);font-style:italic}
+@media (max-width:380px){.sets{grid-template-columns:1fr}.pal{grid-template-columns:repeat(8,1fr)}}
+
+/* notes */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.search{width:100%;min-height:44px;padding:10px 12px;border:1px solid var(--bd);border-radius:12px;background:var(--card);color:var(--tx);font:inherit;margin:0 0 12px}
+details.topic[open]>summary{border-bottom:1px solid var(--bd)}
+.toc{list-style:none;padding-left:0;margin:6px 0 10px}
+.toc li{margin:0;border-bottom:1px solid var(--bd)}
+.toc li:last-child{border-bottom:0}
+.toc a{display:block;padding:10px 2px;min-height:44px;text-decoration:none;color:var(--tx)}
+ol.toc{padding-left:0}
+.note h3{font-size:1.05rem;margin:20px 0 8px;padding:6px 0 6px 10px;border-left:4px solid var(--pri);line-height:1.4}
+.note h4{font-size:1rem;margin:14px 0 6px;color:var(--pri)}
+.note p{margin:8px 0}
+.note blockquote{margin:10px 0;padding:8px 12px;border-left:4px solid var(--bd);background:var(--bg);border-radius:0 8px 8px 0}
+.note blockquote p{margin:0}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:10px 0;border:1px solid var(--bd);border-radius:8px}
+.tw table{border-collapse:collapse;width:100%;font-size:.92rem}
+.tw th,.tw td{border:1px solid var(--bd);padding:6px 8px;text-align:left;vertical-align:top}
+.tw th{background:var(--pri2);color:var(--tx)}
+mark{background:#fff27a;padding:0 2px;border-radius:2px}
+:root[data-theme="dark"] mark{background:#5b4b12;color:#fff6c7}
+pre.ascii{overflow-x:auto;background:var(--bg);border:1px solid var(--bd);border-radius:8px;padding:8px;font-size:.85rem;line-height:1.3}
+.callout{margin:12px 0;border-radius:8px;border:1px solid var(--bd);border-left:4px solid var(--bd);background:var(--bg);padding:8px 10px}
+.co-title{font-weight:700;font-size:.95rem;margin-bottom:4px}
+.co-body>:first-child{margin-top:0}.co-body>:last-child{margin-bottom:0}
+.co-key{background:#fffbe0;border-left-color:#d4a800}.co-key .co-title{color:#7a5b00}
+.co-trap{background:#fdecec;border-left-color:#c62828}.co-trap .co-title{color:#a31d1d}
+.co-mnem{background:#f3ecfb;border-left-color:#6a3fb0}.co-mnem .co-title{color:#5b2a86}
+.co-ex{background:#eaf6ee;border-left-color:#2e7d32}.co-ex .co-title{color:#1b5e20}
+.co-ca{background:#fff3e6;border-left-color:#e65100}.co-ca .co-title{color:#bf360c}
+.co-tip{background:#e6f6f6;border-left-color:#00796b}
+:root[data-theme="dark"] .co-key{background:#38321b;border-left-color:#e5c451}:root[data-theme="dark"] .co-key .co-title{color:#ffe58a}
+:root[data-theme="dark"] .co-trap{background:#431e25;border-left-color:#ff8a8a}:root[data-theme="dark"] .co-trap .co-title{color:#ffb3b3}
+:root[data-theme="dark"] .co-mnem{background:#302447;border-left-color:#b99af0}:root[data-theme="dark"] .co-mnem .co-title{color:#ddc8ff}
+:root[data-theme="dark"] .co-ex{background:#153526;border-left-color:#6ee7a0}:root[data-theme="dark"] .co-ex .co-title{color:#a7f3c5}
+:root[data-theme="dark"] .co-ca{background:#422b1b;border-left-color:#ffab66}:root[data-theme="dark"] .co-ca .co-title{color:#ffc99c}
+.pager a{flex:1 1 auto}
+</style>
+<link rel="stylesheet" href="../assets/exam-site.css">
+</head>
+<body class="es" data-es-page="notes">
+<!-- es:chrome start -->
+<div class="es-top"><div class="es-bar">
+<a class="es-brand" href="index.html"><span class="es-mark" aria-hidden="true">MT</span><span class="es-brand-text"><span class="es-title">MAHA TET 2027 Prep</span><span class="es-sub" lang="mr">महाराष्ट्र शिक्षक पात्रता परीक्षा</span></span></a>
+<div class="es-actions"><a class="es-all" href="../all-exams/index.html">All Exams</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark">Dark</span><span class="to-light">Light</span></button></div>
+</div></div>
+<nav class="es-tabs" aria-label="Site sections"><div class="es-tabs-in"><a href="index.html">Home</a><a href="practice.html">Practice</a><a href="model-papers.html">Model Papers</a><a href="pyq.html">Previous Papers</a><a href="notes.html" aria-current="page">Notes</a><a href="planner.html">Planner</a></div></nav>
+<nav class="es-crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">Notes</span></nav>
+<!-- es:chrome end -->
+<div class="sample-strip"><div class="sample-strip-in"><strong>500 sample questions</strong><span>Full bank: 2,596 questions</span><span lang="mr">५०० नमुना प्रश्न उपलब्ध</span></div></div>
+<main class="wrap">
+<div class="topbar"><a class="back" href="./index.html">← MAHA TET Home</a></div>
+<h1>Study Notes</h1>
+<p class="sub" lang="mr">अभ्यास नोट्स · MAHA TET Paper I व Paper II · मराठी + English</p>
+<p class="note">Tap a topic to see key points. / विषय निवडा आणि महत्त्वाचे मुद्दे पहा.</p>
+<details class="topic" id="pattern" open><summary><span>Exam pattern &amp; strategy</span><small lang="mr">परीक्षा पद्धती व रणनीती</small></summary><div class="body note">
+<p><strong>Pattern.</strong> Each paper has 150 MCQs, 150 marks and 2 hours 30 minutes. Paper I (Classes 1–5): Child Development &amp; Pedagogy, Language I, Language II, Mathematics and Environmental Studies, 30 questions each. Paper II (Classes 6–8): Child Development &amp; Pedagogy 30, Language I 30, Language II 30, and either Mathematics &amp; Science 60 or Social Studies 60. Qualifying marks: 60% (55% for reserved categories and persons with disabilities). The official syllabus and the 2013 GR do not mention negative marking.</p>
+<p class="mr" lang="mr"><strong>पद्धती.</strong> प्रत्येक पेपरमध्ये 150 बहुपर्यायी प्रश्न, 150 गुण व 2 तास 30 मिनिटे. पेपर I: बालमानसशास्त्र व अध्यापनशास्त्र, भाषा-1, भाषा-2, गणित, परिसर अभ्यास – प्रत्येकी 30. पेपर II: बालमानसशास्त्र व अध्यापनशास्त्र 30, भाषा-1 30, भाषा-2 30, आणि गणित व विज्ञान 60 किंवा सामाजिक शास्त्रे 60. उत्तीर्ण गुण: 60% (राखीव प्रवर्ग व दिव्यांग 55%).</p>
+<p>Time: 150 minutes for 150 questions, about 1 minute per question. With no negative marking, attempt every question after eliminating options. / वेळ: प्रत्येक प्रश्नासाठी सुमारे 1 मिनिट.</p>
+<p>Use the <a href="./planner.html">Study Planner</a> and the <a href="./model-papers.html">Model Papers</a>. / अभ्यास नियोजक व नमुना प्रश्नपत्रिका वापरा.</p>
+</div></details>
+<details class="topic" id="weightage"><summary><span>Weightage</span><small lang="mr">घटकनिहाय भारांश</small></summary><div class="body">
+<div class="tablewrap"><table>
+<thead><tr><th>Section · विभाग</th><th>Paper I</th><th>Paper II (Maths &amp; Science)</th><th>Paper II (Social Studies)</th></tr></thead>
+<tbody>
+<tr><td>Child Development &amp; Pedagogy · बालमानसशास्त्र व अध्यापनशास्त्र</td><td>30 (20%)</td><td>30 (20%)</td><td>30 (20%)</td></tr>
+<tr><td>Language I · भाषा-1</td><td>30 (20%)</td><td>30 (20%)</td><td>30 (20%)</td></tr>
+<tr><td>Language II · भाषा-2</td><td>30 (20%)</td><td>30 (20%)</td><td>30 (20%)</td></tr>
+<tr><td>Mathematics · गणित</td><td>30 (20%)</td><td>30 (20%)</td><td>—</td></tr>
+<tr><td>Environmental Studies · परिसर अभ्यास</td><td>30 (20%)</td><td>—</td><td>—</td></tr>
+<tr><td>Science · विज्ञान</td><td>—</td><td>30 (20%)</td><td>—</td></tr>
+<tr><td>Social Studies · सामाजिक शास्त्रे</td><td>—</td><td>—</td><td>60 (40%)</td></tr>
+<tr><td><strong>Total</strong></td><td>150</td><td>150</td><td>150</td></tr>
+</tbody></table></div>
+<p class="note">Section shares are fixed by the official syllabus and paper structure (GR dated 23 August 2013; subject structure published 19 September 2024). Sources: <a href="https://mahatet.in/Main/DownloadMedia?folderName=ImportantDocuments&amp;fileName=MAHATET_Syllabus.pdf" target="_blank" rel="noopener">Syllabus PDF ↗</a>, <a href="https://mahatet.in/Images/ImportantDocuments/Sep%2019,%202024%205-59%20PM.pdf" target="_blank" rel="noopener">Subject structure ↗</a>. The most recent official paper, MAHA TET 2025, is held out and was not used. Within-section topic shares are not fixed by the syllabus. Details: <a href="./data/weightage.json">data/weightage.json</a>.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Question bank topic</th><th>Sample questions</th><th>Share of bank</th></tr></thead>
+<tbody>
+<tr><td>Child Development &amp; Pedagogy</td><td>78</td><td>15.6%</td></tr>
+<tr><td>Language I – Marathi</td><td>78</td><td>15.6%</td></tr>
+<tr><td>Language II – English</td><td>116</td><td>23.2%</td></tr>
+<tr><td>Mathematics</td><td>70</td><td>14.0%</td></tr>
+<tr><td>Environmental Studies (Paper I)</td><td>46</td><td>9.2%</td></tr>
+<tr><td>Science (Paper II – Maths &amp; Science)</td><td>60</td><td>12.0%</td></tr>
+<tr><td>Social Studies (Paper II)</td><td>52</td><td>10.4%</td></tr>
+</tbody></table></div>
+</div></details>
+<details class="topic" data-topic="cdp"><summary><span>1. Child Development &amp; Pedagogy</span><small lang="mr">बालमानसशास्त्र व अध्यापनशास्त्र · 78 questions</small></summary><div class="body"><p class="note">Subtopics: Learning Theories &amp; Thinkers (अध्ययन उपपत्ती व मानसशास्त्रज्ञ) (88), Growth, Development &amp; Stages (वाढ, विकास व अवस्था) (61), Intelligence, Creativity &amp; Personality (बुद्धिमत्ता, सृजनशीलता व व्यक्तिमत्त्व) (68), Motivation, Memory, Attention &amp; Emotions (प्रेरणा, स्मृती, अवधान व भावना) (46), Teaching Methods, Evaluation, RTE 2009 &amp; NEP 2020 (अध्यापनशास्त्र व धोरणे) (112), Inclusive Education &amp; CWSN (समावेशित शिक्षण व विशेष गरजा) (30)</p><ul><li>Growth and development are different: growth is quantitative (height, weight); development is qualitative and continuous. / वाढ संख्यात्मक असते; विकास गुणात्मक व सतत चालणारा असतो.</li><li>Principles of development: cephalocaudal (head to toe) and proximodistal (centre outward). / विकासाची तत्त्वे: मस्तकाकडून पायाकडे व केंद्राकडून परिघाकडे.</li><li>Piaget: sensorimotor (0–2), pre-operational (2–7), concrete operational (7–11), formal operational (11+). Key ideas: schema, assimilation, accommodation. / पियाजेच्या बोधात्मक विकासाच्या चार अवस्था.</li><li>Vygotsky: Zone of Proximal Development, scaffolding, social interaction and language in learning. / वायगॉटस्की: समीपस्थ विकास क्षेत्र व आधार (scaffolding).</li><li>Kohlberg: pre-conventional, conventional and post-conventional moral development. / कोहलबर्ग: नैतिक विकासाचे तीन स्तर.</li><li>Erikson: eight psychosocial stages, e.g. industry vs inferiority (6–12 years), identity vs role confusion (adolescence). / एरिक्सनच्या मनोसामाजिक अवस्था.</li><li>Learning theories: Thorndike (trial and error, laws of learning), Pavlov (classical conditioning), Skinner (operant conditioning), Kohler (insight learning), Bandura (observational learning). / अध्ययन उपपत्ती.</li><li>IQ = Mental Age ÷ Chronological Age × 100 (Stern; Terman). Gardner: multiple intelligences. / बुद्ध्यांक = मानसिक वय ÷ शारीरिक वय × 100.</li><li>Assessment: formative (during learning), summative (at the end), diagnostic followed by remedial teaching. CCE. / आकारिक, संकलित व नैदानिक मूल्यमापन.</li><li>RTE Act 2009: free and compulsory education for ages 6–14; no detention, no corporal punishment; 25% seats for disadvantaged groups in private schools. / शिक्षण हक्क कायदा 2009.</li><li>NEP 2020: 5+3+3+4 structure; foundational stage ages 3–8; drafted under Dr K. Kasturirangan. / राष्ट्रीय शैक्षणिक धोरण 2020: 5+3+3+4 रचना.</li><li>Inclusive education: dyslexia (reading), dysgraphia (writing), dyscalculia (mathematics); Braille for visually impaired learners. / समावेशित शिक्षण.</li></ul><div class="row"><a class="btn sec" href="./practice.html?topic=cdp">Practice this topic · सराव</a></div></div></details>
+<details class="topic" data-topic="marathi"><summary><span>2. Language I – Marathi</span><small lang="mr">भाषा-1 – मराठी · 78 questions</small></summary><div class="body"><p class="note">Subtopics: वर्णविचार, संधी व शुद्धलेखन (Phonology, Sandhi &amp; Spelling) (77), विभक्ती, प्रयोग, समास व काळ (Case, Voice, Compounds &amp; Tenses) (82), वाक्यप्रकार, अलंकार, वृत्ते व शब्दसिद्धी (Syntax, Figures &amp; Word Formation) (34), समानार्थी, विरुद्धार्थी, म्हणी व वाक्प्रचार (Vocabulary, Idioms &amp; Proverbs) (160), मराठी साहित्य व भाषा अध्यापनशास्त्र (Marathi Literature &amp; Pedagogy) (45), शब्दांच्या जाती (Parts of Speech) (5)</p><ul><li>संधी: स्वरसंधी, व्यंजनसंधी, विसर्गसंधी. उदा. विद्या + अर्थी = विद्यार्थी; पो + अन = पवन. / Sandhi types.</li><li>शब्दांच्या जाती 8: विकारी 4 (नाम, सर्वनाम, विशेषण, क्रियापद); अविकारी 4 (क्रियाविशेषण, शब्दयोगी, उभयान्वयी, केवलप्रयोगी). / Parts of speech.</li><li>विभक्ती 8: प्रथमा ते संबोधन. कारकार्थ: कर्ता, कर्म, करण, संप्रदान, अपादान, अधिकरण, संबंध. / Cases.</li><li>प्रयोग: कर्तरी, कर्मणी, भावे; नवीन कर्मणी (कर्मकर्तरी) व शक्य कर्मणी. / Prayog.</li><li>समास: अव्ययीभाव, तत्पुरुष, कर्मधारय, द्विगू, द्वंद्व, बहुव्रीही. / Compounds.</li><li>अलंकार: उपमा, रूपक, उत्प्रेक्षा, अतिशयोक्ती, अनुप्रास, यमक, श्लेष, दृष्टांत. / Figures of speech.</li><li>शब्दसिद्धी: तत्सम, तद्भव, देशी, परभाषीय (पोर्तुगीज: बटाटा, पगार, चावी). / Word origin.</li><li>साहित्य: बाळशास्त्री जांभेकर – दर्पण (1832); कुसुमाग्रज – मराठी भाषा गौरव दिन 27 फेब्रुवारी; वि. स. खांडेकर – पहिले मराठी ज्ञानपीठ (1974). / Literature.</li><li>भाषा कौशल्ये: श्रवण, भाषण, वाचन, लेखन. श्रवण व वाचन ही ग्रहण कौशल्ये. / Language skills.</li></ul><div class="row"><a class="btn sec" href="./practice.html?topic=marathi">Practice this topic · सराव</a></div></div></details>
+<details class="topic" data-topic="english"><summary><span>3. Language II – English</span><small lang="mr">भाषा-2 – इंग्रजी · 116 questions</small></summary><div class="body"><p class="note">Subtopics: Parts of Speech, Articles &amp; Prepositions (शब्दांच्या जाती व उपपदे) (90), Tenses, Voice &amp; Narration (काळ, प्रयोग व कथन) (33), Clauses, Degrees, Question Tags &amp; Transformation (वाक्यरचना) (32), Synonyms, Antonyms, One-Word &amp; Idioms (शब्दसंग्रह व वाक्प्रचार) (346), Figures of Speech, Spelling &amp; Error Spotting (अलंकार व शुद्धलेखन) (62), English Language Pedagogy (इंग्रजी अध्यापनशास्त्र) (40)</p><ul><li>Parts of speech: noun, pronoun, adjective, verb, adverb, preposition, conjunction, interjection. / शब्दांच्या जाती.</li><li>Articles: 'a' before consonant sounds, 'an' before vowel sounds, 'the' for specific or unique things (the Sun). / उपपदे.</li><li>Tenses: present, past, future with simple, continuous, perfect and perfect continuous forms. / काळ.</li><li>Voice: object becomes subject; use the past participle with the correct form of 'be'. / प्रयोग.</li><li>Narration: change pronouns, tense and time words when converting direct to indirect speech. / कथन.</li><li>Subject–verb agreement: 'One of my friends is…'; 'The poet and philosopher is…' (one person). / कर्ता-क्रियापद जुळणी.</li><li>Reading skills: skimming (gist) and scanning (specific detail). / वाचन कौशल्ये.</li><li>Approaches: structural, situational, communicative language teaching; mother-tongue interference. / भाषा अध्यापन पद्धती.</li></ul><div class="row"><a class="btn sec" href="./practice.html?topic=english">Practice this topic · सराव</a></div></div></details>
+<details class="topic" data-topic="mathematics"><summary><span>4. Mathematics</span><small lang="mr">गणित · 70 questions</small></summary><div class="body"><p class="note">Subtopics: Number System &amp; Arithmetic (संख्याज्ञान व अंकगणित) (90), Fractions, Decimals, Ratio &amp; Percentage (अपूर्णांक, दशांश, गुणोत्तर व टक्केवारी) (60), Algebra, Equations &amp; Patterns (बीजगणित, समीकरणे व आकृतिबंध) (46), Geometry, Mensuration &amp; Measurement (भूमिती, क्षेत्रफळ व मापन) (94), Data Handling &amp; Statistics (माहितीचे विश्लेषण व सांख्यिकी) (43), Pedagogy of Mathematics (गणित अध्यापनशास्त्र) (29)</p><ul><li>Divisibility: by 3 or 9 if the digit sum is divisible by 3 or 9; by 4 if the last two digits are divisible by 4. / विभाज्यतेच्या कसोट्या.</li><li>HCF × LCM = product of the two numbers. / म.सा.वि. × ल.सा.वि. = दोन संख्यांचा गुणाकार.</li><li>Fractions: add/subtract with LCM of denominators; divide by multiplying by the reciprocal. / अपूर्णांक.</li><li>Percentage: x% of y = x × y ÷ 100. / टक्केवारी.</li><li>Simple interest = P × R × T ÷ 100. / सरळव्याज.</li><li>Mean = sum ÷ count; median = middle value of ordered data; mode = most frequent value; range = max − min. / सरासरी, मध्यगा, बहुलक, कक्षा.</li><li>Area: square = side²; rectangle = l × b; triangle = ½ × base × height; circle = πr². Circumference = 2πr. / क्षेत्रफळ.</li><li>Volume: cube = side³; cuboid = l × b × h. Pythagoras: hypotenuse² = sum of squares of the other two sides. / घनफळ व पायथागोरस.</li><li>Pedagogy: inductive (examples to rule), deductive (rule to examples), analytic (unknown to known), synthetic (known to unknown). / गणित अध्यापन पद्धती.</li></ul><div class="row"><a class="btn sec" href="./practice.html?topic=mathematics">Practice this topic · सराव</a></div></div></details>
+<details class="topic" data-topic="evs"><summary><span>5. Environmental Studies (Paper I)</span><small lang="mr">परिसर अभ्यास (पेपर I) · 46 questions</small></summary><div class="body"><p class="note">Subtopics: Family, Food, Shelter &amp; Clothing (कुटुंब, अन्न, निवारा व वस्त्र) (35), Plants &amp; Animals (वनस्पती व प्राणी) (38), Our Body, Health &amp; Hygiene (आपले शरीर, आरोग्य व स्वच्छता) (35), Water, Air, Environment &amp; Natural Resources (पाणी, हवा, पर्यावरण व नैसर्गिक साधनसंपत्ती) (35), Our Earth, Maps, Maharashtra &amp; India (आपली पृथ्वी, नकाशे, महाराष्ट्र व भारत) (46), Transport, Communication, Community &amp; Culture (वाहतूक, संदेशवहन, समाज व संस्कृती) (32), Pedagogy of EVS (परिसर अभ्यास अध्यापनशास्त्र) (20)</p><ul><li>Family relations: father's brother = काका; father's sister = आत्या; mother's brother = मामा. / नातेसंबंध.</li><li>Five sense organs: eyes, ears, nose, tongue, skin. / ज्ञानेंद्रिये.</li><li>Vitamins: A (eyes), C (scurvy), D (bones), B1 (beriberi); iodine deficiency causes goitre; iron deficiency causes anaemia. / जीवनसत्त्वे.</li><li>Air: nitrogen about 78%, oxygen about 21%. Plants use carbon dioxide for photosynthesis. / हवा.</li><li>Water cycle: evaporation, condensation, precipitation. / जलचक्र.</li><li>Environmental days: Water Day 22 March, Earth Day 22 April, Environment Day 5 June, Ozone Day 16 September. / पर्यावरण दिन.</li><li>Maharashtra: capital Mumbai, second capital Nagpur; highest peak Kalsubai; longest river Godavari (origin Trimbakeshwar); Krishna originates at Mahabaleshwar. / महाराष्ट्र.</li><li>National symbols: animal tiger, bird peacock, flower lotus, fruit mango, tree banyan. / राष्ट्रीय प्रतीके.</li><li>Helplines: police 100, fire 101, ambulance 108, child helpline 1098. / हेल्पलाइन.</li><li>EVS pedagogy: NCF 2005 recommends integrated EVS for Classes 3–5; in Classes 1–2 it is taught through language and mathematics. / परिसर अभ्यास अध्यापन.</li></ul><div class="row"><a class="btn sec" href="./practice.html?topic=evs">Practice this topic · सराव</a></div></div></details>
+<details class="topic" data-topic="science"><summary><span>6. Science (Paper II – Maths &amp; Science)</span><small lang="mr">विज्ञान (पेपर II – गणित व विज्ञान) · 60 questions</small></summary><div class="body"><p class="note">Subtopics: Living World, Plants &amp; Human Body (सजीव सृष्टी, वनस्पती व मानवी शरीर) (83), Matter, Materials &amp; Chemical Changes (द्रव्य, पदार्थ व रासायनिक बदल) (75), Force, Motion, Light, Sound &amp; Electricity (बल, गती, प्रकाश, ध्वनी व विद्युत) (82), Natural Resources, Universe &amp; Environment (नैसर्गिक साधनसंपत्ती, विश्व व पर्यावरण) (45), Pedagogy of Science (विज्ञान अध्यापनशास्त्र) (25)</p><ul><li>Cell: discovered by Robert Hooke; nucleus is the control centre; mitochondria is the powerhouse; chloroplast carries out photosynthesis. / पेशी.</li><li>Plant tissues: xylem carries water and minerals; phloem carries food. / वनस्पती ऊती.</li><li>Microorganisms: Lactobacillus makes curd; yeast makes bread rise; antibiotics act on bacteria, not viruses. / सूक्ष्मजीव.</li><li>Human body: 206 bones in an adult; insulin from pancreas; bile from liver; nephron is the functional unit of the kidney; neuron of the nervous system. / मानवी शरीर.</li><li>Acids turn blue litmus red; bases turn red litmus blue; pH 7 is neutral; neutralisation gives salt and water. / आम्ल व अम्लारी.</li><li>Metals: malleability (sheets), ductility (wires), sonority (sound); alloys: brass (copper + zinc), bronze (copper + tin). / धातू.</li><li>Force unit newton; pressure unit pascal; work and energy unit joule; power unit watt. / एकके.</li><li>Newton's laws: first law is the law of inertia; third law: every action has an equal and opposite reaction. / न्यूटनचे नियम.</li><li>Light: reflection, refraction, dispersion (rainbow); concave mirror for shaving/dentists; convex mirror as rear-view mirror. / प्रकाश.</li><li>Sound needs a medium; speed is highest in solids; audible range 20 Hz–20,000 Hz. / ध्वनी.</li><li>Electricity: Ohm's law V = IR; fuse protects from excess current; household appliances are connected in parallel. / विद्युत.</li><li>Science pedagogy: inquiry, experiments, hypothesis testing; develop scientific temper. / विज्ञान अध्यापन.</li></ul><div class="row"><a class="btn sec" href="./practice.html?topic=science">Practice this topic · सराव</a></div></div></details>
+<details class="topic" data-topic="social-studies"><summary><span>7. Social Studies (Paper II)</span><small lang="mr">सामाजिक शास्त्रे (पेपर II) · 52 questions</small></summary><div class="body"><p class="note">Subtopics: Ancient &amp; Medieval History (प्राचीन व मध्ययुगीन इतिहास) (49), Modern Indian History &amp; Freedom Struggle (आधुनिक भारत व स्वातंत्र्यलढा) (38), History of Maharashtra &amp; Social Reformers (महाराष्ट्राचा इतिहास व समाजसुधारक) (32), Geography: Earth, Climate, Resources &amp; Maharashtra (भूगोल: पृथ्वी, हवामान, साधनसंपत्ती व महाराष्ट्र) (55), Civics, Constitution &amp; Democracy (नागरिकशास्त्र, संविधान व लोकशाही) (48), Economics &amp; Livelihood (अर्थशास्त्र व उपजीविका) (30), Pedagogy of Social Studies (सामाजिक शास्त्रे अध्यापनशास्त्र) (20)</p><ul><li>Indus civilisation: Mohenjo-daro (Great Bath), Lothal (dockyard); script not yet deciphered. / सिंधू संस्कृती.</li><li>Buddha born at Lumbini, enlightened at Bodh Gaya, first sermon at Sarnath. Mahavira: 24th Tirthankara. / बुद्ध व महावीर.</li><li>Ashoka adopted Buddhism after the Kalinga war; national emblem from the Sarnath pillar. / सम्राट अशोक.</li><li>Shivaji Maharaj born on Shivneri (1630), crowned at Raigad (1674); Ashtapradhan council. / छत्रपती शिवाजी महाराज.</li><li>1857 revolt began at Meerut; Indian National Congress founded in 1885; Partition of Bengal 1905; Dandi March 1930; Quit India 1942. / स्वातंत्र्यलढा.</li><li>Reformers: Mahatma Phule (Satyashodhak Samaj, 1873), Savitribai Phule (girls' school, 1848), Shahu Maharaj, Dr Ambedkar, Maharshi Karve. / समाजसुधारक.</li><li>Geography: equator 0°, Tropic of Cancer 23½° N; IST based on 82½° E; latitude parallels run east–west. / भूगोल.</li><li>Constitution: adopted 26 November 1949, in force 26 January 1950; Dr Ambedkar chaired the Drafting Committee; 6 fundamental rights; Article 21A right to education. / संविधान.</li><li>Panchayati Raj: 73rd Amendment (1992); three tiers: Gram Panchayat, Panchayat Samiti, Zilla Parishad. / पंचायत राज.</li><li>Economy: primary, secondary and tertiary sectors; GST from 1 July 2017; RBI established 1935. / अर्थशास्त्र.</li><li>Social studies pedagogy: timelines, maps, sources, discussion and debate; focus on understanding rather than rote learning (NCF 2005). / अध्यापनशास्त्र.</li></ul><div class="row"><a class="btn sec" href="./practice.html?topic=social-studies">Practice this topic · सराव</a></div></div></details>
+<footer><span lang="en">Independent practice material. Not affiliated with or endorsed by MSCE Pune, the Maharashtra State Council of Examination, or the Government of Maharashtra. MAHA TET and MSCE are named only to identify the exam.</span><br><span lang="mr">हे स्वतंत्र सराव साहित्य आहे. MSCE पुणे, महाराष्ट्र राज्य परीक्षा परिषद किंवा महाराष्ट्र शासनाशी याचा कोणताही संबंध किंवा मान्यता नाही.</span></footer>
+</main>
+<script id="theme-toggle-script">(function(){
+var root=document.documentElement,b=document.getElementById('themeToggle');
+function apply(t){t=t==='dark'?'dark':'light';root.setAttribute('data-theme',t);root.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t);var label=t==='dark'?'Switch to light mode':'Switch to dark mode';b.setAttribute('aria-label',label);b.setAttribute('title',label);}
+function saved(){try{return localStorage.getItem('mpsc_hub_theme')==='dark'?'dark':'light'}catch(e){return root.getAttribute('data-theme')||'light'}}
+apply(root.getAttribute('data-theme'));
+b.addEventListener('click',function(){var t=root.getAttribute('data-theme')==='dark'?'light':'dark';apply(t);try{localStorage.setItem('mpsc_hub_theme',t)}catch(e){}});
+window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key===null)apply(e.newValue)});
+window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
+})();</script>
+<script>
+(function(){
+  var q=document.getElementById('q'), info=document.getElementById('qinfo');
+  if(!q) return; /* no search box on this page */
+  var tops=[].slice.call(document.querySelectorAll('details.topic[data-topic]'));
+  function norm(s){return s.toLowerCase().replace(/\s+/g,' ');}
+  q.addEventListener('input',function(){
+    var v=norm(q.value.trim());
+    if(!v){tops.forEach(function(d){d.hidden=false;d.open=false;[].forEach.call(d.querySelectorAll('.toc li'),function(li){li.hidden=false;});});info.hidden=true;return;}
+    var n=0;
+    tops.forEach(function(d){
+      var headHit=norm(d.querySelector('summary').textContent).indexOf(v)>-1;
+      var any=headHit;
+      [].forEach.call(d.querySelectorAll('.toc li'),function(li){var hit=headHit||norm(li.textContent).indexOf(v)>-1;li.hidden=!hit;if(hit)any=true;});
+      d.hidden=!any;d.open=any;if(any)n++;
+    });
+    var p=document.getElementById('pattern');p.hidden=norm(p.textContent).indexOf(v)<0;
+    info.hidden=false;info.textContent=n?n+' topic(s) match':'No match · सापडले नाही';
+  });
+})();
+</script>
+</body>
+</html>

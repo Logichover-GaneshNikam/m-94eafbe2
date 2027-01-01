@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Cyber Law · AIBE Notes</title>
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
+<style>
+
+:root{--bg:#f4f6fb;--card:#fff;--tx:#1b2333;--mut:#5b6478;--bd:#dde2ec;--pri:#1f4fd1;--pri2:#e8eeff;--ok:#137a3a;--okbg:#e6f6ec;--bad:#b42318;--badbg:#fdecea;--sh:0 1px 3px rgba(20,30,60,.08);color-scheme:light}
+:root[data-theme="dark"]{--bg:#0f1420;--card:#182032;--tx:#e7ebf5;--mut:#9aa4ba;--bd:#2b3650;--pri:#7aa2ff;--pri2:#22304f;--ok:#5fd38a;--okbg:#16301f;--bad:#ff8a80;--badbg:#3a1d1d;--sh:none;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;overflow-x:hidden}
+body{background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;line-height:1.55;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:12px 14px 40px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.back{display:inline-flex;align-items:center;min-height:44px;color:var(--pri);text-decoration:none;font-weight:600;font-size:.95rem}
+#themeToggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:44px;min-width:84px;padding:5px 12px;border:1px solid #c8d0df;border-radius:999px;background:#fff;color:#1b2333;font:600 13px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;white-space:nowrap;cursor:pointer;touch-action:manipulation}
+#themeToggle .to-light{display:none}
+:root[data-theme="dark"] #themeToggle .to-light{display:inline}
+:root[data-theme="dark"] #themeToggle .to-dark{display:none}
+:root[data-theme="dark"] #themeToggle{background:#222c42;color:#e7ebf5;border-color:#53617e}
+:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+h1{font-size:1.4rem;margin:4px 0 4px;line-height:1.3}
+h2{font-size:1.12rem;margin:0 0 6px}
+h3{font-size:1rem;margin:12px 0 4px}
+.sub{color:var(--mut);margin:0 0 14px;font-size:.96rem}
+.mr{color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px;box-shadow:var(--sh);margin-bottom:14px}
+a.card{display:block;color:inherit;text-decoration:none}
+a.card:hover{border-color:var(--pri)}
+.badge{display:inline-block;background:var(--pri2);color:var(--pri);font-weight:600;font-size:.78rem;border-radius:999px;padding:3px 10px;margin-bottom:8px}
+.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 16px;border-radius:10px;border:1px solid var(--pri);background:var(--pri);color:#fff;font:600 .95rem inherit;font-family:inherit;cursor:pointer;text-decoration:none;touch-action:manipulation}
+.btn.sec{background:transparent;color:var(--pri)}
+:root[data-theme="dark"] .btn{color:#0f1420}
+:root[data-theme="dark"] .btn.sec{color:var(--pri);background:transparent}
+.btn:disabled{opacity:.5;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+ul{padding-left:20px;margin:6px 0}
+li{margin:4px 0}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{border-bottom:1px solid var(--bd);padding:9px 6px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+th{color:var(--mut);font-weight:600}
+.kv{display:grid;grid-template-columns:minmax(110px,38%) 1fr;gap:6px 10px;font-size:.95rem}
+.kv div:nth-child(odd){color:var(--mut)}
+footer{color:var(--mut);font-size:.86rem;text-align:center;margin-top:26px}
+a{color:var(--pri)}
+.note{font-size:.9rem;color:var(--mut)}
+/* topics */
+details.topic{background:var(--card);border:1px solid var(--bd);border-radius:14px;margin-bottom:10px;box-shadow:var(--sh)}
+details.topic>summary{cursor:pointer;list-style:none;padding:14px 16px;min-height:44px;font-weight:600;display:flex;flex-direction:column;gap:2px}
+details.topic>summary::-webkit-details-marker{display:none}
+details.topic>summary small{font-weight:400;color:var(--mut);font-size:.88rem}
+details.topic .body{padding:0 16px 14px}
+details.topic .body p.mr{margin-top:4px}
+/* questions */
+.q{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;margin-bottom:12px}
+.qn{font-size:.8rem;color:var(--mut);font-weight:600;margin-bottom:4px}
+.qt{white-space:pre-line;font-weight:600}
+.qt.en{font-weight:500;color:var(--mut);margin-top:4px}
+.opts{display:grid;gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;min-height:44px;padding:10px 12px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);font:inherit;cursor:pointer;touch-action:manipulation}
+.opt .k{font-weight:700;color:var(--pri);flex:0 0 auto}
+.opt .en{display:block;color:var(--mut);font-size:.92rem}
+.opt.sel{border-color:var(--pri);box-shadow:inset 0 0 0 1px var(--pri)}
+.opt.correct{border-color:var(--ok);background:var(--okbg)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.opt:disabled{cursor:default}
+.exp{margin-top:10px;padding:10px 12px;border-left:3px solid var(--pri);background:var(--pri2);border-radius:8px;font-size:.94rem}
+.exp .en{color:var(--mut)}
+.small-btn{min-height:44px;padding:8px 14px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--pri);font:600 .92rem inherit;font-family:inherit;cursor:pointer}
+.sticky{position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--bd);margin-bottom:12px}
+.score{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.92rem;font-weight:600}
+.score span b{color:var(--pri)}
+.sets{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.setbtn{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:64px;padding:10px 12px;border-radius:12px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:inherit;cursor:pointer;text-align:left}
+.setbtn small{color:var(--mut)}
+.setbtn.done{border-color:var(--ok)}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.05rem}
+.timer.low{color:var(--bad)}
+label.chk{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
+label.chk input{width:20px;height:20px}
+.pager{display:flex;justify-content:space-between;gap:8px;margin:10px 0}
+.pal{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin:8px 0 12px}
+.pal button{min-height:36px;border-radius:8px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:600 .8rem inherit;font-family:inherit;cursor:pointer;padding:0}
+.pal button.ans{background:var(--pri2);border-color:var(--pri);color:var(--pri)}
+.pal button.cur{outline:2px solid var(--pri)}
+.res{font-size:1rem}
+.res .big{font-size:1.6rem;font-weight:700;color:var(--pri)}
+.hidden{display:none!important}
+.tag{display:inline-block;font-size:.78rem;border-radius:999px;padding:2px 8px;background:var(--pri2);color:var(--pri);font-weight:600}
+.np{color:var(--mut);font-style:italic}
+@media (max-width:380px){.sets{grid-template-columns:1fr}.pal{grid-template-columns:repeat(8,1fr)}}
+
+/* notes */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.search{width:100%;min-height:44px;padding:10px 12px;border:1px solid var(--bd);border-radius:12px;background:var(--card);color:var(--tx);font:inherit;margin:0 0 12px}
+details.topic[open]>summary{border-bottom:1px solid var(--bd)}
+.toc{list-style:none;padding-left:0;margin:6px 0 10px}
+.toc li{margin:0;border-bottom:1px solid var(--bd)}
+.toc li:last-child{border-bottom:0}
+.toc a{display:block;padding:10px 2px;min-height:44px;text-decoration:none;color:var(--tx)}
+ol.toc{padding-left:0}
+.note h3{font-size:1.05rem;margin:20px 0 8px;padding:6px 0 6px 10px;border-left:4px solid var(--pri);line-height:1.4}
+.note h4{font-size:1rem;margin:14px 0 6px;color:var(--pri)}
+.note p{margin:8px 0}
+.note blockquote{margin:10px 0;padding:8px 12px;border-left:4px solid var(--bd);background:var(--bg);border-radius:0 8px 8px 0}
+.note blockquote p{margin:0}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:10px 0;border:1px solid var(--bd);border-radius:8px}
+.tw table{border-collapse:collapse;width:100%;font-size:.92rem}
+.tw th,.tw td{border:1px solid var(--bd);padding:6px 8px;text-align:left;vertical-align:top}
+.tw th{background:var(--pri2);color:var(--tx)}
+mark{background:#fff27a;padding:0 2px;border-radius:2px}
+:root[data-theme="dark"] mark{background:#5b4b12;color:#fff6c7}
+pre.ascii{overflow-x:auto;background:var(--bg);border:1px solid var(--bd);border-radius:8px;padding:8px;font-size:.85rem;line-height:1.3}
+.callout{margin:12px 0;border-radius:8px;border:1px solid var(--bd);border-left:4px solid var(--bd);background:var(--bg);padding:8px 10px}
+.co-title{font-weight:700;font-size:.95rem;margin-bottom:4px}
+.co-body>:first-child{margin-top:0}.co-body>:last-child{margin-bottom:0}
+.co-key{background:#fffbe0;border-left-color:#d4a800}.co-key .co-title{color:#7a5b00}
+.co-trap{background:#fdecec;border-left-color:#c62828}.co-trap .co-title{color:#a31d1d}
+.co-mnem{background:#f3ecfb;border-left-color:#6a3fb0}.co-mnem .co-title{color:#5b2a86}
+.co-ex{background:#eaf6ee;border-left-color:#2e7d32}.co-ex .co-title{color:#1b5e20}
+.co-ca{background:#fff3e6;border-left-color:#e65100}.co-ca .co-title{color:#bf360c}
+.co-tip{background:#e6f6f6;border-left-color:#00796b}
+:root[data-theme="dark"] .co-key{background:#38321b;border-left-color:#e5c451}:root[data-theme="dark"] .co-key .co-title{color:#ffe58a}
+:root[data-theme="dark"] .co-trap{background:#431e25;border-left-color:#ff8a8a}:root[data-theme="dark"] .co-trap .co-title{color:#ffb3b3}
+:root[data-theme="dark"] .co-mnem{background:#302447;border-left-color:#b99af0}:root[data-theme="dark"] .co-mnem .co-title{color:#ddc8ff}
+:root[data-theme="dark"] .co-ex{background:#153526;border-left-color:#6ee7a0}:root[data-theme="dark"] .co-ex .co-title{color:#a7f3c5}
+:root[data-theme="dark"] .co-ca{background:#422b1b;border-left-color:#ffab66}:root[data-theme="dark"] .co-ca .co-title{color:#ffc99c}
+.pager a{flex:1 1 auto}
+</style>
+<link rel="stylesheet" href="../../assets/exam-site.css">
+</head>
+<body class="es" data-es-page="notes">
+<!-- es:chrome start -->
+<div class="es-top"><div class="es-bar">
+<a class="es-brand" href="../index.html"><span class="es-mark" aria-hidden="true">AB</span><span class="es-brand-text"><span class="es-title">AIBE 2027 Prep</span><span class="es-sub" lang="mr">अखिल भारतीय बार परीक्षा</span></span></a>
+<div class="es-actions"><a class="es-all" href="../../all-exams/index.html">All Exams</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark">Dark</span><span class="to-light">Light</span></button></div>
+</div></div>
+<nav class="es-tabs" aria-label="Site sections"><div class="es-tabs-in"><a href="../index.html">Home</a><a href="../practice.html">Practice</a><a href="../model-papers.html">Model Papers</a><a href="../pyq.html">Previous Papers</a><a href="../notes.html" aria-current="page">Notes</a><a href="../planner.html">Planner</a></div></nav>
+<nav class="es-crumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep" aria-hidden="true">›</span><a href="../notes.html">Notes</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">Cyber Law</span></nav>
+<!-- es:chrome end -->
+<div class="sample-strip"><div class="sample-strip-in"><strong>500 sample questions</strong><span>Full bank: 1,226 questions</span><span lang="mr">५०० नमुना प्रश्न उपलब्ध</span></div></div>
+<main class="wrap">
+<header><h1>Cyber Law</h1><p class="sub">AIBE notes · official paper weight: 2 questions</p></header>
+<p><a href="../notes.html">← All notes</a> · <a href="../practice.html?topic=cyber-law">Practise this topic →</a></p>
+<section class="card"><h2>s.66A</h2><p>Shreya Singhal v. Union of India (2015) is a leading authority on Section 66A of the Information Technology Act, 2000 was struck down as unconstitutional for violating freedom of speech under Article 19(1)(a) (Information Technology Act, 2000, s.66A).</p><p class="note">Information Technology Act, 2000 · 2 question(s) in this bank · High probability</p><p><a href="../practice.html?topic=cyber-law">Practise this subject →</a></p></section>
+<section class="card"><h2>s.66</h2><p>s.66 of the Information Technology Act, 2000 deals with computer related offences committed dishonestly or fraudulently. If any person dishonestly or fraudulently does any act referred to in section 43, he is punishable with imprisonment up to three years or fine up to five lakh rupees or both.</p><p class="note">Information Technology Act, 2000 · 2 question(s) in this bank · High probability</p><p><a href="../practice.html?topic=cyber-law">Practise this subject →</a></p></section>
+<section class="card"><h2>s.10A</h2><p>s.10A of the Information Technology Act, 2000 deals with validity of contracts formed through electronic means. A contract shall not be deemed unenforceable solely because electronic means were used for communication of proposals and acceptance.</p><p class="note">Information Technology Act, 2000 · 2 question(s) in this bank · High probability</p><p><a href="../practice.html?topic=cyber-law">Practise this subject →</a></p></section>
+<section class="card"><h2>s.79</h2><p>s.79 of the Information Technology Act, 2000 deals with exemption of intermediaries from liability in certain cases. An intermediary is not liable for third-party information if it observes due diligence and does not initiate, select the receiver, or modify the information, and acts on notice as prescribed.</p><p class="note">Information Technology Act, 2000 · 2 question(s) in this bank · High probability</p><p><a href="../practice.html?topic=cyber-law">Practise this subject →</a></p></section>
+<section class="card"><h2>s.1</h2><p>s.1 of the Information Technology Act, 2000 deals with the short title, extent and commencement of the Information Technology Act, 2000. The Act gives legal recognition to electronic records and digital signatures and deals with cyber offences.</p><p class="note">Information Technology Act, 2000 · 1 question(s) in this bank</p><p><a href="../practice.html?topic=cyber-law">Practise this subject →</a></p></section>
+<section class="card"><h2>s.2(1)(t)</h2><p>s.2(1)(t) of the Information Technology Act, 2000 deals with the definition of electronic record. An electronic record is data, record or data generated, image or sound stored, received or sent in an electronic form or microfilm or computer generated micro fiche.</p><p class="note">Information Technology Act, 2000 · 1 question(s) in this bank</p><p><a href="../practice.html?topic=cyber-law">Practise this subject →</a></p></section>
+<section class="card"><h2>s.4</h2><p>s.4 of the Information Technology Act, 2000 deals with legal recognition of electronic records. Where a law requires information to be in writing or typewritten, that requirement is satisfied if it is in electronic form and accessible for subsequent reference.</p><p class="note">Information Technology Act, 2000 · 1 question(s) in this bank · High probability</p><p><a href="../practice.html?topic=cyber-law">Practise this subject →</a></p></section>
+<section class="card"><h2>s.5</h2><p>s.5 of the Information Technology Act, 2000 deals with legal recognition of electronic signatures. Where a law requires a signature, that requirement is satisfied by an electronic signature affixed in the prescribed manner.</p><p class="note">Information Technology Act, 2000 · 1 question(s) in this bank · High probability</p><p><a href="../practice.html?topic=cyber-law">Practise this subject →</a></p></section>
+<section class="card"><h2>s.6</h2><p>s.6 of the Information Technology Act, 2000 deals with use of electronic records and electronic signatures in Government and its agencies. Filing, issue and payment involving Government may be done electronically.</p><p class="note">Information Technology Act, 2000 · 1 question(s) in this bank</p><p><a href="../practice.html?topic=cyber-law">Practise this subject →</a></p></section>
+<section class="card"><h2>s.11</h2><p>s.11 of the Information Technology Act, 2000 deals with attribution of electronic records to the originator. An electronic record is attributed to the originator if it was sent by the originator or by a person authorised, or by an information system programmed by or on behalf of the originator.</p><p class="note">Information Technology Act, 2000 · 1 question(s) in this bank</p><p><a href="../practice.html?topic=cyber-law">Practise this subject →</a></p></section>
+<section class="card"><h2>s.35</h2><p>s.35 of the Information Technology Act, 2000 deals with certifying authority to issue electronic signature certificate. A person may apply to a certifying authority for an electronic signature certificate.</p><p class="note">Information Technology Act, 2000 · 1 question(s) in this bank</p><p><a href="../practice.html?topic=cyber-law">Practise this subject →</a></p></section>
+<section class="card"><h2>s.43</h2><p>s.43 of the Information Technology Act, 2000 deals with penalty and compensation for damage to computer, computer system or network. Unauthorised access, downloading, introduction of virus, damage, disruption, denial of access or assistance to unauthorised access attracts compensation.</p><p class="note">Information Technology Act, 2000 · 1 question(s) in this bank · High probability</p><p><a href="../practice.html?topic=cyber-law">Practise this subject →</a></p></section>
+<section class="card"><h2>s.43A</h2><p>s.43A of the Information Technology Act, 2000 deals with compensation for failure to protect sensitive personal data by a body corporate. A body corporate negligent in implementing reasonable security practices is liable to pay compensation.</p><p class="note">Information Technology Act, 2000 · 1 question(s) in this bank · High probability</p><p><a href="../practice.html?topic=cyber-law">Practise this subject →</a></p></section>
+<section class="card"><h2>s.65</h2><p>s.65 of the Information Technology Act, 2000 deals with tampering with computer source documents. Knowingly or intentionally concealing, destroying or altering computer source code required to be kept by law is punishable.</p><p class="note">Information Technology Act, 2000 · 1 question(s) in this bank · High probability</p><p><a href="../practice.html?topic=cyber-law">Practise this subject →</a></p></section>
+<section class="card"><h2>s.66B</h2><p>s.66B of the Information Technology Act, 2000 deals with punishment for dishonestly receiving stolen computer resource or communication device. Receipt or retention of a stolen computer resource knowing it to be stolen is punishable.</p><p class="note">Information Technology Act, 2000 · 1 question(s) in this bank</p><p><a href="../practice.html?topic=cyber-law">Practise this subject →</a></p></section>
+<section class="card"><h2>s.66C</h2><p>s.66C of the Information Technology Act, 2000 deals with punishment for identity theft, such as fraudulent use of electronic signature, password or unique identification feature. Imprisonment up to three years and fine up to one lakh rupees.</p><p class="note">Information Technology Act, 2000 · 1 question(s) in this bank · High probability</p><p><a href="../practice.html?topic=cyber-law">Practise this subject →</a></p></section>
+<section class="card"><h2>s.66D</h2><p>s.66D of the Information Technology Act, 2000 deals with punishment for cheating by personation by using computer resource. Cheating by personation using a computer resource is punishable with imprisonment up to three years and fine up to one lakh rupees.</p><p class="note">Information Technology Act, 2000 · 1 question(s) in this bank · High probability</p><p><a href="../practice.html?topic=cyber-law">Practise this subject →</a></p></section>
+<section class="card"><h2>s.66E</h2><p>s.66E of the Information Technology Act, 2000 deals with punishment for violation of privacy by capturing, publishing or transmitting images of a private area without consent. Protects bodily privacy against non-consensual capture or transmission of private images.</p><p class="note">Information Technology Act, 2000 · 1 question(s) in this bank · High probability</p><p><a href="../practice.html?topic=cyber-law">Practise this subject →</a></p></section>
+<section class="card"><h2>s.66F</h2><p>s.66F of the Information Technology Act, 2000 deals with punishment for cyber terrorism. Acts intended to threaten the unity, integrity, security or sovereignty of India, or to strike terror, by denying access, penetrating a system or introducing a contaminant, may be punished with imprisonment for life.</p><p class="note">Information Technology Act, 2000 · 1 question(s) in this bank · High probability</p><p><a href="../practice.html?topic=cyber-law">Practise this subject →</a></p></section>
+<section class="card"><h2>s.67</h2><p>s.67 of the Information Technology Act, 2000 deals with punishment for publishing or transmitting obscene material in electronic form. First conviction: imprisonment up to three years and fine up to five lakh rupees.</p><p class="note">Information Technology Act, 2000 · 1 question(s) in this bank · High probability</p><p><a href="../practice.html?topic=cyber-law">Practise this subject →</a></p></section>
+<section class="card"><h2>s.67A</h2><p>s.67A of the Information Technology Act, 2000 deals with punishment for publishing or transmitting material containing sexually explicit act in electronic form. A distinct and more serious offence than section 67.</p><p class="note">Information Technology Act, 2000 · 1 question(s) in this bank · High probability</p><p><a href="../practice.html?topic=cyber-law">Practise this subject →</a></p></section>
+<section class="card"><h2>s.67B</h2><p>s.67B of the Information Technology Act, 2000 deals with punishment for publishing or transmitting material depicting children in sexually explicit act. Deals with child sexual abuse material in electronic form.</p><p class="note">Information Technology Act, 2000 · 1 question(s) in this bank · High probability</p><p><a href="../practice.html?topic=cyber-law">Practise this subject →</a></p></section>
+<section class="card"><h2>s.69</h2><p>s.69 of the Information Technology Act, 2000 deals with power to issue directions for interception, monitoring or decryption of information through any computer resource. The Central or State Government may direct interception for sovereignty, security, public order and related grounds, subject to procedure.</p><p class="note">Information Technology Act, 2000 · 1 question(s) in this bank · High probability</p><p><a href="../practice.html?topic=cyber-law">Practise this subject →</a></p></section>
+<section class="card"><h2>s.69A</h2><p>s.69A of the Information Technology Act, 2000 deals with power to issue directions for blocking public access of any information through any computer resource. Blocking may be directed in the interest of sovereignty, security, public order and related grounds.</p><p class="note">Information Technology Act, 2000 · 1 question(s) in this bank · High probability</p><p><a href="../practice.html?topic=cyber-law">Practise this subject →</a></p></section>
+<section class="card"><h2>s.72</h2><p>s.72 of the Information Technology Act, 2000 deals with penalty for breach of confidentiality and privacy by a person who has secured access to electronic records without consent. Applies to a person who, in pursuance of powers under the Act, has secured access and discloses it without consent.</p><p class="note">Information Technology Act, 2000 · 1 question(s) in this bank</p><p><a href="../practice.html?topic=cyber-law">Practise this subject →</a></p></section>
+<section class="card"><h2>s.46</h2><p>s.46 of the Information Technology Act, 2000 deals with power to adjudicate contraventions for compensation under Chapter IX. An adjudicating officer not below the rank of Director adjudicates claims.</p><p class="note">Information Technology Act, 2000 · 1 question(s) in this bank</p><p><a href="../practice.html?topic=cyber-law">Practise this subject →</a></p></section>
+<section class="card"><h2>s.48</h2><p>s.48 of the Information Technology Act, 2000 deals with establishment of the appellate tribunal, now the Telecom Disputes Settlement and Appellate Tribunal. Appeals from the adjudicating officer lie to the appellate tribunal.</p><p class="note">Information Technology Act, 2000 · 1 question(s) in this bank</p><p><a href="../practice.html?topic=cyber-law">Practise this subject →</a></p></section>
+<section class="card"><h2>s.75</h2><p>s.75 of the Information Technology Act, 2000 deals with application of the Act to offences or contraventions committed outside India. The Act applies to an offence or contravention committed outside India if it involves a computer, computer system or network located in India.</p><p class="note">Information Technology Act, 2000 · 1 question(s) in this bank · High probability</p><p><a href="../practice.html?topic=cyber-law">Practise this subject →</a></p></section>
+<section class="card"><h2>Art. 21</h2><p>Justice K.S. Puttaswamy v. Union of India (2017) is a leading authority on the right to privacy is a fundamental right under Article 21, relevant to informational and bodily privacy in cyberspace (Constitution of India, Art. 21).</p><p class="note">Constitution of India · 1 question(s) in this bank · High probability</p><p><a href="../practice.html?topic=cyber-law">Practise this subject →</a></p></section>
+<footer><span>Independent practice material. Not affiliated with or endorsed by the Bar Council of India. The Bar Council of India is named only to identify the exam.</span><br><span lang="mr">हे स्वतंत्र सराव साहित्य आहे. बार कौन्सिल ऑफ इंडियाशी याचा कोणताही संबंध नाही आणि त्याची मान्यताही नाही.</span></footer>
+</main>
+<script id="theme-toggle-script">(function(){
+var root=document.documentElement,b=document.getElementById('themeToggle');
+function apply(t){t=t==='dark'?'dark':'light';root.setAttribute('data-theme',t);root.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t);var label=t==='dark'?'Switch to light mode':'Switch to dark mode';b.setAttribute('aria-label',label);b.setAttribute('title',label);}
+function saved(){try{return localStorage.getItem('mpsc_hub_theme')==='dark'?'dark':'light'}catch(e){return root.getAttribute('data-theme')||'light'}}
+apply(root.getAttribute('data-theme'));
+b.addEventListener('click',function(){var t=root.getAttribute('data-theme')==='dark'?'light':'dark';apply(t);try{localStorage.setItem('mpsc_hub_theme',t)}catch(e){}});
+window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key===null)apply(e.newValue)});
+window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
+})();</script>
+<script>
+(function(){
+  var q=document.getElementById('q'), info=document.getElementById('qinfo');
+  if(!q) return; /* no search box on this page */
+  var tops=[].slice.call(document.querySelectorAll('details.topic[data-topic]'));
+  function norm(s){return s.toLowerCase().replace(/\s+/g,' ');}
+  q.addEventListener('input',function(){
+    var v=norm(q.value.trim());
+    if(!v){tops.forEach(function(d){d.hidden=false;d.open=false;[].forEach.call(d.querySelectorAll('.toc li'),function(li){li.hidden=false;});});info.hidden=true;return;}
+    var n=0;
+    tops.forEach(function(d){
+      var headHit=norm(d.querySelector('summary').textContent).indexOf(v)>-1;
+      var any=headHit;
+      [].forEach.call(d.querySelectorAll('.toc li'),function(li){var hit=headHit||norm(li.textContent).indexOf(v)>-1;li.hidden=!hit;if(hit)any=true;});
+      d.hidden=!any;d.open=any;if(any)n++;
+    });
+    var p=document.getElementById('pattern');p.hidden=norm(p.textContent).indexOf(v)<0;
+    info.hidden=false;info.textContent=n?n+' topic(s) match':'No match · सापडले नाही';
+  });
+})();
+</script>
+</body>
+</html>

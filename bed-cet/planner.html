@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Study Planner · MAH B.Ed CET 2027</title>
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
+<link rel="stylesheet" href="../assets/exam-site.css">
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--tx:#1b2333;--mut:#5b6478;--bd:#dde2ec;--pri:#1f4fd1;--pri2:#e8eeff;--ok:#137a3a;--okbg:#e6f6ec;--bad:#b42318;--badbg:#fdecea;--sh:0 1px 3px rgba(20,30,60,.08);color-scheme:light}
+:root[data-theme="dark"]{--bg:#0f1420;--card:#182032;--tx:#e7ebf5;--mut:#9aa4ba;--bd:#2b3650;--pri:#7aa2ff;--pri2:#22304f;--ok:#5fd38a;--okbg:#16301f;--bad:#ff8a80;--badbg:#3a1d1d;--sh:none;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;overflow-x:hidden}
+body{background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;line-height:1.55;-webkit-text-size-adjust:100%}
+.wrap{max-width:780px;margin:0 auto;padding:12px 14px 44px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.navlinks{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.back{display:inline-flex;align-items:center;min-height:44px;color:var(--pri);text-decoration:none;font-weight:600;font-size:.95rem}
+#themeToggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:44px;min-width:84px;padding:5px 12px;border:1px solid #c8d0df;border-radius:999px;background:#fff;color:#1b2333;font:600 13px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;white-space:nowrap;cursor:pointer;touch-action:manipulation}
+#themeToggle .to-light{display:none}
+:root[data-theme="dark"] #themeToggle .to-light{display:inline}
+:root[data-theme="dark"] #themeToggle .to-dark{display:none}
+:root[data-theme="dark"] #themeToggle{background:#222c42;color:#e7ebf5;border-color:#53617e}
+:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+h1{font-size:1.4rem;margin:4px 0 4px;line-height:1.3}
+h2{font-size:1.12rem;margin:0 0 6px}
+h3{font-size:1rem;margin:10px 0 4px}
+.sub{color:var(--mut);margin:0 0 14px;font-size:.95rem}
+.mr{color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px;box-shadow:var(--sh);margin-bottom:14px}
+.badge{display:inline-block;background:var(--pri2);color:var(--pri);font-weight:600;font-size:.78rem;border-radius:999px;padding:3px 10px;margin-bottom:6px}
+.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 15px;border-radius:10px;border:1px solid var(--pri);background:var(--pri);color:#fff;font:600 .93rem inherit;font-family:inherit;cursor:pointer;text-decoration:none;touch-action:manipulation}
+.btn.sec{background:transparent;color:var(--pri)}
+:root[data-theme="dark"] .btn{color:#0f1420}
+:root[data-theme="dark"] .btn.sec{color:var(--pri);background:transparent}
+.btn:disabled{opacity:.45;cursor:default}
+.small-btn{min-height:38px;padding:6px 12px;border-radius:8px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:600 .86rem inherit;cursor:pointer;touch-action:manipulation}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.hidden{display:none!important}
+.note{font-size:.9rem;color:var(--mut)}
+footer{color:var(--mut);font-size:.86rem;text-align:center;margin-top:26px}
+a{color:var(--pri)}
+select,input[type="number"],input[type="date"]{min-height:44px;padding:8px 11px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:500 .95rem inherit;font-family:inherit}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+.seg button{min-height:44px;padding:8px 10px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);font:600 .92rem inherit;cursor:pointer;touch-action:manipulation}
+.seg button.active{background:var(--pri);color:#fff;border-color:var(--pri)}
+:root[data-theme="dark"] .seg button.active{color:#0f1420}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chip{min-height:38px;padding:6px 12px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:600 .88rem inherit;cursor:pointer}
+.chip.active{background:var(--pri2);border-color:var(--pri);color:var(--pri)}
+.grid2{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:560px){.grid2{grid-template-columns:1fr 1fr}}
+.statbox{background:var(--bg);border:1px solid var(--bd);border-radius:12px;padding:12px}
+.statbox .num{font-size:1.35rem;font-weight:800;color:var(--pri)}
+.statbox .lbl{font-size:.84rem;color:var(--mut)}
+.trow{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:10px 0;border-bottom:1px solid var(--bd)}
+.trow:last-child{border-bottom:none}
+.pbar{height:7px;border-radius:999px;background:var(--bd);overflow:hidden;margin-top:6px;width:100%}
+.pbar>span{display:block;height:100%;background:var(--pri);border-radius:999px}
+.field{display:flex;flex-direction:column;gap:4px;margin-bottom:10px}
+.field label{font-weight:600;font-size:.9rem}
+.statsgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:12px 0}.statbox{background:var(--es-surface-2);border:1px solid var(--es-border);border-radius:12px;padding:12px}.statbox .num{font-size:1.25rem;font-weight:700;color:var(--es-accent)}.statbox .lbl{font-size:.82rem;color:var(--es-muted)}.presets{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.presets button{border:1px solid var(--es-border);background:var(--es-surface);border-radius:8px;padding:6px 10px;font-size:.84rem;min-height:38px;cursor:pointer}</style>
+<link rel="icon" href="data:,">
+</head>
+<body class="es" data-es-page="planner">
+<!-- es:chrome start -->
+<div class="es-top"><div class="es-bar">
+<a class="es-brand" href="index.html"><span class="es-mark" aria-hidden="true">BE</span><span class="es-brand-text"><span class="es-title">MAH B.Ed CET 2027 Prep</span><span class="es-sub" lang="mr">एमएएच बी.एड सीईटी २०२७ सराव (जनरल व स्पेशल)</span></span></a>
+<div class="es-actions"><a class="es-all" href="../all-exams/index.html">All Exams</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark">Dark</span><span class="to-light">Light</span></button></div>
+</div></div>
+<nav class="es-tabs" aria-label="Site sections"><div class="es-tabs-in"><a href="index.html">Home</a><a href="practice.html">Practice</a><a href="model-papers.html">Model Papers</a><a href="pyq.html">Previous Papers</a><a href="notes.html">Notes</a><a href="planner.html" aria-current="page">Planner</a></div></nav>
+<nav class="es-crumb" aria-label="Breadcrumb"><a href="./index.html">Home</a> › <span>Study Planner</span></nav>
+<!-- es:chrome end -->
+<div class="sample-strip"><div class="sample-strip-in"><strong>500 sample questions</strong><span>Full bank: 2,151 questions</span><span lang="mr">५०० नमुना प्रश्न उपलब्ध</span></div></div>
+<main class="wrap">
+<header>
+<h1>MAH B.Ed CET 2027 Study Planner</h1>
+<p class="sub">Divide the entire question bank across any number of days, keeping the last 10% (min 3 days) for revision &amp; model papers.<br><span lang="mr">उपलब्ध दिवसांनुसार विभागनिहाय दैनंदिन सराव नियोजन</span></p>
+</header>
+
+<section class="card">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px">
+  
+  <div>
+    <label for="mSel" style="display:block;font-size:.82rem;color:var(--es-muted);margin-bottom:4px">Plan by · नियोजन प्रकार</label>
+    <select id="mSel" style="width:100%;min-height:44px;padding:8px;border:1px solid var(--es-border);border-radius:10px;background:var(--es-surface)">
+      <option value="days">I have N days</option>
+      <option value="date">Pick exam date</option>
+    </select>
+  </div>
+  <div id="daysBox">
+    <label for="nDays" style="display:block;font-size:.82rem;color:var(--es-muted);margin-bottom:4px">Number of days · एकूण दिवस</label>
+    <input id="nDays" type="number" min="4" max="365" value="60" style="width:100%;min-height:44px;padding:8px;border:1px solid var(--es-border);border-radius:10px;background:var(--es-surface)">
+  </div>
+  <div id="dateBox" hidden>
+    <label for="eDate" style="display:block;font-size:.82rem;color:var(--es-muted);margin-bottom:4px">Target Exam Date</label>
+    <input id="eDate" type="date" value="2027-06-08" style="width:100%;min-height:44px;padding:8px;border:1px solid var(--es-border);border-radius:10px;background:var(--es-surface)">
+  </div>
+</div>
+<div class="presets">
+  <button type="button" data-days="7">7 days</button>
+  <button type="button" data-days="30">30 days</button>
+  <button type="button" data-days="60">60 days</button>
+  <button type="button" data-days="90">90 days</button>
+  <button type="button" data-date="2027-06-08">B.Ed CET starts 8 June 2027</button>
+</div>
+</section>
+
+<div class="statsgrid" id="statsGrid"></div>
+
+<section class="card">
+<h2>Daily Subject Targets · विषयनिहाय दैनंदिन लक्ष्य</h2>
+<div class="tablewrap"><table id="planTbl"></table></div>
+</section>
+
+<footer>
+<p>Independent study resource for MAH B.Ed CET 2027 (General &amp; Special). Not affiliated with, endorsed by, or connected to the State Common Entrance Test Cell, Government of Maharashtra. The name is used solely to identify the examination.</p>
+<p lang="mr">हे एमएएच बी.एड सीईटी २०२७ (जनरल व स्पेशल) साठी स्वतंत्र सराव संसाधन आहे. याचा महाराष्ट्र राज्य सामाईक प्रवेश परीक्षा कक्ष (CET Cell) किंवा महाराष्ट्र शासनाशी कोणताही अधिकृत संबंध नाही.</p>
+</footer>
+</main>
+<script>(function(){var b=document.getElementById('themeToggle');if(!b)return;function set(t){document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t);try{localStorage.setItem('mpsc_hub_theme',t)}catch(e){}b.setAttribute('aria-label',t==='dark'?'Switch to light mode':'Switch to dark mode');}b.addEventListener('click',function(){set(document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark');});})();</script>
+<script>
+(function(){
+var PLAN_KEY = 'bed_planner_v1', PRAC_KEY = 'bed_practice_v1';
+var MAN = null;
+var CFG = {mode:'days', days:60, date:'2027-06-08'};
+try{ var sv=JSON.parse(localStorage.getItem(PLAN_KEY)||'null'); if(sv) Object.assign(CFG, sv); }catch(e){}
+function save(){ try{ localStorage.setItem(PLAN_KEY, JSON.stringify(CFG)); }catch(e){} }
+var $ = function(id){ return document.getElementById(id); };
+
+function pracDoneByPrefix(slug){
+  var pref = {'mental-ability':'bed-ma-', 'general-knowledge':'bed-gk-', 'teacher-aptitude':'bed-ta-'}[slug];
+  try{
+    var p = JSON.parse(localStorage.getItem(PRAC_KEY)||'{}');
+    var ans = (p && p.ans) || {};
+    return Object.keys(ans).filter(function(k){ return k.indexOf(pref)===0; }).length;
+  }catch(e){ return 0; }
+}
+
+function getDays(){
+  if(CFG.mode==='date' && CFG.date){
+    var now = new Date();
+    var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    var parts = CFG.date.split('-');
+    var target = new Date(+parts[0], +parts[1]-1, +parts[2]);
+    return Math.max(4, Math.ceil((target - today)/86400000));
+  }
+  return Math.max(4, Math.min(365, parseInt(CFG.days, 10) || 60));
+}
+
+function render(){
+  if(!MAN) return;
+    $('mSel').value = CFG.mode;
+  $('nDays').value = CFG.days;
+  $('eDate').value = CFG.date;
+  $('daysBox').hidden = (CFG.mode !== 'days');
+  $('dateBox').hidden = (CFG.mode !== 'date');
+
+  var calDays = getDays();
+  var revDays = Math.max(3, Math.ceil(calDays * 0.10));
+  if(revDays >= calDays) revDays = Math.max(1, calDays - 1);
+  var pracDays = Math.max(1, calDays - revDays);
+
+  var topics = MAN.topics;
+  var totQ=0, totDone=0, totRem=0;
+  var rows = topics.map(function(t){
+    var d = Math.min(t.count, pracDoneByPrefix(t.slug));
+    var r = Math.max(0, t.count - d);
+    totQ += t.count; totDone += d; totRem += r;
+    return {t:t, done:d, rem:r, perDay:Math.ceil(r/pracDays)};
+  });
+
+  $('statsGrid').innerHTML =
+    '<div class="statbox"><div class="num">'+calDays+' days</div><div class="lbl">Total window · एकूण दिवस</div></div>'+
+    '<div class="statbox"><div class="num">'+pracDays+' + '+revDays+'</div><div class="lbl">Practice + Revision days (last 10%, min 3)</div></div>'+
+    '<div class="statbox"><div class="num">'+Math.ceil(totRem/pracDays)+' Qs / day</div><div class="lbl">Combined daily target · दैनंदिन लक्ष्य</div></div>'+
+    '<div class="statbox"><div class="num">'+totDone.toLocaleString()+' / '+totQ.toLocaleString()+'</div><div class="lbl">Completed so far</div></div>';
+
+  var th = '<thead><tr><th>Section</th><th>Total Qs</th><th>Done</th><th>Remaining</th><th>Daily Target</th><th>Action</th></tr></thead><tbody>';
+  rows.forEach(function(r){
+    th += '<tr><td><strong>'+r.t.nameEn+'</strong><br><span class="note" lang="mr">'+r.t.nameMr+'</span></td><td>'+r.t.count+'</td><td>'+r.done+'</td><td>'+r.rem+'</td><td><b>'+r.perDay+' / day</b></td><td><a href="./practice.html?topic='+r.t.slug+'">Practise →</a></td></tr>';
+  });
+  $('planTbl').innerHTML = th + '</tbody>';
+}
+
+$('mSel').onchange = function(){ CFG.mode=this.value; save(); render(); };
+$('nDays').oninput = function(){ CFG.days=parseInt(this.value,10)||60; save(); render(); };
+$('eDate').onchange = function(){ CFG.date=this.value; save(); render(); };
+document.querySelectorAll('.presets button').forEach(function(b){
+  b.onclick = function(){
+    if(b.dataset.days){ CFG.mode='days'; CFG.days=parseInt(b.dataset.days,10); }
+    if(b.dataset.date){ CFG.mode='date'; CFG.date=b.dataset.date; }
+    save(); render();
+  };
+});
+
+fetch('./data/manifest.json').then(function(r){ return r.json(); }).then(function(m){ MAN=m; render(); });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Pharmaceutical Chemistry, Analysis & Pharmacopoeia · Notes · Drug Inspector & Pharmacist</title>
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--tx:#1b2333;--mut:#5b6478;--bd:#dde2ec;--pri:#1f4fd1;--pri2:#e8eeff;--ok:#157a3a;--okbg:#e6f6ec;--bad:#b42318;--badbg:#fdecea;--warn:#8a5a00;--warnbg:#fff4dc;--chip:#eef1f7;--sh:0 1px 3px rgba(20,30,60,.08);color-scheme:light}
+:root[data-theme="dark"]{--bg:#0f1420;--card:#182032;--tx:#e7ebf5;--mut:#b0bad0;--bd:#3b4863;--pri:#8aafff;--pri2:#22304f;--ok:#6ee7a0;--okbg:#123524;--bad:#ff9b9b;--badbg:#431e25;--warn:#ffd27a;--warnbg:#3a2e12;--chip:#222c42;--sh:none;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;overflow-x:hidden}
+body{background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;line-height:1.6;-webkit-text-size-adjust:100%}
+a{color:var(--pri);overflow-wrap:anywhere}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+.wrap{max-width:780px;margin:0 auto;padding:12px 12px 40px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
+.back{display:inline-flex;align-items:center;min-height:44px;padding:4px 12px;border-radius:10px;background:var(--pri2);color:var(--pri);text-decoration:none;font-weight:600;font-size:.92rem}
+#themeToggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:44px;min-width:84px;padding:5px 12px;border:1px solid #c8d0df;border-radius:999px;background:#fff;color:#1b2333;font-size:14px;font-weight:600;line-height:1.2;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+#themeToggle:focus-visible{outline:3px solid #1f4fd1;outline-offset:2px}
+#themeToggle .to-light{display:none}
+:root[data-theme="dark"] #themeToggle .to-light{display:inline}
+:root[data-theme="dark"] #themeToggle .to-dark{display:none}
+:root[data-theme="dark"] #themeToggle{background:#222c42;color:#e7ebf5;border-color:#53617e}
+h1{font-size:1.35rem;line-height:1.3;margin:6px 0 2px}
+.sub{color:var(--mut);margin:0 0 12px;font-size:.95rem}
+.mr{color:var(--mut)}
+.panel{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px 14px;box-shadow:var(--sh);margin:0 0 12px}
+.searchbox{position:sticky;top:0;z-index:10;background:var(--bg);padding:6px 0 8px}
+.searchbox input{width:100%;min-height:46px;border:1px solid var(--bd);border-radius:12px;background:var(--card);padding:8px 12px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;border:1px solid var(--bd);border-radius:10px;background:var(--card);padding:4px 12px;font-weight:600;font-size:.9rem}
+.tlist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.tlist a{display:block;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px 14px;color:inherit;text-decoration:none;box-shadow:var(--sh)}
+.tlist a:hover,.tlist a:focus-visible{border-color:var(--pri);outline:none}
+.tlist .t{font-weight:700;font-size:1.02rem}
+.tlist .m{color:var(--mut);font-size:.92rem}
+.tlist .s{color:var(--mut);font-size:.84rem;margin-top:2px}
+.hits{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:6px}
+.hits a{display:block;background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:8px 12px;text-decoration:none;color:inherit}
+.hits .m{display:block;color:var(--mut);font-size:.82rem}
+details.topic{border:1px solid var(--bd);border-radius:14px;background:var(--card);margin:0 0 10px;padding:0 12px;box-shadow:var(--sh)}
+details.topic>summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-weight:700;font-size:1.02rem;padding:6px 0}
+details.sub{border:1px solid var(--bd);border-radius:10px;background:var(--bg);margin:0 0 8px;padding:0 10px}
+details.sub>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+h3{font-size:1rem;margin:14px 0 4px;color:var(--pri)}
+h4{font-size:.96rem;margin:10px 0 4px}
+p{margin:4px 0 8px}
+ul,ol{margin:0 0 10px;padding-left:20px}
+li{margin:3px 0}
+.tw{overflow-x:auto;margin:6px 0 10px;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{border:1px solid var(--bd);padding:6px 7px;text-align:left;vertical-align:top}
+th{background:var(--chip);font-weight:600}
+mark{background:#fff1a8;color:#1b2333;padding:0 2px;border-radius:3px}
+:root[data-theme="dark"] mark{background:#6b5a12;color:#fff}
+.callout{border-left:4px solid var(--pri);background:var(--pri2);border-radius:8px;padding:8px 10px;margin:8px 0 10px;font-size:.94rem}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p:last-child,.callout ul:last-child{margin-bottom:0}
+.co-trap{border-left-color:var(--bad);background:var(--badbg)}
+.co-mnem{border-left-color:var(--warn);background:var(--warnbg)}
+.co-key{border-left-color:var(--ok);background:var(--okbg)}
+.prac{display:inline-flex;align-items:center;min-height:44px;background:var(--pri);color:#fff;font-weight:600;border-radius:10px;padding:8px 14px;text-decoration:none;margin:4px 0 10px}
+:root[data-theme="dark"] .prac{color:#0f1420}
+.nav{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:12px}
+.nav a{display:inline-flex;align-items:center;min-height:44px;padding:6px 12px;border:1px solid var(--bd);border-radius:10px;background:var(--card);text-decoration:none;font-weight:600}
+.note-sm{font-size:.86rem;color:var(--mut)}
+.hidden{display:none!important}
+footer{color:var(--mut);font-size:.84rem;margin-top:22px;text-align:center}
+@media print{#themeToggle,.searchbox,.tools{display:none!important}}
+</style>
+<link rel="stylesheet" href="../../assets/exam-site.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="es" data-es-page="notes">
+<!-- es:chrome start -->
+<div class="es-top"><div class="es-bar">
+<a class="es-brand" href="../index.html"><span class="es-mark" aria-hidden="true">DI</span><span class="es-brand-text"><span class="es-title">Drug Inspector &amp; Pharmacist 2027 Prep</span><span class="es-sub" lang="mr">औषध निरीक्षक व औषध निर्माण अधिकारी</span></span></a>
+<div class="es-actions"><a class="es-all" href="../../all-exams/index.html">All Exams</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark">Dark</span><span class="to-light">Light</span></button></div>
+</div></div>
+<nav class="es-tabs" aria-label="Site sections"><div class="es-tabs-in"><a href="../index.html">Home</a><a href="../practice.html">Practice</a><a href="../model-papers.html">Model Papers</a><a href="../pyq.html">Previous Papers</a><a href="../notes.html" aria-current="page">Notes</a><a href="../planner.html">Planner</a></div></nav>
+<nav class="es-crumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep" aria-hidden="true">›</span><a href="../notes.html">Notes</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">Pharmaceutical Chemistry, Analysis &amp; Pharmacopoeia</span></nav>
+<!-- es:chrome end -->
+<div class="sample-strip"><div class="sample-strip-in"><strong>500 sample questions</strong><span>Full bank: 7,010 questions</span><span lang="mr">५०० नमुना प्रश्न उपलब्ध</span></div></div>
+<main class="wrap">
+<div class="topbar"><a class="back" href="../notes.html">← नोट्स · Notes</a></div>
+<h1>Pharmaceutical Chemistry, Analysis &amp; Pharmacopoeia</h1>
+<p class="sub" lang="mr">औषध रसायनशास्त्र, विश्लेषण व फार्माकोपिया · पूर्ण अभ्यास नोट्स · Full study notes</p>
+<a class="prac" href="../practice.html?topic=pharmaceutical-chemistry">या विषयाचे प्रश्न सोडवा · Practise this topic →</a>
+<div class="searchbox"><input type="search" id="q" placeholder="शोधा · Search headings (e.g. Schedule X, tablet)" aria-label="Search headings"><div id="status" class="note-sm" aria-live="polite"></div></div>
+<div class="tools"><button type="button" class="btn" id="openAll">सर्व उघडा · Open all</button><button type="button" class="btn" id="closeAll">सर्व बंद करा · Close all</button></div>
+<details class="topic" open>
+<summary id="1-analytical-instrumentation">1. Analytical instrumentation</summary>
+
+<details class="sub" open>
+<summary id="1-1-uv-visible-spectroscopy">1.1 UV–visible spectroscopy</summary>
+<ul>
+<li>UV region: about 200–400 nm; visible region: about 400–800 nm.</li>
+<li>Based on absorption of UV/visible light causing <b>electronic transitions</b>. Energy order of transitions: <b>σ→σ* &gt; n→σ* &gt; π→π* &gt; n→π*</b> (σ→σ* needs the highest energy; n→π* the lowest).</li>
+<li><b>Chromophore:</b> a group responsible for characteristic absorption of electromagnetic radiation (e.g. C=C, C=O, aromatic ring). <b>Auxochrome:</b> a group that does not absorb itself but shifts and intensifies absorption of a chromophore (–OH, –NH2, –OR).</li>
+<li>Shifts: bathochromic (red shift, to longer wavelength), hypsochromic (blue shift), hyperchromic (increase in intensity), hypochromic (decrease).</li>
+<li><b>Beer–Lambert law:</b> A = εbc = log(I0/I). Absorbance is proportional to concentration and path length.</li>
+<li>Solvents: ethanol, methanol, water, cyclohexane, chloroform. Solvent cut-off must be below the analytical wavelength.</li>
+<li>Applications: assay of drugs, identification (λmax), dissolution testing, purity.</li>
+</ul>
+<div class="callout"><div class="ct">📝 Frequently asked</div><p>The 2026 paper asked which electronic transition needs the highest energy — <b>σ→σ*</b>; and the definition of chromophore.</p></div>
+</details>
+
+<details class="sub">
+<summary id="1-2-infrared-ir-spectroscopy">1.2 Infrared (IR) spectroscopy</summary>
+<ul>
+<li>IR region: near IR about 0.8–2.5 µm (12,500–4,000 cm⁻¹); <b>mid IR about 2.5–25 µm (4,000–400 cm⁻¹)</b>, used for identification; far IR 25–1000 µm.</li>
+<li>IR absorption causes changes in vibrational and rotational energy of molecules. A molecule absorbs IR only if the vibration changes its dipole moment.</li>
+<li>Regions: functional group region (4000–1500 cm⁻¹) and <b>fingerprint region</b> (1500–400 cm⁻¹), unique for each compound.</li>
+<li>Characteristic bands: O–H broad ~3200–3600 cm⁻¹; N–H ~3300–3500 cm⁻¹; C=O ~1650–1750 cm⁻¹; C≡N ~2200 cm⁻¹.</li>
+<li>Sample preparation: KBr pellet, Nujol mull, thin film, solutions.</li>
+<li>Applications: identification of drugs (comparison with reference spectrum), detection of functional groups and polymorphs.</li>
+</ul>
+<div class="callout"><div class="ct">📝 Frequently asked</div><p>The 2026 paper asked the near IR region — <b>0.8 µm to 2.5 µm</b>.</p></div>
+</details>
+
+<details class="sub">
+<summary id="1-3-nmr-mass-spectrometry-aas">1.3 NMR, mass spectrometry, AAS</summary>
+<ul>
+<li><b>NMR (nuclear magnetic resonance):</b> nuclei with spin (¹H, ¹³C) absorb radiofrequency radiation in a magnetic field. Gives information on the chemical environment of atoms.</li>
+<li><b>Chemical shift</b> is measured in <b>ppm</b> (parts per million) relative to TMS (tetramethylsilane, δ = 0).</li>
+<li>Number of signals = number of different proton environments; integration gives the number of protons; splitting (n+1 rule) shows neighbouring protons.</li>
+<li><b>Mass spectrometry:</b> molecules are ionised and separated by mass-to-charge ratio (m/z). Gives molecular mass and fragmentation pattern. Ionisation: EI, CI, ESI, MALDI.</li>
+<li><b>Atomic absorption spectroscopy (AAS):</b> measures absorption of light by free atoms in a flame or graphite furnace; used for metals (e.g. sodium, potassium, heavy metals). Light source: hollow cathode lamp of the same element. Dilute samples can be concentrated by evaporation or solvent extraction.</li>
+<li>Flame photometry: emission of alkali and alkaline earth metals.</li>
+</ul>
+<div class="callout"><div class="ct">📝 Frequently asked</div><p>The 2026 paper asked the unit of chemical shift — <b>ppm</b>; and what to do with AAS liquid samples that are too dilute — concentrate them by evaporation or solvent extraction.</p></div>
+</details>
+
+<details class="sub">
+<summary id="1-4-chromatography-tlc-hptlc-hplc-gc-lc-ms">1.4 Chromatography — TLC, HPTLC, HPLC, GC, LC-MS</summary>
+<div class="tw"><table>
+<tr><th>Technique</th><th>Principle / notes</th></tr>
+<tr><td>TLC</td><td>Planar; stationary phase usually silica gel on a plate; Rf = distance moved by solute / distance moved by solvent front</td></tr>
+<tr><td>HPTLC</td><td>High-performance TLC: finer particles, automated application, densitometric scanning; better resolution and reproducibility</td></tr>
+<tr><td>Paper chromatography</td><td>Stationary phase water held in paper</td></tr>
+<tr><td>Column chromatography</td><td>Adsorption on silica or alumina in a column</td></tr>
+<tr><td>HPLC</td><td>High-performance liquid chromatography: mobile phase pumped at high pressure through a packed column (often C18 reversed phase). Detectors: UV, PDA, fluorescence, refractive index, MS</td></tr>
+<tr><td>GC / GLC</td><td>Gas chromatography: mobile phase is an inert <b>carrier gas</b> (nitrogen, helium, hydrogen) that carries the vaporised sample through the column without reacting with it. For volatile and thermally stable compounds. Detectors: FID, TCD, ECD, MS</td></tr>
+<tr><td>Ion-exchange</td><td>Separation by charge on ion-exchange resins</td></tr>
+<tr><td>Size-exclusion (gel)</td><td>Separation by molecular size</td></tr>
+<tr><td>Affinity</td><td>Specific binding, e.g. antibody–antigen</td></tr>
+</table></div>
+<ul>
+<li><b>Hyphenated techniques</b> combine separation and detection: GC-MS, LC-MS, LC-NMR, LC-MS/MS.</li>
+<li>Normal phase: polar stationary phase, non-polar mobile phase. Reverse phase: non-polar stationary phase (C18), polar mobile phase.</li>
+<li>Parameters: retention time, resolution, theoretical plates, tailing factor.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="1-5-thermal-analysis-xrd-radioimmunoassay-and-other-methods">1.5 Thermal analysis, XRD, radioimmunoassay and other methods</summary>
+<ul>
+<li><b>Thermal analysis:</b> DSC (differential scanning calorimetry), TGA (thermogravimetric analysis), DTA (differential thermal analysis). Used for melting, polymorphism, purity, moisture.</li>
+<li><b>X-ray diffraction (XRD):</b> based on <b>Bragg's law, nλ = 2d sin θ</b>. The angle between the diffracted beam and the transmitted beam is <b>2θ</b>. Used for crystal structure, polymorphs, crystallinity.</li>
+<li><b>Radioimmunoassay (RIA):</b> competitive binding assay using radiolabelled antigen and specific antibody; very sensitive; used for hormones, drugs.</li>
+<li>ELISA: enzyme-linked immunosorbent assay.</li>
+<li>Polarimetry: optical rotation; refractometry: refractive index; fluorimetry: fluorescence.</li>
+<li>Electrochemical methods: potentiometry, conductometry, Karl Fischer titration (water), polarography.</li>
+</ul>
+<div class="callout"><div class="ct">📝 Frequently asked</div><p>The 2026 paper asked the law behind XRD (<b>Bragg's law</b>) and the angle between the diffracted and transmitted beam (<b>2θ</b>).</p></div>
+</details>
+
+<details class="sub">
+<summary id="1-6-titrimetric-analysis">1.6 Titrimetric analysis</summary>
+<div class="tw"><table>
+<tr><th>Type</th><th>Principle</th><th>Examples</th></tr>
+<tr><td>Acid–base (aqueous)</td><td>Neutralisation</td><td>Assay of aspirin, sodium bicarbonate</td></tr>
+<tr><td>Non-aqueous</td><td>Titration in non-aqueous solvent for weak acids/bases</td><td>Weak bases titrated with perchloric acid in glacial acetic acid (e.g. ephedrine, diazepam); weak acids with sodium methoxide</td></tr>
+<tr><td>Redox</td><td>Oxidation–reduction</td><td>Permanganometry, iodometry, cerimetry, dichrometry</td></tr>
+<tr><td>Precipitation</td><td>Formation of precipitate</td><td>Silver nitrate titration of halides (Mohr, Volhard, Fajans)</td></tr>
+<tr><td>Complexometric</td><td>Complex formation with EDTA</td><td>Calcium, magnesium, zinc salts</td></tr>
+<tr><td>Diazotisation (nitrite titration)</td><td>Primary aromatic amines react with sodium nitrite</td><td>Sulphonamides, benzocaine</td></tr>
+<tr><td>Karl Fischer</td><td>Water determination</td><td>Moisture in drugs</td></tr>
+</table></div>
+<ul>
+<li>Primary standards: substances of high purity used to standardise solutions (e.g. potassium hydrogen phthalate, sodium carbonate, oxalic acid).</li>
+<li>Indicators: phenolphthalein, methyl orange (acid–base); starch (iodometry); crystal violet (non-aqueous).</li>
+<li>Normality and molarity; equivalent weight.</li>
+</ul>
+</details>
+</details>
+
+<details class="topic">
+<summary id="2-pharmacopoeia-limit-tests-and-assays">2. Pharmacopoeia, limit tests and assays</summary>
+
+<details class="sub">
+<summary id="2-1-pharmacopoeias-and-the-indian-pharmacopoeia-commission">2.1 Pharmacopoeias and the Indian Pharmacopoeia Commission</summary>
+<ul>
+<li>A pharmacopoeia is an official book of standards for drugs. <b>Indian Pharmacopoeia (IP)</b> is published by the <b>Indian Pharmacopoeia Commission (IPC)</b>, Ghaziabad, under the Ministry of Health and Family Welfare.</li>
+<li>IPC functions include revising and publishing the IP, setting standards, providing reference substances, and running the Pharmacovigilance Programme of India. (Analysis of drug samples for legal purposes is done by Government Analysts and Central/State Drugs Laboratories.)</li>
+<li>Other pharmacopoeias: British Pharmacopoeia (BP), United States Pharmacopeia (USP), European Pharmacopoeia (Ph. Eur.), Japanese Pharmacopoeia.</li>
+<li>The Second Schedule to the Drugs and Cosmetics Act lists the standards (pharmacopoeias) that drugs must comply with.</li>
+<li>IP monographs include description, solubility, identification, tests, assay, storage.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="2-2-limit-tests-ip">2.2 Limit tests (IP)</summary>
+<p>Limit tests detect small amounts of impurities and compare the test with a standard.</p>
+<div class="tw"><table>
+<tr><th>Limit test</th><th>Reagents</th><th>Observation</th></tr>
+<tr><td>Chloride</td><td>Dilute nitric acid + silver nitrate</td><td>Opalescence due to silver chloride</td></tr>
+<tr><td>Sulphate</td><td>Barium chloride in the presence of sulphate-free alcoholic potassium sulphate and acetic acid</td><td>Turbidity due to barium sulphate</td></tr>
+<tr><td>Iron</td><td>Thioglycollic acid, citric acid, ammonia</td><td>Purple colour</td></tr>
+<tr><td>Heavy metals</td><td>Hydrogen sulphide or sodium sulphide in acidic/alkaline medium</td><td>Brown/black colour compared with standard lead solution</td></tr>
+<tr><td>Arsenic (Gutzeit test)</td><td>Arsenic reduced to arsine, reacts with mercuric chloride paper</td><td>Yellow stain</td></tr>
+<tr><td>Lead</td><td>Diphenylthiocarbazone (dithizone)</td><td>Colour compared with standard</td></tr>
+</table></div>
+<p>Other tests: sulphated ash, loss on drying, residue on ignition.</p>
+</details>
+
+<details class="sub">
+<summary id="2-3-assays-and-quality-control-tests">2.3 Assays and quality control tests</summary>
+<ul>
+<li>Assay determines the amount of active ingredient; limits are given in the monograph (e.g. 98.0–102.0%).</li>
+<li>Methods: titrimetry, UV spectrophotometry, HPLC, GC, microbiological assay (antibiotics, vitamins).</li>
+<li>Dosage form tests: uniformity of weight, uniformity of content, disintegration, dissolution, friability, sterility, pyrogen/endotoxin.</li>
+<li>Disintegration: uncoated tablets generally within 15 minutes; film-coated 30 minutes; enteric-coated resist acid for 1–2 hours and disintegrate in buffer.</li>
+<li>Dissolution apparatus: <b>Type I basket</b>, <b>Type II paddle</b>.</li>
+</ul>
+</details>
+</details>
+
+<details class="topic">
+<summary id="3-organic-and-medicinal-chemistry">3. Organic and medicinal chemistry</summary>
+
+<details class="sub">
+<summary id="3-1-isomerism-and-tautomerism">3.1 Isomerism and tautomerism</summary>
+<ul>
+<li><b>Isomers:</b> compounds with the same molecular formula but different arrangement of atoms.</li>
+<li><b>Structural (constitutional) isomers:</b> chain, position, functional group, metamerism.</li>
+<li><b>Stereoisomers:</b> same connectivity but different spatial arrangement.
+<ul>
+<li><b>Geometrical (cis–trans / E–Z):</b> due to restricted rotation around a double bond or ring.</li>
+<li><b>Optical isomers:</b> chiral molecules (usually with a carbon attached to four different groups) rotate plane-polarised light. <b>Enantiomers</b> are non-superimposable mirror images; <b>diastereomers</b> are stereoisomers that are not mirror images. A <b>racemic mixture</b> contains equal amounts of both enantiomers and is optically inactive.</li>
+<li>Configuration: D/L, R/S (Cahn–Ingold–Prelog).</li>
+</ul></li>
+<li><b>Tautomers:</b> isomers that interconvert by movement of a proton and a double bond, e.g. <b>keto–enol</b> tautomerism (ethyl acetoacetate), lactam–lactim (barbiturates, uracil), amine–imine.</li>
+<li>Conformational isomers: different arrangements by rotation about single bonds (chair and boat forms of cyclohexane).</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="3-2-diazo-reaction-and-functional-group-chemistry">3.2 Diazo reaction and functional group chemistry</summary>
+<ul>
+<li><b>Diazotisation:</b> a primary aromatic amine reacts with sodium nitrite and hydrochloric acid at 0–5°C to form a diazonium salt (Ar–N₂⁺Cl⁻).</li>
+<li>Diazonium salts undergo replacement reactions: Sandmeyer (CuCl, CuBr, CuCN), replacement by OH (phenol), by iodine, by hydrogen.</li>
+<li><b>Coupling reactions:</b> diazonium salts couple with phenols or aromatic amines to form <b>azo dyes</b>. Used in identification of sulphonamides and other primary aromatic amines (Bratton–Marshall test).</li>
+<li>Functional groups: alcohols, phenols, ethers, aldehydes, ketones, carboxylic acids, esters, amides, amines, nitro, halides.</li>
+<li>Heterocycles in drugs: pyridine, pyrimidine, imidazole, indole, quinoline, thiazole, furan, pyrrole.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="3-3-chemistry-of-steroids">3.3 Chemistry of steroids</summary>
+<ul>
+<li>Steroids have the <b>cyclopentanoperhydrophenanthrene</b> (gonane) nucleus: three six-membered rings and one five-membered ring.</li>
+<li>Steroid hormones in mammals are made from <b>cholesterol</b> (via the mevalonate pathway).</li>
+<li>Classes: glucocorticoids (hydrocortisone, cortisone), mineralocorticoids (aldosterone), sex hormones (oestrogens, progesterone, testosterone), bile acids, sterols, cardiac glycosides (steroid nucleus with lactone ring), vitamin D.</li>
+<li>Numbering and stereochemistry: 5α and 5β series; α (below plane) and β (above plane) substituents.</li>
+</ul>
+<div class="callout"><div class="ct">📝 Frequently asked</div><p>The 2026 paper asked about classification of steroid hormones (hydrocortisone and cortisone are glucocorticoids; aldosterone is a mineralocorticoid) and their biosynthesis from cholesterol.</p></div>
+</details>
+
+<details class="sub">
+<summary id="3-4-antibiotics-chemistry-synthesis-and-fermentation">3.4 Antibiotics — chemistry, synthesis and fermentation</summary>
+<ul>
+<li><b>Penicillins:</b> β-lactam ring fused to a thiazolidine ring (6-aminopenicillanic acid, 6-APA). Produced by <i>Penicillium chrysogenum</i> (fermentation). Semisynthetic penicillins: ampicillin, amoxicillin, cloxacillin. β-lactamase inhibitors: clavulanic acid, sulbactam, tazobactam.</li>
+<li><b>Cephalosporins:</b> β-lactam fused to dihydrothiazine ring (7-aminocephalosporanic acid, 7-ACA); from <i>Cephalosporium</i>.</li>
+<li><b>Tetracyclines:</b> four fused rings; produced by <i>Streptomyces</i>.</li>
+<li><b>Aminoglycosides:</b> amino sugars linked by glycosidic bonds; streptomycin from <i>Streptomyces griseus</i>.</li>
+<li><b>Macrolides:</b> large lactone ring with sugars; erythromycin from <i>Saccharopolyspora erythraea</i>.</li>
+<li><b>Chloramphenicol:</b> nitrobenzene derivative; first antibiotic made synthetically on large scale.</li>
+<li><b>Rifamycins:</b> ansamycin antibiotics; rifampicin is a semisynthetic derivative of rifamycin B.</li>
+<li><b>Fermentation:</b> use of microorganisms to produce substances such as antibiotics, vitamins, organic acids, alcohol. Types: batch, fed-batch, continuous; submerged and surface culture.</li>
+<li>Alexander Fleming discovered penicillin (1928).</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="3-5-medicinal-chemistry-of-major-drug-classes-sar-highlights">3.5 Medicinal chemistry of major drug classes — SAR highlights</summary>
+<div class="tw"><table>
+<tr><th>Class</th><th>Key chemistry point</th></tr>
+<tr><td>Sulphonamides</td><td>p-Aminobenzenesulphonamide nucleus; structural analogues of PABA</td></tr>
+<tr><td>Local anaesthetics</td><td>Lipophilic aromatic ring – intermediate chain (ester or amide) – hydrophilic amine</td></tr>
+<tr><td>Barbiturates</td><td>Derivatives of barbituric acid; 5,5-disubstitution needed for activity</td></tr>
+<tr><td>Benzodiazepines</td><td>Benzene ring fused to seven-membered diazepine ring</td></tr>
+<tr><td>Phenothiazines</td><td>Tricyclic phenothiazine nucleus; antipsychotic activity with three-carbon side chain</td></tr>
+<tr><td>Opioids</td><td>Morphine: phenanthrene nucleus; SAR: phenolic OH, tertiary nitrogen</td></tr>
+<tr><td>NSAIDs</td><td>Salicylates, aryl/heteroaryl acetic acids (diclofenac), aryl propionic acids (ibuprofen), oxicams</td></tr>
+<tr><td>Antihistamines</td><td>Ethanolamine, ethylenediamine, propylamine, piperazine classes</td></tr>
+<tr><td>ACE inhibitors</td><td>Zinc-binding group (sulfhydryl in captopril, carboxylate in enalapril, phosphinate in fosinopril)</td></tr>
+<tr><td>Fluoroquinolones</td><td>4-quinolone-3-carboxylic acid with fluorine at position 6</td></tr>
+</table></div>
+</details>
+</details>
+
+<details class="topic">
+<summary id="4-biochemistry">4. Biochemistry</summary>
+
+<details class="sub">
+<summary id="4-1-carbohydrates-and-their-metabolism">4.1 Carbohydrates and their metabolism</summary>
+<ul>
+<li>Carbohydrates: monosaccharides (glucose, fructose, galactose), disaccharides (sucrose, lactose, maltose), polysaccharides (starch, glycogen, cellulose).</li>
+<li><b>Glycolysis:</b> glucose → pyruvate (cytoplasm); net 2 ATP.</li>
+<li><b>TCA (Krebs) cycle:</b> in mitochondria; produces NADH, FADH2.</li>
+<li><b>Gluconeogenesis:</b> synthesis of glucose from <b>non-carbohydrate precursors</b> (lactate, glycerol, amino acids).</li>
+<li><b>Glycogenesis:</b> glucose → glycogen. <b>Glycogenolysis:</b> glycogen → glucose.</li>
+<li>Pentose phosphate pathway: produces NADPH and ribose-5-phosphate.</li>
+<li>Hormones: insulin lowers blood glucose; glucagon, adrenaline, cortisol raise it.</li>
+</ul>
+<div class="callout"><div class="ct">📝 Frequently asked</div><p>The 2026 paper asked the pathway for glucose synthesis from non-carbohydrate precursors — <b>gluconeogenesis</b>.</p></div>
+</details>
+
+<details class="sub">
+<summary id="4-2-proteins-amino-acids-and-lipids">4.2 Proteins, amino acids and lipids</summary>
+<ul>
+<li>Amino acids: 20 standard; essential amino acids cannot be made by the body (e.g. lysine, leucine, isoleucine, valine, methionine, phenylalanine, threonine, tryptophan, histidine).</li>
+<li>Protein structure: primary (sequence), secondary (α-helix, β-sheet), tertiary, quaternary.</li>
+<li>Protein metabolism: transamination, deamination; nitrogen excreted as urea (urea cycle in liver).</li>
+<li>Lipids: fatty acids, triglycerides, phospholipids, cholesterol. Beta-oxidation of fatty acids occurs in mitochondria.</li>
+<li>Ketone bodies: acetone, acetoacetate, β-hydroxybutyrate — formed in starvation and uncontrolled diabetes.</li>
+<li>Lipoproteins: chylomicrons, VLDL, LDL ("bad"), HDL ("good").</li>
+<li>Galactolipids are major lipids of chloroplast membranes in plants.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="4-3-nucleic-acids-dna-and-rna">4.3 Nucleic acids — DNA and RNA</summary>
+<ul>
+<li>Nucleotides = nitrogenous base + pentose sugar + phosphate. Purines: adenine, guanine. Pyrimidines: cytosine, thymine (DNA), uracil (RNA).</li>
+<li>DNA: double helix (Watson and Crick, 1953); A pairs with T (2 hydrogen bonds), G pairs with C (3 hydrogen bonds). Sugar: deoxyribose.</li>
+<li>RNA: single stranded; sugar ribose; types mRNA, tRNA, rRNA.</li>
+<li>DNA forms: B-DNA (most common, right-handed), A-DNA, Z-DNA (left-handed). <b>Hoogsteen base pairing</b> allows formation of <b>triplex DNA</b> and quadruplex structures.</li>
+<li>Replication: semi-conservative; enzymes helicase, primase, DNA polymerase, ligase.</li>
+<li>Transcription: DNA → RNA. Translation: mRNA → protein on ribosomes.</li>
+<li><b>Reverse transcriptase:</b> found in retroviruses; synthesises DNA from an RNA template; needs a primer.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="4-4-enzymes-and-vitamins">4.4 Enzymes and vitamins</summary>
+<ul>
+<li>Enzymes are biological catalysts, mostly proteins. They lower activation energy.</li>
+<li>Classification (IUB): 1 oxidoreductases, 2 transferases, 3 hydrolases, 4 lyases, 5 isomerases, 6 ligases.</li>
+<li>Factors affecting enzyme activity: temperature, pH, substrate concentration, inhibitors.</li>
+<li>Michaelis–Menten kinetics: Km is the substrate concentration at half-maximal velocity; low Km = high affinity.</li>
+<li>Inhibition: competitive (increases Km), non-competitive (decreases Vmax), irreversible.</li>
+<li>Coenzymes: NAD, FAD, coenzyme A, pyridoxal phosphate.</li>
+<li>Vitamins: fat-soluble A, D, E, K; water-soluble B complex and C. Deficiencies: A — night blindness; D — rickets; C — scurvy; B1 — beriberi; B3 — pellagra; B12 — pernicious anaemia; K — bleeding.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="4-5-quick-revision-chemistry-and-analysis">4.5 Quick revision — chemistry and analysis</summary>
+<div class="callout co-key"><div class="ct">✔ Quick revision</div><ul>
+<li>σ→σ* highest energy transition; chromophore absorbs; auxochrome modifies.</li>
+<li>Chemical shift in ppm; NIR 0.8–2.5 µm; XRD → Bragg's law; angle between diffracted and transmitted beam = 2θ.</li>
+<li>Limit tests: chloride — AgNO3/HNO3; sulphate — BaCl2; iron — thioglycollic acid; arsenic — Gutzeit.</li>
+<li>Steroids: cyclopentanoperhydrophenanthrene nucleus, from cholesterol.</li>
+<li>Gluconeogenesis: glucose from non-carbohydrate precursors.</li>
+</ul></div>
+</details>
+</details>
+
+<div class="nav"><a href="./pharmacology-toxicology.html">← Pharmacology, Physiology &amp; Toxicology</a><a href="./microbiology-pharmacognosy.html">Microbiology, Biotechnology &amp; Pharmacognosy →</a></div>
+<footer>औषध निरीक्षक व औषध निर्माण अधिकारी · Drug Inspector &amp; Pharmacist practice<br><span class="disc-en" lang="en">Independent practice material. Not affiliated with or endorsed by MPSC or the Government of Maharashtra. MPSC is named only to identify the exam.</span><br><span class="disc-mr" lang="mr">हे स्वतंत्र सराव साहित्य आहे. MPSC किंवा महाराष्ट्र शासनाशी याचा कोणताही संबंध किंवा मान्यता नाही.</span></footer>
+</main>
+<script id="theme-toggle-script">(function(){
+var root=document.documentElement,b=document.getElementById('themeToggle');
+function apply(t){
+ t=t==='dark'?'dark':'light';
+ root.setAttribute('data-theme',t);root.style.colorScheme=t;
+ var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t);
+ var label=t==='dark'?'Switch to light mode':'Switch to dark mode';
+ b.setAttribute('aria-label',label);b.setAttribute('title',label);
+}
+function saved(){try{return localStorage.getItem('mpsc_hub_theme')==='dark'?'dark':'light'}catch(e){return root.getAttribute('data-theme')||'light'}}
+apply(root.getAttribute('data-theme'));
+b.addEventListener('click',function(){
+ var t=root.getAttribute('data-theme')==='dark'?'light':'dark';
+ apply(t);try{localStorage.setItem('mpsc_hub_theme',t)}catch(e){}
+});
+window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key===null)apply(e.newValue)});
+window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
+})();</script>
+<script>(function(){
+var q=document.getElementById('q'),ds=[].slice.call(document.querySelectorAll('details')),st=document.getElementById('status');
+function norm(s){return (s||'').toLowerCase().replace(/\s+/g,' ').trim()}
+function run(){
+ var t=norm(q.value),n=0;
+ ds.forEach(function(d){d.classList.remove('hidden')});
+ if(!t){ds.forEach(function(d){d.open=d.dataset.was==='1'});if(st)st.textContent='';return}
+ ds.forEach(function(d){
+  var s=d.querySelector(':scope>summary');var hit=norm(s.textContent).indexOf(t)>=0;
+  var inner=[].slice.call(d.querySelectorAll('summary,h3,h4')).some(function(h){return norm(h.textContent).indexOf(t)>=0});
+  if(hit||inner){d.open=true;n++;if(d.classList.contains('sub')&&!hit){/* keep */}}
+  else d.classList.add('hidden');
+ });
+ if(st)st.textContent=n?n+' section(s) match · जुळणारे भाग: '+n:'No heading matches · जुळणारे शीर्षक नाही';
+}
+ds.forEach(function(d){d.dataset.was=d.open?'1':'0'});
+q.addEventListener('input',run);
+document.getElementById('openAll').addEventListener('click',function(){ds.forEach(function(d){d.open=true})});
+document.getElementById('closeAll').addEventListener('click',function(){ds.forEach(function(d){d.open=false})});
+function fromHash(){var h=decodeURIComponent(location.hash.slice(1));if(!h)return;var el=document.getElementById(h);if(!el)return;var p=el;while(p){if(p.tagName==='DETAILS')p.open=true;p=p.parentElement}setTimeout(function(){el.scrollIntoView({block:'start'})},50)}
+window.addEventListener('hashchange',fromHash);fromHash();
+var p=new URLSearchParams(location.search).get('q');if(p){q.value=p;run()}
+})();</script>
+</body>
+</html>

@@ -9,6 +9,7 @@
 <title>Study Notes · MPSC Group-B Prelims</title>
 <script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
 <style>
+
 :root{--bg:#f4f6fb;--card:#fff;--tx:#1b2333;--mut:#5b6478;--bd:#dde2ec;--pri:#1f4fd1;--pri2:#e8eeff;--ok:#137a3a;--okbg:#e6f6ec;--bad:#b42318;--badbg:#fdecea;--sh:0 1px 3px rgba(20,30,60,.08);color-scheme:light}
 :root[data-theme="dark"]{--bg:#0f1420;--card:#182032;--tx:#e7ebf5;--mut:#9aa4ba;--bd:#2b3650;--pri:#7aa2ff;--pri2:#22304f;--ok:#5fd38a;--okbg:#16301f;--bad:#ff8a80;--badbg:#3a1d1d;--sh:none;color-scheme:dark}
 *{box-sizing:border-box}
@@ -93,141 +94,83 @@ label.chk input{width:20px;height:20px}
 .tag{display:inline-block;font-size:.78rem;border-radius:999px;padding:2px 8px;background:var(--pri2);color:var(--pri);font-weight:600}
 .np{color:var(--mut);font-style:italic}
 @media (max-width:380px){.sets{grid-template-columns:1fr}.pal{grid-template-columns:repeat(8,1fr)}}
+
+/* notes */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.search{width:100%;min-height:44px;padding:10px 12px;border:1px solid var(--bd);border-radius:12px;background:var(--card);color:var(--tx);font:inherit;margin:0 0 12px}
+details.topic[open]>summary{border-bottom:1px solid var(--bd)}
+.toc{list-style:none;padding-left:0;margin:6px 0 10px}
+.toc li{margin:0;border-bottom:1px solid var(--bd)}
+.toc li:last-child{border-bottom:0}
+.toc a{display:block;padding:10px 2px;min-height:44px;text-decoration:none;color:var(--tx)}
+ol.toc{padding-left:0}
+.note h3{font-size:1.05rem;margin:20px 0 8px;padding:6px 0 6px 10px;border-left:4px solid var(--pri);line-height:1.4}
+.note h4{font-size:1rem;margin:14px 0 6px;color:var(--pri)}
+.note p{margin:8px 0}
+.note blockquote{margin:10px 0;padding:8px 12px;border-left:4px solid var(--bd);background:var(--bg);border-radius:0 8px 8px 0}
+.note blockquote p{margin:0}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:10px 0;border:1px solid var(--bd);border-radius:8px}
+.tw table{border-collapse:collapse;width:100%;font-size:.92rem}
+.tw th,.tw td{border:1px solid var(--bd);padding:6px 8px;text-align:left;vertical-align:top}
+.tw th{background:var(--pri2);color:var(--tx)}
+mark{background:#fff27a;padding:0 2px;border-radius:2px}
+:root[data-theme="dark"] mark{background:#5b4b12;color:#fff6c7}
+pre.ascii{overflow-x:auto;background:var(--bg);border:1px solid var(--bd);border-radius:8px;padding:8px;font-size:.85rem;line-height:1.3}
+.callout{margin:12px 0;border-radius:8px;border:1px solid var(--bd);border-left:4px solid var(--bd);background:var(--bg);padding:8px 10px}
+.co-title{font-weight:700;font-size:.95rem;margin-bottom:4px}
+.co-body>:first-child{margin-top:0}.co-body>:last-child{margin-bottom:0}
+.co-key{background:#fffbe0;border-left-color:#d4a800}.co-key .co-title{color:#7a5b00}
+.co-trap{background:#fdecec;border-left-color:#c62828}.co-trap .co-title{color:#a31d1d}
+.co-mnem{background:#f3ecfb;border-left-color:#6a3fb0}.co-mnem .co-title{color:#5b2a86}
+.co-ex{background:#eaf6ee;border-left-color:#2e7d32}.co-ex .co-title{color:#1b5e20}
+.co-ca{background:#fff3e6;border-left-color:#e65100}.co-ca .co-title{color:#bf360c}
+.co-tip{background:#e6f6f6;border-left-color:#00796b}
+:root[data-theme="dark"] .co-key{background:#38321b;border-left-color:#e5c451}:root[data-theme="dark"] .co-key .co-title{color:#ffe58a}
+:root[data-theme="dark"] .co-trap{background:#431e25;border-left-color:#ff8a8a}:root[data-theme="dark"] .co-trap .co-title{color:#ffb3b3}
+:root[data-theme="dark"] .co-mnem{background:#302447;border-left-color:#b99af0}:root[data-theme="dark"] .co-mnem .co-title{color:#ddc8ff}
+:root[data-theme="dark"] .co-ex{background:#153526;border-left-color:#6ee7a0}:root[data-theme="dark"] .co-ex .co-title{color:#a7f3c5}
+:root[data-theme="dark"] .co-ca{background:#422b1b;border-left-color:#ffab66}:root[data-theme="dark"] .co-ca .co-title{color:#ffc99c}
+.pager a{flex:1 1 auto}
 </style>
+<link rel="stylesheet" href="../assets/exam-site.css">
 </head>
-<body>
+<body class="es" data-es-page="notes">
+<!-- es:chrome start -->
+<div class="es-top"><div class="es-bar">
+<a class="es-brand" href="index.html"><span class="es-mark" aria-hidden="true">GB</span><span class="es-brand-text"><span class="es-title">MPSC Group-B 2027 Prep</span><span class="es-sub" lang="mr">एमपीएससी गट-ब (PSI / STI / ASO)</span></span></a>
+<div class="es-actions"><a class="es-all" href="../all-exams/index.html">All Exams</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark">Dark</span><span class="to-light">Light</span></button></div>
+</div></div>
+<nav class="es-tabs" aria-label="Site sections"><div class="es-tabs-in"><a href="index.html">Home</a><a href="practice.html">Practice</a><a href="model-papers.html">Model Papers</a><a href="pyq.html">Previous Papers</a><a href="notes.html" aria-current="page">Notes</a><a href="planner.html">Planner</a></div></nav>
+<nav class="es-crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">Notes</span></nav>
+<!-- es:chrome end -->
+<div class="sample-strip"><div class="sample-strip-in"><strong>500 sample questions</strong><span>Full bank: 7,015 questions</span><span lang="mr">५०० नमुना प्रश्न उपलब्ध</span></div></div>
 <main class="wrap">
-<div class="topbar"><a class="back" href="./index.html">← Group-B Home</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark"><span aria-hidden="true">🌙</span> Dark</span><span class="to-light"><span aria-hidden="true">☀️</span> Light</span></button></div>
-
+<div class="topbar"><a class="back" href="./index.html">← Group-B Home</a></div>
 <h1>Study Notes</h1>
-<p class="sub" lang="mr">अभ्यास नोट्स · Group-B Combined Prelims · मराठी + English</p>
-<p class="note">Tap a topic to open it. Syllabus source: official MPSC Group-B (Non-Gazetted) Prelims syllabus dated 9 October 2024.</p>
-<details class="topic" open><summary><span>1. Exam pattern &amp; strategy</span><small>परीक्षा पद्धती व रणनीती</small></summary><div class="body">
-<p><strong>Pattern (official syllabus, 9 Oct 2024).</strong> One paper, General Ability Test, 100 objective MCQs, 100 marks, 1 hour, degree level, Marathi + English. ¼ mark is deducted for each wrong answer. No negative marking for unanswered questions. If more than one option is marked, it is treated as wrong.</p>
-<p class="mr" lang="mr"><strong>पद्धती (अधिकृत अभ्यासक्रम, 9 ऑक्टोबर 2024).</strong> एक प्रश्नपत्रिका, सामान्य क्षमता चाचणी, 100 वस्तुनिष्ठ प्रश्न, 100 गुण, 1 तास, पदवी स्तर, मराठी व इंग्रजी. प्रत्येक चुकीच्या उत्तरासाठी ¼ गुण वजा. न सोडवलेल्या प्रश्नासाठी गुण वजा नाहीत. एकापेक्षा जास्त पर्याय चिन्हांकित केल्यास ते चुकीचे मानले जाते.</p>
+<p class="sub" lang="mr">अभ्यास नोट्स · Group-B Combined Prelims (PSI / STI / ASO) · मराठी + English</p>
+<p class="note">Tap a topic to see its subtopics, then open the notes. Use search to find a topic or subtopic. / विषय निवडा, उपविषय पहा आणि नोट्स उघडा.</p>
+<label class="sr" for="q">Search topics</label>
+<input type="search" id="q" class="search" placeholder="Search topics · विषय शोधा (मराठी / English)" autocomplete="off">
+<p class="note" id="qinfo" hidden></p>
+<details class="topic" id="pattern"><summary><span>Exam pattern &amp; strategy</span><small lang="mr">परीक्षा पद्धती व रणनीती</small></summary><div class="body note">
+<p><strong>Pattern.</strong> One paper, General Ability Test, 100 objective MCQs, 100 marks, 1 hour, degree level, Marathi + English. ¼ mark is deducted for each wrong answer. No negative marking for unanswered questions. If more than one option is marked, it is treated as wrong.</p>
+<p class="mr" lang="mr"><strong>पद्धती.</strong> एक प्रश्नपत्रिका, सामान्य क्षमता चाचणी, १०० वस्तुनिष्ठ प्रश्न, १०० गुण, १ तास, पदवी स्तर, मराठी व इंग्रजी. प्रत्येक चुकीच्या उत्तरासाठी ¼ गुण वजा. न सोडवलेल्या प्रश्नासाठी गुण वजा नाहीत. एकापेक्षा जास्त पर्याय चिन्हांकित केल्यास ते चुकीचे मानले जाते.</p>
+<div class="tw"><table><thead><tr><th>Topic | विषय</th><th>Average questions per paper*</th></tr></thead><tbody>
+<tr><td>History <span class="mr" lang="mr">· इतिहास</span></td><td>about 9.2</td></tr><tr><td>Geography <span class="mr" lang="mr">· भूगोल</span></td><td>about 16.7</td></tr><tr><td>Polity &amp; Governance <span class="mr" lang="mr">· राज्यशास्त्र व प्रशासन</span></td><td>about 14.6</td></tr><tr><td>Indian &amp; Maharashtra Economy <span class="mr" lang="mr">· भारतीय व महाराष्ट्राची अर्थव्यवस्था</span></td><td>about 11.5</td></tr><tr><td>General Science <span class="mr" lang="mr">· सामान्य विज्ञान</span></td><td>about 16.1</td></tr><tr><td>Current Affairs <span class="mr" lang="mr">· चालू घडामोडी</span></td><td>about 14.4</td></tr><tr><td>Arithmetic &amp; Quantitative Aptitude <span class="mr" lang="mr">· अंकगणित</span></td><td>about 12.0</td></tr><tr><td>Logical Reasoning (Intelligence Test) <span class="mr" lang="mr">· बुद्धिमत्ता चाचणी</span></td><td>about 5.4</td></tr></tbody></table></div>
+<p class="note">*Approximate average from earlier Group-B prelims papers (2019–2026). MPSC does not fix a topic-wise question count. / *मागील गट-ब पूर्व परीक्षा प्रश्नपत्रिकांवरील अंदाजे सरासरी.</p>
 <ul>
-<li>Time is tight: about 36 seconds per question. Attempt only when you can eliminate options. / वेळ कमी आहे: प्रत्येक प्रश्नासाठी सुमारे 36 सेकंद. पर्याय वगळता येत असतील तरच उत्तर द्या.</li>
-<li>With −¼ marking, a random guess among 4 options has expected value zero; a guess between 2 options is favourable. / −¼ गुणपद्धतीत 4 पर्यायांतून अंदाजे उत्तर देण्याचे अपेक्षित मूल्य शून्य; 2 पर्यायांतून निवड फायदेशीर.</li>
-<li>Practise full papers with the timer on the Model Papers page. / नमुना प्रश्नपत्रिका पानावरील टायमरसह सराव करा.</li>
+<li>Time is tight: about 36 seconds per question. Attempt only when you can eliminate options. / वेळ कमी आहे: प्रत्येक प्रश्नासाठी सुमारे ३६ सेकंद.</li>
+<li>With −¼ marking, a random guess among 4 options has expected value zero; a guess between 2 options is favourable. / −¼ गुणपद्धतीत २ पर्यायांतून निवड फायदेशीर.</li>
+<li>Split your revision with the <a href="./planner.html">Study Planner</a> and practise full papers on the <a href="./model-papers.html">Model Papers</a> page. / अभ्यास नियोजक व नमुना प्रश्नपत्रिका वापरा.</li>
 </ul></div></details>
-
-<details class="topic"><summary><span>2. History</span><small>इतिहास – आधुनिक भारताचा, महाराष्ट्राच्या विशेष संदर्भासह</small></summary><div class="body">
-<h3>Modern India | आधुनिक भारत</h3>
-<ul>
-<li>Revolt of 1857 began at Meerut on 10 May 1857. Leaders: Rani Lakshmibai (Jhansi), Nana Saheb and Tatya Tope (Kanpur), Begum Hazrat Mahal (Lucknow), Kunwar Singh (Bihar). / 1857 चा उठाव 10 मे 1857 रोजी मेरठ येथे सुरू झाला.</li>
-<li>Indian National Congress founded in 1885; A. O. Hume played a key role; first president W. C. Bonnerjee; first session in Bombay. / भारतीय राष्ट्रीय काँग्रेसची स्थापना 1885; पहिले अध्यक्ष डब्ल्यू. सी. बॅनर्जी.</li>
-<li>Partition of Bengal, 1905 (Lord Curzon); annulled in 1911. Swadeshi movement followed. / बंगालची फाळणी 1905; 1911 मध्ये रद्द.</li>
-<li>Gandhi returned from South Africa in 1915. Champaran (1917), Non-Cooperation (1920), Civil Disobedience / Dandi March (1930), Quit India (1942). / गांधीजी 1915 मध्ये परतले. असहकार 1920, सविनय कायदेभंग 1930, छोडो भारत 1942.</li>
-</ul>
-<h3>Maharashtra | महाराष्ट्र</h3>
-<ul>
-<li>Mahatma Phule: first girls' school at Bhidewada, Pune (1848) with Savitribai Phule; Satyashodhak Samaj (24 Sept 1873); book <em>Gulamgiri</em> (1873); memorandum to Hunter Commission (1882). / महात्मा फुले: मुलींची पहिली शाळा 1848, सत्यशोधक समाज 1873, 'गुलामगिरी' 1873.</li>
-<li>Prarthana Samaj founded in Bombay in 1867. / प्रार्थना समाजाची स्थापना 1867, मुंबई.</li>
-<li>Rajarshi Shahu Maharaj introduced reservation for backward classes in Kolhapur (1902). / राजर्षी शाहू महाराजांनी कोल्हापुरात मागासवर्गीयांसाठी आरक्षण (1902).</li>
-<li>Dr B. R. Ambedkar: <em>Mooknayak</em> (1920), Bahishkrit Hitakarini Sabha (1924), Mahad Satyagraha (20 March 1927), Kalaram Temple entry movement (1930). / डॉ. आंबेडकर: मूकनायक 1920, महाड सत्याग्रह 1927.</li>
-<li>Krantisinha Nana Patil led the Prati Sarkar (parallel government) in Satara during the 1942 movement. / क्रांतिसिंह नाना पाटील – सातारा प्रतिसरकार.</li>
-<li>Samyukta Maharashtra movement; Maharashtra State formed on 1 May 1960. / संयुक्त महाराष्ट्र चळवळ; 1 मे 1960 रोजी महाराष्ट्र राज्याची स्थापना.</li>
-</ul></div></details>
-
-<details class="topic"><summary><span>3. Geography</span><small>भूगोल – महाराष्ट्राच्या भूगोलाचा, भारताच्या विशेष संदर्भासह</small></summary><div class="body">
-<ul>
-<li>Western Ghats = Sahyadri. Highest peak in Maharashtra: Kalsubai (about 1,646 m), Ahilyanagar district. / पश्चिम घाट = सह्याद्री; सर्वोच्च शिखर कळसूबाई.</li>
-<li>Rivers: Godavari rises at Trimbakeshwar (Nashik); Krishna at Mahabaleshwar; Bhima at Bhimashankar. Tapi and Narmada flow westwards into the Arabian Sea. / गोदावरी – त्र्यंबकेश्वर; कृष्णा – महाबळेश्वर; तापी पश्चिमवाहिनी.</li>
-<li>Black (regur) soil of the Deccan trap is good for cotton. / काळी (रेगूर) मृदा कापसासाठी उपयुक्त.</li>
-<li>Konkan coast: Palghar, Thane, Mumbai, Raigad, Ratnagiri, Sindhudurg. Amboli (Sindhudurg) is among the wettest places in Maharashtra. / आंबोली हे महाराष्ट्रातील सर्वाधिक पावसाच्या ठिकाणांपैकी एक.</li>
-<li>Lonar lake (Buldhana) was formed by a meteorite impact. / लोणार सरोवर उल्कापातामुळे तयार झाले.</li>
-<li>Ahilyanagar (formerly Ahmednagar) is the largest district by area. / अहिल्यानगर क्षेत्रफळाने सर्वात मोठा जिल्हा.</li>
-<li>Indian Standard Time is based on 82°30′ E and is UTC +5:30. Tropic of Cancer passes through 8 Indian states. / भारतीय प्रमाणवेळ 82°30′ पूर्व रेखावृत्तावर आधारित.</li>
-<li>Maharashtra has 36 districts and 6 administrative divisions (Konkan, Pune, Nashik, Chhatrapati Sambhajinagar, Amravati, Nagpur). / महाराष्ट्रात 36 जिल्हे व 6 प्रशासकीय विभाग.</li>
-</ul></div></details>
-
-<details class="topic"><summary><span>4. Economy and Planning</span><small>अर्थव्यवस्था – भारतीय व महाराष्ट्राची अर्थव्यवस्था</small></summary><div class="body">
-<h3>National income | राष्ट्रीय उत्पन्न</h3>
-<ul>
-<li>GDP = value of final goods and services produced within the country in a year. GNP = GDP + net factor income from abroad. Net = Gross − depreciation. / GDP देशाच्या सीमेतील उत्पादन; निव्वळ = एकूण − घसारा.</li>
-<li>Lorenz curve and Gini coefficient measure income inequality. / लोरेन्झ वक्र व गिनी गुणांक – उत्पन्न असमानता.</li>
-</ul>
-<h3>Money, banking, prices | पैसा, बँकिंग, किंमती</h3>
-<ul>
-<li>RBI established 1 April 1935; nationalised 1949. Repo rate: rate at which RBI lends to banks. CRR: cash kept with RBI; SLR: cash, gold and approved securities. / RBI स्थापना 1935; रेपो दर, CRR, SLR.</li>
-<li>CPI is released by the National Statistical Office (MoSPI). Demand-pull inflation: aggregate demand exceeds supply. / CPI – राष्ट्रीय सांख्यिकी कार्यालय.</li>
-<li>NABARD (1982) – rural and agricultural credit. PM Jan Dhan Yojana launched 28 August 2014. / नाबार्ड 1982; जन धन योजना 2014.</li>
-</ul>
-<h3>Public finance &amp; planning | सार्वजनिक वित्त व नियोजन</h3>
-<ul>
-<li>Fiscal deficit = total expenditure − (revenue receipts + non-debt capital receipts). Primary deficit = fiscal deficit − interest payments. / राजकोषीय तूट व प्राथमिक तूट.</li>
-<li>Capital expenditure creates assets (roads, bridges); revenue expenditure includes salaries, interest, subsidies. / भांडवली खर्च व महसुली खर्च.</li>
-<li>Planning Commission replaced by NITI Aayog on 1 January 2015. Twelve Five-Year Plans (1951–2017); First Plan focused on agriculture. New Economic Policy 1991. / नीति आयोग 2015; 1991 चे नवीन आर्थिक धोरण.</li>
-<li>GST implemented on 1 July 2017 (101st Amendment). Basic customs duty is not subsumed in GST. / GST 1 जुलै 2017.</li>
-</ul>
-<h3>Maharashtra economy | महाराष्ट्राची अर्थव्यवस्था</h3>
-<ul>
-<li>Cooperative movement: Asia's first cooperative sugar factory at Pravaranagar (1950), led by Vitthalrao Vikhe Patil. / प्रवरानगर सहकारी साखर कारखाना 1950.</li>
-<li>Green Revolution in India associated with Dr M. S. Swaminathan; White Revolution with Dr Verghese Kurien. / हरित क्रांती – स्वामीनाथन; श्वेत क्रांती – कुरियन.</li>
-</ul></div></details>
-
-<details class="topic"><summary><span>5. Current Affairs</span><small>चालू घडामोडी – राष्ट्रीय व महाराष्ट्रातील</small></summary><div class="body">
-<ul>
-<li>Current affairs change quickly. Revise events of roughly the last 12–18 months before the exam, from official sources such as PIB, the Maharashtra government portal and the Economic Survey / Budget. / परीक्षेपूर्वी साधारण 12–18 महिन्यांतील घडामोडी अधिकृत स्रोतांतून उजळणी करा.</li>
-<li>Stable milestones: new Parliament House inaugurated 28 May 2023; Chandrayaan-3 landing 23 August 2023; G20 Summit in New Delhi 9–10 September 2023 (African Union admitted); women's reservation – 106th Amendment (2023). / स्थिर टप्पे: नवीन संसद भवन 2023, चांद्रयान-3 2023, G20 नवी दिल्ली 2023.</li>
-<li>For Maharashtra: government schemes, district renamings, appointments, awards and state budget announcements. Always confirm dates in the latest official release. / महाराष्ट्र: योजना, जिल्ह्यांची नावे, नियुक्त्या, पुरस्कार, अर्थसंकल्प. नवीनतम अधिकृत माहिती तपासा.</li>
-</ul></div></details>
-
-<details class="topic"><summary><span>6. Polity</span><small>राज्यशास्त्र</small></summary><div class="body">
-<h3>Constitution | संविधान</h3>
-<ul>
-<li>Constituent Assembly first met on 9 December 1946; Constitution adopted 26 November 1949; in force 26 January 1950. / संविधान सभेची पहिली बैठक 9 डिसेंबर 1946.</li>
-<li>Preamble amended once, by the 42nd Amendment (1976): Socialist, Secular, Integrity. / उद्देशिका 42 व्या दुरुस्तीने बदलली.</li>
-<li>Article 368: amendment procedure. Basic structure doctrine – Kesavananda Bharati (1973); Minerva Mills (1980). / अनुच्छेद 368; मूलभूत संरचना सिद्धांत.</li>
-</ul>
-<h3>Rights, duties, principles | हक्क, कर्तव्ये, तत्त्वे</h3>
-<ul>
-<li>Fundamental Rights: Part III, Articles 12–35 (from USA). Article 32 called the "heart and soul" by Ambedkar. Writs: Habeas Corpus, Mandamus, Prohibition, Certiorari, Quo Warranto. / मूलभूत हक्क भाग 3; रिट.</li>
-<li>Directive Principles: Part IV, Articles 36–51 (from Ireland). Article 39A (free legal aid) added by 42nd Amendment. / मार्गदर्शक तत्त्वे भाग 4, आयर्लंड.</li>
-<li>Fundamental Duties: Part IV-A, Article 51A (42nd Amendment); 11th duty added by 86th Amendment (2002). / मूलभूत कर्तव्ये.</li>
-</ul>
-<h3>Union &amp; State | केंद्र व राज्य</h3>
-<ul>
-<li>Ordinance: President – Article 123; Governor – Article 213. / अध्यादेश.</li>
-<li>Money Bill – Article 110; Budget – Article 112. No-confidence motion only in Lok Sabha, needs 50 members' support. / धन विधेयक; अविश्वास प्रस्ताव.</li>
-<li>National Emergency – Article 352; Lok Sabha term extendable by up to one year at a time. / राष्ट्रीय आणीबाणी.</li>
-<li>Finance Commission – Article 280; Election Commission – Article 324; CAG – Article 148. / घटनात्मक संस्था.</li>
-<li>Schedules: Seventh – Union/State/Concurrent lists; Eighth – 22 languages; Tenth – anti-defection; Eleventh – Panchayats; Twelfth – Municipalities. / अनुसूच्या.</li>
-<li>Maharashtra: Legislative Assembly 288, Legislative Council 78 (members serve 6 years; one-third retire every two years). 73rd Amendment – Part IX; 74th – Part IX-A. / महाराष्ट्र विधानमंडळ.</li>
-<li>RTI Act, 2005. / माहिती अधिकार अधिनियम 2005.</li>
-</ul></div></details>
-
-<details class="topic"><summary><span>7. General Science</span><small>सामान्य विज्ञान – भौतिकशास्त्र, रसायनशास्त्र, प्राणिशास्त्र, वनस्पतिशास्त्र, आरोग्यशास्त्र</small></summary><div class="body">
-<ul>
-<li>Physics: SI unit of current – ampere; voltage – volt; resistance – ohm; power – watt. Speed of sound: solid &gt; liquid &gt; gas; none in vacuum. Light year measures distance. / ध्वनीचा वेग; प्रकाशवर्ष हे अंतराचे एकक.</li>
-<li>Chemistry: water H2O; blood pH about 7.4 (slightly alkaline). Acids turn blue litmus red; bases turn red litmus blue. / पाणी; रक्ताचा pH.</li>
-<li>Biology: liver is the largest gland; haemoglobin gives blood its red colour; photosynthesis makes food in plants; Lactobacillus curdles milk. / यकृत; हिमोग्लोबिन; प्रकाशसंश्लेषण.</li>
-<li>Vitamins: A – night blindness; B1 – beriberi; C – scurvy; D – rickets. / जीवनसत्त्वे व अभावजन्य रोग.</li>
-<li>Hygiene: balanced diet, safe drinking water, vaccination, sanitation. / आरोग्य: संतुलित आहार, शुद्ध पाणी, लसीकरण.</li>
-</ul></div></details>
-
-<details class="topic"><summary><span>8. Arithmetic</span><small>अंकगणित</small></summary><div class="body">
-<ul>
-<li>Successive change of +a% and −b%: net = a − b + (a×(−b))/100. +20% then −20% gives −4%. / सलग टक्केवारी बदल.</li>
-<li>Product of two numbers = HCF × LCM. / दोन संख्यांचा गुणाकार = मसावि × लसावि.</li>
-<li>Compound interest: A = P(1 + r/100)ⁿ. / चक्रवाढ व्याज.</li>
-<li>Work: if A does work in x days, one-day work = 1/x. Inverse proportion: M1D1 = M2D2. / काळ–काम.</li>
-<li>Speed: km/h × 5/18 = m/s. Train crossing a bridge covers train length + bridge length. Boats: upstream = b − s, downstream = b + s. / वेग, ट्रेन, नाव.</li>
-<li>Average: new average change × new count gives the added value. / सरासरी.</li>
-<li>Mixtures: keep track of the quantity that does not change (e.g., milk when only water is added). / मिश्रण.</li>
-</ul></div></details>
-
-<details class="topic"><summary><span>9. Intelligence Test</span><small>बुद्धिमत्ता चाचणी</small></summary><div class="body">
-<ul>
-<li>Series: look for differences, ratios, squares/cubes, or letter gaps. / मालिका: फरक, गुणोत्तर, वर्ग/घन तपासा.</li>
-<li>Coding: use letter positions A=1 … Z=26 and reverse positions (A=26). / सांकेतिक भाषा: अक्षरांची स्थाने.</li>
-<li>Blood relations: draw a family tree; note gender. / रक्तसंबंध: वंशवृक्ष काढा.</li>
-<li>Ranking: total = (rank from top) + (rank from bottom) − 1. / रांगेतील स्थान.</li>
-<li>Direction: sketch the path; opposite moves cancel. / दिशा: मार्ग आखा.</li>
-<li>Syllogism: use Venn diagrams; "all A are B, all B are C" ⇒ all A are C and some C are A. / विधाने–निष्कर्ष: व्हेन आकृत्या.</li>
-<li>Clock: angle = |30H − 5.5M|. Calendar: odd days; leap year has 366 days. / घड्याळ व दिनदर्शिका.</li>
-</ul></div></details>
-
+<details class="topic" data-topic="history"><summary><span>1. History</span><small lang="mr">इतिहास – आधुनिक भारत, महाराष्ट्राच्या विशेष संदर्भासह</small></summary><div class="body"><ul class="toc"><li><a href="./notes/history.html#s1">Social Reformers of Maharashtra <span class="mr" lang="mr">· महाराष्ट्रातील समाजसुधारक</span></a></li><li><a href="./notes/history.html#s2">1857 Revolt &amp; Peasant/Tribal Uprisings <span class="mr" lang="mr">· १८५७ चा उठाव व शेतकरी–आदिवासी उठाव</span></a></li><li><a href="./notes/history.html#s3">Indian National Movement (1885–1947) <span class="mr" lang="mr">· भारतीय राष्ट्रीय चळवळ</span></a></li><li><a href="./notes/history.html#s4">British Administration &amp; Acts <span class="mr" lang="mr">· ब्रिटिश प्रशासन व कायदे</span></a></li><li><a href="./notes/history.html#s5">Revolutionaries, Organisations &amp; Press <span class="mr" lang="mr">· क्रांतिकारक, संघटना व वृत्तपत्रे</span></a></li><li><a href="./notes/history.html#s6">Samyukta Maharashtra Movement <span class="mr" lang="mr">· संयुक्त महाराष्ट्र चळवळ</span></a></li></ul><div class="row"><a class="btn" href="./notes/history.html">Read notes · नोट्स वाचा</a><a class="btn sec" href="./practice.html?topic=history">Practice · सराव</a></div></div></details>
+<details class="topic" data-topic="geography"><summary><span>2. Geography</span><small lang="mr">भूगोल – महाराष्ट्राच्या विशेष अभ्यासासह</small></summary><div class="body"><ul class="toc"><li><a href="./notes/geography.html#s1">MH Physiography &amp; Rivers <span class="mr" lang="mr">· महाराष्ट्राची प्राकृतिक रचना व नद्या</span></a></li><li><a href="./notes/geography.html#s2">MH Districts, Soils, Climate &amp; Crops <span class="mr" lang="mr">· जिल्हे, मृदा, हवामान व पिके</span></a></li><li><a href="./notes/geography.html#s3">MH Minerals, Industries, Transport &amp; Protected Areas <span class="mr" lang="mr">· खनिजे, उद्योग, वाहतूक व संरक्षित क्षेत्रे</span></a></li><li><a href="./notes/geography.html#s4">Earth, Indian Physiography &amp; Drainage <span class="mr" lang="mr">· पृथ्वी, भारताची प्राकृतिक रचना व नदीप्रणाली</span></a></li><li><a href="./notes/geography.html#s5">Indian Climate, Vegetation, Agriculture &amp; Environment <span class="mr" lang="mr">· हवामान, वनस्पती, शेती व पर्यावरण</span></a></li><li><a href="./notes/geography.html#s6">Population, Census &amp; Settlements <span class="mr" lang="mr">· लोकसंख्या, जनगणना व वसाहती</span></a></li></ul><div class="row"><a class="btn" href="./notes/geography.html">Read notes · नोट्स वाचा</a><a class="btn sec" href="./practice.html?topic=geography">Practice · सराव</a></div></div></details>
+<details class="topic" data-topic="polity"><summary><span>3. Polity &amp; Governance</span><small lang="mr">राज्यशास्त्र व प्रशासन</small></summary><div class="body"><ul class="toc"><li><a href="./notes/polity.html#s1">Constitutional Framework &amp; Amendments <span class="mr" lang="mr">· संविधानाची चौकट व घटनादुरुस्त्या</span></a></li><li><a href="./notes/polity.html#s2">Fundamental Rights, DPSP &amp; Duties <span class="mr" lang="mr">· मूलभूत हक्क, मार्गदर्शक तत्त्वे व कर्तव्ये</span></a></li><li><a href="./notes/polity.html#s3">Union Executive &amp; Parliament <span class="mr" lang="mr">· केंद्रीय कार्यकारी मंडळ व संसद</span></a></li><li><a href="./notes/polity.html#s4">State Executive &amp; Legislature <span class="mr" lang="mr">· राज्य कार्यकारी मंडळ व विधिमंडळ</span></a></li><li><a href="./notes/polity.html#s5">Judiciary &amp; Centre-State Relations <span class="mr" lang="mr">· न्यायव्यवस्था व केंद्र–राज्य संबंध</span></a></li><li><a href="./notes/polity.html#s6">Panchayati Raj, Constitutional Bodies &amp; RTI <span class="mr" lang="mr">· पंचायत राज, घटनात्मक संस्था व माहिती अधिकार</span></a></li></ul><div class="row"><a class="btn" href="./notes/polity.html">Read notes · नोट्स वाचा</a><a class="btn sec" href="./practice.html?topic=polity">Practice · सराव</a></div></div></details>
+<details class="topic" data-topic="economy"><summary><span>4. Indian &amp; Maharashtra Economy</span><small lang="mr">भारतीय व महाराष्ट्राची अर्थव्यवस्था</small></summary><div class="body"><ul class="toc"><li><a href="./notes/economy.html#s1">National Income, Growth &amp; Planning <span class="mr" lang="mr">· राष्ट्रीय उत्पन्न, वृद्धी व नियोजन</span></a></li><li><a href="./notes/economy.html#s2">Poverty, Unemployment &amp; HDI <span class="mr" lang="mr">· दारिद्र्य, बेरोजगारी व मानव विकास</span></a></li><li><a href="./notes/economy.html#s3">Public Finance, Budget &amp; GST <span class="mr" lang="mr">· सार्वजनिक वित्त, अर्थसंकल्प व जीएसटी</span></a></li><li><a href="./notes/economy.html#s4">Money, Banking, RBI &amp; Inflation <span class="mr" lang="mr">· पैसा, बँकिंग, रिझर्व्ह बँक व महागाई</span></a></li><li><a href="./notes/economy.html#s5">External Sector, BoP &amp; International Organisations <span class="mr" lang="mr">· विदेश व्यापार, व्यवहारतोल व आंतरराष्ट्रीय संस्था</span></a></li><li><a href="./notes/economy.html#s6">Agriculture, Industry, Infrastructure &amp; Maharashtra Economy <span class="mr" lang="mr">· शेती, उद्योग, पायाभूत सुविधा व महाराष्ट्राची अर्थव्यवस्था</span></a></li></ul><div class="row"><a class="btn" href="./notes/economy.html">Read notes · नोट्स वाचा</a><a class="btn sec" href="./practice.html?topic=economy">Practice · सराव</a></div></div></details>
+<details class="topic" data-topic="science"><summary><span>5. General Science</span><small lang="mr">सामान्य विज्ञान</small></summary><div class="body"><ul class="toc"><li><a href="./notes/science.html#s1">Physics (Light, Sound, Electricity, Mechanics) <span class="mr" lang="mr">· भौतिकशास्त्र</span></a></li><li><a href="./notes/science.html#s2">Chemistry (Atomic, Acids/Bases, Metals, Organic) <span class="mr" lang="mr">· रसायनशास्त्र</span></a></li><li><a href="./notes/science.html#s3">Human Biology, Nutrition &amp; Diseases <span class="mr" lang="mr">· मानवी जीवशास्त्र, पोषण व रोग</span></a></li><li><a href="./notes/science.html#s4">Botany, Zoology &amp; Classification <span class="mr" lang="mr">· वनस्पतिशास्त्र, प्राणिशास्त्र व वर्गीकरण</span></a></li><li><a href="./notes/science.html#s5">Hygiene, Environment, Everyday Science &amp; Space Tech <span class="mr" lang="mr">· स्वच्छता, पर्यावरण, दैनंदिन विज्ञान व अवकाश तंत्रज्ञान</span></a></li></ul><div class="row"><a class="btn" href="./notes/science.html">Read notes · नोट्स वाचा</a><a class="btn sec" href="./practice.html?topic=science">Practice · सराव</a></div></div></details>
+<details class="topic" data-topic="current-affairs"><summary><span>6. Current Affairs</span><small lang="mr">चालू घडामोडी – जागतिक, भारत व महाराष्ट्र</small></summary><div class="body"><ul class="toc"><li><a href="./notes/current-affairs.html#s1">Maharashtra Current Affairs <span class="mr" lang="mr">· महाराष्ट्रातील चालू घडामोडी</span></a></li><li><a href="./notes/current-affairs.html#s2">National Current Affairs <span class="mr" lang="mr">· राष्ट्रीय चालू घडामोडी</span></a></li><li><a href="./notes/current-affairs.html#s3">National &amp; MH Schemes/Policies <span class="mr" lang="mr">· राष्ट्रीय व राज्य योजना</span></a></li><li><a href="./notes/current-affairs.html#s4">Awards, Honours, Books &amp; Important Days <span class="mr" lang="mr">· पुरस्कार, सन्मान, पुस्तके व महत्त्वाचे दिवस</span></a></li><li><a href="./notes/current-affairs.html#s5">Sports &amp; Games <span class="mr" lang="mr">· क्रीडा</span></a></li><li><a href="./notes/current-affairs.html#s6">International Summits, Defence &amp; Space <span class="mr" lang="mr">· आंतरराष्ट्रीय परिषदा, संरक्षण व अवकाश</span></a></li><li><a href="./notes/current-affairs.html#s7">Month-by-Month Recap &amp; One-Page List (2026) <span class="mr" lang="mr">· महिनानिहाय आढावा व एकपानी यादी</span></a></li></ul><div class="row"><a class="btn" href="./notes/current-affairs.html">Read notes · नोट्स वाचा</a><a class="btn sec" href="./practice.html?topic=current-affairs">Practice · सराव</a></div></div></details>
+<details class="topic" data-topic="arithmetic"><summary><span>7. Arithmetic &amp; Quantitative Aptitude</span><small lang="mr">अंकगणित</small></summary><div class="body"><ul class="toc"><li><a href="./notes/arithmetic.html#s1">Number System, LCM/HCF &amp; Simplification <span class="mr" lang="mr">· संख्या, ल.सा.वि./म.सा.वि. व सरलीकरण</span></a></li><li><a href="./notes/arithmetic.html#s2">Percentage, Profit-Loss &amp; Discount <span class="mr" lang="mr">· टक्केवारी, नफा–तोटा व सूट</span></a></li><li><a href="./notes/arithmetic.html#s3">Ratio, Average, Ages, Partnership &amp; Mixtures <span class="mr" lang="mr">· गुणोत्तर, सरासरी, वय, भागीदारी व मिश्रण</span></a></li><li><a href="./notes/arithmetic.html#s4">Time-Work, Pipes &amp; Time-Speed-Distance <span class="mr" lang="mr">· काळ–काम, नळ व काळ–वेग–अंतर</span></a></li><li><a href="./notes/arithmetic.html#s5">Simple &amp; Compound Interest <span class="mr" lang="mr">· सरळव्याज व चक्रवाढ व्याज</span></a></li><li><a href="./notes/arithmetic.html#s6">Mensuration, P&amp;C, Probability &amp; Data Interpretation <span class="mr" lang="mr">· क्षेत्रफळ, क्रमचय–संचय, संभाव्यता व माहिती विश्लेषण</span></a></li></ul><div class="row"><a class="btn" href="./notes/arithmetic.html">Read notes · नोट्स वाचा</a><a class="btn sec" href="./practice.html?topic=arithmetic">Practice · सराव</a></div></div></details>
+<details class="topic" data-topic="reasoning"><summary><span>8. Logical Reasoning (Intelligence Test)</span><small lang="mr">बुद्धिमत्ता चाचणी</small></summary><div class="body"><ul class="toc"><li><a href="./notes/reasoning.html#s1">Series, Analogy &amp; Odd One Out <span class="mr" lang="mr">· मालिका, सादृश्य व गटात न बसणारा</span></a></li><li><a href="./notes/reasoning.html#s2">Coding-Decoding &amp; Blood Relations <span class="mr" lang="mr">· सांकेतिक भाषा व नातेसंबंध</span></a></li><li><a href="./notes/reasoning.html#s3">Direction, Ranking, Seating &amp; Puzzles <span class="mr" lang="mr">· दिशा, क्रम, बैठक व्यवस्था व कोडी</span></a></li><li><a href="./notes/reasoning.html#s4">Syllogism, Venn &amp; Statements <span class="mr" lang="mr">· विधाने, व्हेन आकृती व निष्कर्ष</span></a></li><li><a href="./notes/reasoning.html#s5">Clocks, Calendar &amp; Non-Verbal <span class="mr" lang="mr">· घड्याळ, दिनदर्शिका व अशाब्दिक</span></a></li></ul><div class="row"><a class="btn" href="./notes/reasoning.html">Read notes · नोट्स वाचा</a><a class="btn sec" href="./practice.html?topic=reasoning">Practice · सराव</a></div></div></details>
 <footer><span lang="en">Independent practice material. Not affiliated with or endorsed by MPSC or the Government of Maharashtra. MPSC is named only to identify the exam.</span><br><span lang="mr">हे स्वतंत्र सराव साहित्य आहे. MPSC किंवा महाराष्ट्र शासनाशी याचा कोणताही संबंध किंवा मान्यता नाही.</span></footer>
 </main>
 <script id="theme-toggle-script">(function(){
@@ -239,6 +182,25 @@ b.addEventListener('click',function(){var t=root.getAttribute('data-theme')==='d
 window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key===null)apply(e.newValue)});
 window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
 })();</script>
-
+<script>
+(function(){
+  var q=document.getElementById('q'), info=document.getElementById('qinfo');
+  var tops=[].slice.call(document.querySelectorAll('details.topic[data-topic]'));
+  function norm(s){return s.toLowerCase().replace(/\s+/g,' ');}
+  q.addEventListener('input',function(){
+    var v=norm(q.value.trim());
+    if(!v){tops.forEach(function(d){d.hidden=false;d.open=false;[].forEach.call(d.querySelectorAll('.toc li'),function(li){li.hidden=false;});});info.hidden=true;return;}
+    var n=0;
+    tops.forEach(function(d){
+      var headHit=norm(d.querySelector('summary').textContent).indexOf(v)>-1;
+      var any=headHit;
+      [].forEach.call(d.querySelectorAll('.toc li'),function(li){var hit=headHit||norm(li.textContent).indexOf(v)>-1;li.hidden=!hit;if(hit)any=true;});
+      d.hidden=!any;d.open=any;if(any)n++;
+    });
+    var p=document.getElementById('pattern');p.hidden=norm(p.textContent).indexOf(v)<0;
+    info.hidden=false;info.textContent=n?n+' topic(s) match':'No match · सापडले नाही';
+  });
+})();
+</script>
 </body>
 </html>

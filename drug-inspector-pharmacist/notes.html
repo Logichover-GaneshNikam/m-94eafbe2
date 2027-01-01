@@ -5,18 +5,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<title>अभ्यास नोट्स · Drug Inspector & Pharmacist</title>
+<title>अभ्यास नोट्स · Study Notes · Drug Inspector & Pharmacist</title>
 <script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
 <style>
-:root{--bg:#f4f6fb;--card:#fff;--tx:#1b2333;--mut:#5b6478;--bd:#dde2ec;--pri:#1f4fd1;--pri2:#e8eeff;--ok:#157a3a;--okbg:#e6f6ec;--bad:#b42318;--badbg:#fdecea;--chip:#eef1f7;--sh:0 1px 3px rgba(20,30,60,.08);color-scheme:light}
-:root[data-theme="dark"]{--bg:#0f1420;--card:#182032;--tx:#e7ebf5;--mut:#b0bad0;--bd:#3b4863;--pri:#8aafff;--pri2:#22304f;--ok:#6ee7a0;--okbg:#123524;--bad:#ff9b9b;--badbg:#431e25;--chip:#222c42;--sh:none;color-scheme:dark}
+:root{--bg:#f4f6fb;--card:#fff;--tx:#1b2333;--mut:#5b6478;--bd:#dde2ec;--pri:#1f4fd1;--pri2:#e8eeff;--ok:#157a3a;--okbg:#e6f6ec;--bad:#b42318;--badbg:#fdecea;--warn:#8a5a00;--warnbg:#fff4dc;--chip:#eef1f7;--sh:0 1px 3px rgba(20,30,60,.08);color-scheme:light}
+:root[data-theme="dark"]{--bg:#0f1420;--card:#182032;--tx:#e7ebf5;--mut:#b0bad0;--bd:#3b4863;--pri:#8aafff;--pri2:#22304f;--ok:#6ee7a0;--okbg:#123524;--bad:#ff9b9b;--badbg:#431e25;--warn:#ffd27a;--warnbg:#3a2e12;--chip:#222c42;--sh:none;color-scheme:dark}
 *{box-sizing:border-box}
 html,body{margin:0;padding:0;overflow-x:hidden}
-body{background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;line-height:1.55;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;line-height:1.6;-webkit-text-size-adjust:100%}
 a{color:var(--pri);overflow-wrap:anywhere}
-button,select,input{font:inherit;color:inherit}
+button,input{font:inherit;color:inherit}
 button{cursor:pointer;touch-action:manipulation}
-.wrap{max-width:760px;margin:0 auto;padding:14px 14px 36px}
+.wrap{max-width:780px;margin:0 auto;padding:12px 12px 40px}
 .topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
 .back{display:inline-flex;align-items:center;min-height:44px;padding:4px 12px;border-radius:10px;background:var(--pri2);color:var(--pri);text-decoration:none;font-weight:600;font-size:.92rem}
 #themeToggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:44px;min-width:84px;padding:5px 12px;border:1px solid #c8d0df;border-radius:999px;background:#fff;color:#1b2333;font-size:14px;font-weight:600;line-height:1.2;white-space:nowrap;-webkit-tap-highlight-color:transparent}
@@ -25,209 +25,91 @@ button{cursor:pointer;touch-action:manipulation}
 :root[data-theme="dark"] #themeToggle .to-light{display:inline}
 :root[data-theme="dark"] #themeToggle .to-dark{display:none}
 :root[data-theme="dark"] #themeToggle{background:#222c42;color:#e7ebf5;border-color:#53617e}
-h1{font-size:1.4rem;line-height:1.3;margin:6px 0 4px}
-h2{font-size:1.15rem;margin:0 0 4px}
-.sub{color:var(--mut);margin:0 0 14px;font-size:.96rem}
-.card,.panel{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px;box-shadow:var(--sh);margin:0 0 14px}
-.cards{display:grid;gap:14px}
-a.card{display:block;color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
-a.card:hover,a.card:focus-visible{border-color:var(--pri);outline:none}
-.badge{display:inline-block;background:var(--pri2);color:var(--pri);font-weight:600;font-size:.8rem;border-radius:999px;padding:3px 10px;margin-bottom:8px}
-.mr{color:var(--mut);font-size:.95rem;margin:0 0 8px}
-ul{margin:0 0 12px;padding-left:20px}
+h1{font-size:1.35rem;line-height:1.3;margin:6px 0 2px}
+.sub{color:var(--mut);margin:0 0 12px;font-size:.95rem}
+.mr{color:var(--mut)}
+.panel{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px 14px;box-shadow:var(--sh);margin:0 0 12px}
+.searchbox{position:sticky;top:0;z-index:10;background:var(--bg);padding:6px 0 8px}
+.searchbox input{width:100%;min-height:46px;border:1px solid var(--bd);border-radius:12px;background:var(--card);padding:8px 12px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;border:1px solid var(--bd);border-radius:10px;background:var(--card);padding:4px 12px;font-weight:600;font-size:.9rem}
+.tlist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.tlist a{display:block;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px 14px;color:inherit;text-decoration:none;box-shadow:var(--sh)}
+.tlist a:hover,.tlist a:focus-visible{border-color:var(--pri);outline:none}
+.tlist .t{font-weight:700;font-size:1.02rem}
+.tlist .m{color:var(--mut);font-size:.92rem}
+.tlist .s{color:var(--mut);font-size:.84rem;margin-top:2px}
+.hits{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:6px}
+.hits a{display:block;background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:8px 12px;text-decoration:none;color:inherit}
+.hits .m{display:block;color:var(--mut);font-size:.82rem}
+details.topic{border:1px solid var(--bd);border-radius:14px;background:var(--card);margin:0 0 10px;padding:0 12px;box-shadow:var(--sh)}
+details.topic>summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-weight:700;font-size:1.02rem;padding:6px 0}
+details.sub{border:1px solid var(--bd);border-radius:10px;background:var(--bg);margin:0 0 8px;padding:0 10px}
+details.sub>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+h3{font-size:1rem;margin:14px 0 4px;color:var(--pri)}
+h4{font-size:.96rem;margin:10px 0 4px}
+p{margin:4px 0 8px}
+ul,ol{margin:0 0 10px;padding-left:20px}
 li{margin:3px 0}
-.open{display:inline-flex;align-items:center;background:var(--pri);color:#fff;font-weight:600;border-radius:10px;padding:10px 16px;min-height:44px}
-:root[data-theme="dark"] .open{color:#0f1420}
-table{border-collapse:collapse;width:100%;font-size:.94rem}
-th,td{border-bottom:1px solid var(--bd);padding:9px 6px;text-align:left;vertical-align:top}
-th{color:var(--mut);font-weight:600;font-size:.85rem}
-.note-sm{font-size:.88rem;color:var(--mut)}
-footer{color:var(--mut);font-size:.86rem;margin-top:22px;text-align:center}
-.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 8px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
-.chip{flex:none;border:1px solid var(--bd);background:var(--card);border-radius:999px;padding:8px 14px;min-height:44px;font-weight:600;font-size:.92rem;white-space:nowrap}
-.chip[aria-pressed=true]{background:var(--pri);border-color:var(--pri);color:#fff}
-:root[data-theme="dark"] .chip[aria-pressed=true]{color:#0f1420}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border:1px solid var(--bd);border-radius:10px;background:var(--card);padding:6px 14px;font-weight:600}
-.btn.pri{background:var(--pri);border-color:var(--pri);color:#fff}
-:root[data-theme="dark"] .btn.pri{color:#0f1420}
-.btn:disabled{opacity:.45;cursor:default}
-.sticky{position:sticky;top:0;z-index:20;background:var(--bg);padding:6px 0;border-bottom:1px solid var(--bd);margin:0 0 10px}
-.scorebar{display:flex;flex-wrap:wrap;gap:6px 14px;font-weight:600;font-size:.95rem;padding:4px 0}
-.q{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;margin:0 0 12px}
-.q .meta{font-size:.8rem;color:var(--mut);font-weight:600;margin-bottom:4px}
-.qt{font-weight:600;margin:0}
-.qt .en,.opt .en,.expl .en{display:block;color:var(--mut);font-weight:400;font-size:.93rem}
-.opts{display:grid;gap:8px;margin-top:10px}
-.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;min-height:44px;border:1px solid var(--bd);border-radius:10px;background:var(--chip);padding:9px 10px}
-.opt .k{flex:none;width:28px;height:28px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:var(--card);border:1px solid var(--bd);font-weight:700;font-size:.85rem}
-.opt.sel{border-color:var(--pri);box-shadow:inset 0 0 0 1px var(--pri)}
-.opt.correct{background:var(--okbg);border-color:var(--ok)}
-.opt.wrong{background:var(--badbg);border-color:var(--bad)}
-.opt:disabled{cursor:default}
-.qact{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
-.expl{margin-top:10px;border-left:4px solid var(--pri);background:var(--pri2);border-radius:8px;padding:8px 10px;font-size:.94rem}
-.tag{font-weight:700}
+.tw{overflow-x:auto;margin:6px 0 10px;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{border:1px solid var(--bd);padding:6px 7px;text-align:left;vertical-align:top}
+th{background:var(--chip);font-weight:600}
+mark{background:#fff1a8;color:#1b2333;padding:0 2px;border-radius:3px}
+:root[data-theme="dark"] mark{background:#6b5a12;color:#fff}
+.callout{border-left:4px solid var(--pri);background:var(--pri2);border-radius:8px;padding:8px 10px;margin:8px 0 10px;font-size:.94rem}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p:last-child,.callout ul:last-child{margin-bottom:0}
+.co-trap{border-left-color:var(--bad);background:var(--badbg)}
+.co-mnem{border-left-color:var(--warn);background:var(--warnbg)}
+.co-key{border-left-color:var(--ok);background:var(--okbg)}
+.prac{display:inline-flex;align-items:center;min-height:44px;background:var(--pri);color:#fff;font-weight:600;border-radius:10px;padding:8px 14px;text-decoration:none;margin:4px 0 10px}
+:root[data-theme="dark"] .prac{color:#0f1420}
+.nav{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:12px}
+.nav a{display:inline-flex;align-items:center;min-height:44px;padding:6px 12px;border:1px solid var(--bd);border-radius:10px;background:var(--card);text-decoration:none;font-weight:600}
+.note-sm{font-size:.86rem;color:var(--mut)}
 .hidden{display:none!important}
-.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-select{min-height:44px;border:1px solid var(--bd);border-radius:10px;background:var(--card);padding:6px 10px;max-width:100%}
-.timer{display:inline-flex;align-items:center;gap:8px;font-variant-numeric:tabular-nums}
-.timer .t{font-weight:700;font-size:1.1rem;min-width:64px}
-.result{border:2px solid var(--pri)}
-.big{font-size:1.6rem;font-weight:800;margin:4px 0}
-details{border:1px solid var(--bd);border-radius:12px;background:var(--card);margin:0 0 10px;padding:4px 12px}
-summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700}
-details h3{font-size:1rem;margin:12px 0 4px;color:var(--pri)}
-details p{margin:4px 0 8px}
-.yr{font-weight:700}
-.na{color:var(--mut)}
-.pill{display:inline-block;border-radius:999px;padding:1px 8px;font-size:.78rem;font-weight:700;background:var(--pri2);color:var(--pri)}
-@media print{#themeToggle{display:none!important}}
-
-.neg{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;font-size:.92rem}
-.neg input{width:20px;height:20px}
-.sec{margin:16px 0 8px;font-weight:700;color:var(--pri)}
+footer{color:var(--mut);font-size:.84rem;margin-top:22px;text-align:center}
+@media print{#themeToggle,.searchbox,.tools{display:none!important}}
 </style>
+<link rel="stylesheet" href="../assets/exam-site.css">
+<link rel="icon" href="data:,">
 </head>
-<body>
+<body class="es" data-es-page="notes">
+<!-- es:chrome start -->
+<div class="es-top"><div class="es-bar">
+<a class="es-brand" href="index.html"><span class="es-mark" aria-hidden="true">DI</span><span class="es-brand-text"><span class="es-title">Drug Inspector &amp; Pharmacist 2027 Prep</span><span class="es-sub" lang="mr">औषध निरीक्षक व औषध निर्माण अधिकारी</span></span></a>
+<div class="es-actions"><a class="es-all" href="../all-exams/index.html">All Exams</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark">Dark</span><span class="to-light">Light</span></button></div>
+</div></div>
+<nav class="es-tabs" aria-label="Site sections"><div class="es-tabs-in"><a href="index.html">Home</a><a href="practice.html">Practice</a><a href="model-papers.html">Model Papers</a><a href="pyq.html">Previous Papers</a><a href="notes.html" aria-current="page">Notes</a><a href="planner.html">Planner</a></div></nav>
+<nav class="es-crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">Notes</span></nav>
+<!-- es:chrome end -->
+<div class="sample-strip"><div class="sample-strip-in"><strong>500 sample questions</strong><span>Full bank: 7,010 questions</span><span lang="mr">५०० नमुना प्रश्न उपलब्ध</span></div></div>
 <main class="wrap">
-<div class="topbar"><a class="back" href="./index.html">← मुख्य पान · Home</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark"><span aria-hidden="true">🌙</span> Dark</span><span class="to-light"><span aria-hidden="true">☀️</span> Light</span></button></div>
+<div class="topbar"><a class="back" href="./index.html">← मुख्य पान · Home</a></div>
 <h1>अभ्यास नोट्स · Study Notes</h1>
-<p class="sub">कायदे व औषधनिर्माण विषयांची थोडक्यात नोट्स · Short notes for Drug Inspector and Pharmacist exams. Technical notes are in English. General section is bilingual.</p>
-
-<details open>
-<summary>1. Drugs and Cosmetics Act, 1940</summary>
-<h3>Scope and definitions</h3>
-<p>The Drugs and Cosmetics Act, 1940 regulates import, manufacture, sale and distribution of drugs and cosmetics. The Drugs Rules, 1945 give the detailed licensing procedure and schedules.</p>
-<p><b>Drug — Section 3(b):</b> medicines for internal or external use in diagnosis, treatment, mitigation or prevention of disease, and substances intended to affect the structure or function of the body. It includes medical devices and some components.<br>
-<b>Cosmetic — Section 3(aaa):</b> an article intended to be rubbed, poured, sprinkled, sprayed, introduced into, or otherwise applied to the human body for cleansing, beautifying, promoting attractiveness or altering appearance.</p>
-<h3>Statutory bodies</h3>
-<p><b>DTAB — Section 5:</b> Drugs Technical Advisory Board advises the Central and State Governments on technical matters.<br>
-<b>DCC — Section 7:</b> Drugs Consultative Committee advises the governments and DTAB and helps secure uniform administration of the Act.<br>
-CDSCO is headed by the Drugs Controller General (India). New drugs and clinical trials are regulated under the New Drugs and Clinical Trials Rules, 2019.</p>
-<h3>Quality terms</h3>
-<p><b>Standard quality — Section 16.</b><br>
-<b>Misbranded — Section 17:</b> label missing, false or misleading, or the drug coloured/coated to conceal damage.<br>
-<b>Adulterated — Section 17A:</b> filthy, putrid or decomposed substance; harmful or toxic substance; or strength/quality below what is claimed.<br>
-<b>Spurious — Section 17B:</b> sold under a name belonging to another drug, an imitation likely to deceive, or labelled as the product of a manufacturer who did not make it.<br>
-Cosmetics: misbranded 17C, adulterated 17D, spurious 17E.</p>
-<h3>Control provisions</h3>
-<p><b>Section 18:</b> prohibits manufacture, sale or distribution of drugs and cosmetics that are not of standard quality, or that are misbranded, adulterated or spurious, and prohibits sale without the required licence.<br>
-<b>Section 18A:</b> disclosure of the name of the manufacturer or supplier.<br>
-<b>Section 18B:</b> maintenance of records.<br>
-<b>Chapter III:</b> import. <b>Chapter IV:</b> manufacture, sale and distribution. <b>Chapter IVA:</b> Ayurvedic, Siddha and Unani drugs.<br>
-<b>Section 27:</b> penalties relating to adulterated and spurious drugs.</p>
-<h3>Analysts and Inspectors</h3>
-<p><b>Government Analyst — Section 20.</b> Report of analysis is dealt with in <b>Section 25</b> and is given in <b>Form 13</b>.<br>
-<b>Inspector — Section 21</b> (appointment), <b>Section 22</b> (powers), <b>Section 23</b> (procedure for samples).<br>
-An Inspector inspects licensed premises, takes samples for test, and pays the fair price of the sample if it is demanded. The sample is divided into portions: one is sent to the Government Analyst and one is offered to the person from whom it was taken. The memorandum to the Government Analyst is <b>Form 18</b>. A person from whom a sample is taken may ask that the sample be tested by the Central Drugs Laboratory, Kolkata.</p>
+<p class="sub">औषध निरीक्षक व औषध निर्माण अधिकारी · Drug Inspector &amp; Pharmacist — विषय निवडा · Choose a topic. Technical notes are in English; Marathi, English, GK and reasoning notes are bilingual.</p>
+<div class="searchbox"><input type="search" id="q" placeholder="विषय किंवा शीर्षक शोधा · Search topics and headings" aria-label="Search notes"><div id="status" class="note-sm" aria-live="polite"></div></div>
+<ul class="hits hidden" id="hits"></ul>
+<ul class="tlist" id="tlist">
+<li><a href="./notes/jurisprudence-drug-laws.html"><span class="t">1. Jurisprudence &amp; Drug Laws</span><br><span class="m" lang="mr">औषध कायदे व न्यायशास्त्र</span><div class="s">1. Drugs and Cosmetics Act, 1940 — Act and definitions · 2. Quality terms, prohibitions and penalties (Chapter IV) · 3. Government Analysts and Drug Inspectors · 4. Schedules to the Drugs Rules, 1945 · 5. Allied Acts and rules in the syllabus · 6. Manufacture, ASU drugs and miscellaneous provisions</div></a></li>
+<li><a href="./notes/pharmaceutics-gmp-hosp.html"><span class="t">2. Pharmaceutics, GMP, QC &amp; Hospital Pharmacy</span><br><span class="m" lang="mr">औषधनिर्माण, GMP, QC व रुग्णालय फार्मसी</span><div class="s">1. Preformulation, dosage forms and routes · 2. Sterile products, parenteral manufacture and novel drug delivery · 3. GMP (Schedule M), validation, stability and quality assurance · 4. Biopharmaceutics and pharmacokinetics · 5. Hospital, clinical, community and dispensing pharmacy</div></a></li>
+<li><a href="./notes/pharmacology-toxicology.html"><span class="t">3. Pharmacology, Physiology &amp; Toxicology</span><br><span class="m" lang="mr">औषधगुणधर्म, शरीरक्रिया व विषशास्त्र</span><div class="s">1. Physiology — blood, coagulation, blood groups and blood banks · 2. Pathophysiology and immunology — STD, AIDS, hypersensitivity, hepatitis · 3. General pharmacology · 4. Systemic pharmacology · 5. Toxicology — poisons, antidotes and toxicity testing</div></a></li>
+<li><a href="./notes/pharmaceutical-chemistry.html"><span class="t">4. Pharmaceutical Chemistry, Analysis &amp; Pharmacopoeia</span><br><span class="m" lang="mr">औषध रसायनशास्त्र, विश्लेषण व फार्माकोपिया</span><div class="s">1. Analytical instrumentation · 2. Pharmacopoeia, limit tests and assays · 3. Organic and medicinal chemistry · 4. Biochemistry</div></a></li>
+<li><a href="./notes/microbiology-pharmacognosy.html"><span class="t">5. Microbiology, Biotechnology &amp; Pharmacognosy</span><br><span class="m" lang="mr">सूक्ष्मजीवशास्त्र, जैवतंत्रज्ञान व औषधी वनस्पतीशास्त्र</span><div class="s">1. Sterilisation, disinfection, pyrogens and microbial testing · 2. Vaccines, sera, immunology products and biotechnology · 3. Pharmacognosy — crude drugs, alkaloids, glycosides and herbal standards</div></a></li>
+<li><a href="./notes/non-technical.html"><span class="t">6. Non-Technical: Marathi, English, GK &amp; Reasoning</span><br><span class="m" lang="mr">मराठी, इंग्रजी, सामान्य ज्ञान व बुद्धिमत्ता</span><div class="s">1. मराठी व्याकरण व शब्दसंग्रह · Marathi grammar and vocabulary · 2. English grammar and vocabulary · 3. महाराष्ट्र व सामान्य ज्ञान · Maharashtra and general knowledge · 4. बुद्धिमत्ता चाचणी व अंकगणित · Intelligence test and aptitude · 5. अधिक सराव · More practice notes</div></a></li>
+</ul>
+<details class="topic" style="margin-top:12px">
+<summary>परीक्षा माहिती · Exam overview</summary>
+<div class="tw"><table>
+<tr><th>Exam</th><th>Pattern</th></tr>
+<tr><td>MPSC Drug Inspector</td><td>100 questions, 200 marks, 60 minutes; pharmacy subjects + 5 intelligence questions; negative marking for wrong answers as per the notification.</td></tr>
+<tr><td>Pharmacist (Govt / ZP / DMER)</td><td>Usually 100 questions: about 40 technical pharmacy + 15 Marathi + 15 English + 30 GK and intelligence.</td></tr>
+</table></div>
+<p>Syllabus areas: physiology, pathophysiology, pharmacology and toxicology; microbiology; biochemistry and chemistry of drugs; pharmaceutics and dosage forms; analysis; pharmacy practice; Drugs and Cosmetics Act and Rules, schedules and allied laws; pharma-related general knowledge.</p>
+<p class="note-sm">कायद्यातील कलमे, अनुसूची व फॉर्म अधिकृत कायद्याच्या मजकुराशी तपासले आहेत. · Sections, schedules and forms in the law notes were checked against the official text of the Drugs and Cosmetics Act and Rules.</p>
 </details>
-
-<details>
-<summary>2. Schedules, licences and labelling</summary>
-<table>
-<tr><th>Schedule</th><th>What it covers</th></tr>
-<tr><td>C and C(1)</td><td>Biological and special products such as sera, vaccines and toxins</td></tr>
-<tr><td>D</td><td>Drugs exempted from certain import provisions</td></tr>
-<tr><td>F(II)</td><td>Standards for surgical dressings</td></tr>
-<tr><td>FF</td><td>Standards for ophthalmic preparations</td></tr>
-<tr><td>G</td><td>Drugs labelled “Caution: it is dangerous to take this preparation except under medical supervision”</td></tr>
-<tr><td>H</td><td>Prescription drugs sold by retail only on the prescription of a Registered Medical Practitioner</td></tr>
-<tr><td>H1</td><td>Specified antibiotics and habit-forming drugs; red vertical line on the left of the label with Rx in red, and a boxed warning. Sale record in a separate register, kept for 3 years</td></tr>
-<tr><td>J</td><td>Diseases and ailments for which a drug may not claim to prevent or cure</td></tr>
-<tr><td>K</td><td>Drugs exempted from certain provisions of Chapter IV</td></tr>
-<tr><td>M</td><td>Good Manufacturing Practices and requirements of premises, plant and equipment</td></tr>
-<tr><td>N</td><td>Minimum equipment for the efficient running of a pharmacy</td></tr>
-<tr><td>P</td><td>Life period (shelf life) of drugs</td></tr>
-<tr><td>S</td><td>Standards for cosmetics</td></tr>
-<tr><td>T</td><td>GMP for Ayurvedic, Siddha and Unani medicines</td></tr>
-<tr><td>U</td><td>Particulars to be shown in manufacturing records</td></tr>
-<tr><td>V</td><td>Standards for patent or proprietary medicines</td></tr>
-<tr><td>X</td><td>Narcotic and psychotropic drugs under special control. Prescription in duplicate; retailer keeps one copy for 2 years</td></tr>
-<tr><td>Y</td><td>Earlier requirements for clinical trials and new drugs; now largely covered by the New Drugs and Clinical Trials Rules, 2019</td></tr>
-</table>
-<h3>Common licence forms</h3>
-<p>Retail sale: <b>Form 20</b>; for Schedule C and C(1) drugs, <b>Form 21</b>.<br>
-Wholesale of drugs other than Schedule C and C(1): <b>Form 20B</b>.<br>
-Manufacture of drugs other than Schedules C, C(1) and X: <b>Form 25</b>. Loan licence: <b>Form 25A</b>.<br>
-Manufacture of Schedule C and C(1) drugs: <b>Form 28</b>.<br>
-Import application: <b>Form 8</b>. Import licence (excluding Schedule X): <b>Form 10</b>.</p>
-<p>Labelling of drugs is dealt with in <b>Part IX</b> of the Drugs Rules (Rules 96 and 97). “Rx” indicates a prescription medicine. A drug past its expiry date is not of standard quality.</p>
-<p>Related rules: Medical Devices Rules, 2017; Cosmetics Rules, 2020.</p>
-</details>
-
-<details>
-<summary>3. GMP and quality assurance</summary>
-<p><b>Schedule M</b> lays down GMP for pharmaceutical products: premises, equipment, personnel, sanitation, documentation, production and quality control. Beta-lactam antibiotics are manufactured in a separate facility to avoid cross-contamination.</p>
-<p><b>Batch:</b> a defined quantity processed so that it is expected to be homogeneous. <b>Batch number:</b> a distinctive combination of numbers and/or letters identifying a batch.<br>
-<b>Quarantine:</b> materials or products held apart until a release or rejection decision.<br>
-<b>Validation:</b> documented evidence that a process or method consistently gives the expected result.<br>
-<b>Calibration:</b> comparison of an instrument with a reference standard.<br>
-<b>SOP:</b> authorised written instructions for an operation.<br>
-<b>Master formula record:</b> formula, specifications and manufacturing instructions. <b>Batch manufacturing record:</b> the actual record of one batch.<br>
-<b>Clean area:</b> an area with defined control of particles and microorganisms.</p>
-<p>WHO-GMP certification in India is issued through the State Licensing Authority with CDSCO. GLP covers how non-clinical laboratory studies are planned, performed, monitored and reported.</p>
-<p>ICH: quality, safety and efficacy. <b>Q1A(R2)</b> stability testing; <b>Q8</b> pharmaceutical development / Quality by Design; <b>E6</b> Good Clinical Practice.</p>
-</details>
-
-<details>
-<summary>4. Pharmacy Act, NDPS, Magic Remedies, DPCO</summary>
-<h3>Pharmacy Act, 1948</h3>
-<p>Regulates the profession of pharmacy. The Pharmacy Council of India was first constituted in 1949 and frames the Education Regulations. It maintains the Central Register. Each State Pharmacy Council maintains the state register. A Joint State Pharmacy Council may be formed for two or more states. The minimum qualification for registration as a pharmacist is a Diploma in Pharmacy. Dispensing by a person who is not a registered pharmacist is prohibited.</p>
-<h3>NDPS Act, 1985</h3>
-<p>Controls narcotic drugs and psychotropic substances. It replaced the Opium Act, 1857 and the Dangerous Drugs Act, 1930. The Narcotics Control Bureau functions under the Ministry of Home Affairs. Cannabis includes charas, ganja and their mixtures. Coca derivative includes cocaine. Cultivation of opium poppy needs a Central Government licence. The 2014 amendment introduced the concept of Essential Narcotic Drugs, such as morphine for palliative care.</p>
-<h3>Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954</h3>
-<p>Controls misleading advertisements of drugs and prohibits advertisements of magic remedies. Advertisements claiming to cure diseases listed in the Schedule to the Act, such as cancer, are prohibited. Schedule J of the Drugs Rules lists diseases for which a drug may not claim prevention or cure.</p>
-<h3>DPCO, 2013</h3>
-<p>Issued under the Essential Commodities Act, 1955. NPPA was constituted in 1997 under the Department of Pharmaceuticals. Ceiling prices of scheduled formulations use market-based pricing: the simple average price to retailer of brands with at least 1% market share. Scheduled medicines are linked to the National List of Essential Medicines. The MRP of a non-scheduled formulation cannot be increased by more than 10% in a year. MRP is inclusive of all taxes. Jan Aushadhi Kendras sell generic medicines at affordable prices.</p>
-<h3>Other laws in the DI syllabus</h3>
-<p>Poisons Act, 1919 and Maharashtra Poisons Rules, 1970. Right to Information Act, 2005. Consumer Protection Act, 2019. Indian Pharmacopoeia is published by the Indian Pharmacopoeia Commission, Ghaziabad, which also coordinates the Pharmacovigilance Programme of India.</p>
-</details>
-
-<details>
-<summary>5. Pharmaceutics and biopharmaceutics</summary>
-<p><b>Bioavailability:</b> fraction of the dose that reaches systemic circulation unchanged. IV bioavailability is 100%. <b>Bioequivalence:</b> comparable rate and extent of absorption.<br>
-<b>Pharmacokinetics:</b> absorption, distribution, metabolism and excretion over time. Half-life is the time for plasma concentration to fall by half. Clearance is the volume of plasma cleared of drug per unit time.<br>
-Weak acids are largely unionised in the stomach; weak bases are largely ionised in acid. First-pass metabolism occurs mainly in the liver. The intravenous route avoids first-pass metabolism. Sublingual absorption drains towards the superior vena cava and largely avoids first-pass loss.</p>
-<p><b>Noyes–Whitney equation</b> describes dissolution rate. Smaller particle size generally increases dissolution of a poorly soluble drug.<br>
-Low HLB surfactants (about 3–6) favour water-in-oil emulsions. Creaming is reversible; cracking is irreversible. A flocculated suspension settles quickly but redisperses easily. Caking is a compact sediment that is hard to redisperse. Dilatant flow: viscosity rises with shear. Plastic flow has a yield value. Ostwald viscometer is used for Newtonian liquids. Stokes’ law describes sedimentation; higher viscosity slows settling.</p>
-<p>Tablet excipients: lactose — diluent; povidone — binder; magnesium stearate — lubricant; talc and colloidal silicon dioxide — glidants; sodium starch glycolate and croscarmellose sodium — superdisintegrants. Friability should generally not exceed 1%. Uncoated tablets generally disintegrate within 15 minutes in the IP test. Dissolution apparatus I is the basket; apparatus II is the paddle. Cellulose acetate phthalate is an enteric coating polymer.</p>
-</details>
-
-<details>
-<summary>6. Pharmacology — high-yield points</summary>
-<p><b>Autonomic:</b> acetylcholine acts on muscarinic and nicotinic receptors. Atropine is a muscarinic antagonist. Adrenaline acts on alpha and beta receptors. Propranolol is a non-selective beta blocker.<br>
-<b>CVS:</b> ACE inhibitors such as enalapril can cause dry cough. Amlodipine is a calcium-channel blocker. Digoxin is used in heart failure and some arrhythmias; toxicity risk rises with hypokalaemia. Nitroglycerin is used in angina. Loop diuretics such as furosemide act on the loop of Henle.<br>
-<b>CNS:</b> benzodiazepines enhance GABA action. Morphine is an opioid analgesic; naloxone is the opioid antagonist. Phenytoin, carbamazepine and valproate are antiepileptics. Levodopa is used in Parkinson’s disease, usually with carbidopa.<br>
-<b>Antimicrobials:</b> penicillins and cephalosporins inhibit cell-wall synthesis. Aminoglycosides and tetracyclines inhibit protein synthesis. Fluoroquinolones inhibit DNA gyrase. Sulfonamides inhibit folate synthesis. Isoniazid, rifampicin, pyrazinamide and ethambutol are first-line antitubercular drugs. Acyclovir is used for herpes viruses.<br>
-<b>Endocrine:</b> insulin lowers blood glucose. Metformin is a biguanide. Glimepiride is a sulfonylurea. Levothyroxine is used in hypothyroidism.<br>
-<b>GIT:</b> omeprazole is a proton-pump inhibitor. Ondansetron is a 5-HT3 antagonist antiemetic. Oral rehydration salts are used in diarrhoea.<br>
-<b>Toxicology:</b> chelating agents bind heavy metals. Activated charcoal can reduce absorption of some poisons if given early. Naloxone for opioids; flumazenil for benzodiazepines; atropine and pralidoxime for organophosphate poisoning.</p>
-</details>
-
-<details>
-<summary>7. Pharmaceutical chemistry, analysis and microbiology</summary>
-<p>Isomers have the same molecular formula but different arrangement. Tautomers are isomers that interconvert, commonly keto–enol forms. Steroids have the cyclopentanoperhydrophenanthrene nucleus.</p>
-<p>UV spectroscopy is widely used for assay of drugs that absorb ultraviolet light. IR helps identify functional groups. NMR gives information on hydrogen and carbon environments. Mass spectrometry gives molecular mass and fragments. HPLC and GC separate mixtures; HPTLC is a planar chromatographic method. Limit tests detect small amounts of impurities such as chloride, sulphate, iron and heavy metals.</p>
-<p>Sterility test media: fluid thioglycollate medium and soybean-casein digest medium. Incubation is not less than 14 days. The microbial limit test checks microorganisms in non-sterile products. Disinfection does not necessarily kill all spores. Antiseptics are used on living tissue. Holder pasteurisation is 63°C for 30 minutes. Tyndallisation is intermittent heating.</p>
-<p>BCG: tuberculosis. OPV: poliomyelitis. DPT: diphtheria, pertussis and tetanus. MMR: measles, mumps and rubella. Dengue is transmitted by Aedes; filariasis by Culex.</p>
-</details>
-
-<details>
-<summary>8. Hospital and clinical pharmacy</summary>
-<p>A hospital pharmacy procures, stores and dispenses medicines for patients. The Pharmacy and Therapeutics Committee frames drug-use policy and the hospital formulary. A formulary is the approved list of medicines with relevant information.</p>
-<p>Unit-dose distribution: each dose is packed separately and ready to administer. Ward-stock distribution keeps medicines on the ward. Cold-chain products such as many vaccines are stored at 2–8°C unless the label says otherwise.</p>
-<p>Patient counselling explains how, when and for how long to take a medicine, and important side effects. An adverse drug reaction is a harmful, unintended response to a medicine at a normal dose. Pharmacovigilance is the science of detecting, assessing and preventing adverse effects. Prescription checks include patient details, drug name, strength, dose, route, frequency and legibility.</p>
-<p>Essential medicines are those that satisfy the priority health-care needs of the population. Rational use means the right drug, dose, duration and cost for the right patient.</p>
-</details>
-
-<details>
-<summary>9. सामान्य ज्ञान · General knowledge (short)</summary>
-<p><b>संविधान · Constitution:</b> स्वीकार · adopted 26 November 1949; लागू · in force 26 January 1950. मूलभूत अधिकार भाग ३ · Fundamental Rights in Part III. मार्गदर्शक तत्त्वे भाग ४ · Directive Principles in Part IV. मूलभूत कर्तव्ये ४२ वी दुरुस्ती · Fundamental Duties by the 42nd Amendment. पंचायत राज ७३ वी दुरुस्ती · Panchayati Raj by the 73rd Amendment.</p>
-<p><b>महाराष्ट्र · Maharashtra:</b> महाराष्ट्र दिन १ मे · Maharashtra Day on 1 May. सह्याद्री म्हणजे पश्चिम घाट · Sahyadri is the Western Ghats. अजिंठा-वेरूळ छत्रपती संभाजीनगर जिल्हा · Ajanta and Ellora are in Chhatrapati Sambhajinagar district.</p>
-<p><b>आरोग्य · Health:</b> राष्ट्रीय आरोग्य अभियान · National Health Mission. औषध नियंत्रण · drug control in Maharashtra is by the Food and Drugs Administration.</p>
 <p class="note-sm">पुढील परीक्षेचा अभ्यासक्रम व नमुना नवीन अधिकृत जाहिरात तपासा. · For the syllabus of the next exam, check the latest official notification.</p>
-</details>
-
 <footer>औषध निरीक्षक व औषध निर्माण अधिकारी · Drug Inspector &amp; Pharmacist practice<br><span class="disc-en" lang="en">Independent practice material. Not affiliated with or endorsed by MPSC or the Government of Maharashtra. MPSC is named only to identify the exam.</span><br><span class="disc-mr" lang="mr">हे स्वतंत्र सराव साहित्य आहे. MPSC किंवा महाराष्ट्र शासनाशी याचा कोणताही संबंध किंवा मान्यता नाही.</span></footer>
 </main>
 <script id="theme-toggle-script">(function(){
@@ -248,6 +130,20 @@ b.addEventListener('click',function(){
 window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key===null)apply(e.newValue)});
 window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
 })();</script>
-
+<script>(function(){
+var q=document.getElementById('q'),hits=document.getElementById('hits'),list=document.getElementById('tlist'),st=document.getElementById('status');
+var IX=[["jurisprudence-drug-laws", "", "Jurisprudence & Drug Laws औषध कायदे व न्यायशास्त्र", "Topic · विषय"], ["jurisprudence-drug-laws", "1-drugs-and-cosmetics-act-1940-act-and-definitions", "1. Drugs and Cosmetics Act, 1940 — Act and definitions", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "1-1-about-the-act", "1.1 About the Act", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "1-2-definitions-section-3", "1.2 Definitions — Section 3", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "1-3-statutory-bodies-dtab-cdl-dcc", "1.3 Statutory bodies — DTAB, CDL, DCC", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "1-4-import-of-drugs-and-cosmetics-chapter-iii", "1.4 Import of drugs and cosmetics — Chapter III", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "2-quality-terms-prohibitions-and-penalties-chapter-iv", "2. Quality terms, prohibitions and penalties (Chapter IV)", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "2-1-standard-quality-misbranded-adulterated-spurious", "2.1 Standard quality, misbranded, adulterated, spurious", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "2-2-prohibitions-sections-18-18a-18b", "2.2 Prohibitions — Sections 18, 18A, 18B", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "2-3-penalties-sections-27-to-30-after-the-2008-amendment", "2.3 Penalties — Sections 27 to 30 (after the 2008 amendment)", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "3-government-analysts-and-drug-inspectors", "3. Government Analysts and Drug Inspectors", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "3-1-government-analyst-sections-20-and-25-rules-45-47", "3.1 Government Analyst — Sections 20 and 25, Rules 45–47", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "3-2-inspectors-appointment-and-powers-sections-21-22", "3.2 Inspectors — appointment and powers (Sections 21, 22)", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "3-3-procedure-for-taking-samples-section-23", "3.3 Procedure for taking samples — Section 23", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "3-4-duties-of-inspectors-rules-51-and-52", "3.4 Duties of Inspectors — Rules 51 and 52", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "4-schedules-to-the-drugs-rules-1945", "4. Schedules to the Drugs Rules, 1945", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "4-1-schedule-list-what-each-schedule-covers", "4.1 Schedule list — what each schedule covers", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "4-2-schedule-h1-list-label-and-register", "4.2 Schedule H1 — list, label and register", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "4-3-schedule-x-list-and-controls", "4.3 Schedule X — list and controls", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "4-4-labelling-rules-96-and-97", "4.4 Labelling — Rules 96 and 97", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "4-5-sale-conditions-rule-65-highlights", "4.5 Sale conditions — Rule 65 highlights", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "4-6-licence-forms-quick-table", "4.6 Licence forms — quick table", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "5-allied-acts-and-rules-in-the-syllabus", "5. Allied Acts and rules in the syllabus", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "5-1-pharmacy-act-1948", "5.1 Pharmacy Act, 1948", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "5-2-ndps-act-1985-and-essential-narcotic-drugs", "5.2 NDPS Act, 1985 and Essential Narcotic Drugs", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "5-3-drugs-and-magic-remedies-objectionable-advertisements-ac", "5.3 Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "5-4-dpco-2013-and-nppa", "5.4 DPCO, 2013 and NPPA", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "5-5-medical-devices-rules-2017", "5.5 Medical Devices Rules, 2017", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "5-6-cosmetics-rules-2020-and-new-drugs-and-clinical-trials-r", "5.6 Cosmetics Rules, 2020 and New Drugs and Clinical Trials Rules, 2019", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "5-7-poisons-act-drugs-and-magic-remedies-rules-consumer-prot", "5.7 Poisons Act, Drugs and Magic Remedies Rules, Consumer Protection, RTI, IPR", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "5-8-quick-revision-and-traps-drug-laws", "5.8 Quick revision and traps — drug laws", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "6-manufacture-asu-drugs-and-miscellaneous-provisions", "6. Manufacture, ASU drugs and miscellaneous provisions", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "6-1-manufacture-for-sale-licences-and-conditions", "6.1 Manufacture for sale — licences and conditions", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "6-2-ayurvedic-siddha-and-unani-drugs-chapter-iva", "6.2 Ayurvedic, Siddha and Unani drugs — Chapter IVA", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "6-3-homoeopathic-medicines-and-miscellaneous-rules", "6.3 Homoeopathic medicines and miscellaneous rules", "Jurisprudence & Drug Laws"], ["jurisprudence-drug-laws", "6-4-drug-inspector-s-day-to-day-work-exam-view", "6.4 Drug Inspector's day-to-day work — exam view", "Jurisprudence & Drug Laws"], ["pharmaceutics-gmp-hosp", "", "Pharmaceutics, GMP, QC & Hospital Pharmacy औषधनिर्माण, GMP, QC व रुग्णालय फार्मसी", "Topic · विषय"], ["pharmaceutics-gmp-hosp", "1-preformulation-dosage-forms-and-routes", "1. Preformulation, dosage forms and routes", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmaceutics-gmp-hosp", "1-1-preformulation-studies", "1.1 Preformulation studies", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmaceutics-gmp-hosp", "1-2-routes-of-administration", "1.2 Routes of administration", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmaceutics-gmp-hosp", "1-3-tablets", "1.3 Tablets", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmaceutics-gmp-hosp", "1-4-capsules", "1.4 Capsules", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmaceutics-gmp-hosp", "1-5-liquid-dosage-forms-solutions-suspensions-emulsions", "1.5 Liquid dosage forms — solutions, suspensions, emulsions", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmaceutics-gmp-hosp", "1-6-semisolids-suppositories-and-other-forms", "1.6 Semisolids, suppositories and other forms", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmaceutics-gmp-hosp", "1-7-pharmaceutical-additives-vehicles-and-waters", "1.7 Pharmaceutical additives, vehicles and waters", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmaceutics-gmp-hosp", "1-8-storage-conditions", "1.8 Storage conditions", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmaceutics-gmp-hosp", "2-sterile-products-parenteral-manufacture-and-novel-drug-del", "2. Sterile products, parenteral manufacture and novel drug delivery", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmaceutics-gmp-hosp", "2-1-parenteral-products", "2.1 Parenteral products", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmaceutics-gmp-hosp", "2-2-clean-rooms-hepa-filters-and-grades", "2.2 Clean rooms, HEPA filters and grades", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmaceutics-gmp-hosp", "2-3-novel-drug-delivery-systems-ndds", "2.3 Novel drug delivery systems (NDDS)", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmaceutics-gmp-hosp", "2-4-industrial-pharmacy-scale-up-and-technology-transfer", "2.4 Industrial pharmacy — scale-up and technology transfer", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmaceutics-gmp-hosp", "3-gmp-schedule-m-validation-stability-and-quality-assurance", "3. GMP (Schedule M), validation, stability and quality assurance", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmaceutics-gmp-hosp", "3-1-schedule-m-revised-gmp-2023", "3.1 Schedule M — revised GMP (2023)", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmaceutics-gmp-hosp", "3-2-gmp-terms-and-documentation", "3.2 GMP terms and documentation", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmaceutics-gmp-hosp", "3-3-validation-qualification-and-calibration", "3.3 Validation, qualification and calibration", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmaceutics-gmp-hosp", "3-4-stability-testing-and-ich-guidelines", "3.4 Stability testing and ICH guidelines", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmaceutics-gmp-hosp", "3-5-quality-assurance-tqm-and-qbd", "3.5 Quality assurance, TQM and QbD", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmaceutics-gmp-hosp", "4-biopharmaceutics-and-pharmacokinetics", "4. Biopharmaceutics and pharmacokinetics", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmaceutics-gmp-hosp", "4-1-absorption-and-bioavailability", "4.1 Absorption and bioavailability", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmaceutics-gmp-hosp", "4-2-distribution-metabolism-and-excretion", "4.2 Distribution, metabolism and excretion", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmaceutics-gmp-hosp", "4-3-pharmacokinetic-parameters-and-formulae", "4.3 Pharmacokinetic parameters and formulae", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmaceutics-gmp-hosp", "5-hospital-clinical-community-and-dispensing-pharmacy", "5. Hospital, clinical, community and dispensing pharmacy", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmaceutics-gmp-hosp", "5-1-hospital-pharmacy-and-organisation", "5.1 Hospital pharmacy and organisation", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmaceutics-gmp-hosp", "5-2-community-pharmacy-and-pharmacy-management", "5.2 Community pharmacy and pharmacy management", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmaceutics-gmp-hosp", "5-3-dispensing-pharmacy-prescriptions-and-incompatibilities", "5.3 Dispensing pharmacy — prescriptions and incompatibilities", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmaceutics-gmp-hosp", "5-4-clinical-pharmacy-rational-use-and-essential-medicines", "5.4 Clinical pharmacy, rational use and essential medicines", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmaceutics-gmp-hosp", "5-5-medical-devices-and-surgical-materials", "5.5 Medical devices and surgical materials", "Pharmaceutics, GMP, QC & Hospital Pharmacy"], ["pharmacology-toxicology", "", "Pharmacology, Physiology & Toxicology औषधगुणधर्म, शरीरक्रिया व विषशास्त्र", "Topic · विषय"], ["pharmacology-toxicology", "1-physiology-blood-coagulation-blood-groups-and-blood-banks", "1. Physiology — blood, coagulation, blood groups and blood banks", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "1-1-composition-and-functions-of-blood", "1.1 Composition and functions of blood", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "1-2-coagulation-of-blood", "1.2 Coagulation of blood", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "1-3-blood-groups", "1.3 Blood groups", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "1-4-whole-human-blood-and-blood-components-ip", "1.4 Whole human blood and blood components (IP)", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "1-5-blood-banks-operation-requirements-and-standards", "1.5 Blood banks — operation, requirements and standards", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "2-pathophysiology-and-immunology-std-aids-hypersensitivity-h", "2. Pathophysiology and immunology — STD, AIDS, hypersensitivity, hepatitis", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "2-1-sexually-transmitted-diseases-std", "2.1 Sexually transmitted diseases (STD)", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "2-2-hiv-and-aids", "2.2 HIV and AIDS", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "2-3-hypersensitivity-reactions", "2.3 Hypersensitivity reactions", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "2-4-hepatitis-and-hbsag", "2.4 Hepatitis and HBsAg", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "2-5-immunity-basics", "2.5 Immunity basics", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "3-general-pharmacology", "3. General pharmacology", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "3-1-basic-terms-and-mechanisms", "3.1 Basic terms and mechanisms", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "3-2-factors-modifying-drug-action", "3.2 Factors modifying drug action", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "3-3-adverse-drug-reactions-pvpi-and-drug-interactions", "3.3 Adverse drug reactions, PvPI and drug interactions", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "3-4-drug-design-and-combinatorial-chemistry", "3.4 Drug design and combinatorial chemistry", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "4-systemic-pharmacology", "4. Systemic pharmacology", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "4-1-autonomic-nervous-system-drugs", "4.1 Autonomic nervous system drugs", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "4-2-coagulation-and-haematinics", "4.2 Coagulation and haematinics", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "4-3-antihypertensives-heart-failure-angina-antiarrhythmics-d", "4.3 Antihypertensives, heart failure, angina, antiarrhythmics, diuretics", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "4-4-cns-drugs-sedatives-hypnotics-anaesthetics-analgesics-op", "4.4 CNS drugs — sedatives, hypnotics, anaesthetics, analgesics, opioids, antiepileptics", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "4-5-chemotherapy-antibiotics-antifungals-antivirals-anti-tb-", "4.5 Chemotherapy — antibiotics, antifungals, antivirals, anti-TB, anticancer, antiparasitic", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "4-6-antidiabetics-hormones-contraceptives-and-uterine-drugs", "4.6 Antidiabetics, hormones, contraceptives and uterine drugs", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "4-7-respiratory-and-git-drugs", "4.7 Respiratory and GIT drugs", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "4-8-autacoids-immunostimulants-and-immunosuppressants", "4.8 Autacoids, immunostimulants and immunosuppressants", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "5-toxicology-poisons-antidotes-and-toxicity-testing", "5. Toxicology — poisons, antidotes and toxicity testing", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "5-1-classification-of-poisons", "5.1 Classification of poisons", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "5-2-general-management-of-poisoning", "5.2 General management of poisoning", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "5-3-heavy-metals-and-chelating-agents", "5.3 Heavy metals and chelating agents", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "5-4-insecticide-and-pesticide-poisoning", "5.4 Insecticide and pesticide poisoning", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "5-5-antidotes-quick-table", "5.5 Antidotes — quick table", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "5-6-cns-drug-poisoning-signs-and-management", "5.6 CNS drug poisoning — signs and management", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "5-7-genotoxicity-mutagenicity-carcinogenicity-teratogenicity", "5.7 Genotoxicity, mutagenicity, carcinogenicity, teratogenicity", "Pharmacology, Physiology & Toxicology"], ["pharmacology-toxicology", "5-8-quick-revision-pharmacology", "5.8 Quick revision — pharmacology", "Pharmacology, Physiology & Toxicology"], ["pharmaceutical-chemistry", "", "Pharmaceutical Chemistry, Analysis & Pharmacopoeia औषध रसायनशास्त्र, विश्लेषण व फार्माकोपिया", "Topic · विषय"], ["pharmaceutical-chemistry", "1-analytical-instrumentation", "1. Analytical instrumentation", "Pharmaceutical Chemistry, Analysis & Pharmacopoeia"], ["pharmaceutical-chemistry", "1-1-uv-visible-spectroscopy", "1.1 UV–visible spectroscopy", "Pharmaceutical Chemistry, Analysis & Pharmacopoeia"], ["pharmaceutical-chemistry", "1-2-infrared-ir-spectroscopy", "1.2 Infrared (IR) spectroscopy", "Pharmaceutical Chemistry, Analysis & Pharmacopoeia"], ["pharmaceutical-chemistry", "1-3-nmr-mass-spectrometry-aas", "1.3 NMR, mass spectrometry, AAS", "Pharmaceutical Chemistry, Analysis & Pharmacopoeia"], ["pharmaceutical-chemistry", "1-4-chromatography-tlc-hptlc-hplc-gc-lc-ms", "1.4 Chromatography — TLC, HPTLC, HPLC, GC, LC-MS", "Pharmaceutical Chemistry, Analysis & Pharmacopoeia"], ["pharmaceutical-chemistry", "1-5-thermal-analysis-xrd-radioimmunoassay-and-other-methods", "1.5 Thermal analysis, XRD, radioimmunoassay and other methods", "Pharmaceutical Chemistry, Analysis & Pharmacopoeia"], ["pharmaceutical-chemistry", "1-6-titrimetric-analysis", "1.6 Titrimetric analysis", "Pharmaceutical Chemistry, Analysis & Pharmacopoeia"], ["pharmaceutical-chemistry", "2-pharmacopoeia-limit-tests-and-assays", "2. Pharmacopoeia, limit tests and assays", "Pharmaceutical Chemistry, Analysis & Pharmacopoeia"], ["pharmaceutical-chemistry", "2-1-pharmacopoeias-and-the-indian-pharmacopoeia-commission", "2.1 Pharmacopoeias and the Indian Pharmacopoeia Commission", "Pharmaceutical Chemistry, Analysis & Pharmacopoeia"], ["pharmaceutical-chemistry", "2-2-limit-tests-ip", "2.2 Limit tests (IP)", "Pharmaceutical Chemistry, Analysis & Pharmacopoeia"], ["pharmaceutical-chemistry", "2-3-assays-and-quality-control-tests", "2.3 Assays and quality control tests", "Pharmaceutical Chemistry, Analysis & Pharmacopoeia"], ["pharmaceutical-chemistry", "3-organic-and-medicinal-chemistry", "3. Organic and medicinal chemistry", "Pharmaceutical Chemistry, Analysis & Pharmacopoeia"], ["pharmaceutical-chemistry", "3-1-isomerism-and-tautomerism", "3.1 Isomerism and tautomerism", "Pharmaceutical Chemistry, Analysis & Pharmacopoeia"], ["pharmaceutical-chemistry", "3-2-diazo-reaction-and-functional-group-chemistry", "3.2 Diazo reaction and functional group chemistry", "Pharmaceutical Chemistry, Analysis & Pharmacopoeia"], ["pharmaceutical-chemistry", "3-3-chemistry-of-steroids", "3.3 Chemistry of steroids", "Pharmaceutical Chemistry, Analysis & Pharmacopoeia"], ["pharmaceutical-chemistry", "3-4-antibiotics-chemistry-synthesis-and-fermentation", "3.4 Antibiotics — chemistry, synthesis and fermentation", "Pharmaceutical Chemistry, Analysis & Pharmacopoeia"], ["pharmaceutical-chemistry", "3-5-medicinal-chemistry-of-major-drug-classes-sar-highlights", "3.5 Medicinal chemistry of major drug classes — SAR highlights", "Pharmaceutical Chemistry, Analysis & Pharmacopoeia"], ["pharmaceutical-chemistry", "4-biochemistry", "4. Biochemistry", "Pharmaceutical Chemistry, Analysis & Pharmacopoeia"], ["pharmaceutical-chemistry", "4-1-carbohydrates-and-their-metabolism", "4.1 Carbohydrates and their metabolism", "Pharmaceutical Chemistry, Analysis & Pharmacopoeia"], ["pharmaceutical-chemistry", "4-2-proteins-amino-acids-and-lipids", "4.2 Proteins, amino acids and lipids", "Pharmaceutical Chemistry, Analysis & Pharmacopoeia"], ["pharmaceutical-chemistry", "4-3-nucleic-acids-dna-and-rna", "4.3 Nucleic acids — DNA and RNA", "Pharmaceutical Chemistry, Analysis & Pharmacopoeia"], ["pharmaceutical-chemistry", "4-4-enzymes-and-vitamins", "4.4 Enzymes and vitamins", "Pharmaceutical Chemistry, Analysis & Pharmacopoeia"], ["pharmaceutical-chemistry", "4-5-quick-revision-chemistry-and-analysis", "4.5 Quick revision — chemistry and analysis", "Pharmaceutical Chemistry, Analysis & Pharmacopoeia"], ["microbiology-pharmacognosy", "", "Microbiology, Biotechnology & Pharmacognosy सूक्ष्मजीवशास्त्र, जैवतंत्रज्ञान व औषधी वनस्पतीशास्त्र", "Topic · विषय"], ["microbiology-pharmacognosy", "1-sterilisation-disinfection-pyrogens-and-microbial-testing", "1. Sterilisation, disinfection, pyrogens and microbial testing", "Microbiology, Biotechnology & Pharmacognosy"], ["microbiology-pharmacognosy", "1-1-sterilisation-principles-and-methods", "1.1 Sterilisation — principles and methods", "Microbiology, Biotechnology & Pharmacognosy"], ["microbiology-pharmacognosy", "1-2-disinfectants-and-antiseptics", "1.2 Disinfectants and antiseptics", "Microbiology, Biotechnology & Pharmacognosy"], ["microbiology-pharmacognosy", "1-3-pyrogens-and-pyrogen-testing", "1.3 Pyrogens and pyrogen testing", "Microbiology, Biotechnology & Pharmacognosy"], ["microbiology-pharmacognosy", "1-4-sterility-testing-and-microbial-limit-tests", "1.4 Sterility testing and microbial limit tests", "Microbiology, Biotechnology & Pharmacognosy"], ["microbiology-pharmacognosy", "1-5-culture-media-staining-and-microbial-techniques", "1.5 Culture media, staining and microbial techniques", "Microbiology, Biotechnology & Pharmacognosy"], ["microbiology-pharmacognosy", "1-6-microbiological-assays-pathogenic-organisms-and-drug-res", "1.6 Microbiological assays, pathogenic organisms and drug resistance", "Microbiology, Biotechnology & Pharmacognosy"], ["microbiology-pharmacognosy", "2-vaccines-sera-immunology-products-and-biotechnology", "2. Vaccines, sera, immunology products and biotechnology", "Microbiology, Biotechnology & Pharmacognosy"], ["microbiology-pharmacognosy", "2-1-vaccines", "2.1 Vaccines", "Microbiology, Biotechnology & Pharmacognosy"], ["microbiology-pharmacognosy", "2-2-sera-antitoxins-and-immunological-products", "2.2 Sera, antitoxins and immunological products", "Microbiology, Biotechnology & Pharmacognosy"], ["microbiology-pharmacognosy", "2-3-recombinant-dna-technology-and-applications", "2.3 Recombinant DNA technology and applications", "Microbiology, Biotechnology & Pharmacognosy"], ["microbiology-pharmacognosy", "3-pharmacognosy-crude-drugs-alkaloids-glycosides-and-herbal-", "3. Pharmacognosy — crude drugs, alkaloids, glycosides and herbal standards", "Microbiology, Biotechnology & Pharmacognosy"], ["microbiology-pharmacognosy", "3-1-crude-drugs-and-classification", "3.1 Crude drugs and classification", "Microbiology, Biotechnology & Pharmacognosy"], ["microbiology-pharmacognosy", "3-2-alkaloids", "3.2 Alkaloids", "Microbiology, Biotechnology & Pharmacognosy"], ["microbiology-pharmacognosy", "3-3-glycosides", "3.3 Glycosides", "Microbiology, Biotechnology & Pharmacognosy"], ["microbiology-pharmacognosy", "3-4-other-phytoconstituents-and-important-drugs", "3.4 Other phytoconstituents and important drugs", "Microbiology, Biotechnology & Pharmacognosy"], ["microbiology-pharmacognosy", "3-5-herbal-drug-technology-and-indian-systems-of-medicine", "3.5 Herbal drug technology and Indian systems of medicine", "Microbiology, Biotechnology & Pharmacognosy"], ["microbiology-pharmacognosy", "3-6-nutraceuticals-cosmetics-and-health-supplements", "3.6 Nutraceuticals, cosmetics and health supplements", "Microbiology, Biotechnology & Pharmacognosy"], ["microbiology-pharmacognosy", "3-7-national-health-programmes-and-pharma-gk", "3.7 National health programmes and pharma GK", "Microbiology, Biotechnology & Pharmacognosy"], ["non-technical", "", "Non-Technical: Marathi, English, GK & Reasoning मराठी, इंग्रजी, सामान्य ज्ञान व बुद्धिमत्ता", "Topic · विषय"], ["non-technical", "1-मराठी-व्याकरण-व-शब्दसंग्रह-marathi-grammar-and-vocabulary", "1. मराठी व्याकरण व शब्दसंग्रह · Marathi grammar and vocabulary", "Non-Technical: Marathi, English, GK & Reasoning"], ["non-technical", "1-1-वर्णमाला-alphabet", "1.1 वर्णमाला · Alphabet", "Non-Technical: Marathi, English, GK & Reasoning"], ["non-technical", "1-2-संधी-sandhi-joining-of-sounds", "1.2 संधी · Sandhi (joining of sounds)", "Non-Technical: Marathi, English, GK & Reasoning"], ["non-technical", "1-3-समास-compounds", "1.3 समास · Compounds", "Non-Technical: Marathi, English, GK & Reasoning"], ["non-technical", "1-4-शब्दभेद-parts-of-speech", "1.4 शब्दभेद · Parts of speech", "Non-Technical: Marathi, English, GK & Reasoning"], ["non-technical", "1-5-विभक्ती-वचन-लिंग-case-number-gender", "1.5 विभक्ती, वचन, लिंग · Case, number, gender", "Non-Technical: Marathi, English, GK & Reasoning"], ["non-technical", "1-6-अलंकार-व-वृत्ते-figures-of-speech-and-metres", "1.6 अलंकार व वृत्ते · Figures of speech and metres", "Non-Technical: Marathi, English, GK & Reasoning"], ["non-technical", "1-7-समानार्थी-विरुद्धार्थी-म्हणी-व-वाक्प्रचार-vocabulary-pro", "1.7 समानार्थी, विरुद्धार्थी, म्हणी व वाक्प्रचार · Vocabulary, proverbs and idioms", "Non-Technical: Marathi, English, GK & Reasoning"], ["non-technical", "2-english-grammar-and-vocabulary", "2. English grammar and vocabulary", "Non-Technical: Marathi, English, GK & Reasoning"], ["non-technical", "2-1-parts-of-speech-and-tenses", "2.1 Parts of speech and tenses", "Non-Technical: Marathi, English, GK & Reasoning"], ["non-technical", "2-2-common-error-spots", "2.2 Common error spots", "Non-Technical: Marathi, English, GK & Reasoning"], ["non-technical", "2-3-active-passive-and-direct-indirect", "2.3 Active–passive and direct–indirect", "Non-Technical: Marathi, English, GK & Reasoning"], ["non-technical", "2-4-vocabulary-synonyms-antonyms-idioms-one-word", "2.4 Vocabulary — synonyms, antonyms, idioms, one word", "Non-Technical: Marathi, English, GK & Reasoning"], ["non-technical", "3-महाराष्ट्र-व-सामान्य-ज्ञान-maharashtra-and-general-knowled", "3. महाराष्ट्र व सामान्य ज्ञान · Maharashtra and general knowledge", "Non-Technical: Marathi, English, GK & Reasoning"], ["non-technical", "3-1-भारतीय-राज्यघटना-indian-constitution", "3.1 भारतीय राज्यघटना · Indian Constitution", "Non-Technical: Marathi, English, GK & Reasoning"], ["non-technical", "3-2-महाराष्ट्र-maharashtra", "3.2 महाराष्ट्र · Maharashtra", "Non-Technical: Marathi, English, GK & Reasoning"], ["non-technical", "3-3-आरोग्य-व-औषध-क्षेत्राशी-संबंधित-सामान्य-ज्ञान-health-and", "3.3 आरोग्य व औषध क्षेत्राशी संबंधित सामान्य ज्ञान · Health and pharmacy general knowledge", "Non-Technical: Marathi, English, GK & Reasoning"], ["non-technical", "3-4-विज्ञान-भूगोल-व-चालू-घडामोडी-science-geography-and-curre", "3.4 विज्ञान, भूगोल व चालू घडामोडी · Science, geography and current affairs", "Non-Technical: Marathi, English, GK & Reasoning"], ["non-technical", "4-बुद्धिमत्ता-चाचणी-व-अंकगणित-intelligence-test-and-aptitude", "4. बुद्धिमत्ता चाचणी व अंकगणित · Intelligence test and aptitude", "Non-Technical: Marathi, English, GK & Reasoning"], ["non-technical", "4-1-number-series-and-coding-decoding", "4.1 Number series and coding–decoding", "Non-Technical: Marathi, English, GK & Reasoning"], ["non-technical", "4-2-blood-relations-and-direction-sense", "4.2 Blood relations and direction sense", "Non-Technical: Marathi, English, GK & Reasoning"], ["non-technical", "4-3-analogy-classification-ranking-and-puzzles", "4.3 Analogy, classification, ranking and puzzles", "Non-Technical: Marathi, English, GK & Reasoning"], ["non-technical", "4-4-basic-arithmetic", "4.4 Basic arithmetic", "Non-Technical: Marathi, English, GK & Reasoning"], ["non-technical", "4-5-परीक्षा-पद्धती-exam-pattern-recap", "4.5 परीक्षा पद्धती · Exam pattern recap", "Non-Technical: Marathi, English, GK & Reasoning"], ["non-technical", "5-अधिक-सराव-more-practice-notes", "5. अधिक सराव · More practice notes", "Non-Technical: Marathi, English, GK & Reasoning"], ["non-technical", "5-1-मराठी-शुद्धलेखन-व-शब्दसिद्धी-spelling-and-word-formation", "5.1 मराठी — शुद्धलेखन व शब्दसिद्धी · Spelling and word formation", "Non-Technical: Marathi, English, GK & Reasoning"], ["non-technical", "5-2-मराठी-साहित्य-व-भाषा-दिन-marathi-literature-and-language", "5.2 मराठी साहित्य व भाषा दिन · Marathi literature and language days", "Non-Technical: Marathi, English, GK & Reasoning"], ["non-technical", "5-3-english-reading-and-sentence-skills", "5.3 English — reading and sentence skills", "Non-Technical: Marathi, English, GK & Reasoning"], ["non-technical", "5-4-सामान्य-विज्ञान-व-आरोग्य-general-science-and-health-gk", "5.4 सामान्य विज्ञान व आरोग्य · General science and health GK", "Non-Technical: Marathi, English, GK & Reasoning"], ["non-technical", "5-5-reasoning-more-question-types", "5.5 Reasoning — more question types", "Non-Technical: Marathi, English, GK & Reasoning"]];
+function norm(s){return (s||'').toLowerCase().replace(/\s+/g,' ').trim()}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function run(){
+ var t=norm(q.value);
+ if(!t){hits.innerHTML='';hits.classList.add('hidden');list.classList.remove('hidden');st.textContent='';return}
+ var r=IX.filter(function(x){return norm(x[2]).indexOf(t)>=0||norm(x[3]).indexOf(t)>=0}).slice(0,80);
+ list.classList.add('hidden');hits.classList.remove('hidden');
+ hits.innerHTML=r.map(function(x){return '<li><a href="./notes/'+x[0]+'.html'+(x[1]?'#'+encodeURIComponent(x[1]):'')+'">'+esc(x[2])+'<span class="m">'+esc(x[3])+'</span></a></li>'}).join('');
+ st.textContent=r.length?r.length+' heading(s) found · शीर्षके: '+r.length:'No heading matches · जुळणारे शीर्षक नाही';
+}
+q.addEventListener('input',run);
+})();</script>
 </body>
 </html>

@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Model Question Papers · MAHA TET</title>
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
+<style>
+:root{--navy:#12355b;--navy2:#1d4e89;--saffron:#f28c28;--bg:#f3f5f9;--card:#fff;--line:#e2e8f0;--txt:#0f172a;--mut:#64748b;
+--green:#15803d;--greenbg:#dcfce7;--red:#b91c1c;--redbg:#fee2e2;--blue:#1d4ed8;--bluebg:#dbeafe;--amber:#b45309;--amberbg:#fef3c7;
+--r:14px;--sh:0 1px 3px rgba(15,23,42,.08),0 1px 2px rgba(15,23,42,.04)}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;max-width:100%;overflow-x:clip}
+body{font-family:"Noto Sans","Noto Sans Devanagari","Mukta","Nirmala UI","Mangal",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+background:var(--bg);color:var(--txt);font-size:16px;line-height:1.5;-webkit-text-size-adjust:100%}
+.mr{font-family:"Noto Sans Devanagari","Mukta","Nirmala UI","Mangal","Noto Sans",sans-serif}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+.wrap{max-width:980px;margin:0 auto;padding:0 12px}
+header.top{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;padding:12px 0 10px}
+header.top h1{font-size:18px;margin:0;line-height:1.3;font-weight:700}
+header.top .sub{font-size:13px;opacity:.88;margin-top:2px}
+.sticky{position:sticky;top:0;z-index:20;background:#f3f5f9;border-bottom:1px solid var(--line);box-shadow:var(--sh)}
+.sticky .wrap{padding-top:8px;padding-bottom:8px}
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#e2e8f0;padding:4px;border-radius:12px}
+.modes button{border:0;background:transparent;border-radius:9px;min-height:46px;padding:6px 8px;font-weight:600;font-size:14px;line-height:1.2;color:#334155}
+.modes button small{display:block;font-weight:500;font-size:11.5px;opacity:.85}
+.modes button[aria-pressed="true"]{background:#fff;color:var(--navy);box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.modes button[data-mode="study"][aria-pressed="true"]{background:var(--green);color:#fff}
+.modes button[data-mode="practice"][aria-pressed="true"]{background:var(--navy);color:#fff}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:7px}
+.seg{display:inline-flex;background:#e2e8f0;border-radius:10px;padding:3px;gap:2px;max-width:100%}
+.seg button{border:0;background:transparent;border-radius:8px;min-height:38px;padding:4px 10px;font-size:13.5px;font-weight:600;color:#334155;white-space:nowrap}
+.seg button[aria-pressed="true"]{background:#fff;color:var(--navy);box-shadow:0 1px 2px rgba(0,0,0,.15)}
+.seg.neg button[aria-pressed="true"]{background:#fff7ed;color:#9a3412;outline:1.5px solid var(--saffron)}
+.lbl{font-size:12px;color:var(--mut);font-weight:600;margin-right:2px}
+.btn{border:1px solid #cbd5e1;background:#fff;border-radius:10px;min-height:40px;padding:6px 12px;font-weight:600;font-size:14px}
+.btn.primary{background:var(--saffron);border-color:var(--saffron);color:#fff}
+.btn.dark{background:var(--navy);border-color:var(--navy);color:#fff}
+.btn.danger{color:var(--red);border-color:#fecaca}
+.btn:disabled{opacity:.5;cursor:default}
+.compact-line{display:none;align-items:center;justify-content:space-between;gap:8px;font-size:13px;font-weight:600;color:var(--navy)}
+.compact-line .btn{min-height:34px;padding:3px 10px;font-size:13px}
+.sticky.compact .compact-line{display:flex}
+.sticky.compact .wrap > :not(.compact-line){display:none!important}
+.scorebar{display:flex;gap:6px;align-items:stretch;margin-top:7px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.scorebar::-webkit-scrollbar{display:none}
+.pill{flex:0 0 auto;background:#fff;border:1px solid var(--line);border-radius:10px;padding:3px 9px;min-width:62px;text-align:center}
+.pill b{display:block;font-size:15px;line-height:1.2}
+.pill span{font-size:10.5px;color:var(--mut);white-space:nowrap}
+.pill.ok b{color:var(--green)} .pill.bad b{color:var(--red)} .pill.sc{background:#fff7ed;border-color:#fed7aa} .pill.sc b{color:#9a3412;font-size:16px}
+.scorebar .btn{flex:0 0 auto}
+.papers{display:flex;gap:6px;overflow-x:auto;padding:10px 0 4px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.papers button{flex:0 0 auto;border:1.5px solid #cbd5e1;background:#fff;border-radius:12px;min-height:50px;min-width:78px;padding:4px 10px;font-weight:700;font-size:14px}
+.papers button small{display:block;font-weight:500;font-size:11.5px;color:var(--mut)}
+.papers button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.papers button[aria-pressed="true"] small{color:#dbeafe}
+.tools{display:grid;grid-template-columns:1fr;gap:7px;margin-top:6px}
+@media(min-width:640px){.tools{grid-template-columns:200px 1fr auto}}
+select,input[type=search]{width:100%;min-height:44px;border:1px solid #cbd5e1;border-radius:10px;padding:6px 10px;background:#fff;font-size:15px}
+.timer{display:flex;gap:6px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:10px;padding:4px 8px;flex-wrap:wrap}
+.timer .t{font-variant-numeric:tabular-nums;font-weight:700;font-size:18px;min-width:62px;color:var(--navy)}
+.timer .t.warn{color:var(--red)}
+.timer button{min-height:36px;padding:3px 10px;font-size:13px}
+.nav-toggle{width:100%;margin-top:7px;text-align:left;display:flex;justify-content:space-between;align-items:center}
+.navgrid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;margin-top:6px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px}
+.navgrid button{border:1px solid #cbd5e1;background:#f8fafc;border-radius:7px;min-height:36px;padding:0;font-size:12.5px;font-weight:600;color:#334155}
+.navgrid button.sel{background:var(--bluebg);border-color:#93c5fd;color:#1e3a8a}
+.navgrid button.ok{background:var(--greenbg);border-color:#86efac;color:#14532d}
+.navgrid button.bad{background:var(--redbg);border-color:#fca5a5;color:#7f1d1d}
+.navgrid button.cur{outline:2.5px solid var(--saffron);outline-offset:1px}
+.legend{display:flex;flex-wrap:wrap;gap:10px;font-size:12px;color:var(--mut);margin:6px 2px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:4px;border:1px solid #cbd5e1}
+.banner{margin:10px 0 0;padding:8px 12px;border-radius:10px;font-size:14px;background:var(--amberbg);color:#78350f;border:1px solid #fde68a}
+.banner.info{background:var(--bluebg);color:#1e3a8a;border-color:#bfdbfe}
+.banner.ok{background:var(--greenbg);color:#14532d;border-color:#bbf7d0}
+.qhead{display:flex;justify-content:space-between;align-items:center;margin:12px 2px 6px;font-size:13.5px;color:var(--mut);gap:8px;flex-wrap:wrap}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px;margin:0 0 10px;box-shadow:var(--sh);scroll-margin-top:190px}
+.card.graded-ok{border-left:5px solid var(--green)} .card.graded-bad{border-left:5px solid var(--red)}
+.meta{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-bottom:6px}
+.qno{font-weight:800;color:var(--navy);font-size:15px}
+.chip{font-size:11.5px;background:#eef2ff;color:#3730a3;border-radius:999px;padding:2px 8px;font-weight:600}
+.chip.st{margin-left:auto}
+.chip.st.ok{background:var(--greenbg);color:#14532d}.chip.st.bad{background:var(--redbg);color:#7f1d1d}.chip.st.sel{background:var(--bluebg);color:#1e3a8a}
+.qt{overflow-wrap:anywhere;word-break:break-word}
+.qt.m{font-size:16.5px;font-weight:600;line-height:1.55}
+.qt.e{font-size:15px;color:#334155;margin-top:3px}
+body.lang-mr .qt.e,body.lang-mr .ot.e,body.lang-en .qt.m,body.lang-en .ot.m{display:none}
+body.lang-en .qt.e{font-size:16.5px;font-weight:600;color:var(--txt)}
+.opts{display:grid;gap:7px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;border:1.5px solid #d6dde8;background:#fff;border-radius:11px;padding:9px 10px;min-height:50px}
+.opt:disabled{cursor:default;opacity:1}
+.opt .k{flex:0 0 30px;height:30px;border-radius:50%;background:#eef2f7;color:#334155;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px}
+.opt .tx{flex:1;min-width:0;overflow-wrap:anywhere;word-break:break-word}
+.opt .ot{display:block}.opt .ot.m{font-size:15.5px}.opt .ot.e{font-size:14px;color:#475569}
+body.lang-en .opt .ot.e{font-size:15.5px;color:var(--txt)}
+.opt .mk{flex:0 0 auto;font-weight:800;font-size:16px;align-self:center}
+.opt.correct{background:var(--greenbg);border-color:var(--green)} .opt.correct .k{background:var(--green);color:#fff} .opt.correct .mk{color:var(--green)}
+.opt.wrong{background:var(--redbg);border-color:var(--red)} .opt.wrong .k{background:var(--red);color:#fff} .opt.wrong .mk{color:var(--red)}
+.opt.chosen{background:var(--bluebg);border-color:#3b82f6} .opt.chosen .k{background:var(--blue);color:#fff}
+.opt.chosen .mk{color:var(--blue)}
+.expl{margin-top:9px;background:#f8fafc;border-left:4px solid var(--navy2);border-radius:8px;padding:8px 10px;font-size:14.5px;overflow-wrap:anywhere}
+.expl b.a{color:var(--green)}
+.expl .note{color:var(--mut);font-size:12.5px}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:12px;margin:12px 0;box-shadow:var(--sh)}
+.panel h2{font-size:17px;margin:0 0 8px;color:var(--navy)}
+.panel h3{font-size:15px;margin:14px 0 6px;color:var(--navy)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+@media(min-width:640px){.stats{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.stat{background:#f8fafc;border:1px solid var(--line);border-radius:10px;padding:7px 6px;text-align:center}
+.stat b{display:block;font-size:18px}.stat span{font-size:11px;color:var(--mut);display:block;line-height:1.2}
+.stat.big{background:#fff7ed;border-color:#fed7aa}.stat.big b{color:#9a3412;font-size:21px}
+.formula{font-size:13px;color:#475569;margin:8px 0 0;background:#f8fafc;border-radius:8px;padding:6px 9px;overflow-wrap:anywhere}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{border-bottom:1px solid var(--line);padding:6px 5px;text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{background:#f1f5f9;font-size:12px;color:#334155}
+.tblwrap{overflow-x:auto;max-width:100%}
+footer{color:var(--mut);font-size:12px;text-align:center;padding:18px 10px 30px}
+.hidden{display:none!important}
+.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:#0f172a;color:#fff;padding:9px 14px;border-radius:10px;font-size:14px;z-index:50;max-width:92vw}
+@media(max-width:420px){
+ body{font-size:15.5px}
+ .modes button{font-size:13.5px}
+ .seg button{padding:4px 8px;font-size:13px}
+ .card{padding:11px 10px}
+ .navgrid{gap:3px;padding:6px}
+ .navgrid button{font-size:12px;min-height:34px}
+}
+@media(max-width:640px){
+ .sticky .wrap{padding-top:6px;padding-bottom:6px}
+ .modes button{min-height:42px}
+ .seg button{min-height:36px}
+ .row{margin-top:6px}
+}
+@media print{.sticky,.papers,.tools,.navgrid,.actions,.timer{display:none!important}}
+
+:root{color-scheme:light}
+:root[data-theme="dark"]{color-scheme:dark}
+.theme-topbar{display:flex;align-items:center;justify-content:flex-end;gap:10px;margin-bottom:8px}
+.theme-topbar .back{margin:0 auto 0 0;display:inline-flex;align-items:center;min-height:40px}
+.theme-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.theme-heading-text{flex:1;min-width:0}
+#themeToggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:40px;min-width:76px;padding:5px 12px;border:1px solid #c8d0df;border-radius:999px;background:#fff;color:#1b2333;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:13px;font-weight:600;line-height:1.2;white-space:nowrap;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#themeToggle:focus-visible{outline:3px solid #1f4fd1;outline-offset:2px}
+#themeToggle .to-light{display:none}
+:root[data-theme="dark"] #themeToggle .to-light{display:inline}
+:root[data-theme="dark"] #themeToggle .to-dark{display:none}
+:root[data-theme="dark"] #themeToggle{background:#222c42;color:#e7ebf5;border-color:#53617e}
+:root[data-theme="dark"] #themeToggle:focus-visible{outline-color:#a5c0ff}
+@media print{#themeToggle{display:none!important}}
+
+@media screen{
+:root[data-theme="dark"]{--navy:#12355b;--navy2:#1d4e89;--bg:#0f1420;--card:#182032;--line:#3b4863;--txt:#e7ebf5;--mut:#b0bad0;--green:#6ee7a0;--greenbg:#123524;--red:#ff9b9b;--redbg:#431e25;--blue:#8aafff;--bluebg:#22304f;--amber:#fbbf24;--amberbg:#3d3014;--sh:none}
+:root[data-theme="dark"] body{background:var(--bg);color:var(--txt)}
+:root[data-theme="dark"] header.top{background:linear-gradient(135deg,#12355b,#1d4e89);color:#fff;border-bottom:1px solid var(--line)}
+:root[data-theme="dark"] .sticky{background:#0f1420;border-color:var(--line)}
+:root[data-theme="dark"] .modes,:root[data-theme="dark"] .seg{background:#222c42}
+:root[data-theme="dark"] .modes button,:root[data-theme="dark"] .seg button{color:#d0d7e6}
+:root[data-theme="dark"] .modes button[aria-pressed="true"],:root[data-theme="dark"] .seg button[aria-pressed="true"]{background:#34415c;color:#fff}
+:root[data-theme="dark"] .modes button[data-mode="study"][aria-pressed="true"]{background:#6ee7a0;color:#0f1420}
+:root[data-theme="dark"] .modes button[data-mode="practice"][aria-pressed="true"]{background:#8aafff;color:#0f1420}
+:root[data-theme="dark"] .seg.neg button[aria-pressed="true"]{background:#432d18;color:#ffd3a8;outline-color:#f28c28}
+:root[data-theme="dark"] .btn,:root[data-theme="dark"] select,:root[data-theme="dark"] input[type=search]{background:var(--card);border-color:#53617e;color:var(--txt)}
+:root[data-theme="dark"] .btn.primary{background:#f28c28;border-color:#f28c28;color:#0f1420}
+:root[data-theme="dark"] .btn.dark{background:#8aafff;border-color:#8aafff;color:#0f1420}
+:root[data-theme="dark"] .btn.danger{color:var(--red);border-color:#a4545c}
+:root[data-theme="dark"] .compact-line,:root[data-theme="dark"] .timer .t,:root[data-theme="dark"] .qno,:root[data-theme="dark"] .panel h2,:root[data-theme="dark"] .panel h3{color:#a9c5ff}
+:root[data-theme="dark"] .pill,:root[data-theme="dark"] .papers button,:root[data-theme="dark"] .timer,:root[data-theme="dark"] .navgrid{background:var(--card);border-color:var(--line)}
+:root[data-theme="dark"] .papers button{color:var(--txt);border-color:#53617e}
+:root[data-theme="dark"] .papers button[aria-pressed="true"]{background:#8aafff;border-color:#8aafff;color:#0f1420}
+:root[data-theme="dark"] .papers button[aria-pressed="true"] small{color:#0f1420}
+:root[data-theme="dark"] .pill.sc,:root[data-theme="dark"] .stat.big{background:#432d18;border-color:#8c6035}
+:root[data-theme="dark"] .pill.sc b,:root[data-theme="dark"] .stat.big b{color:#ffd3a8}
+:root[data-theme="dark"] .navgrid button{background:#222c42;border-color:#46536e;color:var(--txt)}
+:root[data-theme="dark"] .navgrid button.sel{background:var(--bluebg);border-color:#8aafff;color:#c4d7ff}
+:root[data-theme="dark"] .navgrid button.ok{background:var(--greenbg);border-color:#6ee7a0;color:#a7f3c5}
+:root[data-theme="dark"] .navgrid button.bad{background:var(--redbg);border-color:#ff9b9b;color:#ffc2c2}
+:root[data-theme="dark"] .banner{color:#ffe3a3;border-color:#80652b}
+:root[data-theme="dark"] .banner.info{color:#c4d7ff;border-color:#4c6494}
+:root[data-theme="dark"] .banner.ok{color:#a7f3c5;border-color:#3d805b}
+:root[data-theme="dark"] .chip{background:#292b50;color:#d0ccff}
+:root[data-theme="dark"] .chip.st.ok{background:var(--greenbg);color:#a7f3c5}
+:root[data-theme="dark"] .chip.st.bad{background:var(--redbg);color:#ffc2c2}
+:root[data-theme="dark"] .chip.st.sel{background:var(--bluebg);color:#c4d7ff}
+:root[data-theme="dark"] .qt.e,:root[data-theme="dark"] .opt .ot.e,:root[data-theme="dark"] .formula{color:#c6cfe0}
+:root[data-theme="dark"] .opt{background:var(--card);border-color:#46536e;color:var(--txt)}
+:root[data-theme="dark"] .opt .k{background:#2a354c;color:var(--txt)}
+:root[data-theme="dark"] .opt.correct{background:var(--greenbg);border-color:var(--green)}
+:root[data-theme="dark"] .opt.wrong{background:var(--redbg);border-color:var(--red)}
+:root[data-theme="dark"] .opt.chosen{background:var(--bluebg);border-color:#8aafff}
+:root[data-theme="dark"] .opt.correct .k{background:var(--green);color:#0f1420}
+:root[data-theme="dark"] .opt.wrong .k{background:var(--red);color:#0f1420}
+:root[data-theme="dark"] .opt.chosen .k{background:var(--blue);color:#0f1420}
+:root[data-theme="dark"] .expl{background:#202b40;border-left-color:#8aafff}
+:root[data-theme="dark"] .panel,:root[data-theme="dark"] .stat,:root[data-theme="dark"] th{background:var(--card)}
+:root[data-theme="dark"] .stat,:root[data-theme="dark"] th{background:#222c42;color:var(--txt)}
+:root[data-theme="dark"] .formula{background:#222c42}
+:root[data-theme="dark"] .toast{background:#34415c;color:#fff;border:1px solid #64728e}
+:root[data-theme="dark"] .legend i{border-color:#64728e}
+:root[data-theme="dark"] .legend i[style*="#dcfce7"]{background:var(--greenbg)!important;border-color:var(--green)!important}
+:root[data-theme="dark"] .legend i[style*="#fee2e2"]{background:var(--redbg)!important;border-color:var(--red)!important}
+:root[data-theme="dark"] .legend i[style*="#dbeafe"]{background:var(--bluebg)!important;border-color:var(--blue)!important}
+:root[data-theme="dark"] .legend i[style*="#f8fafc"]{background:var(--card)!important}
+:root[data-theme="dark"] mark{background:#5b4b12;color:#fff6c7}
+:root[data-theme="dark"] a{color:#8aafff}
+}
+@media screen{:root[data-theme="light"] .btn.primary{color:#1b2333}}
+@media screen{:root[data-theme="light"]{--mut:#526077}:root[data-theme="light"] .modes button[data-mode="study"][aria-pressed="true"] small{opacity:1}:root[data-theme="light"] .modes button[data-mode="study"][aria-pressed="true"]{background:#166534}}
+.expl{white-space:pre-wrap}
+.navlinks a{color:#12355b}
+</style>
+<link rel="stylesheet" href="../assets/exam-site.css">
+</head>
+<body class="lang-both es" data-es-page="model">
+<!-- es:chrome start -->
+<div class="es-top"><div class="es-bar">
+<a class="es-brand" href="index.html"><span class="es-mark" aria-hidden="true">MT</span><span class="es-brand-text"><span class="es-title">MAHA TET 2027 Prep</span><span class="es-sub" lang="mr">महाराष्ट्र शिक्षक पात्रता परीक्षा</span></span></a>
+<div class="es-actions"><a class="es-all" href="../all-exams/index.html">All Exams</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark">Dark</span><span class="to-light">Light</span></button></div>
+</div></div>
+<nav class="es-tabs" aria-label="Site sections"><div class="es-tabs-in"><a href="index.html">Home</a><a href="practice.html">Practice</a><a href="model-papers.html" aria-current="page">Model Papers</a><a href="pyq.html">Previous Papers</a><a href="notes.html">Notes</a><a href="planner.html">Planner</a></div></nav>
+<nav class="es-crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">Model Papers</span></nav>
+<!-- es:chrome end -->
+<div class="sample-strip"><div class="sample-strip-in"><strong>500 sample questions</strong><span>Full bank: 2,596 questions</span><span lang="mr">५०० नमुना प्रश्न उपलब्ध</span></div></div>
+<header class="top"><div class="wrap">
+  <div class="theme-heading"><div class="theme-heading-text"><h1>MAHA TET · Model Papers</h1>
+  <div class="sub">१ नमुना प्रश्नपत्रिका · 1 sample model paper · 150 questions · मराठी + English · +1, no negative marking</div></div></div>
+<nav class="navlinks" aria-label="Exam pages" style="display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 2px"><a href="./index.html" class="btn" style="display:inline-flex;align-items:center;min-height:38px;text-decoration:none;font-size:13.5px;background:#fff;color:#12355b">← MAHA TET Home</a><a href="./notes.html" class="btn" style="display:inline-flex;align-items:center;min-height:38px;text-decoration:none;font-size:13.5px;background:#fff;color:#12355b">Notes · नोट्स</a><a href="./practice.html" class="btn" style="display:inline-flex;align-items:center;min-height:38px;text-decoration:none;font-size:13.5px;background:#fff;color:#12355b">Practice · सराव</a><a href="./model-papers.html" class="btn" aria-current="page" style="background:#fff;color:#12355b" style="display:inline-flex;align-items:center;min-height:38px;text-decoration:none;font-size:13.5px">Model Papers · नमुना प्रश्नपत्रिका</a><a href="./planner.html" class="btn" style="display:inline-flex;align-items:center;min-height:38px;text-decoration:none;font-size:13.5px;background:#fff;color:#12355b">Study Planner · अभ्यास नियोजन</a><a href="./past-papers.html" class="btn" style="display:inline-flex;align-items:center;min-height:38px;text-decoration:none;font-size:13.5px;background:#fff;color:#12355b">Past Papers · मागील प्रश्नपत्रिका</a></nav></div></header>
+
+<p class="note" style="margin:6px 0">Papers 1–5: Paper I (Classes 1–5). Papers 6–8: Paper II, Mathematics &amp; Science. Papers 9–10: Paper II, Social Studies. Each paper has 150 questions and a 150-minute timer. · <span lang="mr">प्रश्नपत्रिका 1–5: पेपर I; 6–8: पेपर II (गणित व विज्ञान); 9–10: पेपर II (सामाजिक शास्त्रे).</span></p>
+<div class="sticky" id="stickyBar"><div class="wrap">
+  <div class="compact-line" id="compactLine"><span id="compactTxt"></span><button type="button" class="btn" id="compactBtn">Controls ▾</button></div>
+  <div class="modes" role="group" aria-label="Answer mode">
+    <button type="button" id="modeStudy" data-mode="study" aria-pressed="true">✅ Answers Highlighted<small>Study Mode · अभ्यास</small></button>
+    <button type="button" id="modePractice" data-mode="practice" aria-pressed="false">✍️ Answers Hidden<small>Practice / Exam · सराव</small></button>
+  </div>
+  <div class="row" id="studyRow">
+    <span class="lbl">Explanation:</span>
+    <div class="seg"><button type="button" id="explOn" aria-pressed="true">Show</button><button type="button" id="explOff" aria-pressed="false">Hide</button></div>
+  </div>
+  <div class="row hidden" id="practiceRow">
+    <div class="seg" role="group" aria-label="Check mode">
+      <button type="button" id="chkInstant" aria-pressed="true">⚡ Instant Check</button>
+      <button type="button" id="chkExam" aria-pressed="false">📝 Exam Check</button>
+    </div>
+    <button type="button" class="btn primary" id="btnSubmit">Submit / View Result</button>
+  </div>
+  <div class="row">
+    <span class="lbl">Marking:</span>
+    <div class="seg neg" role="group" aria-label="Negative marking">
+      <button type="button" id="negOn" aria-pressed="false" hidden>Negative</button>
+      <button type="button" id="negOff" aria-pressed="false">No negative</button>
+    </div>
+    <div class="seg" role="group" aria-label="Language" style="margin-left:auto">
+      <button type="button" id="langBoth" data-lang="both" aria-pressed="true">MR+EN</button>
+      <button type="button" id="langMr" data-lang="mr" aria-pressed="false">मराठी</button>
+      <button type="button" id="langEn" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+  <div class="scorebar" id="scorebar" aria-live="polite"></div>
+</div></div>
+
+<main class="wrap">
+  <p class="note" style="margin:10px 2px 0;color:var(--mut);font-size:13.5px">Each model paper follows the MAHA TET pattern: 150 questions, 150 marks, 150 minutes, no negative marking.</p>
+  <div class="papers" id="papers" role="group" aria-label="Model paper"></div><section class="sample-locked" aria-label="Other model papers">
+<div><strong>Full version coming soon</strong>
+<p>9 more model papers are available only in the full version. You can solve the sample paper on this page now.</p>
+<p lang="mr">संपूर्ण आवृत्ती लवकरच उपलब्ध होईल.</p></div>
+<span class="sample-lock-label">Locked</span>
+</section>
+  <div class="tools">
+    <select id="secFilter" aria-label="Section filter"></select>
+    <input type="search" id="search" placeholder="🔍 Search मराठी / English…" aria-label="Search questions">
+    <div class="timer" id="timerBox">
+      <span aria-hidden="true">⏱</span><span class="t" id="timerDisp">60:00</span>
+      <button type="button" class="btn" id="tStart">Start</button>
+      <button type="button" class="btn" id="tReset">Reset</button>
+    </div>
+  </div>
+  <button type="button" class="btn nav-toggle" id="navToggle" aria-expanded="false"><span>Question Navigator (1–100) · प्रश्न सूची</span><span id="navArrow">▾</span></button>
+  <div id="navWrap" class="hidden">
+    <div class="navgrid" id="navgrid"></div>
+    <div class="legend" id="legend"></div>
+  </div>
+  <div id="banner"></div>
+  <div class="qhead"><span id="listInfo"></span><span id="filterInfo"></span></div>
+  <div class="row" id="reviewRow" style="margin:0 0 8px">
+    <span class="lbl">Review:</span>
+    <div class="seg">
+      <button type="button" data-review="all" aria-pressed="true">All</button>
+      <button type="button" data-review="wrong" aria-pressed="false">Wrong Only</button>
+      <button type="button" data-review="unatt" aria-pressed="false">Unattempted Only</button>
+    </div>
+  </div>
+  <div id="qlist"></div>
+  <div class="actions">
+    <button type="button" class="btn dark" id="btnResult2">📊 View Result</button>
+    <button type="button" class="btn danger" id="btnResetPaper">↺ Reset this paper</button>
+    <button type="button" class="btn danger" id="btnResetAll">↺ Reset all papers</button>
+  </div>
+  <section class="panel hidden" id="result" aria-live="polite"></section>
+</main>
+<footer>Practice model papers · Works offline · Your answers are saved only in this browser (localStorage).<br>
+MAHA TET: +1 correct, no negative marking.<br><span class="disc-en" lang="en">Independent practice material. Not affiliated with or endorsed by MSCE Pune, the Maharashtra State Council of Examination, or the Government of Maharashtra. MAHA TET and MSCE are named only to identify the exam.</span><br><span class="disc-mr" lang="mr">हे स्वतंत्र सराव साहित्य आहे. MSCE पुणे, महाराष्ट्र राज्य परीक्षा परिषद किंवा महाराष्ट्र शासनाशी याचा कोणताही संबंध किंवा मान्यता नाही.</span></footer>
+
+<script id="qb-data" type="application/json">{"s":["बालमानसशास्त्र व अध्यापनशास्त्र / Child Development & Pedagogy","भाषा-1 मराठी / Language I Marathi","भाषा-2 इंग्रजी / Language II English","गणित / Mathematics","परिसर अभ्यास / Environmental Studies","विज्ञान / Science","सामाजिक शास्त्रे / Social Studies"],"p":[[["लेव्ह वायगोत्स्की यांचे शैक्षणिक मानसशास्त्रातील प्रमुख योगदान कोणते?","What is the primary contribution of Lev Vygotsky to educational psychology?",[["बोधात्मक विकास उपपत्ती (4 अवस्था)","Theory of Cognitive Development (4 stages)"],["सोमॅटोटाइप व्यक्तिमत्त्व वर्गीकरण (Endomorph, Mesomorph, Ectomorph)","Somatotype personality types (Endomorph, Mesomorph, Ectomorph)"],["सामाजिक-सांस्कृतिक विकास उपपत्ती व ZPD","Socio-Cultural Theory & Zone of Proximal Development (ZPD)"],["शैक्षणिक उद्दिष्टांचे वर्गीकरण (Bloom's Taxonomy: बोधात्मक, भावात्मक, क्रियात्मक)","Bloom's Taxonomy of Educational Objectives (Cognitive, Affective, Psychomotor)"]],2,"लेव्ह वायगोत्स्की हे 'सामाजिक-सांस्कृतिक विकास उपपत्ती व ZPD' साठी प्रसिद्ध आहेत.\nLev Vygotsky is best known for 'Socio-Cultural Theory & Zone of Proximal Development (ZPD)'.",0],["हॉवर्ड गार्डनर यांचे शैक्षणिक मानसशास्त्रातील प्रमुख योगदान कोणते?","What is the primary contribution of Howard Gardner to educational psychology?",[["मर्मदृष्टी अध्ययन उपपत्ती (सुलतान चिंपांझी प्रयोग)","Insight Learning Theory (Sultan chimpanzee experiment)"],["गरजांचा श्रेणीक्रम व स्व-आविष्कार प्रेरणा उपपत्ती","Hierarchy of Needs & Self-Actualization Motivation Theory"],["बहुविध बुद्धिमत्ता उपपत्ती (Multiple Intelligences)","Theory of Multiple Intelligences"],["अध्ययन संक्रमणाची सामान्यीकरण उपपत्ती","Theory of Generalization in Transfer of Learning"]],2,"हॉवर्ड गार्डनर हे 'बहुविध बुद्धिमत्ता उपपत्ती (Multiple Intelligences)' साठी प्रसिद्ध आहेत.\nHoward Gardner is best known for 'Theory of Multiple Intelligences'.",0],["बेंजामिन ब्लूम यांचे शैक्षणिक मानसशास्त्रातील प्रमुख योगदान कोणते?","What is the primary contribution of Benjamin Bloom to educational psychology?",[["सामाजिक-सांस्कृतिक विकास उपपत्ती व ZPD","Socio-Cultural Theory & Zone of Proximal Development (ZPD)"],["शैक्षणिक उद्दिष्टांचे वर्गीकरण (Bloom's Taxonomy: बोधात्मक, भावात्मक, क्रियात्मक)","Bloom's Taxonomy of Educational Objectives (Cognitive, Affective, Psychomotor)"],["माँटेसरी शिक्षण पद्धती व ज्ञानेंद्रिय प्रशिक्षण","Montessori Method & Sensory Training"],["प्रवाही व स्फटिकीकृत बुद्धिमत्ता (Fluid & Crystallized) व 16 PF","Fluid & Crystallized Intelligence and 16 PF Personality Test"]],1,"बेंजामिन ब्लूम हे 'शैक्षणिक उद्दिष्टांचे वर्गीकरण (Bloom's Taxonomy: बोधात्मक, भावात्मक, क्रियात्मक)' साठी प्रसिद्ध आहेत.\nBenjamin Bloom is best known for 'Bloom's Taxonomy of Educational Objectives (Cognitive, Affective, Psychomotor)'.",0],["एरिक एरिक्सन यांचे शैक्षणिक मानसशास्त्रातील प्रमुख योगदान कोणते?","What is the primary contribution of Erik Erikson to educational psychology?",[["कथाप्रसंग चाचणी (TAT - Thematic Apperception Test)","Thematic Apperception Test (TAT)"],["मनोसामाजिक विकास उपपत्ती (8 अवस्था)","Psychosocial Development Theory (8 stages)"],["सामाजिक-सांस्कृतिक विकास उपपत्ती व ZPD","Socio-Cultural Theory & Zone of Proximal Development (ZPD)"],["मनोविश्लेषण उपपत्ती (Id, Ego, Superego) व संरक्षण यंत्रणा","Psychoanalytic Theory (Id, Ego, Superego) & Defense Mechanisms"]],1,"एरिक एरिक्सन हे 'मनोसामाजिक विकास उपपत्ती (8 अवस्था)' साठी प्रसिद्ध आहेत.\nErik Erikson is best known for 'Psychosocial Development Theory (8 stages)'.",0],["'बाह्य प्रेरणा (Extrinsic Motivation)' या संकल्पनेचे सर्वात अचूक स्पष्टीकरण कोणते?","Which option best explains the concept of 'Extrinsic Motivation'?",[["जाणीवपूर्वक प्रयत्न करून व हेतुपुरस्सर एकाग्र केलेले लक्ष","Attention directed consciously through deliberate effort and willpower"],["एका व्यक्तीवरील राग दुसऱ्या सुरक्षित व्यक्ती किंवा वस्तूवर काढणे","Redirecting anger or emotion from a threatening target to a safer substitute"],["बक्षीस, गुण, प्रशंसा किंवा शिक्षेच्या भीतीमुळे निर्माण होणारी प्रेरणा","Motivation driven by external rewards, marks, praise, or avoiding punishment"],["मोठा आवाज किंवा चमकदार वस्तूकडे प्रयत्नाशिवाय वेधले जाणारे लक्ष","Attention captured automatically without conscious effort by intense stimuli"]],2,"बाह्य प्रेरणा (Extrinsic Motivation): बक्षीस, गुण, प्रशंसा किंवा शिक्षेच्या भीतीमुळे निर्माण होणारी प्रेरणा.\nExtrinsic Motivation: Motivation driven by external rewards, marks, praise, or avoiding punishment.",0],["वर्गात एक विद्यार्थी वाचताना 'saw' ला 'was' आणि 'b' ला 'd' वाचतो, तसेच वाचण्याचा वेग अत्यंत कमी आहे. हे कशाचे संभाव्य लक्षण आहे?","In class, a student reads 'saw' as 'was' and 'b' as 'd', with very slow reading speed. What is this a likely sign of?",[["अफेझिया","Aphasia"],["डिस्प्रॅक्सिया (कारक अक्षमता)","Dyspraxia"],["डिस्कॅल्क्युलिया (गणित अक्षमता)","Dyscalculia"],["डिस्लेक्सिया (वाचन अक्षमता)","Dyslexia (Reading Disability)"]],3,"अक्षरे उलट वाचणे, शब्द ओळखण्यात व प्रवाही वाचनात अडचण येणे ही डिस्लेक्सियाची प्रमुख लक्षणे आहेत.\nLetter reversal, decoding trouble, and slow reading are classic indicators of Dyslexia.",0],["लॉरेन्स कोहलबर्ग यांचे शैक्षणिक मानसशास्त्रातील प्रमुख योगदान कोणते?","What is the primary contribution of Lawrence Kohlberg to educational psychology?",[["स्वयंशोधन पद्धती (Heuristic Method)","Heuristic (Discovery) Method of Teaching"],["माँटेसरी शिक्षण पद्धती व ज्ञानेंद्रिय प्रशिक्षण","Montessori Method & Sensory Training"],["सृजनशीलता मापन चाचणी (TTCT - Fluency, Flexibility, Originality, Elaboration)","Torrance Tests of Creative Thinking (TTCT)"],["नैतिक विकास उपपत्ती (3 स्तर, 6 अवस्था)","Theory of Moral Development (3 levels, 6 stages)"]],3,"लॉरेन्स कोहलबर्ग हे 'नैतिक विकास उपपत्ती (3 स्तर, 6 अवस्था)' साठी प्रसिद्ध आहेत.\nLawrence Kohlberg is best known for 'Theory of Moral Development (3 levels, 6 stages)'.",0],["चार्ल्स स्पीअरमन यांचे शैक्षणिक मानसशास्त्रातील प्रमुख योगदान कोणते?","What is the primary contribution of Charles Spearman to educational psychology?",[["द्विघटक बुद्धिमत्ता उपपत्ती (g आणि s घटक)","Two-Factor Theory of Intelligence (g and s factors)"],["व्यक्तिमत्त्वाची गुणविशेष उपपत्ती (Cardinal, Central, Secondary traits)","Trait Theory of Personality (Cardinal, Central, Secondary)"],["भावनिक बुद्धिमत्ता (Emotional Intelligence) लोकप्रिय करणे","Popularizing Emotional Intelligence (EQ)"],["बोधात्मक विकास उपपत्ती (4 अवस्था)","Theory of Cognitive Development (4 stages)"]],0,"चार्ल्स स्पीअरमन हे 'द्विघटक बुद्धिमत्ता उपपत्ती (g आणि s घटक)' साठी प्रसिद्ध आहेत.\nCharles Spearman is best known for 'Two-Factor Theory of Intelligence (g and s factors)'.",0],["RTE 2009 नुसार शिक्षकांसाठी दर आठवड्याचे किमान कामाचे तास (पूर्वतयारीसह)","Minimum working hours per week for teachers (including preparation) under RTE 2009",[["50 तास","50 hours"],["45 तास","45 hours"],["35 तास","35 hours"],["40 तास","40 hours"]],1,"RTE 2009 नुसार शिक्षकांनी पूर्वतयारीसह आठवड्यातून किमान 45 तास कार्य करणे अपेक्षित आहे.\nRTE 2009 stipulates a minimum of 45 working hours per week for teachers, including preparation.",0],["यूरी ब्रॉन्फेनब्रेनर यांचे शैक्षणिक मानसशास्त्रातील प्रमुख योगदान कोणते?","What is the primary contribution of Urie Bronfenbrenner to educational psychology?",[["अध्ययन श्रेणीक्रम (8 प्रकार) व अनुदेशनाचे 9 टप्पे","Hierarchy of Learning (8 types) & 9 Events of Instruction"],["मनोविश्लेषण उपपत्ती (Id, Ego, Superego) व संरक्षण यंत्रणा","Psychoanalytic Theory (Id, Ego, Superego) & Defense Mechanisms"],["प्रगतिशील शिक्षण, कृतीयुक्त अध्ययन (Learning by Doing) व समस्या निराकरण","Progressive Education, Learning by Doing & Problem Solving"],["पर्यावरणीय प्रणाली विकास उपपत्ती (Ecological Systems Theory)","Ecological Systems Theory of Child Development"]],3,"यूरी ब्रॉन्फेनब्रेनर हे 'पर्यावरणीय प्रणाली विकास उपपत्ती (Ecological Systems Theory)' साठी प्रसिद्ध आहेत.\nUrie Bronfenbrenner is best known for 'Ecological Systems Theory of Child Development'.",0],["अब्राहम मॅस्लो यांचे शैक्षणिक मानसशास्त्रातील प्रमुख योगदान कोणते?","What is the primary contribution of Abraham Maslow to educational psychology?",[["अध्ययन संक्रमणाची सामान्यीकरण उपपत्ती","Theory of Generalization in Transfer of Learning"],["गरजांचा श्रेणीक्रम व स्व-आविष्कार प्रेरणा उपपत्ती","Hierarchy of Needs & Self-Actualization Motivation Theory"],["पर्यावरणीय प्रणाली विकास उपपत्ती (Ecological Systems Theory)","Ecological Systems Theory of Child Development"],["सामाजिक-सांस्कृतिक विकास उपपत्ती व ZPD","Socio-Cultural Theory & Zone of Proximal Development (ZPD)"]],1,"अब्राहम मॅस्लो हे 'गरजांचा श्रेणीक्रम व स्व-आविष्कार प्रेरणा उपपत्ती' साठी प्रसिद्ध आहेत.\nAbraham Maslow is best known for 'Hierarchy of Needs & Self-Actualization Motivation Theory'.",0],["दृष्टिदोष (Low Vision) असलेल्या विद्यार्थ्यासाठी वर्गात शिक्षकाने कोणती सर्वात योग्य व्यवस्था करावी?","What is the most appropriate classroom accommodation a teacher should make for a student with low vision?",[["फक्त फळ्यावरून लिहायला सांगणे","Ask them to copy only from the blackboard"],["त्याला गृहपाठातून कायमची सूट देणे","Permanently exempt from all learning tasks"],["त्याला वेगळ्या खोलीत बसवणे","Seat the student in a separate room"],["पुढील बाकावर बसवणे, मोठ्या अक्षरातील साहित्य व स्पष्ट मौखिक विवरण वापरणे","Seat the student in the front row, provide large-print material and clear verbal explanations"]],3,"समावेशित शिक्षणात दृश्य सहाय्य, मोठा फॉन्ट, पुढील आसन व श्रव्य माहिती यांचा वापर करून समान संधी दिली जाते.\nInclusive practice provides front-row seating, large print, tactile/audio aids, and clear verbalization.",0],["इव्हान पाव्हलॉव्ह यांचे शैक्षणिक मानसशास्त्रातील प्रमुख योगदान कोणते?","What is the primary contribution of Ivan Pavlov to educational psychology?",[["व्यक्तिमत्त्वाची गुणविशेष उपपत्ती (Cardinal, Central, Secondary traits)","Trait Theory of Personality (Cardinal, Central, Secondary)"],["कथाप्रसंग चाचणी (TAT - Thematic Apperception Test)","Thematic Apperception Test (TAT)"],["किशोरावस्था म्हणजे 'वादळ व तणावाचा काळ' (Storm and Stress)","Adolescence as a period of 'Storm and Stress'"],["अभिजात अभिसंधान उपपत्ती (कुत्र्यावरील प्रयोग)","Classical Conditioning Theory (experiment on dog)"]],3,"इव्हान पाव्हलॉव्ह हे 'अभिजात अभिसंधान उपपत्ती (कुत्र्यावरील प्रयोग)' साठी प्रसिद्ध आहेत.\nIvan Pavlov is best known for 'Classical Conditioning Theory (experiment on dog)'.",0],["जे. पी. गिलफोर्ड यांचे शैक्षणिक मानसशास्त्रातील प्रमुख योगदान कोणते?","What is the primary contribution of J. P. Guilford to educational psychology?",[["बुद्धिमत्तेचे त्रिमितीय प्रारूप (SOI - Structure of Intellect)","Structure of Intellect (SOI) 3D Model of Intelligence"],["संपादन प्रेरणा उपपत्ती (Achievement Motivation Theory)","Achievement Motivation Theory (n-Ach)"],["सूक्ष्म अध्यापन (Micro-Teaching) संकल्पना (स्टॅनफोर्ड विद्यापीठ)","Micro-Teaching concept (Stanford University)"],["बहुविध बुद्धिमत्ता उपपत्ती (Multiple Intelligences)","Theory of Multiple Intelligences"]],0,"जे. पी. गिलफोर्ड हे 'बुद्धिमत्तेचे त्रिमितीय प्रारूप (SOI - Structure of Intellect)' साठी प्रसिद्ध आहेत.\nJ. P. Guilford is best known for 'Structure of Intellect (SOI) 3D Model of Intelligence'.",0],["विल्यम किलपॅट्रिक यांचे शैक्षणिक मानसशास्त्रातील प्रमुख योगदान कोणते?","What is the primary contribution of William Kilpatrick to educational psychology?",[["प्रकल्प अध्यापन पद्धती (Project Method)","Project Method of Teaching"],["पहिले व्यावहारिक बुद्धिमत्ता मापन चाचणी व मानसिक वय संकल्पना","First practical intelligence test & concept of Mental Age"],["प्रयत्न-प्रमाद अध्ययन उपपत्ती व अध्ययनाचे तीन नियम","Trial and Error Theory & Three Laws of Learning"],["बुद्धिमत्तेचे त्रिमितीय प्रारूप (SOI - Structure of Intellect)","Structure of Intellect (SOI) 3D Model of Intelligence"]],0,"विल्यम किलपॅट्रिक हे 'प्रकल्प अध्यापन पद्धती (Project Method)' साठी प्रसिद्ध आहेत.\nWilliam Kilpatrick is best known for 'Project Method of Teaching'.",0],["स्टॅन्ली हॉल यांचे शैक्षणिक मानसशास्त्रातील प्रमुख योगदान कोणते?","What is the primary contribution of G. Stanley Hall to educational psychology?",[["त्रिस्तरीय बुद्धिमत्ता उपपत्ती (Triarchic Theory)","Triarchic Theory of Intelligence"],["प्रकल्प अध्यापन पद्धती (Project Method)","Project Method of Teaching"],["अध्ययन संक्रमणाची सामान्यीकरण उपपत्ती","Theory of Generalization in Transfer of Learning"],["किशोरावस्था म्हणजे 'वादळ व तणावाचा काळ' (Storm and Stress)","Adolescence as a period of 'Storm and Stress'"]],3,"स्टॅन्ली हॉल हे 'किशोरावस्था म्हणजे 'वादळ व तणावाचा काळ' (Storm and Stress)' साठी प्रसिद्ध आहेत.\nG. Stanley Hall is best known for 'Adolescence as a period of 'Storm and Stress''.",0],["डेव्हिड मॅकक्लेलँड यांचे शैक्षणिक मानसशास्त्रातील प्रमुख योगदान कोणते?","What is the primary contribution of David McClelland to educational psychology?",[["पर्यावरणीय प्रणाली विकास उपपत्ती (Ecological Systems Theory)","Ecological Systems Theory of Child Development"],["भाषा संपादन यंत्रणा (LAD) व जन्मजात भाषा क्षमता","Language Acquisition Device (LAD) & Universal Grammar"],["द्विघटक बुद्धिमत्ता उपपत्ती (g आणि s घटक)","Two-Factor Theory of Intelligence (g and s factors)"],["संपादन प्रेरणा उपपत्ती (Achievement Motivation Theory)","Achievement Motivation Theory (n-Ach)"]],3,"डेव्हिड मॅकक्लेलँड हे 'संपादन प्रेरणा उपपत्ती (Achievement Motivation Theory)' साठी प्रसिद्ध आहेत.\nDavid McClelland is best known for 'Achievement Motivation Theory (n-Ach)'.",0],["एखाद्या वर्गात बहुभाषिक (Multilingual) विद्यार्थी असतील तर शिक्षकाने त्यांच्या मातृभाषेचा वापर कसा करावा?","In a multilingual classroom, how should a teacher treat the students' mother tongues?",[["त्याकडे दुर्लक्ष करावे","Ignore their home languages"],["अध्ययनासाठी एक मौल्यवान संसाधन (Resource) म्हणून वापर करावा","Use them as a valuable resource to bridge and enrich learning"],["वर्गात मातृभाषेवर पूर्ण बंदी घालावी","Ban mother tongues completely in class"],["मातृभाषा बोलल्यास दंड आकारावा","Fine students who speak their mother tongue"]],1,"NCF 2005 आणि NEP 2020 नुसार बहुभाषिकता ही अडचण नसून शिक्षणाचे मोठे संसाधन आहे.\nBoth NCF 2005 and NEP 2020 view multilingualism as a rich pedagogical resource, not a barrier.",0],["जीन पियाजे यांचे शैक्षणिक मानसशास्त्रातील प्रमुख योगदान कोणते?","What is the primary contribution of Jean Piaget to educational psychology?",[["विचारमंथन तंत्र (Brainstorming Technique)","Brainstorming Technique for Creativity"],["माँटेसरी शिक्षण पद्धती व ज्ञानेंद्रिय प्रशिक्षण","Montessori Method & Sensory Training"],["बोधात्मक विकास उपपत्ती (4 अवस्था)","Theory of Cognitive Development (4 stages)"],["प्रयत्न-प्रमाद अध्ययन उपपत्ती व अध्ययनाचे तीन नियम","Trial and Error Theory & Three Laws of Learning"]],2,"जीन पियाजे हे 'बोधात्मक विकास उपपत्ती (4 अवस्था)' साठी प्रसिद्ध आहेत.\nJean Piaget is best known for 'Theory of Cognitive Development (4 stages)'.",0],["लुई थर्स्टन यांचे शैक्षणिक मानसशास्त्रातील प्रमुख योगदान कोणते?","What is the primary contribution of Louis Thurstone to educational psychology?",[["त्रिस्तरीय बुद्धिमत्ता उपपत्ती (Triarchic Theory)","Triarchic Theory of Intelligence"],["अध्ययन संक्रमणाची सामान्यीकरण उपपत्ती","Theory of Generalization in Transfer of Learning"],["प्रकल्प अध्यापन पद्धती (Project Method)","Project Method of Teaching"],["समूह घटक बुद्धिमत्ता उपपत्ती (7 प्राथमिक मानसिक क्षमता)","Group Factor Theory (7 Primary Mental Abilities)"]],3,"लुई थर्स्टन हे 'समूह घटक बुद्धिमत्ता उपपत्ती (7 प्राथमिक मानसिक क्षमता)' साठी प्रसिद्ध आहेत.\nLouis Thurstone is best known for 'Group Factor Theory (7 Primary Mental Abilities)'.",0],["हेन्री आर्मस्ट्राँग यांचे शैक्षणिक मानसशास्त्रातील प्रमुख योगदान कोणते?","What is the primary contribution of Henry Armstrong to educational psychology?",[["त्रिस्तरीय बुद्धिमत्ता उपपत्ती (Triarchic Theory)","Triarchic Theory of Intelligence"],["भाषा संपादन यंत्रणा (LAD) व जन्मजात भाषा क्षमता","Language Acquisition Device (LAD) & Universal Grammar"],["स्वयंशोधन पद्धती (Heuristic Method)","Heuristic (Discovery) Method of Teaching"],["भावनिक बुद्धिमत्ता (Emotional Intelligence) लोकप्रिय करणे","Popularizing Emotional Intelligence (EQ)"]],2,"हेन्री आर्मस्ट्राँग हे 'स्वयंशोधन पद्धती (Heuristic Method)' साठी प्रसिद्ध आहेत.\nHenry Armstrong is best known for 'Heuristic (Discovery) Method of Teaching'.",0],["बालविकासाच्या 'शिरोपुच्छ तत्त्व (Cephalocaudal Principle)' चा अचूक अर्थ कोणता?","What is the exact meaning of the 'Cephalocaudal Principle' of development?",[["बालक प्रथम संपूर्ण हात हलवते आणि नंतर बोटांनी वस्तू धरते","Child moves the whole arm first and later uses fingers for fine grasp"],["विकास डोक्यापासून पायाकडे होतो","Development proceeds from head to toe"],["विकास शरीराच्या मध्यभागापासून बाहेरील अवयवांकडे होतो","Development proceeds from the center of the body outward to extremities"],["शारीरिक, मानसिक, सामाजिक व भावनिक विकास परस्परांवर अवलंबून असतात","Physical, cognitive, social, and emotional development are interrelated"]],1,"शिरोपुच्छ तत्त्व (Cephalocaudal Principle) नुसार विकास डोक्यापासून पायाकडे होतो.\nAccording to Cephalocaudal Principle, Development proceeds from head to toe.",0],["विल्यम मॅकडूगल यांचे शैक्षणिक मानसशास्त्रातील प्रमुख योगदान कोणते?","What is the primary contribution of William McDougall to educational psychology?",[["विस्मरण वक्र (Forgetting Curve) व निरर्थक अक्षरे प्रयोग","Forgetting Curve & Nonsense Syllables Experiment"],["सहजप्रवृत्ती व 14 मूलभूत भावना उपपत्ती","Instinct Theory & 14 Basic Emotions"],["बहुविध बुद्धिमत्ता उपपत्ती (Multiple Intelligences)","Theory of Multiple Intelligences"],["अध्ययन संक्रमणाची सामान्यीकरण उपपत्ती","Theory of Generalization in Transfer of Learning"]],1,"विल्यम मॅकडूगल हे 'सहजप्रवृत्ती व 14 मूलभूत भावना उपपत्ती' साठी प्रसिद्ध आहेत.\nWilliam McDougall is best known for 'Instinct Theory & 14 Basic Emotions'.",0],["लिंगभाव (Gender) ही प्रामुख्याने कोणती रचना आहे?","Gender is primarily a:",[["शारीरिक मर्यादा","Physical limitation"],["आनुवंशिक रोग","Genetic disorder"],["सामाजिक रचना (Social Construct)","Social Construct"],["केवळ जैविक रचना (Biological Construct)","Purely biological construct"]],2,"Sex ही जैविक संकल्पना आहे, तर Gender (लिंगभाव) ही समाजाने निर्माण केलेली भूमिकांची रचना आहे.\nSex is biological, whereas Gender is a socially constructed set of roles and expectations.",0],["एडवर्ड थॉर्नडाइक यांचे शैक्षणिक मानसशास्त्रातील प्रमुख योगदान कोणते?","What is the primary contribution of Edward Thorndike to educational psychology?",[["बोधात्मक विकास उपपत्ती (4 अवस्था)","Theory of Cognitive Development (4 stages)"],["सूक्ष्म अध्यापन (Micro-Teaching) संकल्पना (स्टॅनफोर्ड विद्यापीठ)","Micro-Teaching concept (Stanford University)"],["बहुविध बुद्धिमत्ता उपपत्ती (Multiple Intelligences)","Theory of Multiple Intelligences"],["प्रयत्न-प्रमाद अध्ययन उपपत्ती व अध्ययनाचे तीन नियम","Trial and Error Theory & Three Laws of Learning"]],3,"एडवर्ड थॉर्नडाइक हे 'प्रयत्न-प्रमाद अध्ययन उपपत्ती व अध्ययनाचे तीन नियम' साठी प्रसिद्ध आहेत.\nEdward Thorndike is best known for 'Trial and Error Theory & Three Laws of Learning'.",0],["रॉबर्ट स्टर्नबर्ग यांचे शैक्षणिक मानसशास्त्रातील प्रमुख योगदान कोणते?","What is the primary contribution of Robert Sternberg to educational psychology?",[["संपादन प्रेरणा उपपत्ती (Achievement Motivation Theory)","Achievement Motivation Theory (n-Ach)"],["सृजनशीलता मापन चाचणी (TTCT - Fluency, Flexibility, Originality, Elaboration)","Torrance Tests of Creative Thinking (TTCT)"],["सामाजिक-सांस्कृतिक विकास उपपत्ती व ZPD","Socio-Cultural Theory & Zone of Proximal Development (ZPD)"],["त्रिस्तरीय बुद्धिमत्ता उपपत्ती (Triarchic Theory)","Triarchic Theory of Intelligence"]],3,"रॉबर्ट स्टर्नबर्ग हे 'त्रिस्तरीय बुद्धिमत्ता उपपत्ती (Triarchic Theory)' साठी प्रसिद्ध आहेत.\nRobert Sternberg is best known for 'Triarchic Theory of Intelligence'.",0],["RTE 2009 नुसार प्राथमिक वर्गात (इ. 1–5) विद्यार्थी-शिक्षक प्रमाण (PTR)","Pupil-Teacher Ratio (PTR) for Primary (Classes 1–5) under RTE 2009",[["40 : 1","40 : 1"],["35 : 1","35 : 1"],["30 : 1","30 : 1"],["25 : 1","25 : 1"]],2,"RTE 2009 च्या अनुसूचीनुसार इयत्ता 1 ते 5 साठी 30:1 आणि इयत्ता 6 ते 8 साठी 35:1 असे प्रमाण आहे.\nUnder the RTE 2009 schedule, PTR is 30:1 for Classes 1–5 and 35:1 for Classes 6–8.",0],["बालविकासाच्या 'केंद्र-परिघ तत्त्व (Proximodistal Principle)' चा अचूक अर्थ कोणता?","What is the exact meaning of the 'Proximodistal Principle' of development?",[["प्रत्येक बालकाच्या विकासाचा वेग आणि स्वरूप भिन्न असते","Every child has a unique rate and pattern of development"],["विकास हा आनुवंशिकता आणि परिसर यांच्या गुणाकारजन्य आंतरक्रियेचा परिणाम आहे","Development is the product of interaction between heredity and environment"],["विकास गर्भधारणेपासून मृत्यूपर्यंत निरंतर चालतो","Development is a continuous process from conception to death"],["विकास शरीराच्या मध्यभागापासून बाहेरील अवयवांकडे होतो","Development proceeds from the center of the body outward to extremities"]],3,"केंद्र-परिघ तत्त्व (Proximodistal Principle) नुसार विकास शरीराच्या मध्यभागापासून बाहेरील अवयवांकडे होतो.\nAccording to Proximodistal Principle, Development proceeds from the center of the body outward to extremities.",0],["हर्मन एबिंगहॉस यांचे शैक्षणिक मानसशास्त्रातील प्रमुख योगदान कोणते?","What is the primary contribution of Hermann Ebbinghaus to educational psychology?",[["भावनिक बुद्धिमत्ता (Emotional Intelligence) लोकप्रिय करणे","Popularizing Emotional Intelligence (EQ)"],["बुद्धिमत्तेचे त्रिमितीय प्रारूप (SOI - Structure of Intellect)","Structure of Intellect (SOI) 3D Model of Intelligence"],["विस्मरण वक्र (Forgetting Curve) व निरर्थक अक्षरे प्रयोग","Forgetting Curve & Nonsense Syllables Experiment"],["अध्ययन संक्रमणाची सामान्यीकरण उपपत्ती","Theory of Generalization in Transfer of Learning"]],2,"हर्मन एबिंगहॉस हे 'विस्मरण वक्र (Forgetting Curve) व निरर्थक अक्षरे प्रयोग' साठी प्रसिद्ध आहेत.\nHermann Ebbinghaus is best known for 'Forgetting Curve & Nonsense Syllables Experiment'.",0],["समावेशित शिक्षणाच्या संदर्भात 'डिस्लेक्सिया (Dyslexia)' बाबत योग्य वर्णन कोणते?","In the context of inclusive education, which description accurately defines 'Dyslexia'?",[["बुद्ध्यांक साधारण 70–89 दरम्यान; नियमित अभ्यासक्रमात उपचारात्मक अध्यापन व अधिक सराव आवश्यक","IQ typically around 70–89; needs remedial teaching, concrete aids, and extra practice"],["दिव्यांगजन हक्क कायदा 2016 मध्ये 21 प्रकारच्या दिव्यांगत्वाचा समावेश व 4% शासकीय आरक्षण","Rights of Persons with Disabilities Act 2016 recognizes 21 disabilities and 4% reservation"],["वाचन अक्षमता — अक्षरे व शब्द ओळखण्यात व वाचण्यात अडचण","Reading disability — difficulty recognizing letters, decoding, and reading fluently"],["सर्व सामान्य व विशेष गरजा असणाऱ्या बालकांना एकाच नियमित वर्गात योग्य सहाय्यासह शिक्षण देणे","Educating all children, including CWSN, together in regular classrooms with appropriate support"]],2,"डिस्लेक्सिया (Dyslexia) म्हणजे वाचन अक्षमता — अक्षरे व शब्द ओळखण्यात व वाचण्यात अडचण.\nDyslexia refers to Reading disability — difficulty recognizing letters, decoding, and reading fluently.",0],["'सूर्यास्त' (सूर्य + अस्त) हा संधीचा कोणता मुख्य प्रकार आहे?","'सूर्यास्त' (सूर्य + अस्त) is an example of which main type of Sandhi?",[["विसर्गसंधी","विसर्गसंधी"],["व्यंजनसंधी","व्यंजनसंधी"],["स्वरसंधी","स्वरसंधी"],["मराठी विशेष संधी","मराठी विशेष संधी"]],2,"सूर्य + अस्त = सूर्यास्त ही स्वरसंधी (दीर्घत्व) आहे.\nसूर्य + अस्त = सूर्यास्त is Vowel Sandhi (Dirghatva).",1],["भाषा कौशल्यांपैकी 'ग्रहणशील कौशल्ये' (Receptive Skills) कोणती?","Which of the four language skills are Receptive Skills (ग्रहणशील कौशल्ये)?",[["वाचन व लेखन","वाचन व लेखन"],["श्रवण व भाषण","श्रवण व भाषण"],["भाषण व लेखन","भाषण व लेखन"],["श्रवण व वाचन","श्रवण व वाचन"]],3,"श्रवण व वाचनातून अर्थ ग्रहण केला जातो; भाषण व लेखन ही अभिव्यक्ती (Productive) कौशल्ये आहेत.\nListening and Reading are receptive; Speaking and Writing are productive skills.",1],["'आपल्या ऐपतीप्रमाणे खर्च करावा' या अर्थासाठी सर्वात समर्पक मराठी म्हण कोणती?","Which Marathi proverb best matches the meaning: 'आपल्या ऐपतीप्रमाणे खर्च करावा'?",[["अंथरूण पाहून पाय पसरावे","अंथरूण पाहून पाय पसरावे"],["चोराच्या उलट्या बोंबा","चोराच्या उलट्या बोंबा"],["पालथ्या घड्यावर पाणी","पालथ्या घड्यावर पाणी"],["दुष्काळात तेरावा महिना","दुष्काळात तेरावा महिना"]],0,"योग्य म्हण: 'अंथरूण पाहून पाय पसरावे'.\nCorrect proverb: 'अंथरूण पाहून पाय पसरावे'.",1],["'विद्यार्थी' (विद्या + अर्थी) हा संधीचा कोणता मुख्य प्रकार आहे?","'विद्यार्थी' (विद्या + अर्थी) is an example of which main type of Sandhi?",[["व्यंजनसंधी","व्यंजनसंधी"],["मराठी विशेष संधी","मराठी विशेष संधी"],["स्वरसंधी","स्वरसंधी"],["विसर्गसंधी","विसर्गसंधी"]],2,"विद्या + अर्थी = विद्यार्थी ही स्वरसंधी (दीर्घत्व) आहे.\nविद्या + अर्थी = विद्यार्थी is Vowel Sandhi.",1],["'सावळाच रंग तुझा पावसाळी नभापरी' या काव्यपंक्तीत कोणता अलंकार आहे?","Identify the Marathi figure of speech (अलंकार) in: 'सावळाच रंग तुझा पावसाळी नभापरी'",[["व्यतिरेक अलंकार","व्यतिरेक अलंकार"],["अपन्हुती अलंकार","अपन्हुती अलंकार"],["उपमा अलंकार","उपमा अलंकार"],["अनुप्रास अलंकार","अनुप्रास अलंकार"]],2,"उपमा अलंकार: दोन वस्तूंतील साम्य 'परी, सम, सारखे, जसे' या शब्दांनी दाखवले जाते.\nUpama (Simile): दोन वस्तूंतील साम्य 'परी, सम, सारखे, जसे' या शब्दांनी दाखवले जाते.",1],["'देवपूजा' या सामासिक शब्दाचा योग्य समास ओळखा.","Identify the correct Samas (compound type) of the Marathi word 'देवपूजा'.",[["वैकल्पिक द्वंद्व समास","वैकल्पिक द्वंद्व समास"],["नञ् बहुव्रीही समास","नञ् बहुव्रीही समास"],["विभक्ती तत्पुरुष समास","विभक्ती तत्पुरुष समास"],["समाहार द्वंद्व समास","समाहार द्वंद्व समास"]],2,"'देवपूजा' = देवाची पूजा (षष्ठी तत्पुरुष) → विभक्ती तत्पुरुष समास.\n'देवपूजा' (देवाची पूजा (षष्ठी तत्पुरुष)) is Vibhakti Tatpurush.",1],["'महोत्सव' (महा + उत्सव) हा संधीचा कोणता मुख्य प्रकार आहे?","'महोत्सव' (महा + उत्सव) is an example of which main type of Sandhi?",[["व्यंजनसंधी","व्यंजनसंधी"],["स्वरसंधी","स्वरसंधी"],["विसर्गसंधी","विसर्गसंधी"],["मराठी विशेष संधी","मराठी विशेष संधी"]],1,"महा + उत्सव = महोत्सव ही स्वरसंधी (गुणादेश) आहे.\nमहा + उत्सव = महोत्सव is Vowel Sandhi (Gunadesh).",1],["प्राथमिक स्तरावर 'प्रकट वाचन' (Loud Reading) चा मुख्य हेतू कोणता?","What is the primary aim of Loud Reading (प्रकट वाचन) at the primary level?",[["सखोल साहित्यिक समीक्षा करणे","सखोल साहित्यिक समीक्षा करणे"],["शुद्ध उच्चार, योग्य विरामचिन्हे व आरोह-अवरोह विकसित करणे","शुद्ध उच्चार, योग्य विरामचिन्हे व आरोह-अवरोह विकसित करणे"],["केवळ वाचनाचा वेग वाढवणे","केवळ वाचनाचा वेग वाढवणे"],["पाठांतर तपासणे","पाठांतर तपासणे"]],1,"प्रकट वाचनातून उच्चारशुद्धता व आत्मविश्वास वाढतो, तर मूक वाचनातून आकलन व वेग वाढतो.\nLoud reading builds pronunciation and intonation; silent reading builds comprehension and speed.",1],["'अडचणीच्या वेळी शहाण्यालाही मूर्खाची मनधरणी करावी लागते' या अर्थासाठी सर्वात समर्पक मराठी म्हण कोणती?","Which Marathi proverb best matches the meaning: 'अडचणीच्या वेळी शहाण्यालाही मूर्खाची मनधरणी करावी लागते'?",[["रात्र थोडी सोंगे फार","रात्र थोडी सोंगे फार"],["अडला हरी गाढवाचे पाय धरी","अडला हरी गाढवाचे पाय धरी"],["चोराच्या उलट्या बोंबा","चोराच्या उलट्या बोंबा"],["कोल्ह्याला द्राक्षे आंबट","कोल्ह्याला द्राक्षे आंबट"]],1,"योग्य म्हण: 'अडला हरी गाढवाचे पाय धरी'.\nCorrect proverb: 'अडला हरी गाढवाचे पाय धरी'.",1],["'गणेश' (गण + ईश) हा संधीचा कोणता मुख्य प्रकार आहे?","'गणेश' (गण + ईश) is an example of which main type of Sandhi?",[["व्यंजनसंधी","व्यंजनसंधी"],["स्वरसंधी","स्वरसंधी"],["विसर्गसंधी","विसर्गसंधी"],["मराठी विशेष संधी","मराठी विशेष संधी"]],1,"गण + ईश = गणेश ही स्वरसंधी (गुणादेश) आहे.\nगण + ईश = गणेश is Vowel Sandhi (Gunadesh).",1],["मराठीतील 'उपमा अलंकार' चे मुख्य लक्षण कोणते?","What is the defining feature of 'उपमा अलंकार' (Upama (Simile)) in Marathi?",[["कवितेच्या चरणांच्या शेवटी किंवा ठराविक जागी सारख्या अक्षरांची पुनरावृत्ती.","कवितेच्या चरणांच्या शेवटी किंवा ठराविक जागी सारख्या अक्षरांची पुनरावृत्ती."],["एखादा विचार पटवून देण्यासाठी समर्पक दाखला (उदाहरण) दिला जातो.","एखादा विचार पटवून देण्यासाठी समर्पक दाखला (उदाहरण) दिला जातो."],["दोन वस्तूंतील साम्य 'परी, सम, सारखे, जसे' या शब्दांनी दाखवले जाते.","दोन वस्तूंतील साम्य 'परी, सम, सारखे, जसे' या शब्दांनी दाखवले जाते."],["कोणतीही कल्पना आहे त्यापेक्षा खूप फुगवून सांगितली जाते.","कोणतीही कल्पना आहे त्यापेक्षा खूप फुगवून सांगितली जाते."]],2,"उपमा अलंकार चे उदाहरण: 'सावळाच रंग तुझा पावसाळी नभापरी'.\nExample of Upama (Simile): 'सावळाच रंग तुझा पावसाळी नभापरी'.",1],["मराठी व्याकरणात 'कर्ता (Nominative)' हा कारकार्थ कोणत्या विभक्तीचा आहे?","In Marathi grammar, 'कर्ता (Nominative)' is the primary grammatical role (कारकार्थ) of which Vibhakti?",[["द्वितीया","द्वितीया"],["प्रथमा","प्रथमा"],["तृतीया","तृतीया"],["सप्तमी","सप्तमी"]],1,"'कर्ता (Nominative)' हा प्रथमा विभक्तीचा कारकार्थ आहे (प्रत्यय: प्रत्यय नाही).\n'कर्ता (Nominative)' corresponds to प्रथमा Vibhakti.",1],["'देवर्षी' (देव + ऋषी) हा संधीचा कोणता मुख्य प्रकार आहे?","'देवर्षी' (देव + ऋषी) is an example of which main type of Sandhi?",[["स्वरसंधी","स्वरसंधी"],["व्यंजनसंधी","व्यंजनसंधी"],["विसर्गसंधी","विसर्गसंधी"],["मराठी विशेष संधी","मराठी विशेष संधी"]],0,"देव + ऋषी = देवर्षी ही स्वरसंधी (गुणादेश) आहे.\nदेव + ऋषी = देवर्षी is Vowel Sandhi (Gunadesh).",1],["प्राथमिक वर्गात कविता शिकवण्याचा मुख्य उद्देश कोणता असावा?","What should be the primary objective of teaching poetry in primary classes?",[["व्याकरणाचे नियम पाठ करणे","व्याकरणाचे नियम पाठ करणे"],["रसग्रहण, लय-ताल व काव्यसौंदर्याचा आनंद घेणे","रसग्रहण, लय-ताल व काव्यसौंदर्याचा आनंद घेणे"],["कवितेचा शब्दशः अनुवाद करणे","कवितेचा शब्दशः अनुवाद करणे"],["कठीण शब्दांची यादी करणे","कठीण शब्दांची यादी करणे"]],1,"कविता ही भावानुभूती व आनंदासाठी शिकवली जाते, व्याकरण शिकवण्यासाठी नव्हे.\nPoetry is taught primarily for aesthetic enjoyment, rhythm, and emotional appreciation.",1],["'प्रथम पोटाची गरज भागवावी मग इतर कामे करावीत' या अर्थासाठी सर्वात समर्पक मराठी म्हण कोणती?","Which Marathi proverb best matches the meaning: 'प्रथम पोटाची गरज भागवावी मग इतर कामे करावीत'?",[["करावे तसे भरावे","करावे तसे भरावे"],["नाचता येईना अंगण वाकडे","नाचता येईना अंगण वाकडे"],["आधी पोटोबा मग विठोबा","आधी पोटोबा मग विठोबा"],["बळी तो कान पिळी","बळी तो कान पिळी"]],2,"योग्य म्हण: 'आधी पोटोबा मग विठोबा'.\nCorrect proverb: 'आधी पोटोबा मग विठोबा'.",1],["'एकैक' (एक + एक) हा संधीचा कोणता मुख्य प्रकार आहे?","'एकैक' (एक + एक) is an example of which main type of Sandhi?",[["व्यंजनसंधी","व्यंजनसंधी"],["विसर्गसंधी","विसर्गसंधी"],["स्वरसंधी","स्वरसंधी"],["मराठी विशेष संधी","मराठी विशेष संधी"]],2,"एक + एक = एकैक ही स्वरसंधी (वृद्ध्यादेश) आहे.\nएक + एक = एकैक is Vowel Sandhi (Vriddhyadesh).",1],["'ती गुलाबी उषा म्हणजे परमेश्वराचे प्रेम जणू' या काव्यपंक्तीत कोणता अलंकार आहे?","Identify the Marathi figure of speech (अलंकार) in: 'ती गुलाबी उषा म्हणजे परमेश्वराचे प्रेम जणू'",[["रूपक अलंकार","रूपक अलंकार"],["व्यतिरेक अलंकार","व्यतिरेक अलंकार"],["चेतनगुणोक्ती अलंकार","चेतनगुणोक्ती अलंकार"],["उत्प्रेक्षा अलंकार","उत्प्रेक्षा अलंकार"]],3,"उत्प्रेक्षा अलंकार: 'जणू, गमे, वाटे, भासे, की' या शब्दांनी उपमेय हे जणू उपमानच असल्याची कल्पना.\nUtpreksha: 'जणू, गमे, वाटे, भासे, की' या शब्दांनी उपमेय हे जणू उपमानच असल्याची कल्पना.",1],["मराठी व्याकरणात 'कर्म (Accusative)' हा कारकार्थ कोणत्या विभक्तीचा आहे?","In Marathi grammar, 'कर्म (Accusative)' is the primary grammatical role (कारकार्थ) of which Vibhakti?",[["षष्ठी","षष्ठी"],["सप्तमी","सप्तमी"],["द्वितीया","द्वितीया"],["तृतीया","तृतीया"]],2,"'कर्म (Accusative)' हा द्वितीया विभक्तीचा कारकार्थ आहे (प्रत्यय: स, ला, ते / स, ला, ना, ते).\n'कर्म (Accusative)' corresponds to द्वितीया Vibhakti.",1],["'सदैव' (सदा + एव) हा संधीचा कोणता मुख्य प्रकार आहे?","'सदैव' (सदा + एव) is an example of which main type of Sandhi?",[["व्यंजनसंधी","व्यंजनसंधी"],["मराठी विशेष संधी","मराठी विशेष संधी"],["विसर्गसंधी","विसर्गसंधी"],["स्वरसंधी","स्वरसंधी"]],3,"सदा + एव = सदैव ही स्वरसंधी (वृद्ध्यादेश) आहे.\nसदा + एव = सदैव is Vowel Sandhi (Vriddhyadesh).",1],["'मराठीतील पहिला गद्य ग्रंथ 'लीळाचरित्र'' हे कोणत्या प्रसिद्ध मराठी साहित्यिकाशी संबंधित आहे?","'First Marathi prose work 'Lilacharitra'' is associated with which renowned Marathi literary figure?",[["साने गुरुजी (पांडुरंग सदाशिव साने)","साने गुरुजी (पांडुरंग सदाशिव साने)"],["पु. ल. देशपांडे","पु. ल. देशपांडे"],["अण्णा भाऊ साठे","अण्णा भाऊ साठे"],["महिंद्रभट्ट (महानुभाव पंथ)","महिंद्रभट्ट (महानुभाव पंथ)"]],3,"महिंद्रभट्ट (महानुभाव पंथ): मराठीतील पहिला गद्य ग्रंथ 'लीळाचरित्र'.\nमहिंद्रभट्ट (महानुभाव पंथ): First Marathi prose work 'Lilacharitra'.",1],["'अल्प ज्ञानी माणूस मोठेपणाचा आव आणतो' या अर्थासाठी सर्वात समर्पक मराठी म्हण कोणती?","Which Marathi proverb best matches the meaning: 'अल्प ज्ञानी माणूस मोठेपणाचा आव आणतो'?",[["उथळ पाण्याला खळखळाट फार","उथळ पाण्याला खळखळाट फार"],["तेरड्याचा रंग तीन दिवस","तेरड्याचा रंग तीन दिवस"],["बुडत्याला काडीचा आधार","बुडत्याला काडीचा आधार"],["मऊ सापडले म्हणून कोपराने खणू नये","मऊ सापडले म्हणून कोपराने खणू नये"]],0,"योग्य म्हण: 'उथळ पाण्याला खळखळाट फार'.\nCorrect proverb: 'उथळ पाण्याला खळखळाट फार'.",1],["'अत्यंत' (अति + अंत) हा संधीचा कोणता मुख्य प्रकार आहे?","'अत्यंत' (अति + अंत) is an example of which main type of Sandhi?",[["विसर्गसंधी","विसर्गसंधी"],["स्वरसंधी","स्वरसंधी"],["मराठी विशेष संधी","मराठी विशेष संधी"],["व्यंजनसंधी","व्यंजनसंधी"]],1,"अति + अंत = अत्यंत ही स्वरसंधी (यणादेश) आहे.\nअति + अंत = अत्यंत is Vowel Sandhi (Yanadesh).",1],["मराठीतील 'उत्प्रेक्षा अलंकार' चे मुख्य लक्षण कोणते?","What is the defining feature of 'उत्प्रेक्षा अलंकार' (Utpreksha) in Marathi?",[["उपमेयाचा निषेध करून ते उपमानच आहे असे सांगितले जाते.","उपमेयाचा निषेध करून ते उपमानच आहे असे सांगितले जाते."],["उपमेय हे उपमानापेक्षा श्रेष्ठ असल्याचे वर्णन केले जाते.","उपमेय हे उपमानापेक्षा श्रेष्ठ असल्याचे वर्णन केले जाते."],["कोणतीही कल्पना आहे त्यापेक्षा खूप फुगवून सांगितली जाते.","कोणतीही कल्पना आहे त्यापेक्षा खूप फुगवून सांगितली जाते."],["'जणू, गमे, वाटे, भासे, की' या शब्दांनी उपमेय हे जणू उपमानच असल्याची कल्पना.","'जणू, गमे, वाटे, भासे, की' या शब्दांनी उपमेय हे जणू उपमानच असल्याची कल्पना."]],3,"उत्प्रेक्षा अलंकार चे उदाहरण: 'ती गुलाबी उषा म्हणजे परमेश्वराचे प्रेम जणू'.\nExample of Utpreksha: 'ती गुलाबी उषा म्हणजे परमेश्वराचे प्रेम जणू'.",1],["मराठी व्याकरणात 'करण / साधन (Instrumental)' हा कारकार्थ कोणत्या विभक्तीचा आहे?","In Marathi grammar, 'करण / साधन (Instrumental)' is the primary grammatical role (कारकार्थ) of which Vibhakti?",[["चतुर्थी","चतुर्थी"],["द्वितीया","द्वितीया"],["षष्ठी","षष्ठी"],["तृतीया","तृतीया"]],3,"'करण / साधन (Instrumental)' हा तृतीया विभक्तीचा कारकार्थ आहे (प्रत्यय: ने, ए, शी / नी, ही, ई, शी).\n'करण / साधन (Instrumental)' corresponds to तृतीया Vibhakti.",1],["'इत्यादी' (इति + आदि) हा संधीचा कोणता मुख्य प्रकार आहे?","'इत्यादी' (इति + आदि) is an example of which main type of Sandhi?",[["स्वरसंधी","स्वरसंधी"],["मराठी विशेष संधी","मराठी विशेष संधी"],["व्यंजनसंधी","व्यंजनसंधी"],["विसर्गसंधी","विसर्गसंधी"]],0,"इति + आदि = इत्यादी ही स्वरसंधी (यणादेश) आहे.\nइति + आदि = इत्यादी is Vowel Sandhi (Yanadesh).",1],["भाषा शिक्षणाच्या चार मूलभूत कौशल्यांचा नैसर्गिक क्रम (LSRW) कोणता?","What is the natural sequence of the four basic language skills (LSRW)?",[["भाषण → लेखन → श्रवण → वाचन","भाषण → लेखन → श्रवण → वाचन"],["लेखन → वाचन → भाषण → श्रवण","लेखन → वाचन → भाषण → श्रवण"],["वाचन → लेखन → श्रवण → भाषण","वाचन → लेखन → श्रवण → भाषण"],["श्रवण → भाषण → वाचन → लेखन","श्रवण → भाषण → वाचन → लेखन"]],3,"बालक प्रथम ऐकून (श्रवण), नंतर बोलून (भाषण), पुढे वाचून आणि शेवटी लिहून भाषा आत्मसात करते.\nNatural language acquisition progresses through Listening, Speaking, Reading, and Writing.",1],["'जवळ असलेली वस्तू सर्वत्र शोधणे' या अर्थासाठी सर्वात समर्पक मराठी म्हण कोणती?","Which Marathi proverb best matches the meaning: 'जवळ असलेली वस्तू सर्वत्र शोधणे'?",[["उथळ पाण्याला खळखळाट फार","उथळ पाण्याला खळखळाट फार"],["अंथरूण पाहून पाय पसरावे","अंथरूण पाहून पाय पसरावे"],["काखेत कळसा आणि गावाला वळसा","काखेत कळसा आणि गावाला वळसा"],["थेंबे थेंबे तळे साचे","थेंबे थेंबे तळे साचे"]],2,"योग्य म्हण: 'काखेत कळसा आणि गावाला वळसा'.\nCorrect proverb: 'काखेत कळसा आणि गावाला वळसा'.",1],["मराठीत मूळ सर्वनामे एकूण किती आहेत?","How many original (root) pronouns exist in Marathi?",[["9 (मी, तू, तो, हा, जो, कोण, काय, आपण, स्वतः)","9 (मी, तू, तो, हा, जो, कोण, काय, आपण, स्वतः)"],["12","12"],["7","7"],["6","6"]],0,"मराठीत सर्वनामांचे 6 प्रकार असले तरी मूळ सर्वनामे 9 आहेत.\nMarathi has 6 types of pronouns but 9 root pronouns.",1],["'लहान मूल म्हणजे मातीचा गोळा' या काव्यपंक्तीत कोणता अलंकार आहे?","Identify the Marathi figure of speech (अलंकार) in: 'लहान मूल म्हणजे मातीचा गोळा'",[["उपमा अलंकार","उपमा अलंकार"],["उत्प्रेक्षा अलंकार","उत्प्रेक्षा अलंकार"],["दृष्टांत अलंकार","दृष्टांत अलंकार"],["रूपक अलंकार","रूपक अलंकार"]],3,"रूपक अलंकार: उपमेय व उपमान यात अभेद दाखवला जातो (दोन्ही एकच मानले जातात).\nRupak (Metaphor): उपमेय व उपमान यात अभेद दाखवला जातो (दोन्ही एकच मानले जातात).",1],["मराठी व्याकरणात 'संप्रदान / दान (Dative)' हा कारकार्थ कोणत्या विभक्तीचा आहे?","In Marathi grammar, 'संप्रदान / दान (Dative)' is the primary grammatical role (कारकार्थ) of which Vibhakti?",[["चतुर्थी","चतुर्थी"],["संबोधन","संबोधन"],["षष्ठी","षष्ठी"],["प्रथमा","प्रथमा"]],0,"'संप्रदान / दान (Dative)' हा चतुर्थी विभक्तीचा कारकार्थ आहे (प्रत्यय: स, ला, ते / स, ला, ना, ते).\n'संप्रदान / दान (Dative)' corresponds to चतुर्थी Vibhakti.",1],["Question tag जोडा: 'She seldom visits her village, ___?'","Add a question tag: 'She seldom visits her village, ___?'",[["does she","does she"],["did she","did she"],["doesn't she","doesn't she"],["is she","is she"]],0,"'Seldom' अर्थाने नकारार्थी आहे, म्हणून होकारार्थी tag 'does she?' येतो.\n'Seldom' is negative in meaning, so the tag is positive: 'does she?'.",2],["वस्तू, कृती व चित्रांच्या मदतीने मातृभाषेचा वापर न करता थेट अर्थ शिकवणारी इंग्रजी अध्यापन पद्धती कोणती?","Which method of teaching English teaches meaning directly through objects, actions and pictures, without using the mother tongue?",[["Bilingual Method","Bilingual Method"],["Translation Method only","Translation Method only"],["Grammar-Translation Method","Grammar-Translation Method"],["Direct Method","Direct Method"]],3,"Direct Method मध्ये प्रात्यक्षिक व प्रत्यक्ष वस्तूंच्या मदतीने इंग्रजीतूनच इंग्रजी शिकवले जाते.\nIn the Direct Method, English is taught in English through demonstration and real objects.",2],["एका शब्दात उत्तर द्या (One-word substitution): 'A person who looks at the bright side of things'","Choose the one-word substitution for: 'A person who looks at the bright side of things'",[["Manuscript","Manuscript"],["Optimist","Optimist"],["Democracy","Democracy"],["Teetotaller","Teetotaller"]],1,"'A person who looks at the bright side of things' यासाठी एक शब्द 'Optimist' आहे.\n'Optimist' means: A person who looks at the bright side of things.",2],["कर्मणी प्रयोग (Passive Voice) करा: 'The teacher praised the diligent student.'","Change to Passive Voice: 'The teacher praised the diligent student.'",[["The diligent student was praised by the teacher.","The diligent student was praised by the teacher."],["The diligent student is praised by the teacher.","The diligent student is praised by the teacher."],["The diligent student were praised by the teacher.","The diligent student were praised by the teacher."],["The diligent student has been praised by the teacher.","The diligent student has been praised by the teacher."]],0,"साध्या भूतकाळातील कर्तरी प्रयोगाचे कर्मणी रूप 'was/were + भूतकालवाचक धातुसाधित' असे होते.\nSimple Past active becomes 'was/were + past participle' in the passive.",2],["'She did not went there.' या वाक्याचे अचूक रूप कोणते?","Which is the correct form of the sentence 'She did not went there.'?",[["She not went there.","She not went there."],["She did not go there.","She did not go there."],["She did not gone there.","She did not gone there."],["She did not going there.","She did not going there."]],1,"After 'did', the base form of the verb is used.",2],["योग्य पर्याय निवडून वाक्य पूर्ण करा: 'She is good ___ Mathematics.'","Choose the correct option to complete the sentence: 'She is good ___ Mathematics.'",[["on","on"],["at","at"],["with","with"],["in","in"]],1,"एखाद्या विषयातील किंवा कामातील प्रावीण्य सांगताना 'good at' वापरतात.\n'Good at' is used for skill in a subject or activity.",2],["Question tag जोडा: 'I am right, ___?'","Add a question tag: 'I am right, ___?'",[["aren't I","aren't I"],["amn't I","amn't I"],["am I","am I"],["isn't I","isn't I"]],0,"'I am' साठी प्रचलित नकारार्थी tag 'aren't I?' आहे.\nThe usual negative tag for 'I am' is 'aren't I?'.",2],["शब्दांची मांडणी करून वाक्ये कशी तयार होतात याच्या अभ्यासाला काय म्हणतात?","The study of how words are arranged to form sentences is called:",[["Syntax","Syntax"],["Semantics","Semantics"],["Morphology","Morphology"],["Phonology","Phonology"]],0,"Syntax वाक्यरचना व शब्दक्रम यांचा अभ्यास करते.\nSyntax deals with sentence structure and word order.",2],["एका शब्दात उत्तर द्या (One-word substitution): 'A person who speaks many languages'","Choose the one-word substitution for: 'A person who speaks many languages'",[["Epitaph","Epitaph"],["Panacea","Panacea"],["Polyglot","Polyglot"],["Antidote","Antidote"]],2,"'A person who speaks many languages' यासाठी एक शब्द 'Polyglot' आहे.\n'Polyglot' means: A person who speaks many languages.",2],["Passive Voice करा: 'She is writing a letter.'","Change to Passive Voice: 'She is writing a letter.'",[["A letter is written by her.","A letter is written by her."],["A letter has been written by her.","A letter has been written by her."],["A letter is being written by her.","A letter is being written by her."],["A letter was being written by her.","A letter was being written by her."]],2,"चालू वर्तमानकाळाचे कर्मणी रूप 'is/am/are + being + भूतकालवाचक धातुसाधित' असे होते.\nPresent continuous passive is 'is/am/are + being + past participle'.",2],["खालीलपैकी अचूक spelling असलेला इंग्रजी शब्द निवडा.","Choose the correctly spelt English word.",[["Acommodation","Acommodation"],["Accommodation","Accommodation"],["Accommodetion","Accommodetion"],["Accomodation","Accomodation"]],1,"अचूक spelling 'Accommodation' आहे.\nThe correct spelling is 'Accommodation'.",2],["योग्य पर्याय निवडून वाक्य पूर्ण करा: 'He has been living in Pune ___ 2018.'","Choose the correct option to complete the sentence: 'He has been living in Pune ___ 2018.'",[["since","since"],["for","for"],["from","from"],["by","by"]],0,"2018 सारख्या निश्चित वेळेपासूनचा काळ सांगताना 'since' वापरतात.\n'Since' is used with a point of time such as 2018.",2],["Question tag जोडा: 'Let us go for a walk, ___?'","Add a question tag: 'Let us go for a walk, ___?'",[["can we","can we"],["shall we","shall we"],["will you","will you"],["don't we","don't we"]],1,"'Let us' ने सुरू होणाऱ्या वाक्याला 'shall we?' हा tag लागतो.\nSentences beginning with 'Let us' take the tag 'shall we?'.",2],["इंग्रजी व मातृभाषा यांत उताऱ्यांचे भाषांतर आणि व्याकरणाचे नियम पाठ करणे यांवर मुख्य भर देणारी पद्धती कोणती?","Which method of teaching English relies mainly on translating passages between English and the mother tongue and on learning grammar rules?",[["Communicative Approach","Communicative Approach"],["Audio-Lingual Method","Audio-Lingual Method"],["Direct Method","Direct Method"],["Grammar-Translation Method","Grammar-Translation Method"]],3,"Grammar-Translation Method भाषांतर व व्याकरणाच्या नियमांद्वारे शिकवते.\nThe Grammar-Translation Method teaches through translation and explicit grammar rules.",2],["एका शब्दात उत्तर द्या (One-word substitution): 'A person who looks at the dark side of things'","Choose the one-word substitution for: 'A person who looks at the dark side of things'",[["Incorrigible","Incorrigible"],["Pessimist","Pessimist"],["Echo","Echo"],["Geology","Geology"]],1,"'A person who looks at the dark side of things' यासाठी एक शब्द 'Pessimist' आहे.\n'Pessimist' means: A person who looks at the dark side of things.",2],["Passive Voice करा: 'They have completed the assignment.'","Change to Passive Voice: 'They have completed the assignment.'",[["The assignment is being completed by them.","The assignment is being completed by them."],["The assignment has been completed by them.","The assignment has been completed by them."],["The assignment was completed by them.","The assignment was completed by them."],["The assignment had been completed by them.","The assignment had been completed by them."]],1,"पूर्ण वर्तमानकाळाचे कर्मणी रूप 'has/have + been + भूतकालवाचक धातुसाधित' असे होते.\nPresent perfect passive is 'has/have + been + past participle'.",2],["'She go to school every day.' या वाक्याचे अचूक रूप कोणते?","Which is the correct form of the sentence 'She go to school every day.'?",[["She going to school every day.","She going to school every day."],["She gone to school every day.","She gone to school every day."],["She do go to school every day.","She do go to school every day."],["She goes to school every day.","She goes to school every day."]],3,"A third-person singular subject takes 'goes' in the simple present.",2],["योग्य पर्याय निवडून वाक्य पूर्ण करा: 'The bridge was built ___ the river.'","Choose the correct option to complete the sentence: 'The bridge was built ___ the river.'",[["across","across"],["beside","beside"],["within","within"],["among","among"]],0,"एका काठावरून दुसऱ्या काठापर्यंत या अर्थाने 'across' वापरतात.\n'Across' means from one side to the other.",2],["Question tag जोडा: 'They didn't come, ___?'","Add a question tag: 'They didn't come, ___?'",[["didn't they","didn't they"],["were they","were they"],["did they","did they"],["do they","do they"]],2,"नकारार्थी विधानाला होकारार्थी tag लागतो.\nA negative statement takes a positive tag.",2],["इंग्रजी अध्यापनाची Bilingual Method कोणी विकसित केली?","Who developed the Bilingual Method of teaching English?",[["Noam Chomsky","Noam Chomsky"],["Michael West","Michael West"],["Stephen Krashen","Stephen Krashen"],["C. J. Dodson","C. J. Dodson"]],3,"C. J. Dodson यांनी Bilingual Method विकसित केली; यात मातृभाषेचा मर्यादित व नियोजित वापर होतो.\nC. J. Dodson developed the Bilingual Method, in which the mother tongue is used in a limited, planned way.",2],["एका शब्दात उत्तर द्या (One-word substitution): 'A life history written by oneself'","Choose the one-word substitution for: 'A life history written by oneself'",[["Pessimist","Pessimist"],["Obsolete","Obsolete"],["Echo","Echo"],["Autobiography","Autobiography"]],3,"'A life history written by oneself' यासाठी एक शब्द 'Autobiography' आहे.\n'Autobiography' means: A life history written by oneself.",2],["Passive Voice करा: 'Open the door.'","Change to Passive Voice: 'Open the door.'",[["Let the door be opened.","Let the door be opened."],["The door must opening.","The door must opening."],["Let the door opened.","Let the door opened."],["The door is opened.","The door is opened."]],0,"आज्ञार्थी वाक्याचे कर्मणी रूप 'Let + कर्म + be + भूतकालवाचक धातुसाधित' असे होते.\nAn imperative becomes 'Let + object + be + past participle'.",2],["'I have seen him yesterday.' या वाक्याचे अचूक रूप कोणते?","Which is the correct form of the sentence 'I have seen him yesterday.'?",[["I had seen him yesterday.","I had seen him yesterday."],["I saw him yesterday.","I saw him yesterday."],["I have saw him yesterday.","I have saw him yesterday."],["I am seeing him yesterday.","I am seeing him yesterday."]],1,"'Yesterday' refers to a finished past time, so the simple past is used.",2],["योग्य पर्याय निवडून वाक्य पूर्ण करा: 'They have been working on this project ___ five years.'","Choose the correct option to complete the sentence: 'They have been working on this project ___ five years.'",[["for","for"],["from","from"],["since","since"],["during","during"]],0,"पाच वर्षे यांसारखा कालावधी सांगताना 'for' वापरतात.\n'For' is used with a period of time such as five years.",2],["Question tag जोडा: 'Open the window, ___?'","Add a question tag: 'Open the window, ___?'",[["do you","do you"],["aren't you","aren't you"],["shall we","shall we"],["will you","will you"]],3,"आज्ञार्थी वाक्याला सहसा 'will you?' हा tag लागतो.\nImperative sentences usually take the tag 'will you?'.",2],["डॉ. मायकेल वेस्ट यांच्या New Method मध्ये कोणत्या कौशल्याला मुख्य महत्त्व दिले गेले?","Dr. Michael West's New Method gave primary importance to which skill?",[["Reading","Reading"],["Grammar translation","Grammar translation"],["Speaking","Speaking"],["Dictation","Dictation"]],0,"वेस्ट यांच्या पद्धतीने वाचन, विशेषतः मूकवाचन, यावर भर दिला.\nWest's New Method emphasised reading, especially silent reading.",2],["एका शब्दात उत्तर द्या (One-word substitution): 'A life history written by someone else'","Choose the one-word substitution for: 'A life history written by someone else'",[["Manuscript","Manuscript"],["Omnipresent","Omnipresent"],["Orphanage","Orphanage"],["Biography","Biography"]],3,"'A life history written by someone else' यासाठी एक शब्द 'Biography' आहे.\n'Biography' means: A life history written by someone else.",2],["Passive Voice करा: 'Who wrote Geetanjali?'","Change to Passive Voice: 'Who wrote Geetanjali?'",[["By whom was Geetanjali written?","By whom was Geetanjali written?"],["Whom was Geetanjali written by whom?","Whom was Geetanjali written by whom?"],["By whom is Geetanjali written?","By whom is Geetanjali written?"],["Who was written Geetanjali?","Who was written Geetanjali?"]],0,"'Who' चे 'By whom' होते आणि भूतकाळातील कर्मणी रूपात 'was' येते.\n'Who' becomes 'By whom', and the past tense passive uses 'was'.",2],["'He don't like tea.' या वाक्याचे अचूक रूप कोणते?","Which is the correct form of the sentence 'He don't like tea.'?",[["He doesn't likes tea.","He doesn't likes tea."],["He don't likes tea.","He don't likes tea."],["He doesn't like tea.","He doesn't like tea."],["He not like tea.","He not like tea."]],2,"A third-person singular subject takes 'doesn't'.",2],["योग्य पर्याय निवडून वाक्य पूर्ण करा: 'Distribute these sweets ___ the two brothers.'","Choose the correct option to complete the sentence: 'Distribute these sweets ___ the two brothers.'",[["among","among"],["between","between"],["across","across"],["into","into"]],1,"दोन व्यक्ती किंवा वस्तूंसाठी 'between' वापरतात.\n'Between' is used for two persons or things.",2],["खालीलपैकी सर्वात मोठा अपूर्णांक कोणता?","Which of the following is the greatest fraction?",[["2/3","2/3"],["7/8","7/8"],["3/4","3/4"],["5/6","5/6"]],1,"7/8 = 0.875, 3/4 = 0.75, 2/3 ≈ 0.667, 5/6 ≈ 0.833.",3],["4, 8, 6, 5, 7 या प्राप्तांकांची सरासरी (Mean) किती?","What is the mean of the scores 4, 8, 6, 5, 7?",[["6","6"],["2","2"],["3","3"],["4","4"]],0,"सरासरी = प्राप्तांकांची बेरीज ÷ प्राप्तांकांची संख्या = 30 ÷ 5 = 6.\nMean = sum of scores ÷ number of scores = 30 ÷ 5 = 6.",3],["गणित अध्यापनात 'मूर्ताकडून अमूर्ताकडे' हे सूत्र का महत्त्वाचे आहे?","Why is the maxim 'from concrete to abstract' important in teaching mathematics?",[["मुले प्रत्यक्ष वस्तू व अनुभवांतून संकल्पना समजून नंतर चिन्हे व सूत्रे शिकतात","मुले प्रत्यक्ष वस्तू व अनुभवांतून संकल्पना समजून नंतर चिन्हे व सूत्रे शिकतात"],["अमूर्त संकल्पना आधी शिकवणे सोपे असते","अमूर्त संकल्पना आधी शिकवणे सोपे असते"],["मूर्त वस्तूंमुळे वेळ वाया जातो","मूर्त वस्तूंमुळे वेळ वाया जातो"],["मुलांना फक्त सूत्रे पाठ करायला आवडतात","मुलांना फक्त सूत्रे पाठ करायला आवडतात"]],0,"लहान मुलांचे चिंतन मूर्त असते, म्हणून ठोकळे, मणी, काड्या यांसारख्या साधनांतून सुरुवात केली जाते.\nYoung children's thinking is concrete, so teaching begins with blocks, beads, sticks and similar aids.",3],["5x²y या पदातील x² चा सहगुणक (coefficient) कोणता?","In the term 5x²y, what is the coefficient of x²y?",[["x","x"],["5","5"],["y","y"],["2","2"]],1,"चलांसोबतचा संख्यात्मक गुणक 5 आहे.\nThe numerical factor multiplying the variables is 5.",3],["4 आणि 6 यांचा लसावि (LCM) किती?","What is the LCM of 4 and 6?",[["16","16"],["10","10"],["12","12"],["14","14"]],2,"4 आणि 6 यांच्या सामायिक पटींपैकी सर्वात लहान पट 12 आहे. (मसावि × लसावि = दोन संख्यांचा गुणाकार)\nThe smallest common multiple of 4 and 6 is 12. (HCF × LCM = product of the two numbers)",3],["त्रिकोणाच्या तीन कोनांची बेरीज किती असते?","What is the sum of the three angles of a triangle?",[["180°","180°"],["90°","90°"],["270°","270°"],["360°","360°"]],0,"त्रिकोणाच्या तीन कोनांची बेरीज 180° असते.\nThe angles of a triangle add up to 180°.",3],["0.003 × 100 = ?","0.003 × 100 = ?",[["0.3","0.3"],["0.03","0.03"],["30","30"],["3","3"]],0,"100 ने गुणताना दशांश चिन्ह दोन स्थाने उजवीकडे सरकते → 0.3.\nMultiplying by 100 moves the decimal point two places right → 0.3.",3],["4, 8, 6, 5, 7 या प्राप्तांकांची मध्यगा (Median) किती?","What is the median of the scores 4, 8, 6, 5, 7?",[["6","6"],["2","2"],["10","10"],["7","7"]],0,"चढत्या क्रमाने मांडल्यास: 4, 5, 6, 7, 8. मधली संख्या = 6.\nIn ascending order: 4, 5, 6, 7, 8. The middle value = 6.",3],["गणित अध्यापनाची 'विश्लेषण पद्धती' (Analytic method) कशी चालते?","How does the analytic method of teaching mathematics proceed?",[["सूत्राकडून उत्तराकडे","सूत्राकडून उत्तराकडे"],["नियमाकडून उदाहरणाकडे","नियमाकडून उदाहरणाकडे"],["अज्ञाताकडून (सिद्ध करावयाच्या/शोधायच्या गोष्टीकडून) ज्ञाताकडे","अज्ञाताकडून (सिद्ध करावयाच्या/शोधायच्या गोष्टीकडून) ज्ञाताकडे"],["ज्ञाताकडून अज्ञाताकडे","ज्ञाताकडून अज्ञाताकडे"]],2,"विश्लेषण पद्धतीत काय शोधायचे आहे यापासून सुरुवात करून मागे ज्ञात माहितीकडे जातात.\nThe analytic method starts from what is to be found and works back to known facts.",3],["एका संख्येच्या दुप्पटीतून 3 वजा केले असता 17 मिळतात. समीकरण कोणते?","Three less than twice a number is 17. Which equation represents this?",[["2x − 3 = 17","2x − 3 = 17"],["3x − 2 = 17","3x − 2 = 17"],["x − 3 = 17","x − 3 = 17"],["2x + 3 = 17","2x + 3 = 17"]],0,"दुप्पट = 2x; त्यातून 3 वजा = 2x − 3 = 17.\nTwice the number = 2x; 3 less than that = 2x − 3 = 17.",3],["6 आणि 8 यांचा लसावि (LCM) किती?","What is the LCM of 6 and 8?",[["18","18"],["16","16"],["24","24"],["22","22"]],2,"6 आणि 8 यांच्या सामायिक पटींपैकी सर्वात लहान पट 24 आहे. (मसावि × लसावि = दोन संख्यांचा गुणाकार)\nThe smallest common multiple of 6 and 8 is 24. (HCF × LCM = product of the two numbers)",3],["चौकोनाच्या चार कोनांची बेरीज किती असते?","What is the sum of the four angles of a quadrilateral?",[["360°","360°"],["270°","270°"],["180°","180°"],["540°","540°"]],0,"चौकोनाच्या चार कोनांची बेरीज 360° असते.\nThe angles of a quadrilateral add up to 360°.",3],["खालीलपैकी सर्वात लहान अपूर्णांक कोणता?","Which of the following is the smallest fraction?",[["1/2","1/2"],["1/3","1/3"],["1/5","1/5"],["1/4","1/4"]],2,"समान अंश असल्यास छेद जितका मोठा तितका अपूर्णांक लहान; 1/5 सर्वात लहान.\nWith equal numerators, the larger the denominator, the smaller the fraction; 1/5 is smallest.",3],["10, 12, 14, 16, 18 या प्राप्तांकांची सरासरी (Mean) किती?","What is the mean of the scores 10, 12, 14, 16, 18?",[["14","14"],["15","15"],["18","18"],["10","10"]],0,"सरासरी = प्राप्तांकांची बेरीज ÷ प्राप्तांकांची संख्या = 70 ÷ 5 = 14.\nMean = sum of scores ÷ number of scores = 70 ÷ 5 = 14.",3],["गणित प्रयोगशाळा (Mathematics Laboratory) चा मुख्य उद्देश काय?","What is the main purpose of a mathematics laboratory?",[["फक्त गृहपाठ तपासणे","फक्त गृहपाठ तपासणे"],["फक्त परीक्षा घेणे","फक्त परीक्षा घेणे"],["फक्त सूत्रे लिहून काढणे","फक्त सूत्रे लिहून काढणे"],["कृती व प्रयोगांतून गणितीय संकल्पनांचा शोध घेणे","कृती व प्रयोगांतून गणितीय संकल्पनांचा शोध घेणे"]],3,"गणित प्रयोगशाळेत विद्यार्थी साहित्य हाताळून संकल्पना स्वतः शोधतात.\nIn a maths lab, learners handle materials and discover concepts themselves.",3],["1, 1, 2, 3, 5, 8, ___ या आकृतिबंधातील पुढील संख्या कोणती?","What is the next number in the pattern 1, 1, 2, 3, 5, 8, ___?",[["11","11"],["15","15"],["13","13"],["12","12"]],2,"फिबोनाची क्रम: प्रत्येक संख्या मागील दोन संख्यांची बेरीज असते; 5 + 8 = 13.\nFibonacci sequence: each number is the sum of the two before it; 5 + 8 = 13.",3],["9 आणि 12 यांचा लसावि (LCM) किती?","What is the LCM of 9 and 12?",[["48","48"],["27","27"],["36","36"],["38","38"]],2,"9 आणि 12 यांच्या सामायिक पटींपैकी सर्वात लहान पट 36 आहे. (मसावि × लसावि = दोन संख्यांचा गुणाकार)\nThe smallest common multiple of 9 and 12 is 36. (HCF × LCM = product of the two numbers)",3],["90° पेक्षा कमी मापाच्या कोनाला काय म्हणतात?","What is an angle less than 90° called?",[["लघुकोन (Acute angle)","लघुकोन (Acute angle)"],["विशालकोन","विशालकोन"],["सरळकोन","सरळकोन"],["काटकोन","काटकोन"]],0,"0° पेक्षा जास्त व 90° पेक्षा कमी मापाचा कोन लघुकोन.\nAn angle greater than 0° and less than 90° is acute.",3],["5/3 हा कोणत्या प्रकारचा अपूर्णांक आहे?","What type of fraction is 5/3?",[["दशांश अपूर्णांक","दशांश अपूर्णांक"],["मिश्र अपूर्णांक","मिश्र अपूर्णांक"],["अधिक अपूर्णांक (Improper fraction)","अधिक अपूर्णांक (Improper fraction)"],["सम अपूर्णांक (Proper fraction)","सम अपूर्णांक (Proper fraction)"]],2,"अंश छेदापेक्षा मोठा असल्यास अधिक अपूर्णांक.\nIf the numerator is greater than the denominator, it is an improper fraction.",3],["10, 12, 14, 16, 18 या प्राप्तांकांची मध्यगा (Median) किती?","What is the median of the scores 10, 12, 14, 16, 18?",[["14","14"],["12","12"],["11","11"],["10","10"]],0,"चढत्या क्रमाने मांडल्यास: 10, 12, 14, 16, 18. मधली संख्या = 14.\nIn ascending order: 10, 12, 14, 16, 18. The middle value = 14.",3],["गणित अध्यापनाची 'संश्लेषण पद्धती' (Synthetic method) कशी चालते?","How does the synthetic method of teaching mathematics proceed?",[["अज्ञाताकडून ज्ञाताकडे","अज्ञाताकडून ज्ञाताकडे"],["अमूर्ताकडून मूर्ताकडे","अमूर्ताकडून मूर्ताकडे"],["उत्तराकडून प्रश्नाकडे","उत्तराकडून प्रश्नाकडे"],["ज्ञाताकडून अज्ञाताकडे","ज्ञाताकडून अज्ञाताकडे"]],3,"संश्लेषण पद्धतीत दिलेल्या माहितीपासून सुरुवात करून निष्कर्षापर्यंत पोहोचतात.\nThe synthetic method starts from the given facts and reaches the conclusion.",3],["100, 90, 81, 73, ___ या आकृतिबंधातील पुढील संख्या कोणती?","What is the next number in the pattern 100, 90, 81, 73, ___?",[["67","67"],["64","64"],["66","66"],["65","65"]],2,"वजाबाकी 10, 9, 8, 7 अशी कमी होत जाते; 73 − 7 = 66.\nThe differences decrease 10, 9, 8, 7; 73 − 7 = 66.",3],["सर्वात लहान मूळ संख्या कोणती?","Which is the smallest prime number?",[["0","0"],["3","3"],["1","1"],["2","2"]],3,"2 ही सर्वात लहान आणि एकमेव सम मूळ संख्या आहे.\n2 is the smallest prime and the only even prime number.",3],["90° पेक्षा जास्त आणि 180° पेक्षा कमी मापाच्या कोनाला काय म्हणतात?","What is an angle greater than 90° but less than 180° called?",[["काटकोन","काटकोन"],["लघुकोन","लघुकोन"],["पूर्णकोन","पूर्णकोन"],["विशालकोन (Obtuse angle)","विशालकोन (Obtuse angle)"]],3,"90° < कोन < 180° असल्यास विशालकोन.\nAn angle between 90° and 180° is obtuse.",3],["4/7 चा व्यस्त (reciprocal) कोणता?","What is the reciprocal of 4/7?",[["7/4","7/4"],["4/7","4/7"],["7/−4","7/−4"],["−4/7","−4/7"]],0,"अंश व छेद अदलाबदल केल्यास व्यस्त मिळतो: 7/4.\nSwapping numerator and denominator gives the reciprocal: 7/4.",3],["3, 7, 7, 9, 4 या प्राप्तांकांची सरासरी (Mean) किती?","What is the mean of the scores 3, 7, 7, 9, 4?",[["8","8"],["9","9"],["4","4"],["6","6"]],3,"सरासरी = प्राप्तांकांची बेरीज ÷ प्राप्तांकांची संख्या = 30 ÷ 5 = 6.\nMean = sum of scores ÷ number of scores = 30 ÷ 5 = 6.",3],["'आगमन पद्धती' (Inductive method) मध्ये शिकवण्याचा क्रम कोणता?","What is the order of teaching in the inductive method?",[["नियमापासून उदाहरणांकडे जाणे","नियमापासून उदाहरणांकडे जाणे"],["फक्त व्याख्यान","फक्त व्याख्यान"],["फक्त पाठांतर","फक्त पाठांतर"],["अनेक उदाहरणांवरून सामान्य नियम किंवा सूत्र तयार करणे","अनेक उदाहरणांवरून सामान्य नियम किंवा सूत्र तयार करणे"]],3,"आगमन पद्धतीत विशिष्ट उदाहरणे पाहून सामान्य नियम शोधला जातो.\nIn the inductive method, a general rule is derived from particular examples.",3],["2, 6, 12, 20, 30, ___ या आकृतिबंधातील पुढील संख्या कोणती?","What is the next number in the pattern 2, 6, 12, 20, 30, ___?",[["40","40"],["44","44"],["42","42"],["36","36"]],2,"फरक 4, 6, 8, 10 आहेत; पुढील फरक 12 → 30 + 12 = 42. (n(n+1) स्वरूप)\nDifferences are 4, 6, 8, 10; next difference 12 → 30 + 12 = 42. (form n(n+1))",3],["1 या संख्येबद्दल योग्य विधान कोणते?","Which statement about the number 1 is correct?",[["1 ही सर्वात लहान मूळ संख्या आहे.","1 ही सर्वात लहान मूळ संख्या आहे."],["1 ही मूळ संख्या आहे.","1 ही मूळ संख्या आहे."],["1 ही संयुक्त संख्या आहे.","1 ही संयुक्त संख्या आहे."],["1 ही मूळ संख्याही नाही आणि संयुक्त संख्याही नाही.","1 ही मूळ संख्याही नाही आणि संयुक्त संख्याही नाही."]],3,"1 ला फक्त एकच विभाजक असतो, म्हणून ती मूळही नाही व संयुक्तही नाही.\n1 has only one divisor, so it is neither prime nor composite.",3],["180° पेक्षा जास्त व 360° पेक्षा कमी मापाच्या कोनाला काय म्हणतात?","What is an angle greater than 180° but less than 360° called?",[["सरळकोन","सरळकोन"],["विशालकोन","विशालकोन"],["पूर्णकोन","पूर्णकोन"],["प्रविशालकोन (Reflex angle)","प्रविशालकोन (Reflex angle)"]],3,"180° < कोन < 360° असल्यास प्रविशालकोन.\nAn angle between 180° and 360° is a reflex angle.",3],["परिसर अभ्यास विषयाचा मुख्य उद्देश कोणता?","What is the main aim of Environmental Studies?",[["मुलांना त्यांच्या सभोवतालच्या परिसराशी जोडणे व निरीक्षण, शोध घेण्याची क्षमता विकसित करणे","Connecting children with their surroundings and developing their ability to observe and explore"],["फक्त परीक्षा उत्तीर्ण करणे","Only to pass exams"],["फक्त लेखन शिकवणे","Only teaching writing"],["फक्त तथ्य पाठ करणे","Only memorising facts"]],0,"NCF 2005 नुसार परिसर अभ्यास मुलांना अनुभव व निरीक्षणातून शिकवतो.\nAs per NCF 2005, EVS helps children learn through experience and observation.",4],["खालीलपैकी हवाई वाहतूक साधन कोणते?","Which of the following is a means of air transport?",[["रेल्वे","Train"],["विमान","Aeroplane"],["बस","Bus"],["जहाज","Ship"]],1,"विमान व हेलिकॉप्टर ही हवाई वाहतूक साधने आहेत.\nAeroplanes and helicopters are means of air transport.",4],["कुटुंबातील आईच्या आईला किंवा वडिलांच्या आईला काय म्हणतात?","What do we call the mother of one's mother or father?",[["आजी","Grandmother"],["आत्या","Paternal aunt"],["काकू","Paternal uncle's wife"],["मावशी","Maternal aunt"]],0,"आईची किंवा वडिलांची आई म्हणजे आजी.\nThe mother of one's mother or father is the grandmother.",4],["हवेतील कोणता वायू श्वसनासाठी आवश्यक आहे?","Which gas in air is essential for respiration?",[["मिथेन","Methane"],["कार्बन डायऑक्साइड","Carbon dioxide"],["ऑक्सिजन","Oxygen"],["नायट्रोजन","Nitrogen"]],2,"सजीव श्वसनासाठी ऑक्सिजन वापरतात.\nLiving beings use oxygen for respiration.",4],["पृथ्वीचा आकार कसा आहे?","What is the shape of the Earth?",[["पूर्ण सपाट","Completely flat"],["त्रिकोणी","Triangular"],["चौकोनी","Square"],["गोलाकार, ध्रुवांकडे थोडी चपटी","Spherical, slightly flattened at the poles"]],3,"पृथ्वी गोलाकार असून ध्रुवांकडे थोडी चपटी आहे.\nThe Earth is spherical and slightly flattened at the poles.",4],["प्रकाशसंश्लेषणासाठी वनस्पतींना कोणत्या वायूची गरज असते?","Which gas do plants need for photosynthesis?",[["ऑक्सिजन","Oxygen"],["हायड्रोजन","Hydrogen"],["कार्बन डायऑक्साइड","Carbon dioxide"],["नायट्रोजन","Nitrogen"]],2,"वनस्पती CO₂ व पाणी वापरून प्रकाशात अन्न तयार करतात आणि ऑक्सिजन सोडतात.\nPlants use CO₂ and water in sunlight to make food and release oxygen.",4],["आपल्या शरीरातील रक्ताभिसरणाचा मुख्य अवयव कोणता?","Which is the main organ of blood circulation in our body?",[["हृदय","Heart"],["यकृत","Liver"],["फुफ्फुस","Lungs"],["मूत्रपिंड","Kidney"]],0,"हृदय रक्ताला संपूर्ण शरीरात पंप करते.\nThe heart pumps blood throughout the body.",4],["राष्ट्रीय अभ्यासक्रम आराखडा 2005 नुसार प्राथमिक स्तरावर परिसर अभ्यास कसा शिकवावा?","According to NCF 2005, how should EVS be taught at the primary stage?",[["फक्त पाठांतराद्वारे","Only through rote learning"],["फक्त पाठ्यपुस्तकातून","Only from textbooks"],["एकात्मिक स्वरूपात, मुलांच्या अनुभवांशी जोडून","In an integrated way, linked to children's experiences"],["विज्ञान व समाजशास्त्र स्वतंत्र विषय म्हणून","Science and social studies as separate subjects"]],2,"NCF 2005 ने इयत्ता 3–5 साठी विज्ञान व सामाजिक शास्त्रे एकात्मिक 'परिसर अभ्यास' म्हणून सुचवली.\nNCF 2005 suggested integrated EVS for classes 3–5, combining science and social studies.",4],["खालीलपैकी जलवाहतूक साधन कोणते?","Which of the following is a means of water transport?",[["विमान","Aeroplane"],["जहाज","Ship"],["ट्रक","Truck"],["रेल्वे","Train"]],1,"जहाज, बोट, होडी ही जलवाहतूक साधने आहेत.\nShips, boats and canoes are means of water transport.",4],["वडिलांच्या भावाला काय म्हणतात?","What do we call one's father's brother?",[["आजोबा","Grandfather"],["काका","Paternal uncle"],["मामा","Maternal uncle"],["मेहुणा","Brother-in-law"]],1,"वडिलांचा भाऊ म्हणजे काका.\nFather's brother is called kaka (uncle).",4],["हवेत सर्वाधिक प्रमाणात कोणता वायू आहे?","Which gas is present in the largest amount in air?",[["ऑक्सिजन","Oxygen"],["आर्गॉन","Argon"],["कार्बन डायऑक्साइड","Carbon dioxide"],["नायट्रोजन (सुमारे 78%)","Nitrogen (about 78%)"]],3,"हवेत नायट्रोजन सुमारे 78% आणि ऑक्सिजन सुमारे 21% असतो.\nAir contains about 78% nitrogen and about 21% oxygen.",4],["पृथ्वी स्वतःभोवती एक प्रदक्षिणा किती वेळात पूर्ण करते?","In how much time does the Earth complete one rotation on its axis?",[["12 तास","12 hours"],["365 दिवस","365 days"],["30 दिवस","30 days"],["24 तास","24 hours"]],3,"पृथ्वीच्या परिवलनामुळे दिवस व रात्र होतात.\nThe Earth's rotation causes day and night.",4],["वनस्पतीच्या खोडाचे मुख्य कार्य कोणते?","What is the main function of the stem of a plant?",[["बिया तयार करणे","Producing seeds"],["मुळांनी शोषलेले पाणी पानांपर्यंत पोहोचवणे व वनस्पतीला आधार देणे","Carrying water absorbed by the roots to the leaves and supporting the plant"],["परागकण तयार करणे","Producing pollen"],["अन्न तयार करणे","Making food"]],1,"खोड पाणी व अन्न वाहून नेते आणि फांद्या, पाने यांना आधार देते.\nThe stem transports water and food and supports branches and leaves.",4],["रक्तातील टाकाऊ पदार्थ गाळण्याचे काम कोणता अवयव करतो?","Which organ filters waste from the blood?",[["यकृत","Liver"],["फुफ्फुस","Lungs"],["हृदय","Heart"],["मूत्रपिंड","Kidney"]],3,"मूत्रपिंडे रक्तातील टाकाऊ पदार्थ गाळून मूत्र तयार करतात.\nKidneys filter waste from blood and form urine.",4],["इयत्ता 1 व 2 मध्ये परिसर अभ्यास स्वतंत्र विषय म्हणून न शिकवता कशात समाविष्ट केला जातो?","In classes 1 and 2, EVS is not taught as a separate subject but is integrated with:",[["इतिहास","History"],["विज्ञान","Science"],["भूगोल","Geography"],["भाषा व गणित","Language and mathematics"]],3,"NCF 2005 नुसार इयत्ता 1–2 मध्ये परिसराशी संबंधित संकल्पना भाषा व गणितातून शिकवल्या जातात.\nAs per NCF 2005, in classes 1–2 concepts related to the environment are taught through language and mathematics.",4],["मालवाहतुकीसाठी सर्वात स्वस्त वाहतूक साधन कोणते मानले जाते?","Which means of transport is considered cheapest for carrying goods?",[["रस्ते वाहतूक","Road transport"],["हवाई वाहतूक","Air transport"],["जलवाहतूक","Water transport"],["रेल्वे","Train"]],2,"जलवाहतूक जड मालासाठी स्वस्त असते पण संथ असते.\nWater transport is cheap for heavy goods but slow.",4],["आईच्या बहिणीला काय म्हणतात?","What do we call one's mother's sister?",[["आजी","Grandmother"],["मावशी","Maternal aunt"],["काकू","Paternal uncle's wife"],["आत्या","Paternal aunt"]],1,"आईची बहीण म्हणजे मावशी.\nMother's sister is called maushi (aunt).",4],["वनस्पती अन्न तयार करण्यासाठी हवेतील कोणता वायू वापरतात?","Which gas from the air do plants use to make food?",[["कार्बन डायऑक्साइड","Carbon dioxide"],["नायट्रोजन","Nitrogen"],["ऑक्सिजन","Oxygen"],["हायड्रोजन","Hydrogen"]],0,"प्रकाशसंश्लेषणात वनस्पती कार्बन डायऑक्साइड वापरतात.\nPlants use carbon dioxide in photosynthesis.",4],["पृथ्वी सूर्याभोवती एक प्रदक्षिणा किती वेळात पूर्ण करते?","In how much time does the Earth complete one revolution around the Sun?",[["365 दिवस 6 तास","365 days 6 hours"],["24 तास","24 hours"],["30 दिवस","30 days"],["12 महिने 12 दिवस","12 months 12 days"]],0,"पृथ्वीच्या परिभ्रमणामुळे ऋतू बदलतात.\nThe Earth's revolution causes the seasons.",4],["वनस्पतीचे अन्न तयार करणारे अवयव कोणते?","Which part of a plant prepares its food?",[["पान","Leaf"],["फूल","Flower"],["खोड","Stem"],["मूळ","Root"]],0,"पानांत हरितद्रव्य असते व ते प्रकाशसंश्लेषणाने अन्न तयार करतात.\nLeaves contain chlorophyll and make food by photosynthesis.",4],["श्वसनाचा मुख्य अवयव कोणता?","Which is the main organ of respiration?",[["फुफ्फुस","Lungs"],["मेंदू","Brain"],["जठर","Stomach"],["हृदय","Heart"]],0,"फुफ्फुसांत ऑक्सिजन घेतला जातो व कार्बन डायऑक्साइड बाहेर टाकला जातो.\nLungs take in oxygen and give out carbon dioxide.",4],["परिसर अभ्यास शिकवण्याची सर्वात प्रभावी पद्धत कोणती?","Which is the most effective method of teaching EVS?",[["प्रत्यक्ष अनुभव, निरीक्षण व कृती","Direct experience, observation and activities"],["फक्त पाठांतर","Rote learning only"],["फक्त वाचन","Reading only"],["फक्त व्याख्यान","Lectures only"]],0,"मुले प्रत्यक्ष अनुभव व कृतीतून चांगले शिकतात.\nChildren learn best through direct experience and activity.",4],["सर्वात जलद वाहतूक साधन कोणते?","Which is the fastest means of transport?",[["विमान","Aeroplane"],["जहाज","Ship"],["रेल्वे","Train"],["बस","Bus"]],0,"विमान सर्वात वेगवान वाहतूक साधन आहे.\nThe aeroplane is the fastest means of transport.",4],["आईच्या भावाला काय म्हणतात?","What do we call one's mother's brother?",[["मामा","Maternal uncle"],["आजोबा","Grandfather"],["काका","Paternal uncle"],["भाचा","Sister's son (nephew)"]],0,"आईचा भाऊ म्हणजे मामा.\nMother's brother is called mama (uncle).",4],["पाण्याचे रासायनिक सूत्र कोणते?","What is the chemical formula of water?",[["O₂","O₂"],["CO₂","CO₂"],["H₂O₂","H₂O₂"],["H₂O","H₂O"]],3,"पाण्याच्या एका रेणूत हायड्रोजनचे दोन व ऑक्सिजनचा एक अणू असतो.\nA water molecule has two hydrogen atoms and one oxygen atom.",4],["नकाशावरील अंतर व प्रत्यक्ष अंतर यांच्या गुणोत्तराला काय म्हणतात?","The ratio of distance on a map to the actual distance is called:",[["दिशा","Direction"],["प्रमाण (Scale)","Scale"],["शीर्षक","Title"],["चिन्ह","Symbol"]],1,"प्रमाणावरून नकाशावरील अंतर प्रत्यक्ष अंतरात रूपांतरित करता येते.\nThe scale converts map distance into actual distance.",4],["वनस्पती जमिनीतून पाणी व खनिजे कोणत्या अवयवाद्वारे शोषते?","Through which part does a plant absorb water and minerals from the soil?",[["पान","Leaf"],["मूळ","Root"],["फूल","Flower"],["फळ","Fruit"]],1,"मुळे जमिनीतून पाणी व क्षार शोषतात आणि वनस्पतीला आधार देतात.\nRoots absorb water and minerals and anchor the plant.",4],["अन्नपचनाचा मुख्य भाग कोणता?","Which organ is the main site of digestion of food?",[["हृदय","Heart"],["फुफ्फुस","Lungs"],["जठर व लहान आतडे","Stomach and small intestine"],["मूत्रपिंड","Kidney"]],2,"जठरात व लहान आतड्यात अन्नाचे पचन होते.\nFood is digested in the stomach and small intestine.",4],["फक्त आई, वडील आणि त्यांची मुले यांचा समावेश असलेल्या कुटुंबाला काय म्हणतात?","A family consisting only of parents and their children is called:",[["एकत्र कुटुंब","Joint family"],["विस्तारित कुटुंब","Extended family"],["विभक्त कुटुंब (Nuclear family)","Nuclear family"],["संयुक्त समाज","Combined society"]],2,"आई-वडील व मुले एवढेच असलेले कुटुंब विभक्त कुटुंब.\nParents and their children alone form a nuclear family.",4],["पत्र पाठवण्यासाठी कोणती सेवा वापरली जाते?","Which service is used to send letters?",[["दूरदर्शन","Television"],["रेल्वे","Train"],["आकाशवाणी","Radio"],["टपाल सेवा","Postal service"]],3,"टपाल खाते पत्रे व पार्सल पोहोचवते.\nThe postal service delivers letters and parcels.",4]]]}</script>
+<script>
+(function(){
+"use strict";
+var D = JSON.parse(document.getElementById("qb-data").textContent);
+var PAPER_NAMES = ["Paper I · Model Paper 1", "Paper I · Model Paper 2", "Paper I · Model Paper 3", "Paper I · Model Paper 4", "Paper I · Model Paper 5", "Paper II (Maths & Science) · Model Paper 1", "Paper II (Maths & Science) · Model Paper 2", "Paper II (Maths & Science) · Model Paper 3", "Paper II (Social Studies) · Model Paper 1", "Paper II (Social Studies) · Model Paper 2"];
+var SECS = D.s, PAPERS = D.p, NP = PAPERS.length;
+var SEC_MR = {History:"इतिहास",Geography:"भूगोल",Economy:"अर्थव्यवस्था","Current Affairs":"चालू घडामोडी",Polity:"राज्यशास्त्र",Science:"सामान्य विज्ञान",Arithmetic:"अंकगणित",Reasoning:"बुद्धिमापन"};
+var LET = ["A","B","C","D"], NUM = ["(1)","(2)","(3)","(4)"];
+var MC = {"key":"maha_tet_model_v1_sample_v2","mins":[150],"correct":1,"pen":0,"negMode":"none","negDefault":[false],"bili":true,"np":1,"nq":150};
+var KEY = MC.key;
+var S = {paper:0, mode:"study", check:"instant", showExpl:true, neg:MC.negDefault[0], lang:(MC.bili?"both":"en"), ans:{}, submitted:{}, inst:{}, sec:"all", review:"all", navOpen:false};
+var searchQ = "";
+function paperSecs(p){ return MC.mins[p]*60; }
+var timer = {left:MC.mins[0]*60, run:false, id:null, end:0, paper:0};
+
+function load(){
+  try{ var r = localStorage.getItem(KEY); if(!r) return; var o = JSON.parse(r);
+    ["paper","mode","check","showExpl","neg","lang","submitted","inst","navOpen"].forEach(function(k){ if(o[k]!==undefined) S[k]=o[k]; });
+    if(o.ans && typeof o.ans==="object") S.ans = o.ans;
+    if(!S.submitted || typeof S.submitted!=="object") S.submitted = {};
+    if(!S.inst || typeof S.inst!=="object") S.inst = {};
+    if(!(S.paper>=0 && S.paper<NP)) S.paper = 0;
+    if(typeof o.timerPaper==="number" && o.timerPaper>=0 && o.timerPaper<NP) timer.paper = o.timerPaper;
+    timer.left = paperSecs(timer.paper);
+    if(typeof o.timerLeft==="number" && o.timerLeft>=0 && o.timerLeft<=paperSecs(timer.paper)) timer.left = o.timerLeft;
+    if(o.neg===undefined) S.neg = MC.negDefault[S.paper];
+    if(MC.negMode==="none") S.neg=false; if(MC.negMode==="fixed") S.neg=true;
+    if(!MC.bili) S.lang="en";
+  }catch(e){}
+}
+function save(){
+  try{ localStorage.setItem(KEY, JSON.stringify({paper:S.paper, mode:S.mode, check:S.check, showExpl:S.showExpl, neg:S.neg, lang:S.lang,
+    ans:S.ans, submitted:S.submitted, navOpen:S.navOpen, timerLeft: timer.left, timerPaper: timer.paper, inst:S.inst})); }catch(e){}
+}
+function $(id){ return document.getElementById(id); }
+function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+function key(p,q){ return p+"-"+q; }
+function getSel(p,q){ var v = S.ans[key(p,q)]; return (v===0||v===1||v===2||v===3) ? v : -1; }
+function revealed(p){ return S.check==="instant" || !!S.submitted[p]; }
+function graded(p){ return !!S.submitted[p] || !!S.inst[p] || S.check==="instant"; }
+function fmt(x){ return (Math.round(x*100)/100).toFixed(2); }
+
+function stats(plist){
+  var r = {total:0, solved:0, correct:0, wrong:0, pending:0, unatt:0};
+  plist.forEach(function(p){
+    PAPERS[p].forEach(function(q,i){
+      r.total++;
+      var s = getSel(p,i);
+      if(s<0){ r.unatt++; return; }
+      r.solved++;
+      if(!graded(p)){ r.pending++; return; }
+      if(s===q[3]) r.correct++; else r.wrong++;
+    });
+  });
+  var g = r.correct + r.wrong;
+  r.accuracy = g ? (r.correct*100/g) : 0;
+  r.scoreNeg = MC.correct*r.correct - MC.pen*r.wrong;
+  r.scoreNo = MC.correct*r.correct;
+  r.score = S.neg ? r.scoreNeg : r.scoreNo;
+  return r;
+}
+function allPapers(){ var a=[]; for(var i=0;i<NP;i++) a.push(i); return a; }
+
+/* ---------- rendering ---------- */
+function renderControls(){
+  $("modeStudy").setAttribute("aria-pressed", S.mode==="study");
+  $("modePractice").setAttribute("aria-pressed", S.mode==="practice");
+  $("studyRow").classList.toggle("hidden", S.mode!=="study");
+  $("practiceRow").classList.toggle("hidden", S.mode!=="practice");
+  $("explOn").setAttribute("aria-pressed", !!S.showExpl); $("explOff").setAttribute("aria-pressed", !S.showExpl);
+  $("chkInstant").setAttribute("aria-pressed", S.check==="instant"); $("chkExam").setAttribute("aria-pressed", S.check==="exam");
+  var sub = $("btnSubmit");
+  if(S.check==="exam"){ sub.classList.remove("hidden"); sub.textContent = S.submitted[S.paper] ? "📊 View Result" : "Submit / View Result"; }
+  else { sub.classList.remove("hidden"); sub.textContent = "📊 View Result"; }
+  $("negOn").setAttribute("aria-pressed", !!S.neg); $("negOff").setAttribute("aria-pressed", !S.neg);
+  ["both","mr","en"].forEach(function(l){ $({both:"langBoth",mr:"langMr",en:"langEn"}[l]).setAttribute("aria-pressed", S.lang===l); });
+  document.body.className = "lang-"+S.lang;
+  var pb = $("papers"); pb.innerHTML = "";
+  for(var p=0;p<NP;p++){
+    var st = stats([p]); var b = document.createElement("button"); b.type="button";
+    b.setAttribute("data-paper", p); b.setAttribute("aria-pressed", p===S.paper);
+    b.innerHTML = PAPER_NAMES[p]+"<small>"+st.solved+"/"+PAPERS[p].length+" solved</small>";
+    pb.appendChild(b);
+  }
+  var act = pb.querySelector('[aria-pressed="true"]');
+  if(act && act.scrollIntoView) { try{ var pl = act.offsetLeft - pb.clientWidth/2 + act.clientWidth/2; pb.scrollLeft = Math.max(0, pl);}catch(e){} }
+  var sf = $("secFilter"); var cur = S.sec; sf.innerHTML = '<option value="all">'+(MC.bili?'All sections · सर्व विभाग':'All sections')+'</option>';
+  SECS.forEach(function(s,i){ var n = PAPERS[S.paper].filter(function(q){return q[5]===i;}).length;
+    sf.innerHTML += '<option value="'+i+'">'+esc(s)+(SEC_MR[s]?" / "+esc(SEC_MR[s]):"")+" ("+n+")</option>"; });
+  sf.value = cur;
+  Array.prototype.forEach.call(document.querySelectorAll("[data-review]"), function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-review")===S.review); });
+  $("navWrap").classList.toggle("hidden", !S.navOpen);
+  $("navToggle").setAttribute("aria-expanded", !!S.navOpen);
+  $("navArrow").textContent = S.navOpen ? "▴" : "▾";
+}
+
+function renderScore(){
+  var a = stats([S.paper]), o = stats(allPapers());
+  var gp = graded(S.paper);
+  var h = "";
+  h += pill(a.solved, "Solved P"+(S.paper+1), "");
+  h += pill(gp ? a.correct : "–", "Correct", "ok");
+  h += pill(gp ? a.wrong : "–", "Wrong", "bad");
+  h += pill(gp ? fmt(a.score) : "–", "Score P"+(S.paper+1), "sc");
+  h += pill(o.solved, "Solved all", "");
+  h += pill(fmt(o.score), "Score all", "sc");
+  h += '<button type="button" class="btn dark" id="btnResultTop">📊 Result</button>';
+  $("scorebar").innerHTML = h;
+  $("btnResultTop").onclick = showResult;
+}
+function pill(v,l,c){ return '<div class="pill '+c+'"><b>'+v+'</b><span>'+l+'</span></div>'; }
+
+function renderBanner(){
+  var h = "";
+  if(S.mode==="study"){
+    h = '<div class="banner ok">📖 <b>Study Mode:</b> correct answers are highlighted in green. Switch to <b>Answers Hidden</b> to solve questions yourself and get your score.</div>';
+  } else if(S.check==="instant"){
+    h = '<div class="banner info">⚡ <b>Instant Check:</b> tap an option — right/wrong and the explanation appear immediately. Tap your chosen option again to undo.</div>';
+  } else if(!S.submitted[S.paper]){
+    h = '<div class="banner info">📝 <b>Exam Check:</b> your choices are saved quietly. Tap a chosen option again to clear it. Press <b>Submit / View Result</b> when done.</div>';
+  } else {
+    h = '<div class="banner ok">✅ <b>Paper '+(S.paper+1)+' submitted.</b> Answers and explanations are shown. Use “Reset this paper” to try again.</div>';
+  }
+  if(timer.left===0) h += '<div class="banner">⏰ <b>Time up!</b> '+MC.mins[S.paper]+' minutes are over.</div>';
+  $("banner").innerHTML = h;
+}
+
+function optText(o){
+  if(typeof o === "string") return '<span class="ot m mr">'+esc(o)+'</span>';
+  if(o[0].trim()===o[1].trim()) return '<span class="ot m">'+esc(o[0])+'</span>';
+  return '<span class="ot m mr">'+esc(o[0])+'</span><span class="ot e">'+esc(o[1])+'</span>';
+}
+function visible(p,i,q){
+  if(S.sec!=="all" && q[5] !== +S.sec) return false;
+  var s = getSel(p,i);
+  if(S.review==="wrong"){ if(!(revealed(p) && s>=0 && s!==q[3])) return false; }
+  if(S.review==="unatt"){ if(s>=0) return false; }
+  if(searchQ){
+    var hay = (q[0]+" "+q[1]+" "+q[2].map(function(o){return typeof o==="string"?o:o.join(" ");}).join(" ")).toLowerCase();
+    if(hay.indexOf(searchQ)<0) return false;
+  }
+  return true;
+}
+
+function renderQuestions(){
+  var p = S.paper, list = $("qlist"), h = "", shown = 0;
+  var study = S.mode==="study", g = revealed(p);
+  var examLocked = S.mode==="practice" && !!S.submitted[p];
+  PAPERS[p].forEach(function(q,i){
+    if(!visible(p,i,q)) return;
+    shown++;
+    var sel = getSel(p,i), a = q[3];
+    var cls = "card";
+    var chip = "";
+    if(study){ chip = '<span class="chip st ok">Answer: '+LET[a]+' '+NUM[a]+'</span>'; }
+    else if(sel>=0 && g){ if(sel===a){ cls += " graded-ok"; chip = '<span class="chip st ok">✓ Correct</span>'; } else { cls += " graded-bad"; chip = '<span class="chip st bad">✗ Wrong</span>'; } }
+    else if(sel>=0){ chip = '<span class="chip st sel">Answered</span>'; }
+    var sec = SECS[q[5]];
+    h += '<article class="'+cls+'" id="q'+i+'" data-i="'+i+'">';
+    h += '<div class="meta"><span class="qno">Q'+(i+1)+'.</span><span class="chip">'+esc(sec)+(SEC_MR[sec]?" · "+esc(SEC_MR[sec]):"")+'</span><span class="chip">Paper '+(p+1)+'</span>'+chip+'</div>';
+    h += '<div class="qt m mr" lang="mr">'+esc(q[0])+'</div><div class="qt e" lang="en">'+esc(q[1])+'</div>';
+    h += '<div class="opts">';
+    for(var k=0;k<4;k++){
+      var oc = "opt", mk = "";
+      if(study){ if(k===a){ oc += " correct"; mk = "✓"; } }
+      else if(g){
+        if(k===a && sel>=0){ oc += " correct"; mk = "✓"; }
+        else if(k===sel){ oc += " wrong"; mk = "✗"; }
+      } else if(k===sel){ oc += " chosen"; mk = "●"; }
+      var dis = study || examLocked;
+      h += '<button type="button" class="'+oc+'" data-i="'+i+'" data-k="'+k+'"'+(dis?" disabled":"")+' aria-label="Option '+LET[k]+'">'
+        + '<span class="k">'+LET[k]+'</span><span class="tx">'+optText(q[2][k])+'</span>'+(mk?'<span class="mk" aria-hidden="true">'+mk+'</span>':"")+'</button>';
+    }
+    h += '</div>';
+    var showEx = false, pre = "";
+    if(study){ showEx = S.showExpl; }
+    else if(g && (sel>=0 || examLocked)){ showEx = S.showExpl; }
+    if(showEx){
+      var ansO = q[2][a]; var ansTxt = typeof ansO==="string" ? esc(ansO) : (ansO[0].trim()===ansO[1].trim() ? esc(ansO[0]) : esc(ansO[0])+" / "+esc(ansO[1]));
+      h += '<div class="expl"><b class="a">Answer: '+LET[a]+' '+NUM[a]+' — '+ansTxt+'</b><br><span class="note">Explanation · स्पष्टीकरण:</span> '+esc(q[4])+'</div>';
+    }
+    h += '</article>';
+  });
+  if(!shown) h = '<div class="panel">No questions match this filter. / या फिल्टरशी जुळणारे प्रश्न नाहीत.</div>';
+  list.innerHTML = h;
+  $("listInfo").textContent = "Model Paper "+(p+1)+" · showing "+shown+" of "+PAPERS[p].length+" questions";
+  var fi = [];
+  if(S.review==="wrong" && !revealed(p)) fi.push("Wrong-only review is available after answers are checked");
+  $("filterInfo").textContent = fi.join(" · ");
+  renderNav();
+}
+function renderNav(){
+  var p = S.paper, g = revealed(p), study = S.mode==="study", h = "";
+  PAPERS[p].forEach(function(q,i){
+    var s = getSel(p,i), c = "";
+    if(study) c = "ok";
+    else if(s>=0){ c = g ? (s===q[3] ? "ok" : "bad") : "sel"; }
+    h += '<button type="button" class="'+c+'" data-go="'+i+'">'+(i+1)+'</button>';
+  });
+  $("navgrid").innerHTML = h;
+  $("legend").innerHTML = study ? '<span><i style="background:#dcfce7;border-color:#86efac"></i>Correct answer highlighted in the question</span>'
+    : (g ? '<span><i style="background:#dcfce7;border-color:#86efac"></i>Correct</span><span><i style="background:#fee2e2;border-color:#fca5a5"></i>Wrong</span><span><i style="background:#f8fafc"></i>Unattempted</span>'
+         : '<span><i style="background:#dbeafe;border-color:#93c5fd"></i>Answered</span><span><i style="background:#f8fafc"></i>Unattempted</span>');
+}
+
+function statsHtml(r, label){
+  var pend = r.pending ? '<div class="formula">'+r.pending+' answered question(s) not yet checked (Exam Check, not submitted) are counted in Solved but not in Correct/Wrong/Score.</div>' : "";
+  return '<h3>'+label+'</h3><div class="stats">'
+   + '<div class="stat"><b>'+r.solved+'</b><span>Solved (Attempted)</span></div>'
+   + '<div class="stat"><b style="color:var(--green)">'+r.correct+'</b><span>Correct</span></div>'
+   + '<div class="stat"><b style="color:var(--red)">'+r.wrong+'</b><span>Wrong</span></div>'
+   + '<div class="stat"><b>'+r.unatt+'</b><span>Unattempted</span></div>'
+   + '<div class="stat"><b>'+r.accuracy.toFixed(1)+'%</b><span>Accuracy</span></div>'
+   + '<div class="stat big"><b>'+fmt(r.score)+'</b><span>Final Score / '+fmt(r.total*MC.correct)+'</span></div>'
+   + '</div>'
+   + '<div class="formula">Negative: '+MC.correct+' × '+r.correct+' − '+MC.pen+' × '+r.wrong+' = <b>'+fmt(r.scoreNeg)+'</b> &nbsp;|&nbsp; No negative: <b>'+fmt(r.scoreNo)+'</b>'
+   + '<br>Currently applied: <b>'+(S.neg ? "Negative marking" : "No negative marking")+'</b></div>' + pend;
+}
+function renderResult(){
+  var p = S.paper, a = stats([p]), o = stats(allPapers());
+  var h = '<h2>📊 Result · निकाल</h2>';
+  if(S.mode==="study") h += '<div class="banner">You are in Study Mode (answers highlighted). Your practice answers, if any, are scored below.</div>';
+  h += '<div class="row"><span class="lbl">Negative marking:</span><div class="seg neg"><button type="button" id="rNegOn" aria-pressed="'+S.neg+'">Negative</button><button type="button" id="rNegOff" aria-pressed="'+!S.neg+'">No negative</button></div></div>';
+  h += statsHtml(a, "Model Paper "+(p+1));
+  h += '<h3>Section-wise · विभागनिहाय (Paper '+(p+1)+')</h3><div class="tblwrap"><table><thead><tr><th>Section</th><th>Qs</th><th>Solved</th><th>Correct</th><th>Wrong</th><th>Score</th></tr></thead><tbody>';
+  var g = revealed(p);
+  SECS.forEach(function(sec,si){
+    var t=0,so=0,c=0,w=0;
+    PAPERS[p].forEach(function(q,i){ if(q[5]!==si) return; t++; var s=getSel(p,i); if(s<0) return; so++; if(!g) return; if(s===q[3]) c++; else w++; });
+    if(!t) return;
+    h += '<tr><td>'+esc(sec)+(SEC_MR[sec]?' <span class="mr" style="color:var(--mut)">'+esc(SEC_MR[sec])+'</span>':"")+'</td><td>'+t+'</td><td>'+so+'</td><td>'+(g?c:"–")+'</td><td>'+(g?w:"–")+'</td><td>'+(g?fmt(S.neg?MC.correct*c-MC.pen*w:MC.correct*c):"–")+'</td></tr>';
+  });
+  h += '</tbody></table></div>';
+  h += statsHtml(o, "Overall · "+(MC.bili?"सर्व ":"all ")+NP+" Model Papers");
+  h += '<div class="tblwrap" style="margin-top:8px"><table><thead><tr><th>Paper</th><th>Solved</th><th>Correct</th><th>Wrong</th><th>Score (negative)</th><th>Score (no negative)</th></tr></thead><tbody>';
+  for(var j=0;j<NP;j++){ var s = stats([j]), gj = graded(j);
+    h += '<tr><td>Paper '+(j+1)+(S.mode==="practice" && S.check==="exam" ? (S.submitted[j]?" ✓":" (not submitted)") : "")+'</td><td>'+s.solved+'</td><td>'+(gj?s.correct:"–")+'</td><td>'+(gj?s.wrong:"–")+'</td><td>'+(gj?fmt(s.scoreNeg):"–")+'</td><td>'+(gj?fmt(s.scoreNo):"–")+'</td></tr>'; }
+  h += '</tbody></table></div>';
+  h += '<div class="row" style="margin-top:12px"><button type="button" class="btn" data-review-go="wrong">Review Wrong Only</button><button type="button" class="btn" data-review-go="unatt">Review Unattempted Only</button><button type="button" class="btn" data-review-go="all">Show All</button><button type="button" class="btn" id="rClose">Close</button></div>';
+  $("result").innerHTML = h;
+  $("rNegOn").onclick = function(){ S.neg = false; save(); refresh(); };
+  $("rNegOff").onclick = function(){ S.neg = false; save(); refresh(); };
+  $("rClose").onclick = function(){ $("result").classList.add("hidden"); };
+  Array.prototype.forEach.call($("result").querySelectorAll("[data-review-go]"), function(b){
+    b.onclick = function(){ S.review = b.getAttribute("data-review-go"); S.sec = "all"; searchQ = ""; $("search").value = ""; renderControls(); renderQuestions();
+      $("qlist").scrollIntoView({behavior:"smooth", block:"start"}); };
+  });
+}
+function showResult(){
+  if(S.mode==="practice" && S.check==="exam" && !S.submitted[S.paper]){
+    var st = stats([S.paper]);
+    if(!confirm("Submit Model Paper "+(S.paper+1)+"? You answered "+st.solved+" of "+PAPERS[S.paper].length+" questions. Answers and explanations will be revealed.")) return;
+    S.submitted[S.paper] = true; save(); refresh();
+  }
+  renderResult();
+  $("result").classList.remove("hidden");
+  $("result").scrollIntoView({behavior:"smooth", block:"start"});
+}
+function refresh(){
+  renderControls(); renderScore(); renderBanner(); renderQuestions();
+  if(!$("result").classList.contains("hidden")) renderResult();
+}
+
+/* ---------- timer ---------- */
+function fmtT(s){ s = Math.max(0, Math.round(s)); var m = Math.floor(s/60), x = s%60; return (m<10?"0":"")+m+":"+(x<10?"0":"")+x; }
+function renderTimer(){ $("timerDisp").textContent = fmtT(timer.left); $("timerDisp").classList.toggle("warn", timer.left<=300); $("tStart").textContent = timer.run ? "Pause" : (timer.left<paperSecs(S.paper) && timer.left>0 ? "Resume" : "Start"); }
+function tick(){
+  timer.left = Math.max(0, (timer.end - Date.now())/1000);
+  if(timer.left<=0){ stopTimer(); timeUp(); }
+  renderTimer();
+}
+function stopTimer(){ timer.run = false; if(timer.id){ clearInterval(timer.id); timer.id = null; } save(); }
+function timeUp(){
+  if(S.mode==="practice" && S.check==="exam" && !S.submitted[S.paper]){ S.submitted[S.paper] = true; save(); refresh(); }
+  renderBanner(); toast("⏰ Time up! "+MC.mins[S.paper]+" minutes are over.");
+  renderResult(); $("result").classList.remove("hidden");
+}
+function toast(msg){ var t = document.createElement("div"); t.className = "toast"; t.textContent = msg; document.body.appendChild(t); setTimeout(function(){ t.remove(); }, 3500); }
+
+/* ---------- events ---------- */
+function setMode(m){ S.mode = m; save(); refresh(); }
+$("modeStudy").onclick = function(){ setMode("study"); };
+$("modePractice").onclick = function(){ setMode("practice"); };
+$("explOn").onclick = function(){ S.showExpl = true; save(); refresh(); };
+$("explOff").onclick = function(){ S.showExpl = false; save(); refresh(); };
+$("chkInstant").onclick = function(){ S.check = "instant"; save(); refresh(); };
+$("chkExam").onclick = function(){ S.check = "exam"; save(); refresh(); };
+$("btnSubmit").onclick = showResult;
+$("btnResult2").onclick = showResult;
+$("negOn").onclick = function(){ S.neg = false; save(); refresh(); };
+$("negOff").onclick = function(){ S.neg = false; save(); refresh(); };
+["both","mr","en"].forEach(function(l){ $({both:"langBoth",mr:"langMr",en:"langEn"}[l]).onclick = function(){ S.lang = l; save(); renderControls(); }; });
+$("papers").onclick = function(e){ var b = e.target.closest("button[data-paper]"); if(!b) return; S.paper = +b.getAttribute("data-paper"); S.review = "all"; if(MC.negMode==="toggle") S.neg = MC.negDefault[S.paper]; stopTimer(); timer.paper = S.paper; timer.left = paperSecs(S.paper); renderTimer(); save(); refresh(); window.scrollTo({top:0, behavior:"smooth"}); };
+$("secFilter").onchange = function(){ S.sec = this.value; renderQuestions(); };
+$("search").oninput = function(){ searchQ = this.value.trim().toLowerCase(); renderQuestions(); };
+Array.prototype.forEach.call(document.querySelectorAll("[data-review]"), function(b){ b.onclick = function(){ S.review = b.getAttribute("data-review"); renderControls(); renderQuestions(); }; });
+$("navToggle").onclick = function(){ S.navOpen = !S.navOpen; save(); renderControls(); };
+$("navgrid").onclick = function(e){
+  var b = e.target.closest("button[data-go]"); if(!b) return;
+  var i = +b.getAttribute("data-go"), el = $("q"+i);
+  if(!el){ S.sec = "all"; S.review = "all"; searchQ = ""; $("search").value = ""; renderControls(); renderQuestions(); el = $("q"+i); }
+  if(el){ el.scrollIntoView({behavior:"smooth", block:"start"});
+    Array.prototype.forEach.call($("navgrid").querySelectorAll(".cur"), function(x){ x.classList.remove("cur"); }); b.classList.add("cur"); }
+};
+$("qlist").onclick = function(e){
+  var b = e.target.closest("button.opt"); if(!b || b.disabled) return;
+  if(S.mode!=="practice") return;
+  var p = S.paper, i = +b.getAttribute("data-i"), k = +b.getAttribute("data-k");
+  if(S.check==="exam" && S.submitted[p]) return;
+  var cur = getSel(p,i);
+  if(cur===k) delete S.ans[key(p,i)]; else S.ans[key(p,i)] = k;
+  if(S.check==="instant") S.inst[p] = true;
+  save();
+  var y = b.getBoundingClientRect().top;
+  renderControls(); renderScore(); renderQuestions();
+  if(!$("result").classList.contains("hidden")) renderResult();
+  var nb = document.querySelector('#q'+i+' button.opt[data-k="'+k+'"]');
+  if(nb){ var d = nb.getBoundingClientRect().top - y; if(Math.abs(d)>1) window.scrollBy(0, d); }
+};
+function resetPaper(p){ PAPERS[p].forEach(function(q,i){ delete S.ans[key(p,i)]; }); delete S.submitted[p]; delete S.inst[p]; }
+$("btnResetPaper").onclick = function(){ if(!confirm("Clear all your answers for Model Paper "+(S.paper+1)+"?")) return; resetPaper(S.paper); S.review = "all"; save(); refresh(); toast("Paper "+(S.paper+1)+" reset."); };
+$("btnResetAll").onclick = function(){ if(!confirm("Clear all your answers for ALL "+NP+" model papers?")) return; S.ans = {}; S.submitted = {}; S.inst = {}; S.review = "all"; save(); refresh(); toast("All papers reset."); };
+$("tStart").onclick = function(){
+  if(timer.run){ stopTimer(); renderTimer(); return; }
+  if(timer.left<=0) timer.left = paperSecs(S.paper);
+  timer.run = true; timer.end = Date.now() + timer.left*1000; timer.id = setInterval(tick, 250); renderTimer();
+};
+$("tReset").onclick = function(){ stopTimer(); timer.left = paperSecs(S.paper); save(); renderTimer(); renderBanner(); };
+
+/* compact sticky bar after scrolling down (phones) */
+var compactOpen = false, compactTick = false;
+function updateCompact(){
+  compactTick = false;
+  var sb = $("stickyBar");
+  var small = window.innerWidth <= 760;
+  /* Hysteresis: collapse only when far enough down that the height the bar loses
+     cannot drag scrollY back under the 160px expand point (scroll anchoring),
+     which otherwise made the bar flip between compact and full = flicker. */
+  var y = window.scrollY, isCompact = sb.classList.contains("compact"), on;
+  if(!small || compactOpen){ on = false; }
+  else if(isCompact){ on = y > 160; }
+  else {
+    /* the height lost on collapse is always less than the full bar height */
+    on = y > 160 + sb.offsetHeight + 48;
+  }
+  if(on !== isCompact) sb.classList.toggle("compact", on);
+  if(!small) compactOpen = false;
+  var st = stats([S.paper]);
+  $("compactTxt").textContent = "Paper " + (S.paper+1) + " · Solved " + st.solved + "/"+PAPERS[S.paper].length + (graded(S.paper) ? " · Score " + fmt(st.score) : "")
+    + " · " + (S.mode==="study" ? "Study" : (S.check==="instant" ? "Instant" : "Exam"));
+}
+window.addEventListener("scroll", function(){
+  if(window.scrollY <= 160) compactOpen = false;
+  if(!compactTick){ compactTick = true; requestAnimationFrame(updateCompact); }
+}, {passive:true});
+window.addEventListener("resize", updateCompact);
+$("compactBtn").onclick = function(){ compactOpen = true; updateCompact(); };
+var _refresh = refresh;
+refresh = function(){ _refresh(); updateCompact(); };
+
+load();
+renderTimer();
+refresh();
+})();
+</script>
+<script id="theme-toggle-script">(function(){
+var root=document.documentElement,b=document.getElementById('themeToggle');
+function apply(t){
+ t=t==='dark'?'dark':'light';
+ root.setAttribute('data-theme',t);root.style.colorScheme=t;
+ var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t);
+ var label=t==='dark'?'Switch to light mode':'Switch to dark mode';
+ b.setAttribute('aria-label',label);b.setAttribute('title',label);
+}
+function saved(){try{return localStorage.getItem('mpsc_hub_theme')==='dark'?'dark':'light'}catch(e){return root.getAttribute('data-theme')||'light'}}
+apply(root.getAttribute('data-theme'));
+b.addEventListener('click',function(){
+ var t=root.getAttribute('data-theme')==='dark'?'light':'dark';
+ apply(t);try{localStorage.setItem('mpsc_hub_theme',t)}catch(e){}
+});
+window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key===null)apply(e.newValue)});
+window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
+})();</script>
+<link rel="stylesheet" href="../assets/phone-quiz.css?v=1">
+<script defer src="../assets/phone-quiz.js?v=1"></script>
+</body>
+</html>

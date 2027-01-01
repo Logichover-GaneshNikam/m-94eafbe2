@@ -1,0 +1,1529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>General Science Notes · MPSC Group-B Prelims</title>
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
+<style>
+
+:root{--bg:#f4f6fb;--card:#fff;--tx:#1b2333;--mut:#5b6478;--bd:#dde2ec;--pri:#1f4fd1;--pri2:#e8eeff;--ok:#137a3a;--okbg:#e6f6ec;--bad:#b42318;--badbg:#fdecea;--sh:0 1px 3px rgba(20,30,60,.08);color-scheme:light}
+:root[data-theme="dark"]{--bg:#0f1420;--card:#182032;--tx:#e7ebf5;--mut:#9aa4ba;--bd:#2b3650;--pri:#7aa2ff;--pri2:#22304f;--ok:#5fd38a;--okbg:#16301f;--bad:#ff8a80;--badbg:#3a1d1d;--sh:none;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;overflow-x:hidden}
+body{background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;line-height:1.55;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:12px 14px 40px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.back{display:inline-flex;align-items:center;min-height:44px;color:var(--pri);text-decoration:none;font-weight:600;font-size:.95rem}
+#themeToggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:44px;min-width:84px;padding:5px 12px;border:1px solid #c8d0df;border-radius:999px;background:#fff;color:#1b2333;font:600 13px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;white-space:nowrap;cursor:pointer;touch-action:manipulation}
+#themeToggle .to-light{display:none}
+:root[data-theme="dark"] #themeToggle .to-light{display:inline}
+:root[data-theme="dark"] #themeToggle .to-dark{display:none}
+:root[data-theme="dark"] #themeToggle{background:#222c42;color:#e7ebf5;border-color:#53617e}
+:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+h1{font-size:1.4rem;margin:4px 0 4px;line-height:1.3}
+h2{font-size:1.12rem;margin:0 0 6px}
+h3{font-size:1rem;margin:12px 0 4px}
+.sub{color:var(--mut);margin:0 0 14px;font-size:.96rem}
+.mr{color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px;box-shadow:var(--sh);margin-bottom:14px}
+a.card{display:block;color:inherit;text-decoration:none}
+a.card:hover{border-color:var(--pri)}
+.badge{display:inline-block;background:var(--pri2);color:var(--pri);font-weight:600;font-size:.78rem;border-radius:999px;padding:3px 10px;margin-bottom:8px}
+.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 16px;border-radius:10px;border:1px solid var(--pri);background:var(--pri);color:#fff;font:600 .95rem inherit;font-family:inherit;cursor:pointer;text-decoration:none;touch-action:manipulation}
+.btn.sec{background:transparent;color:var(--pri)}
+:root[data-theme="dark"] .btn{color:#0f1420}
+:root[data-theme="dark"] .btn.sec{color:var(--pri);background:transparent}
+.btn:disabled{opacity:.5;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+ul{padding-left:20px;margin:6px 0}
+li{margin:4px 0}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{border-bottom:1px solid var(--bd);padding:9px 6px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+th{color:var(--mut);font-weight:600}
+.kv{display:grid;grid-template-columns:minmax(110px,38%) 1fr;gap:6px 10px;font-size:.95rem}
+.kv div:nth-child(odd){color:var(--mut)}
+footer{color:var(--mut);font-size:.86rem;text-align:center;margin-top:26px}
+a{color:var(--pri)}
+.note{font-size:.9rem;color:var(--mut)}
+/* topics */
+details.topic{background:var(--card);border:1px solid var(--bd);border-radius:14px;margin-bottom:10px;box-shadow:var(--sh)}
+details.topic>summary{cursor:pointer;list-style:none;padding:14px 16px;min-height:44px;font-weight:600;display:flex;flex-direction:column;gap:2px}
+details.topic>summary::-webkit-details-marker{display:none}
+details.topic>summary small{font-weight:400;color:var(--mut);font-size:.88rem}
+details.topic .body{padding:0 16px 14px}
+details.topic .body p.mr{margin-top:4px}
+/* questions */
+.q{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;margin-bottom:12px}
+.qn{font-size:.8rem;color:var(--mut);font-weight:600;margin-bottom:4px}
+.qt{white-space:pre-line;font-weight:600}
+.qt.en{font-weight:500;color:var(--mut);margin-top:4px}
+.opts{display:grid;gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;min-height:44px;padding:10px 12px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);font:inherit;cursor:pointer;touch-action:manipulation}
+.opt .k{font-weight:700;color:var(--pri);flex:0 0 auto}
+.opt .en{display:block;color:var(--mut);font-size:.92rem}
+.opt.sel{border-color:var(--pri);box-shadow:inset 0 0 0 1px var(--pri)}
+.opt.correct{border-color:var(--ok);background:var(--okbg)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.opt:disabled{cursor:default}
+.exp{margin-top:10px;padding:10px 12px;border-left:3px solid var(--pri);background:var(--pri2);border-radius:8px;font-size:.94rem}
+.exp .en{color:var(--mut)}
+.small-btn{min-height:44px;padding:8px 14px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--pri);font:600 .92rem inherit;font-family:inherit;cursor:pointer}
+.sticky{position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--bd);margin-bottom:12px}
+.score{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.92rem;font-weight:600}
+.score span b{color:var(--pri)}
+.sets{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.setbtn{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:64px;padding:10px 12px;border-radius:12px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:inherit;cursor:pointer;text-align:left}
+.setbtn small{color:var(--mut)}
+.setbtn.done{border-color:var(--ok)}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.05rem}
+.timer.low{color:var(--bad)}
+label.chk{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
+label.chk input{width:20px;height:20px}
+.pager{display:flex;justify-content:space-between;gap:8px;margin:10px 0}
+.pal{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin:8px 0 12px}
+.pal button{min-height:36px;border-radius:8px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:600 .8rem inherit;font-family:inherit;cursor:pointer;padding:0}
+.pal button.ans{background:var(--pri2);border-color:var(--pri);color:var(--pri)}
+.pal button.cur{outline:2px solid var(--pri)}
+.res{font-size:1rem}
+.res .big{font-size:1.6rem;font-weight:700;color:var(--pri)}
+.hidden{display:none!important}
+.tag{display:inline-block;font-size:.78rem;border-radius:999px;padding:2px 8px;background:var(--pri2);color:var(--pri);font-weight:600}
+.np{color:var(--mut);font-style:italic}
+@media (max-width:380px){.sets{grid-template-columns:1fr}.pal{grid-template-columns:repeat(8,1fr)}}
+
+/* notes */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.search{width:100%;min-height:44px;padding:10px 12px;border:1px solid var(--bd);border-radius:12px;background:var(--card);color:var(--tx);font:inherit;margin:0 0 12px}
+details.topic[open]>summary{border-bottom:1px solid var(--bd)}
+.toc{list-style:none;padding-left:0;margin:6px 0 10px}
+.toc li{margin:0;border-bottom:1px solid var(--bd)}
+.toc li:last-child{border-bottom:0}
+.toc a{display:block;padding:10px 2px;min-height:44px;text-decoration:none;color:var(--tx)}
+ol.toc{padding-left:0}
+.note h3{font-size:1.05rem;margin:20px 0 8px;padding:6px 0 6px 10px;border-left:4px solid var(--pri);line-height:1.4}
+.note h4{font-size:1rem;margin:14px 0 6px;color:var(--pri)}
+.note p{margin:8px 0}
+.note blockquote{margin:10px 0;padding:8px 12px;border-left:4px solid var(--bd);background:var(--bg);border-radius:0 8px 8px 0}
+.note blockquote p{margin:0}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:10px 0;border:1px solid var(--bd);border-radius:8px}
+.tw table{border-collapse:collapse;width:100%;font-size:.92rem}
+.tw th,.tw td{border:1px solid var(--bd);padding:6px 8px;text-align:left;vertical-align:top}
+.tw th{background:var(--pri2);color:var(--tx)}
+mark{background:#fff27a;padding:0 2px;border-radius:2px}
+:root[data-theme="dark"] mark{background:#5b4b12;color:#fff6c7}
+pre.ascii{overflow-x:auto;background:var(--bg);border:1px solid var(--bd);border-radius:8px;padding:8px;font-size:.85rem;line-height:1.3}
+.callout{margin:12px 0;border-radius:8px;border:1px solid var(--bd);border-left:4px solid var(--bd);background:var(--bg);padding:8px 10px}
+.co-title{font-weight:700;font-size:.95rem;margin-bottom:4px}
+.co-body>:first-child{margin-top:0}.co-body>:last-child{margin-bottom:0}
+.co-key{background:#fffbe0;border-left-color:#d4a800}.co-key .co-title{color:#7a5b00}
+.co-trap{background:#fdecec;border-left-color:#c62828}.co-trap .co-title{color:#a31d1d}
+.co-mnem{background:#f3ecfb;border-left-color:#6a3fb0}.co-mnem .co-title{color:#5b2a86}
+.co-ex{background:#eaf6ee;border-left-color:#2e7d32}.co-ex .co-title{color:#1b5e20}
+.co-ca{background:#fff3e6;border-left-color:#e65100}.co-ca .co-title{color:#bf360c}
+.co-tip{background:#e6f6f6;border-left-color:#00796b}
+:root[data-theme="dark"] .co-key{background:#38321b;border-left-color:#e5c451}:root[data-theme="dark"] .co-key .co-title{color:#ffe58a}
+:root[data-theme="dark"] .co-trap{background:#431e25;border-left-color:#ff8a8a}:root[data-theme="dark"] .co-trap .co-title{color:#ffb3b3}
+:root[data-theme="dark"] .co-mnem{background:#302447;border-left-color:#b99af0}:root[data-theme="dark"] .co-mnem .co-title{color:#ddc8ff}
+:root[data-theme="dark"] .co-ex{background:#153526;border-left-color:#6ee7a0}:root[data-theme="dark"] .co-ex .co-title{color:#a7f3c5}
+:root[data-theme="dark"] .co-ca{background:#422b1b;border-left-color:#ffab66}:root[data-theme="dark"] .co-ca .co-title{color:#ffc99c}
+.pager a{flex:1 1 auto}
+</style>
+<link rel="stylesheet" href="../../assets/exam-site.css">
+</head>
+<body class="es" data-es-page="notes">
+<!-- es:chrome start -->
+<div class="es-top"><div class="es-bar">
+<a class="es-brand" href="../index.html"><span class="es-mark" aria-hidden="true">GB</span><span class="es-brand-text"><span class="es-title">MPSC Group-B 2027 Prep</span><span class="es-sub" lang="mr">एमपीएससी गट-ब (PSI / STI / ASO)</span></span></a>
+<div class="es-actions"><a class="es-all" href="../../all-exams/index.html">All Exams</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark">Dark</span><span class="to-light">Light</span></button></div>
+</div></div>
+<nav class="es-tabs" aria-label="Site sections"><div class="es-tabs-in"><a href="../index.html">Home</a><a href="../practice.html">Practice</a><a href="../model-papers.html">Model Papers</a><a href="../pyq.html">Previous Papers</a><a href="../notes.html" aria-current="page">Notes</a><a href="../planner.html">Planner</a></div></nav>
+<nav class="es-crumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep" aria-hidden="true">›</span><a href="../notes.html">Notes</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">General Science</span></nav>
+<!-- es:chrome end -->
+<div class="sample-strip"><div class="sample-strip-in"><strong>500 sample questions</strong><span>Full bank: 7,015 questions</span><span lang="mr">५०० नमुना प्रश्न उपलब्ध</span></div></div>
+<main class="wrap">
+<div class="topbar"><a class="back" href="../notes.html">← All Notes</a></div>
+<h1>General Science</h1>
+<p class="sub" lang="mr">सामान्य विज्ञान · मराठी + English</p>
+<div class="row" style="margin-bottom:12px"><a class="btn" href="../practice.html?topic=science">Practise 78 sample questions · सराव करा</a><button type="button" class="small-btn" id="toggleAll">Expand all</button></div>
+<label class="sr" for="q">Search in this topic</label>
+<input type="search" id="q" class="search" placeholder="Search in this topic · या विषयात शोधा" autocomplete="off">
+<p class="note" id="qinfo" hidden></p>
+<ul class="toc"><li><a href="#s1" data-open="s1">Physics (Light, Sound, Electricity, Mechanics) <span class="mr" lang="mr">· भौतिकशास्त्र</span></a></li><li><a href="#s2" data-open="s2">Chemistry (Atomic, Acids/Bases, Metals, Organic) <span class="mr" lang="mr">· रसायनशास्त्र</span></a></li><li><a href="#s3" data-open="s3">Human Biology, Nutrition &amp; Diseases <span class="mr" lang="mr">· मानवी जीवशास्त्र, पोषण व रोग</span></a></li><li><a href="#s4" data-open="s4">Botany, Zoology &amp; Classification <span class="mr" lang="mr">· वनस्पतिशास्त्र, प्राणिशास्त्र व वर्गीकरण</span></a></li><li><a href="#s5" data-open="s5">Hygiene, Environment, Everyday Science &amp; Space Tech <span class="mr" lang="mr">· स्वच्छता, पर्यावरण, दैनंदिन विज्ञान व अवकाश तंत्रज्ञान</span></a></li></ul>
+<details class="topic sub" id="s1"><summary><span>1. Physics (Light, Sound, Electricity, Mechanics)</span><small lang="mr">भौतिकशास्त्र</small></summary><div class="body note">
+<h3>1. Motion, force, work, energy, power | गती, बल, कार्य, ऊर्जा, शक्ती</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Formula</th>
+<th>SI unit</th>
+<th>Type</th>
+<th>मराठी</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Speed</td>
+<td>distance/time</td>
+<td>m/s</td>
+<td>scalar</td>
+<td>चाल</td>
+</tr>
+<tr>
+<td>Velocity</td>
+<td>displacement/time</td>
+<td>m/s</td>
+<td>vector</td>
+<td>वेग</td>
+</tr>
+<tr>
+<td>Acceleration</td>
+<td>change in velocity/time</td>
+<td>m/s²</td>
+<td>vector</td>
+<td>त्वरण</td>
+</tr>
+<tr>
+<td>Force</td>
+<td>F = m × a</td>
+<td>newton (N)</td>
+<td>vector</td>
+<td>बल</td>
+</tr>
+<tr>
+<td>Momentum</td>
+<td>p = m × v</td>
+<td>kg·m/s</td>
+<td>vector</td>
+<td>संवेग</td>
+</tr>
+<tr>
+<td>Work</td>
+<td>W = F × s</td>
+<td>joule (J)</td>
+<td>scalar</td>
+<td>कार्य</td>
+</tr>
+<tr>
+<td>Kinetic energy</td>
+<td>½mv²</td>
+<td>joule</td>
+<td>scalar</td>
+<td>गतिज ऊर्जा</td>
+</tr>
+<tr>
+<td>Potential energy</td>
+<td>mgh</td>
+<td>joule</td>
+<td>scalar</td>
+<td>स्थितिज ऊर्जा</td>
+</tr>
+<tr>
+<td>Power</td>
+<td>work/time</td>
+<td>watt (W)</td>
+<td>scalar</td>
+<td>शक्ती</td>
+</tr>
+<tr>
+<td>Pressure</td>
+<td>force/area</td>
+<td>pascal (Pa)</td>
+<td>scalar</td>
+<td>दाब</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Newton's laws:</strong> 1st — inertia (a body stays at rest or uniform motion unless a force acts; jerk when a bus starts suddenly). 2nd — F = ma. 3rd — every action has an equal and opposite reaction (rocket, gun recoil, swimming).</li>
+<li><strong>Equations of motion:</strong> v = u + at; s = ut + ½at²; v² = u² + 2as.</li>
+<li>g = <strong>9.8 m/s²</strong> on Earth; on the Moon about <strong>1/6</strong> of Earth. <strong>Mass</strong> stays the same everywhere; <strong>weight</strong> (= mg) changes.</li>
+<li>1 horsepower = <strong>746 W</strong>; 1 kWh ("unit" of electricity) = 3.6 × 10⁶ J.</li>
+<li><strong>Law of conservation of energy:</strong> energy can neither be created nor destroyed, only converted.</li>
+<li><strong>Newton's law of gravitation:</strong> F = G m₁m₂/r². Escape velocity from Earth ≈ <strong>11.2 km/s</strong>.</li>
+<li><strong>Archimedes' principle:</strong> a body immersed in a fluid loses weight equal to the weight of fluid displaced → ships float, hydrometer, icebergs (about 90% under water). <strong>Pascal's law</strong> → hydraulic lift, brakes. <strong>Bernoulli's principle</strong> → aeroplane lift, roofs blown off in storms.</li>
+</ul>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><p><strong>E1.</strong> A force of 10 N moves a body 5 m in the direction of force. Work = 10 × 5 = <strong>50 J</strong>.<br />
+<strong>E2.</strong> A 2 kg ball moves at 3 m/s. KE = ½ × 2 × 9 = <strong>9 J</strong>; momentum = 6 kg·m/s.<br />
+<strong>E3.</strong> A 60 kg man climbs 10 m in 20 s. Power = mgh/t = 60 × 9.8 × 10/20 = <strong>294 W</strong>.</p></div></div>
+<h3>2. Heat and temperature | उष्णता व तापमान</h3>
+<ul>
+<li><strong>Heat</strong> is energy (joule; also calorie, 1 cal = 4.186 J); <strong>temperature</strong> is the degree of hotness (kelvin in SI).</li>
+<li><strong>Conversion:</strong> C/5 = (F − 32)/9 = (K − 273)/5. <mark>−40° C = −40° F</mark>. Body temperature 37° C = 98.6° F = 310 K. Water boils at 100° C (212° F) at sea level; boiling point falls at high altitude (hence pressure cookers, which raise the boiling point).</li>
+<li><strong>Transfer:</strong> conduction (solids — metal spoon), convection (fluids — sea breeze, boiling water), radiation (no medium — Sun's heat).</li>
+<li><strong>Change of state:</strong> melting, freezing, evaporation (cooling effect — sweating, earthen pot), condensation, <strong>sublimation</strong> (camphor, naphthalene, dry ice). Latent heat — heat absorbed without a rise in temperature; steam at 100° C burns more than water at 100° C.</li>
+<li>Water has maximum density at <strong>4° C</strong> (anomalous expansion — fish survive in frozen lakes).</li>
+<li>Thermometers: clinical (35–42° C), pyrometer (very high temperatures), thermostat (controls temperature).</li>
+</ul>
+<h3>3. Sound | ध्वनी</h3>
+<ul>
+<li>Sound is a <strong>mechanical, longitudinal</strong> wave; needs a medium — <strong>cannot travel in vacuum</strong>.</li>
+<li>Speed: <strong>solids &gt; liquids &gt; gases</strong>. In air ≈ <strong>343 m/s</strong> (at 20° C); water ≈ 1,500 m/s; steel ≈ 5,000 m/s. Speed increases with temperature and humidity.</li>
+<li><strong>Audible range 20 Hz – 20,000 Hz</strong>; below 20 Hz — <strong>infrasonic</strong> (earthquakes, elephants, whales); above 20 kHz — <strong>ultrasonic</strong> (bats, dolphins, SONAR, ultrasonography).</li>
+<li><strong>Echo</strong> — reflected sound heard distinctly if the reflector is at least <strong>17.2 m</strong> away (sound persists 0.1 s in the ear). Uses: SONAR, echolocation.</li>
+<li>Loudness → amplitude (decibel, dB); pitch → frequency; quality/timbre → waveform. Sounds above about 80 dB are harmful.</li>
+<li><strong>Doppler effect</strong> — apparent change in frequency when the source or listener moves (siren of approaching ambulance).</li>
+<li>Supersonic: speed &gt; sound (Mach number &gt; 1).</li>
+</ul>
+<h3>4. Light and optics | प्रकाश</h3>
+<ul>
+<li>Speed of light in vacuum ≈ <strong>3 × 10⁸ m/s</strong>; Sun's light reaches Earth in about <strong>8 minutes 20 seconds</strong>.</li>
+<li><strong>Reflection:</strong> angle of incidence = angle of reflection. <strong>Plane mirror</strong> — virtual, erect, same size, laterally inverted. <strong>Concave mirror</strong> (converging) — shaving mirror, dentist's mirror, torch/headlight reflectors, solar cookers. <strong>Convex mirror</strong> (diverging) — rear-view mirrors (wider field, smaller image), street-light reflectors.</li>
+<li><strong>Refraction:</strong> bending of light when it passes from one medium to another — pencil looks bent in water, a pool looks shallower, twinkling of stars, advanced sunrise/delayed sunset.</li>
+<li><strong>Total internal reflection</strong> — light goes from denser to rarer medium at an angle greater than the critical angle → <strong>sparkling of diamond, mirage, optical fibres</strong>.</li>
+<li><strong>Dispersion</strong> — white light splits into 7 colours (<strong>VIBGYOR</strong>) through a prism; <strong>rainbow</strong> = dispersion + refraction + total internal reflection in raindrops (seen with the Sun behind you). Red has the longest wavelength (least deviated; used in danger signals); violet the shortest.</li>
+<li><strong>Scattering</strong> — <strong>blue sky</strong> (blue scattered most — Rayleigh scattering; C. V. Raman studied light scattering — Raman effect, Nobel 1930); red Sun at sunrise/sunset; sky looks black to astronauts.</li>
+<li><strong>Lenses:</strong> convex (converging) — magnifying glass, camera, correcting <strong>hypermetropia</strong> (long-sightedness). Concave (diverging) — correcting <strong>myopia</strong> (short-sightedness). Power P = 1/f (f in metres), unit <strong>dioptre (D)</strong>; convex +, concave −.</li>
+<li><strong>Human eye:</strong> works like a camera; image formed on the <strong>retina</strong> (real and inverted); the <strong>ciliary muscles</strong> change the lens's focal length (accommodation). Near point 25 cm. Presbyopia (old age) — bifocal lens; <strong>cataract</strong> — cloudy lens; <strong>astigmatism</strong> — cylindrical lens. Rods — dim light; cones — colour.</li>
+<li><strong>Primary colours of light:</strong> red, green, blue (RGB); secondary — yellow, cyan, magenta. All three together = white.</li>
+</ul>
+<h3>5. Electricity and magnetism | विद्युत व चुंबकत्व</h3>
+<ul>
+<li><strong>Current (I)</strong> — flow of charge, unit <strong>ampere</strong>; measured by an <strong>ammeter</strong> (in series). <strong>Potential difference (V)</strong> — volt; <strong>voltmeter</strong> (in parallel). <strong>Resistance (R)</strong> — ohm (Ω).</li>
+<li><mark>Ohm's law: V = I × R</mark> (at constant temperature). Power P = VI = I²R = V²/R.</li>
+<li><strong>Series:</strong> R = R₁ + R₂ (same current; decorative lights). <strong>Parallel:</strong> 1/R = 1/R₁ + 1/R₂ (same voltage; <mark>house wiring is parallel</mark>, so each appliance works independently).</li>
+<li>Electric <strong>fuse</strong> — low melting point wire (tin–lead alloy) in series; <strong>MCB</strong> is a modern switch. Filament of bulb — <strong>tungsten</strong> (high melting point); heating element — <strong>nichrome</strong>. <strong>Earthing</strong> prevents shocks.</li>
+<li>Domestic supply in India: <strong>230 V, 50 Hz AC</strong>. Electric energy (units) = power (kW) × time (h).</li>
+<li>Conductors (copper, silver — best; aluminium for power lines); insulators (rubber, plastic, glass); <strong>semiconductors</strong> (silicon, germanium).</li>
+<li><strong>Magnetism:</strong> like poles repel, unlike poles attract. Earth behaves like a magnet; a compass needle points north. <strong>Electromagnet</strong> — soft iron core with coil (cranes, electric bell). <strong>Oersted</strong> — current produces a magnetic field. <strong>Faraday</strong> — electromagnetic induction → <strong>generator</strong> (mechanical → electrical); <strong>motor</strong> (electrical → mechanical). Transformer works only on <strong>AC</strong>; dynamo; <strong>Fleming's left-hand rule</strong> (motor), <strong>right-hand rule</strong> (generator).</li>
+</ul>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><p><strong>E4.</strong> A 230 V supply drives a current of 5 A through a heater. R = V/I = <strong>46 Ω</strong>; P = 230 × 5 = <strong>1,150 W</strong>.<br />
+<strong>E5.</strong> A 100 W bulb burns 10 hours a day for 30 days. Energy = 0.1 kW × 300 h = <strong>30 units (kWh)</strong>.<br />
+<strong>E6.</strong> Resistances 6 Ω and 3 Ω: series = <strong>9 Ω</strong>; parallel = 6 × 3/9 = <strong>2 Ω</strong>.<br />
+<strong>E7.</strong> 50° C in Fahrenheit: F = 9/5 × 50 + 32 = <strong>122° F</strong>.</p></div></div>
+<blockquote>
+<p><strong>भौतिकशास्त्र (मराठी सारांश):</strong> बल = वस्तुमान × त्वरण (न्यूटन); कार्य = बल × विस्थापन (ज्यूल); शक्ती = कार्य/काळ (वॅट); १ अश्वशक्ती = ७४६ वॅट. ध्वनी हे यांत्रिक तरंग असून निर्वातातून जात नाहीत; हवेतील वेग सुमारे ३४३ मी/से; श्राव्य कक्षा २० Hz ते २०,००० Hz. प्रकाशाचा वेग ३ × १०⁸ मी/से. अंतर्गोल आरसा — दाढीचा आरसा, वाहनाचे दिवे; बहिर्गोल आरसा — मागील दृश्य दाखवणारा आरसा. निकटदृष्टिता (मायोपिया) — अंतर्गोल भिंग; दूरदृष्टिता — बहिर्गोल भिंग; भिंगाची शक्ती डायॉप्टरमध्ये. आकाश निळे दिसते ते प्रकाशाच्या विकिरणामुळे (रामन). ओहमचा नियम: V = IR. घरातील जोडणी समांतर; भारतात २३० V, ५० Hz. फ्यूज — कमी द्रवणांकाची तार; बल्बचा तंतू — टंगस्टन.</p>
+</blockquote>
+<div class="callout co-mnem"><div class="co-title"><span class="co-ico" aria-hidden="true">💡</span> <span class="t-en">Memory tricks</span> <span class="t-sep">·</span> <span class="t-mr">स्मरणयुक्ती</span></div><div class="co-body"><ul>
+<li>Colours: <strong>VIBGYOR</strong> (Violet → Red: wavelength increases).</li>
+<li>Eye defects: "<strong>My Con</strong>fusion" — <strong>My</strong>opia → <strong>Con</strong>cave; Hyper<strong>metropia</strong> → convex ("Hyper = high = plus lens").</li>
+<li>Mirrors: "<strong>Convex for cars</strong>" (rear-view), "<strong>Concave for close-up</strong>" (shaving, dentist).</li>
+<li>Ohm: "<strong>VIR</strong>" — like a Marathi name <strong>"वीर"</strong>: V = I × R.</li>
+<li>Sound speed: "<strong>S</strong>teel &gt; <strong>W</strong>ater &gt; <strong>A</strong>ir" — "SWA".</li>
+</ul></div></div>
+<div class="callout co-trap"><div class="co-title"><span class="co-ico" aria-hidden="true">⚠</span> <span class="t-en">Traps</span> <span class="t-sep">·</span> <span class="t-mr">सापळे</span></div><div class="co-body"><ul>
+<li>Sound cannot travel in vacuum; light can.</li>
+<li>Weight changes on the Moon; <strong>mass does not</strong>.</li>
+<li>Rear-view mirror is <strong>convex</strong>, not concave.</li>
+<li>Myopia uses a <strong>concave</strong> lens (negative power).</li>
+<li>Household wiring is <strong>parallel</strong>; fuse is in <strong>series</strong>.</li>
+<li>Rainbow involves <strong>total internal reflection</strong> too, not just refraction.</li>
+</ul></div></div>
+<div class="callout co-key"><div class="co-title"><span class="co-ico" aria-hidden="true">⭐</span> <span class="t-en">Quick revision points</span> <span class="t-sep">·</span> <span class="t-mr">जलद उजळणी मुद्दे</span></div><div class="co-body"><ul>
+<li><mark>SI units: newton, joule, watt, pascal, ampere, volt, ohm, dioptre, hertz, kelvin.</mark></li>
+<li><mark>1 HP = 746 W; 1 unit = 1 kWh; g = 9.8 m/s²; escape velocity 11.2 km/s.</mark></li>
+<li><mark>Sound 343 m/s in air; 20 Hz–20 kHz audible; echo needs 17.2 m.</mark></li>
+<li><mark>Light 3 × 10⁸ m/s; blue sky — scattering; diamond — total internal reflection.</mark></li>
+<li><mark>V = IR; P = VI; India 230 V 50 Hz; parallel house wiring.</mark></li>
+</ul></div></div>
+</div></details>
+<details class="topic sub" id="s2"><summary><span>2. Chemistry (Atomic, Acids/Bases, Metals, Organic)</span><small lang="mr">रसायनशास्त्र</small></summary><div class="body note">
+<h3>1. Matter, mixtures, compounds; physical vs chemical change | द्रव्य</h3>
+<ul>
+<li><strong>States of matter:</strong> solid (fixed shape and volume), liquid (fixed volume), gas (neither); also <strong>plasma</strong> (stars, lightning — most abundant state in the universe) and <strong>Bose–Einstein condensate</strong> (named after S. N. Bose and Einstein).</li>
+<li><strong>Element</strong> — one kind of atom (118 known). <strong>Compound</strong> — elements combined chemically in a fixed ratio (water H₂O, salt NaCl); properties differ from constituents. <strong>Mixture</strong> — physically mixed, any ratio (air, brass, sea water); separable by physical methods.</li>
+<li><strong>Separation:</strong> filtration, evaporation, distillation (liquids with different boiling points), <strong>fractional distillation</strong> (crude oil, liquid air), <strong>chromatography</strong> (pigments, ink dyes), sublimation, centrifugation (cream from milk), decantation, magnetic separation.</li>
+<li><strong>Physical change</strong> — reversible, no new substance (melting ice, dissolving sugar, magnetising iron). <strong>Chemical change</strong> — new substance (rusting, burning, curdling milk, cooking, ripening, digestion).</li>
+</ul>
+<h3>2. Atomic structure, valency, periodic table | अणुरचना व आवर्तसारणी</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Particle</th>
+<th>Discoverer</th>
+<th>Charge</th>
+<th>Location</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Electron</td>
+<td>J. J. Thomson (1897)</td>
+<td>−1</td>
+<td>shells/orbits</td>
+</tr>
+<tr>
+<td>Proton</td>
+<td>E. Goldstein (canal rays); named by Rutherford</td>
+<td>+1</td>
+<td>nucleus</td>
+</tr>
+<tr>
+<td>Neutron</td>
+<td>James Chadwick (1932)</td>
+<td>0</td>
+<td>nucleus</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Rutherford</strong> — gold-foil experiment → nucleus (1911). <strong>Bohr</strong> — fixed energy levels (K, L, M, N). Dalton — atomic theory.</li>
+<li><strong>Atomic number (Z)</strong> = protons; <strong>mass number (A)</strong> = protons + neutrons.</li>
+<li><strong>Isotopes</strong> — same Z, different A (protium, deuterium, tritium; C-12, C-14 — carbon dating; U-235 — nuclear fuel; Co-60 — cancer treatment; I-131 — thyroid). <strong>Isobars</strong> — same A, different Z (Ar-40, Ca-40). <strong>Isotones</strong> — same neutrons.</li>
+<li>Shell capacity 2n²: K 2, L 8, M 18. <strong>Valency</strong> — combining capacity; electrons lost/gained to complete octet (Na 1, Mg 2, Al 3, C 4, O 2, Cl 1). Noble gases — valency 0.</li>
+<li><strong>Periodic table:</strong> Mendeleev (1869; by atomic mass) → <strong>Modern periodic law (Moseley)</strong> — properties are periodic functions of <strong>atomic number</strong>. <strong>18 groups, 7 periods</strong>. Group 1 — alkali metals (Na, K); group 2 — alkaline earth (Mg, Ca); group 17 — <strong>halogens</strong> (F, Cl, Br, I); group 18 — <strong>noble gases</strong> (He, Ne, Ar, Kr, Xe, Rn). Lanthanides and actinides at the bottom.</li>
+<li>Trends: across a period atomic size <strong>decreases</strong>, metallic character decreases; down a group size <strong>increases</strong>. Most electronegative element — <strong>fluorine</strong>. Lightest element — hydrogen; only liquid metal — <strong>mercury</strong>; liquid non-metal — <strong>bromine</strong>.</li>
+</ul>
+<h3>3. Acids, bases, salts and pH | आम्ले, आम्लारी, क्षार</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>Acid</th>
+<th>Base</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Taste</td>
+<td>sour</td>
+<td>bitter, soapy</td>
+</tr>
+<tr>
+<td>Litmus</td>
+<td>blue → <strong>red</strong></td>
+<td>red → <strong>blue</strong></td>
+</tr>
+<tr>
+<td>Phenolphthalein</td>
+<td>colourless</td>
+<td><strong>pink</strong></td>
+</tr>
+<tr>
+<td>Methyl orange</td>
+<td>red</td>
+<td>yellow</td>
+</tr>
+<tr>
+<td>Ion in water</td>
+<td>H⁺ (H₃O⁺)</td>
+<td>OH⁻</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>pH scale 0–14</strong> (S. P. L. Sørensen): &lt; 7 acidic, 7 neutral (pure water), &gt; 7 basic. Blood ≈ <strong>7.4</strong>; gastric juice ≈ 1.2–2 (HCl); lemon ≈ 2.2; milk ≈ 6.5; sea water ≈ 8; tooth decay starts below <strong>5.5</strong>; soil for most crops 6–7.5 (acidic soil is treated with <strong>lime</strong>, alkaline soil with gypsum).</li>
+<li><strong>Natural acids:</strong> citric (lemon, orange), tartaric (tamarind, grapes), lactic (curd, sour milk), acetic (vinegar), oxalic (tomato, spinach), formic (ant and bee sting — remedy: baking soda), malic (apple), uric (urine).</li>
+<li><strong>Neutralisation:</strong> acid + base → salt + water (antacid — Mg(OH)₂ for acidity; toothpaste is basic).</li>
+<li>Bases soluble in water = <strong>alkalis</strong> (NaOH — caustic soda, KOH — caustic potash). Universal indicator, turmeric (yellow → red in base), China rose.</li>
+</ul>
+<h3>4. Metals, non-metals, corrosion, important compounds | धातू व अधातू</h3>
+<ul>
+<li><strong>Metals:</strong> lustrous, malleable, ductile, good conductors (silver best, copper next). Exceptions: <strong>mercury liquid</strong>; sodium and potassium soft (stored in <strong>kerosene</strong>); <strong>gold and silver</strong> most malleable/ductile. <strong>Non-metals:</strong> brittle, dull (iodine lustrous; <strong>graphite conducts</strong>; diamond hardest natural substance — both are carbon allotropes).</li>
+<li><strong>Reactivity series (high → low):</strong> K, Na, Ca, Mg, Al, Zn, Fe, Pb, (H), Cu, Hg, Ag, Au. Gold and platinum are noble metals.</li>
+<li><strong>Ores:</strong> bauxite (aluminium), haematite/magnetite (iron), cinnabar (mercury), galena (lead), zinc blende, chalcopyrite (copper).</li>
+<li><strong>Alloys:</strong> brass = Cu + Zn; bronze = Cu + Sn; stainless steel = Fe + Cr + Ni (+ C); solder = Pb + Sn; duralumin = Al + Cu + Mg + Mn; <strong>amalgam</strong> = mercury + another metal. 24 carat = pure gold; 22-carat jewellery = 22/24 gold.</li>
+<li><strong>Corrosion:</strong> rusting of iron needs <strong>air (oxygen) and water</strong> → hydrated iron oxide (Fe₂O₃·xH₂O). Prevented by painting, oiling, <strong>galvanisation (zinc coating)</strong>, alloying, electroplating. Copper turns green (basic copper carbonate); silver turns black (silver sulphide).</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Common name</th>
+<th>Chemical name</th>
+<th>Formula</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><mark>Baking soda</mark></td>
+<td>sodium bicarbonate</td>
+<td>NaHCO₃</td>
+<td>cooking, antacid, fire extinguisher</td>
+</tr>
+<tr>
+<td><mark>Washing soda</mark></td>
+<td>sodium carbonate decahydrate</td>
+<td>Na₂CO₃·10H₂O</td>
+<td>removes hardness of water, cleaning</td>
+</tr>
+<tr>
+<td>Bleaching powder</td>
+<td>calcium oxychloride</td>
+<td>CaOCl₂</td>
+<td>disinfecting water</td>
+</tr>
+<tr>
+<td><mark>Plaster of Paris</mark></td>
+<td>calcium sulphate hemihydrate</td>
+<td>CaSO₄·½H₂O</td>
+<td>fracture casts, statues (sets with water into gypsum)</td>
+</tr>
+<tr>
+<td>Gypsum</td>
+<td>calcium sulphate dihydrate</td>
+<td>CaSO₄·2H₂O</td>
+<td>cement, soil treatment</td>
+</tr>
+<tr>
+<td>Common salt</td>
+<td>sodium chloride</td>
+<td>NaCl</td>
+<td>food, chlor-alkali industry</td>
+</tr>
+<tr>
+<td>Quicklime / slaked lime</td>
+<td>CaO / Ca(OH)₂</td>
+<td>—</td>
+<td>whitewash, soil treatment</td>
+</tr>
+<tr>
+<td>Laughing gas</td>
+<td>nitrous oxide</td>
+<td>N₂O</td>
+<td>anaesthetic</td>
+</tr>
+<tr>
+<td>Dry ice</td>
+<td>solid CO₂</td>
+<td>CO₂</td>
+<td>refrigeration</td>
+</tr>
+<tr>
+<td>Blue vitriol</td>
+<td>copper sulphate</td>
+<td>CuSO₄·5H₂O</td>
+<td>fungicide</td>
+</tr>
+<tr>
+<td>Marble/limestone/chalk</td>
+<td>calcium carbonate</td>
+<td>CaCO₃</td>
+<td>building</td>
+</tr>
+<tr>
+<td>Heavy water</td>
+<td>deuterium oxide</td>
+<td>D₂O</td>
+<td>moderator in nuclear reactors</td>
+</tr>
+</tbody>
+</table></div>
+<h3>5. Everyday and environmental chemistry | दैनंदिन रसायनशास्त्र</h3>
+<ul>
+<li><strong>Fuels:</strong> LPG (mainly <strong>butane</strong> + propane; ethyl mercaptan added for smell); CNG (mainly <strong>methane</strong>); biogas (methane ~ 55–75%); coal types by carbon: anthracite (best) &gt; bituminous &gt; lignite &gt; peat. <strong>Calorific value</strong> — hydrogen highest. <strong>Octane number</strong> (petrol quality); cetane number (diesel).</li>
+<li><strong>Polymers:</strong> polythene, PVC, nylon (first synthetic fibre), Teflon (non-stick), Bakelite (thermosetting — switches), natural rubber (polyisoprene; <strong>vulcanised</strong> with sulphur). <strong>Thermoplastics</strong> soften on heating; <strong>thermosets</strong> do not.</li>
+<li><strong>Water:</strong> hardness — temporary (bicarbonates; removed by boiling) and permanent (chlorides/sulphates of Ca, Mg; removed by washing soda/ion exchange). Purification — <strong>chlorination</strong>, alum (coagulation), RO, UV. Soaps — sodium salts of fatty acids (do not lather well in hard water); detergents work in hard water.</li>
+<li><strong>Gases:</strong> ozone (O₃) layer protects from UV; <strong>CFCs</strong> destroy it (Montreal Protocol 1987); CO — poisonous (binds haemoglobin); <strong>methyl isocyanate</strong> — Bhopal gas tragedy (2–3 December 1984). Acid rain — SO₂ and NOₓ. Greenhouse gases — CO₂, CH₄, N₂O, water vapour, CFCs.</li>
+<li>Air composition: nitrogen <strong>78%</strong>, oxygen <strong>21%</strong>, argon 0.93%, CO₂ ≈ 0.04%.</li>
+</ul>
+<blockquote>
+<p><strong>रसायनशास्त्र (मराठी सारांश):</strong> इलेक्ट्रॉन — जे. जे. थॉमसन; न्यूट्रॉन — चॅडविक; केंद्रक — रदरफोर्ड. अणुअंक = प्रोटॉनची संख्या; समस्थानिक (आयसोटोप) — अणुअंक समान, अणुवस्तुमान वेगळे. आधुनिक आवर्तसारणीत १८ गण व ७ आवर्तने. आम्ल निळा लिटमस लाल करते; आम्लारी लाल लिटमस निळा करते. pH ७ उदासीन; रक्त ७.४. खाण्याचा सोडा — NaHCO₃; धुण्याचा सोडा — Na₂CO₃·10H₂O; प्लॅस्टर ऑफ पॅरिस — CaSO₄·½H₂O; विरंजक चूर्ण — CaOCl₂. लोखंड गंजण्यासाठी हवा व पाणी दोन्ही लागतात; जस्ताचा थर देणे म्हणजे गॅल्व्हनायझेशन. पितळ = तांबे + जस्त; कांस्य = तांबे + कथील. LPG मध्ये मुख्यतः ब्युटेन; CNG मध्ये मिथेन. हवेत नायट्रोजन ७८%, ऑक्सिजन २१%.</p>
+</blockquote>
+<div class="callout co-mnem"><div class="co-title"><span class="co-ico" aria-hidden="true">💡</span> <span class="t-en">Memory tricks</span> <span class="t-sep">·</span> <span class="t-mr">स्मरणयुक्ती</span></div><div class="co-body"><ul>
+<li>Reactivity series: "<strong>K</strong>ing <strong>Na</strong>poleon <strong>Ca</strong>ught <strong>M</strong>any <strong>A</strong>lligators <strong>Z</strong>ealously <strong>F</strong>or <strong>P</strong>rincess <strong>H</strong>elen; <strong>C</strong>urly <strong>M</strong>ermaids <strong>S</strong>ell <strong>G</strong>old" — K Na Ca Mg Al Zn Fe Pb H Cu Hg Ag Au.</li>
+<li>Litmus: "<strong>B</strong>lue to <strong>R</strong>ed = <strong>A</strong>cid" — "<strong>BRA</strong>"; red to blue = base.</li>
+<li>Brass vs bronze: "<strong>Br</strong>ass has <strong>Z</strong>inc (B-Z), <strong>Bron</strong>ze has <strong>Tin</strong> (Bro-T)" — or Marathi: <strong>पितळेत जस्त, कांस्यात कथील</strong>.</li>
+<li>Soda: "<strong>Bak</strong>ing = <strong>Bi</strong>carbonate" (both have <strong>B</strong>); washing soda has <strong>10 waters</strong> (10 clothes in the wash).</li>
+</ul></div></div>
+<div class="callout co-trap"><div class="co-title"><span class="co-ico" aria-hidden="true">⚠</span> <span class="t-en">Traps</span> <span class="t-sep">·</span> <span class="t-mr">सापळे</span></div><div class="co-body"><ul>
+<li>Diamond and graphite are both carbon; <strong>graphite conducts electricity</strong>.</li>
+<li>Mercury is a liquid <strong>metal</strong>; bromine a liquid <strong>non-metal</strong>.</li>
+<li>Electron — Thomson; neutron — <strong>Chadwick</strong>, not Rutherford.</li>
+<li>LPG = butane (mainly); CNG = <strong>methane</strong>.</li>
+<li>Formic acid is in ant stings — treat with a <strong>base</strong> (baking soda), not an acid.</li>
+</ul></div></div>
+<div class="callout co-key"><div class="co-title"><span class="co-ico" aria-hidden="true">⭐</span> <span class="t-en">Quick revision points</span> <span class="t-sep">·</span> <span class="t-mr">जलद उजळणी मुद्दे</span></div><div class="co-body"><ul>
+<li><mark>Thomson–electron; Chadwick–neutron; Rutherford–nucleus; Bohr–orbits; Moseley–atomic number.</mark></li>
+<li><mark>18 groups, 7 periods; fluorine most electronegative; mercury only liquid metal.</mark></li>
+<li><mark>pH: blood 7.4, gastric juice ~2, water 7; acid → blue litmus red.</mark></li>
+<li><mark>NaHCO₃ baking; Na₂CO₃·10H₂O washing; CaSO₄·½H₂O PoP; CaOCl₂ bleaching.</mark></li>
+<li><mark>Rust needs O₂ + H₂O; galvanisation = zinc coating; brass Cu+Zn, bronze Cu+Sn.</mark></li>
+</ul></div></div>
+</div></details>
+<details class="topic sub" id="s3"><summary><span>3. Human Biology, Nutrition &amp; Diseases</span><small lang="mr">मानवी जीवशास्त्र, पोषण व रोग</small></summary><div class="body note">
+<h3>1. Organ systems | इंद्रिय संस्था</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>System</th>
+<th>Main organs</th>
+<th>Key facts</th>
+<th>मराठी</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Digestive</td>
+<td>mouth, oesophagus, stomach, small intestine, large intestine, liver, pancreas</td>
+<td>saliva (<strong>ptyalin/salivary amylase</strong> — starch); stomach — <strong>HCl, pepsin</strong>; <strong>liver</strong> — largest gland, makes <strong>bile</strong> (stored in gall bladder; emulsifies fat); pancreas — trypsin, lipase, amylase + insulin; absorption in <strong>small intestine (villi)</strong>; water absorbed in large intestine</td>
+<td>पचनसंस्था</td>
+</tr>
+<tr>
+<td>Circulatory</td>
+<td>heart, blood vessels, blood</td>
+<td>heart has <strong>4 chambers</strong> (2 atria, 2 ventricles); arteries carry blood <strong>away</strong> from heart (oxygenated except pulmonary artery); veins carry <strong>to</strong> the heart (deoxygenated except pulmonary vein); normal BP <strong>120/80 mm Hg</strong>; heartbeat ~<strong>72/min</strong>; <strong>William Harvey</strong> discovered circulation; pacemaker — <strong>SA node</strong></td>
+<td>रक्ताभिसरण संस्था</td>
+</tr>
+<tr>
+<td>Respiratory</td>
+<td>nose, trachea, bronchi, lungs (alveoli)</td>
+<td>gas exchange in <strong>alveoli</strong>; breathing rate 12–20/min (adult); diaphragm</td>
+<td>श्वसनसंस्था</td>
+</tr>
+<tr>
+<td>Nervous</td>
+<td>brain, spinal cord, nerves</td>
+<td><strong>cerebrum</strong> — thinking, memory (largest part); <strong>cerebellum</strong> — balance, posture; <strong>medulla oblongata</strong> — involuntary actions (heartbeat, breathing); neuron — structural &amp; functional unit; <strong>reflex action</strong> — spinal cord</td>
+<td>चेतासंस्था</td>
+</tr>
+<tr>
+<td>Excretory</td>
+<td>kidneys, ureters, bladder, urethra</td>
+<td><strong>nephron</strong> — functional unit of kidney; urine contains <strong>urea</strong>; dialysis — artificial kidney</td>
+<td>उत्सर्जन संस्था</td>
+</tr>
+<tr>
+<td>Endocrine</td>
+<td>ductless glands</td>
+<td>see table below</td>
+<td>अंतःस्रावी संस्था</td>
+</tr>
+<tr>
+<td>Skeletal</td>
+<td>bones</td>
+<td>adult has <strong>206 bones</strong>; largest — <strong>femur</strong> (thigh); smallest — <strong>stapes</strong> (ear); newborn ~300 bones</td>
+<td>अस्थिसंस्था</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Endocrine glands and hormones</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Gland</th>
+<th>Hormone</th>
+<th>Effect / disorder</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><mark>Pituitary</mark> ("<strong>master gland</strong>", at base of brain)</td>
+<td>growth hormone, TSH, ADH, oxytocin</td>
+<td>excess GH → <strong>gigantism</strong>; deficiency → <strong>dwarfism</strong></td>
+</tr>
+<tr>
+<td>Thyroid (neck)</td>
+<td><strong>thyroxine</strong> (needs <strong>iodine</strong>)</td>
+<td>deficiency → <strong>goitre</strong>, cretinism</td>
+</tr>
+<tr>
+<td>Pancreas (islets of <strong>Langerhans</strong>)</td>
+<td><strong>insulin</strong> (β-cells), glucagon</td>
+<td>insulin deficiency → <strong>diabetes mellitus</strong></td>
+</tr>
+<tr>
+<td>Adrenal</td>
+<td><strong>adrenaline</strong> ("fight or flight" — emergency hormone)</td>
+<td></td>
+</tr>
+<tr>
+<td>Testes / ovaries</td>
+<td>testosterone / oestrogen, progesterone</td>
+<td></td>
+</tr>
+<tr>
+<td>Parathyroid</td>
+<td>parathormone</td>
+<td>calcium level</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Largest organ</strong> — skin; <strong>largest internal organ</strong> — liver; <strong>hardest substance</strong> — tooth <strong>enamel</strong>; <strong>longest cell</strong> — neuron.</li>
+<li><strong>Eye</strong>; <strong>ear</strong> — balance via semicircular canals.</li>
+</ul>
+<h3>2. Blood, blood groups, vitamins, deficiency diseases, diet | रक्त, रक्तगट, जीवनसत्त्वे</h3>
+<p><strong>Blood:</strong> about <strong>5–6 litres</strong> in an adult (~7% of body weight); pH 7.4. <strong>RBC</strong> — carry O₂ (haemoglobin, iron); life <strong>~120 days</strong>; made in <strong>bone marrow</strong>; graveyard — <strong>spleen</strong>. <strong>WBC</strong> — immunity (lymphocytes make antibodies). <strong>Platelets</strong> — clotting (vitamin <strong>K</strong> needed). <strong>Plasma</strong> — ~55% of blood, 90% water.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Blood group</th>
+<th>Antigen on RBC</th>
+<th>Antibody in plasma</th>
+<th>Can donate to</th>
+<th>Can receive from</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>A</td>
+<td>anti-B</td>
+<td>A, AB</td>
+<td>A, O</td>
+</tr>
+<tr>
+<td>B</td>
+<td>B</td>
+<td>anti-A</td>
+<td>B, AB</td>
+<td>B, O</td>
+</tr>
+<tr>
+<td><mark>AB</mark></td>
+<td>A and B</td>
+<td>none</td>
+<td>AB</td>
+<td><strong>all — universal recipient</strong></td>
+</tr>
+<tr>
+<td><mark>O</mark></td>
+<td>none</td>
+<td>anti-A, anti-B</td>
+<td><strong>all — universal donor</strong></td>
+<td>O</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>ABO system — <strong>Karl Landsteiner (1900–01)</strong>; <strong>Rh factor</strong> (from Rhesus monkey) — Landsteiner and Wiener (1940). Rh− mother with Rh+ foetus → <strong>erythroblastosis fetalis</strong> in later pregnancies. <strong>Bombay blood group (hh)</strong> — discovered in Mumbai (1952, Dr Y. M. Bhende).</li>
+</ul>
+<p><strong>Vitamins</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Vitamin</th>
+<th>Chemical name</th>
+<th>Source</th>
+<th>Deficiency disease</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A (fat-soluble)</td>
+<td>retinol</td>
+<td>carrots, milk, fish oil</td>
+<td><strong>night blindness</strong>, xerophthalmia</td>
+</tr>
+<tr>
+<td>B1</td>
+<td>thiamine</td>
+<td>whole grains</td>
+<td><strong>beriberi</strong></td>
+</tr>
+<tr>
+<td>B2</td>
+<td>riboflavin</td>
+<td>milk, eggs</td>
+<td>cracked lips (cheilosis)</td>
+</tr>
+<tr>
+<td>B3</td>
+<td>niacin</td>
+<td></td>
+<td><strong>pellagra</strong> (3 D's — dermatitis, diarrhoea, dementia)</td>
+</tr>
+<tr>
+<td>B9</td>
+<td>folic acid</td>
+<td>green leafy vegetables</td>
+<td>anaemia; neural-tube defects</td>
+</tr>
+<tr>
+<td>B12</td>
+<td>cyanocobalamin (contains <strong>cobalt</strong>)</td>
+<td>animal foods</td>
+<td><strong>pernicious anaemia</strong></td>
+</tr>
+<tr>
+<td>C (water-soluble)</td>
+<td><strong>ascorbic acid</strong></td>
+<td>amla, citrus fruits</td>
+<td><strong>scurvy</strong> (bleeding gums)</td>
+</tr>
+<tr>
+<td>D (fat-soluble)</td>
+<td>calciferol</td>
+<td><strong>sunlight</strong>, fish oil</td>
+<td><strong>rickets</strong> (children), osteomalacia (adults)</td>
+</tr>
+<tr>
+<td>E</td>
+<td>tocopherol</td>
+<td>vegetable oils</td>
+<td>reproductive problems</td>
+</tr>
+<tr>
+<td>K</td>
+<td>phylloquinone</td>
+<td>green leaves</td>
+<td>blood fails to clot</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Fat-soluble: A, D, E, K</strong> ("<strong>ADEK</strong>"); water-soluble: B and C.</li>
+<li><strong>Minerals:</strong> iron → <strong>anaemia</strong>; iodine → <strong>goitre</strong>; calcium → weak bones; fluorine excess → <strong>fluorosis</strong> (some Marathwada/Vidarbha groundwater).</li>
+<li><strong>Protein deficiency:</strong> <strong>kwashiorkor</strong> (protein); <strong>marasmus</strong> (protein + calories).</li>
+<li><strong>Balanced diet:</strong> carbohydrates (energy, 4 kcal/g), fats (9 kcal/g — highest), proteins (body-building, 4 kcal/g), vitamins, minerals, water, roughage.</li>
+</ul>
+<h3>3. Communicable diseases | संसर्गजन्य रोग</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Pathogen</th>
+<th>Diseases</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><mark>Bacteria</mark></td>
+<td><strong>tuberculosis</strong> (<em>Mycobacterium tuberculosis</em>, Robert Koch 1882; vaccine <strong>BCG</strong>), <strong>cholera</strong> (<em>Vibrio cholerae</em>), <strong>typhoid</strong> (<em>Salmonella typhi</em>), diphtheria, <strong>tetanus</strong>, whooping cough (pertussis), <strong>leprosy</strong> (<em>Mycobacterium leprae</em>), <strong>plague</strong> (<em>Yersinia pestis</em>, rat flea), pneumonia, anthrax</td>
+</tr>
+<tr>
+<td><mark>Viruses</mark></td>
+<td><strong>COVID-19</strong> (SARS-CoV-2), <strong>AIDS</strong> (HIV — destroys <strong>CD4/T-helper cells</strong>), polio, measles, <strong>rabies</strong> (dog bite; Louis Pasteur vaccine), hepatitis (B — blood/sexual; A/E — water), <strong>dengue</strong>, chikungunya, influenza, chickenpox, mumps, smallpox (eradicated 1980), Nipah, Zika</td>
+</tr>
+<tr>
+<td><mark>Protozoa</mark></td>
+<td><strong>malaria</strong> (<em>Plasmodium</em>; female <strong>Anopheles</strong> mosquito; Ronald Ross 1897 at Secunderabad), <strong>kala-azar</strong> (Leishmania; sandfly), amoebic dysentery, sleeping sickness (tsetse fly)</td>
+</tr>
+<tr>
+<td>Fungi</td>
+<td>ringworm, athlete's foot, dandruff</td>
+</tr>
+<tr>
+<td>Worms</td>
+<td>filariasis/elephantiasis (Culex mosquito), tapeworm, roundworm</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Vectors:</strong> female <strong>Anopheles</strong> — malaria; <mark><strong>Aedes aegypti</strong> — dengue, chikungunya, Zika, yellow fever (bites in daytime, breeds in clean stagnant water)</mark>; <strong>Culex</strong> — filariasis, Japanese encephalitis; housefly — cholera, typhoid; rat flea — plague; sandfly — kala-azar.</p>
+<p><strong>Non-communicable diseases (NCDs):</strong> diabetes, hypertension, cancer, heart disease — now the leading cause of death in India.</p>
+<h3>4. Immunity, vaccines and public-health programmes | रोगप्रतिकारशक्ती व लसीकरण</h3>
+<ul>
+<li><strong>Innate</strong> (natural, by birth — skin, WBCs) vs <strong>acquired</strong> immunity. <strong>Active</strong> (body makes antibodies — infection, vaccination) vs <strong>passive</strong> (ready-made antibodies — mother's milk/<strong>colostrum</strong>, antiserum).</li>
+<li><strong>Vaccine</strong> — <strong>Edward Jenner (1796, smallpox)</strong> — "father of immunology"; <strong>Louis Pasteur</strong> — rabies, anthrax vaccines, pasteurisation; <strong>Jonas Salk</strong> — injectable polio vaccine (IPV, 1955); <strong>Albert Sabin</strong> — oral polio vaccine (OPV). <strong>Alexander Fleming</strong> — <strong>penicillin</strong> (1928) — first antibiotic (antibiotics do <strong>not</strong> work on viruses).</li>
+<li><mark>Universal Immunisation Programme (UIP, 1985)</mark> — free vaccines against 12 diseases; <strong>Mission Indradhanush (25 Dec 2014)</strong>; <strong>U-WIN</strong> portal (vaccination records). <strong>Pulse Polio (1995)</strong>; India declared <strong>polio-free</strong> by WHO on <strong>27 March 2014</strong> (last case Jan 2011, Howrah).</li>
+<li><strong>TB:</strong> National TB Elimination Programme; target to end TB by <strong>2025</strong> (ahead of SDG 2030); <strong>Ni-kshay Poshan Yojana</strong> (nutrition support to TB patients).</li>
+<li><strong>Other:</strong> National Health Mission (2013); <strong>Ayushman Bharat</strong> (2018) — <strong>PM-JAY</strong> (₹5 lakh cover/family/year) + Health &amp; Wellness Centres (now <strong>Ayushman Arogya Mandirs</strong>); <strong>Mission Shakti</strong>; Janani Suraksha Yojana (2005); National AIDS Control Programme (1992). <strong>World Health Day — 7 April</strong> (WHO founded 7 April 1948); <strong>World AIDS Day — 1 December</strong>; <strong>World TB Day — 24 March</strong>; <strong>World Malaria Day — 25 April</strong>.</li>
+</ul>
+<h3>5. Microorganisms: useful and harmful | सूक्ष्मजीव</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Useful</th>
+<th>Harmful</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Lactobacillus</strong> — curd from milk</td>
+<td>disease (above)</td>
+</tr>
+<tr>
+<td><strong>Yeast</strong> (fungus) — bread, idli, alcohol (fermentation, <strong>Louis Pasteur</strong>)</td>
+<td>food spoilage</td>
+</tr>
+<tr>
+<td><strong>Rhizobium</strong> — nitrogen fixation in legume root nodules</td>
+<td>plant diseases (rust of wheat, citrus canker)</td>
+</tr>
+<tr>
+<td><em>Penicillium</em> — penicillin; <em>Streptomyces</em> — streptomycin</td>
+<td>animal diseases (anthrax, foot-and-mouth)</td>
+</tr>
+<tr>
+<td>decomposers; sewage treatment; biogas (methanogens)</td>
+<td>food poisoning (<em>Clostridium botulinum</em>)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Food preservation:</strong> salting, sugaring (jam), pickling, drying, refrigeration, <strong>pasteurisation</strong> (milk heated to <strong>63° C for 30 min</strong> or <strong>72° C for 15 s</strong>, then cooled), chemical preservatives (sodium benzoate, sodium metabisulphite).</p>
+<blockquote>
+<p><strong>मानवी शरीर व आरोग्य (मराठी सारांश):</strong> यकृत — सर्वात मोठी ग्रंथी, पित्त तयार करते. हृदयाला चार कप्पे; सामान्य रक्तदाब १२०/८० मिमी. पीयूषिका ग्रंथी — 'प्रमुख ग्रंथी'. इन्सुलिनच्या अभावाने मधुमेह; आयोडीनच्या अभावाने गलगंड. प्रौढाच्या शरीरात २०६ हाडे; सर्वात लांब — फीमर (मांडीचे हाड). O रक्तगट — सार्वत्रिक दाता; AB — सार्वत्रिक स्वीकर्ता; लँडस्टायनर यांनी शोध लावला. जीवनसत्त्व A — रातांधळेपणा; B1 — बेरीबेरी; C — स्कर्व्ही; D — मुडदूस; K — रक्त गोठत नाही. क्षयरोग, विषमज्वर, पटकी — जीवाणूजन्य; एड्स, पोलिओ, डेंग्यू, कोविड — विषाणूजन्य; हिवताप — प्रोटोझोआ (ॲनॉफिलीस मादी डास). डेंग्यू व चिकुनगुनिया — एडिस डास. सार्वत्रिक लसीकरण कार्यक्रम १९८५; मिशन इंद्रधनुष २०१४; भारत पोलिओमुक्त — २७ मार्च २०१४. पेनिसिलिन — अलेक्झांडर फ्लेमिंग. लॅक्टोबॅसिलस — दुधाचे दही.</p>
+</blockquote>
+<div class="callout co-mnem"><div class="co-title"><span class="co-ico" aria-hidden="true">💡</span> <span class="t-en">Memory tricks</span> <span class="t-sep">·</span> <span class="t-mr">स्मरणयुक्ती</span></div><div class="co-body"><ul>
+<li>Fat-soluble vitamins: "<strong>ADEK</strong>" — "<strong>A D</strong>ifferent <strong>K</strong>ind of <strong>E</strong>nergy"; Marathi: "<strong>आडेक चरबीत</strong>".</li>
+<li>Deficiency chain: "<strong>A</strong>ll <strong>B</strong>oys <strong>C</strong>an <strong>D</strong>ance" → <strong>A</strong> night blindness, <strong>B</strong>1 beriberi, <strong>C</strong> scurvy, <strong>D</strong> rickets.</li>
+<li>Blood groups: "<strong>O</strong> gives to <strong>O</strong>thers (donor), <strong>AB</strong> <strong>A</strong>ccepts <strong>B</strong>oth (recipient)".</li>
+<li>Vectors: "<strong>A</strong>nopheles – m<strong>A</strong>laria; <strong>Ae</strong>des – d<strong>e</strong>ngue (daytime, clean water); <strong>C</strong>ulex – <strong>C</strong>lephantiasis (filaria)".</li>
+<li>Brain: "<strong>Ce</strong>rebrum <strong>Ce</strong>rebral = thinking; <strong>Cerebell</strong>um = <strong>bell</strong>ance (balance); <strong>Medulla</strong> = <strong>M</strong>achine (automatic)".</li>
+</ul></div></div>
+<div class="callout co-trap"><div class="co-title"><span class="co-ico" aria-hidden="true">⚠</span> <span class="t-en">Traps</span> <span class="t-sep">·</span> <span class="t-mr">सापळे</span></div><div class="co-body"><ul>
+<li>Malaria is caused by a <strong>protozoan</strong> (<em>Plasmodium</em>), not a virus or bacterium; the vector is the <strong>female</strong> Anopheles.</li>
+<li>Antibiotics do <strong>not</strong> cure viral diseases.</li>
+<li>The pulmonary <strong>artery</strong> carries <strong>deoxygenated</strong> blood; the pulmonary <strong>vein</strong> carries oxygenated blood.</li>
+<li>Universal donor is <strong>O−</strong> (strictly O negative), universal recipient <strong>AB+</strong>.</li>
+<li>Vitamin B12 contains <strong>cobalt</strong>; haemoglobin contains <strong>iron</strong>; chlorophyll contains <strong>magnesium</strong>.</li>
+</ul></div></div>
+<div class="callout co-key"><div class="co-title"><span class="co-ico" aria-hidden="true">⭐</span> <span class="t-en">Quick revision points</span> <span class="t-sep">·</span> <span class="t-mr">जलद उजळणी मुद्दे</span></div><div class="co-body"><ul>
+<li><mark>Liver largest gland; pituitary master gland; insulin — pancreas (islets of Langerhans).</mark></li>
+<li><mark>206 bones; femur largest; stapes smallest; RBC life 120 days.</mark></li>
+<li><mark>O universal donor; AB universal recipient; Landsteiner.</mark></li>
+<li><mark>A–night blindness; B1–beriberi; C–scurvy; D–rickets; K–clotting; ADEK fat-soluble.</mark></li>
+<li><mark>TB, cholera, typhoid — bacteria; AIDS, polio, dengue — virus; malaria — protozoa; Aedes — dengue.</mark></li>
+<li><mark>UIP 1985; Mission Indradhanush 2014; polio-free 27 Mar 2014.</mark></li>
+</ul></div></div>
+<h3>4. Health and human body — rapid revision (highest yield) | आरोग्य — जलद उजळणी</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Ask yourself</th>
+<th>Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Largest gland / organ</td>
+<td>liver / skin</td>
+</tr>
+<tr>
+<td>Master gland</td>
+<td>pituitary</td>
+</tr>
+<tr>
+<td>Insulin from</td>
+<td>pancreas (β-cells)</td>
+</tr>
+<tr>
+<td>Universal donor / recipient</td>
+<td>O− / AB+</td>
+</tr>
+<tr>
+<td>Night blindness / scurvy / rickets / beriberi</td>
+<td>A / C / D / B1</td>
+</tr>
+<tr>
+<td>TB / typhoid / cholera — pathogen</td>
+<td>bacteria</td>
+</tr>
+<tr>
+<td>AIDS / dengue / polio — pathogen</td>
+<td>virus</td>
+</tr>
+<tr>
+<td>Malaria — pathogen, vector</td>
+<td><em>Plasmodium</em> (protozoa), female Anopheles</td>
+</tr>
+<tr>
+<td>Dengue vector</td>
+<td>Aedes aegypti</td>
+</tr>
+<tr>
+<td>BCG vaccine</td>
+<td>tuberculosis</td>
+</tr>
+<tr>
+<td>Polio-free certification</td>
+<td>27 March 2014</td>
+</tr>
+<tr>
+<td>Bones in adult</td>
+<td>206</td>
+</tr>
+<tr>
+<td>Normal BP / pulse</td>
+<td>120/80 mm Hg / 72 per minute</td>
+</tr>
+<tr>
+<td>RBC life</td>
+<td>120 days</td>
+</tr>
+<tr>
+<td>Goitre cause</td>
+<td>iodine deficiency</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p><strong>विज्ञान सराव (मराठी सारांश):</strong> SI मूलभूत एकके सात — मीटर, किलोग्रॅम, सेकंद, अँपिअर, केल्विन, मोल, कँडेला. बॅरोमीटर — वातावरणीय दाब; हायग्रोमीटर — आर्द्रता; लॅक्टोमीटर — दुधाची शुद्धता; सिस्मोग्राफ — भूकंप; स्फिग्मोमॅनोमीटर — रक्तदाब. रामन परिणाम — २८ फेब्रुवारी (राष्ट्रीय विज्ञान दिन). बहुविधानी प्रश्नांत खात्रीने चुकीचे विधान ओळखून पर्याय बाद करा; "फक्त, नेहमी, कधीच नाही" असे शब्द बहुधा चुकीचे. आरोग्य हा सर्वाधिक विचारला जाणारा विज्ञान विभाग.</p>
+</blockquote>
+<div class="callout co-mnem"><div class="co-title"><span class="co-ico" aria-hidden="true">💡</span> <span class="t-en">Memory tricks</span> <span class="t-sep">·</span> <span class="t-mr">स्मरणयुक्ती</span></div><div class="co-body"><ul>
+<li>SI base units: "<strong>M</strong>y <strong>K</strong>ind <strong>S</strong>ister <strong>A</strong>lways <strong>K</strong>eeps <strong>M</strong>y <strong>C</strong>andy" — metre, kilogram, second, ampere, kelvin, mole, candela.</li>
+<li>Instruments: "<strong>Lacto</strong> = milk (lactose)", "<strong>Hygro</strong> = wet", "<strong>Seismo</strong> = shake", "<strong>Anemo</strong> = wind".</li>
+</ul></div></div>
+<div class="callout co-trap"><div class="co-title"><span class="co-ico" aria-hidden="true">⚠</span> <span class="t-en">Traps</span> <span class="t-sep">·</span> <span class="t-mr">सापळे</span></div><div class="co-body"><ul>
+<li><strong>Celsius is not an SI base unit</strong>; kelvin is.</li>
+<li>Light year is a unit of <strong>distance</strong>, not time.</li>
+<li>Barometer measures pressure; <strong>hygrometer</strong> measures humidity.</li>
+<li>Radio — Marconi got the patent/Nobel, but <strong>J. C. Bose</strong> demonstrated microwaves earlier.</li>
+</ul></div></div>
+</div></details>
+<details class="topic sub" id="s4"><summary><span>4. Botany, Zoology &amp; Classification</span><small lang="mr">वनस्पतिशास्त्र, प्राणिशास्त्र व वर्गीकरण</small></summary><div class="body note">
+<h3>1. Plant parts and life processes | वनस्पतींचे भाग व जीवनप्रक्रिया</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Function</th>
+<th>Modification examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Root</td>
+<td>anchorage, absorption of water and minerals</td>
+<td><strong>storage</strong> — carrot, radish, beetroot, sweet potato; <strong>prop roots</strong> — banyan; <strong>stilt</strong> — maize, sugarcane; <strong>breathing roots (pneumatophores)</strong> — mangroves; <strong>nodules</strong> — legumes</td>
+</tr>
+<tr>
+<td>Stem</td>
+<td>support, conduction</td>
+<td><strong>underground stems</strong> — potato (tuber), ginger (rhizome), onion (bulb), turmeric, colocasia; tendrils — grapes; thorns — bougainvillea; cactus (green photosynthetic stem)</td>
+</tr>
+<tr>
+<td>Leaf</td>
+<td>photosynthesis, transpiration</td>
+<td>spines — cactus/opuntia; tendrils — pea; insect-catching — pitcher plant, Venus flytrap</td>
+</tr>
+<tr>
+<td>Flower</td>
+<td>reproduction</td>
+<td>sepals, petals, <strong>stamen</strong> (male: anther + filament), <strong>pistil/carpel</strong> (female: stigma, style, ovary)</td>
+</tr>
+<tr>
+<td>Fruit / seed</td>
+<td>protection and dispersal</td>
+<td>true fruit develops from ovary; false fruit — apple, strawberry; seedless fruit — <strong>parthenocarpy</strong> (banana)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Photosynthesis (प्रकाशसंश्लेषण)</strong><br />
+<strong>6CO₂ + 6H₂O —(sunlight, chlorophyll)→ C₆H₁₂O₆ + 6O₂</strong></p>
+<ul>
+<li>Occurs in <strong>chloroplasts</strong> (chlorophyll contains <strong>magnesium</strong>). Raw materials — CO₂ (through <strong>stomata</strong>) and water (from roots via <strong>xylem</strong>). Products — glucose (stored as <strong>starch</strong>; iodine test turns starch blue-black) and <strong>oxygen</strong> (comes from <strong>water</strong>, not CO₂).</li>
+<li>Light reaction (in grana) and dark reaction / <strong>Calvin cycle</strong> (in stroma).</li>
+</ul>
+<p><strong>Respiration (श्वसन):</strong> C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy (<strong>ATP</strong>) — in <strong>mitochondria</strong> ("powerhouse of the cell"). <strong>Anaerobic</strong> respiration — yeast (alcohol + CO₂), muscles (lactic acid → cramps). Plants respire day and night.</p>
+<p><strong>Transport and transpiration:</strong> <strong>xylem</strong> carries water and minerals upward; <strong>phloem</strong> carries food (sugars) both ways. <strong>Transpiration</strong> — loss of water vapour through stomata; creates "transpiration pull", cools the plant. Guard cells open/close stomata.</p>
+<p><strong>Reproduction:</strong> <strong>pollination</strong> — self vs cross (by wind — maize, grasses; insects — bright, scented flowers; water — Vallisneria; birds; bats); <strong>fertilisation</strong> → ovary becomes fruit, ovule becomes seed. <strong>Double fertilisation</strong> — unique to angiosperms. <strong>Vegetative propagation</strong> — stem cuttings (rose, sugarcane), grafting (mango), layering, tubers (potato), leaves (Bryophyllum — "पानफुटी"). <strong>Tissue culture</strong> — micropropagation (bananas).</p>
+<p><strong>Plant hormones:</strong> <strong>auxin</strong> (growth, phototropism), <strong>gibberellin</strong> (stem elongation), <strong>cytokinin</strong> (cell division), <strong>abscisic acid</strong> (stress, dormancy — "stress hormone"), <strong>ethylene</strong> (fruit ripening — gaseous hormone).</p>
+<h3>2. Classification; tissues; useful plants | वर्गीकरण व उपयुक्त वनस्पती</h3>
+<ul>
+<li><strong>Whittaker's five-kingdom classification (1969):</strong> <strong>Monera</strong> (bacteria, blue-green algae — prokaryotes), <strong>Protista</strong> (amoeba, euglena), <strong>Fungi</strong> (yeast, mushroom), <strong>Plantae</strong>, <strong>Animalia</strong>. <strong>Carolus Linnaeus</strong> — binomial nomenclature (<em>Homo sapiens</em>); "father of taxonomy". Scientific name: genus + species (e.g. mango — <em>Mangifera indica</em>; neem — <em>Azadirachta indica</em>; tulsi — <em>Ocimum sanctum</em>; rice — <em>Oryza sativa</em>; wheat — <em>Triticum aestivum</em>).</li>
+<li><strong>Plant kingdom:</strong> <strong>Thallophyta</strong> (algae — no root/stem/leaf), <strong>Bryophyta</strong> (mosses — "<strong>amphibians of the plant kingdom</strong>"), <strong>Pteridophyta</strong> (ferns — vascular, no seeds), <strong>Gymnosperms</strong> (naked seeds — pine, cycas, deodar), <strong>Angiosperms</strong> (seeds in fruits — <strong>monocots</strong>: one cotyledon, parallel veins, fibrous roots — rice, wheat, maize, grass, banana, coconut; <strong>dicots</strong>: two cotyledons, reticulate veins, tap root — pea, gram, mango, neem).</li>
+<li><strong>Tissues (brief):</strong> meristematic (dividing — tips) and permanent (parenchyma, collenchyma, sclerenchyma; xylem, phloem).</li>
+<li><strong>Useful plants:</strong> fibre — cotton (seed hair), jute (stem); medicine — <strong>cinchona</strong> (quinine — malaria), neem, tulsi, <strong>Rauwolfia/sarpagandha</strong> (blood pressure), aloe; spices — pepper (fruit), clove (<strong>flower bud</strong>), cinnamon (<strong>bark</strong>), saffron (<strong>stigma</strong>), turmeric (rhizome); beverages — tea (leaf), coffee (seed); rubber — latex of <em>Hevea</em>.</li>
+<li><strong>Largest flower</strong> — <em>Rafflesia</em>; tallest tree — redwood/sequoia; <strong>Maharashtra state tree — mango (आंबा)</strong>; <strong>state flower — Jarul (<em>Lagerstroemia speciosa</em>, "Queen's flower", ताम्हण)</strong>; state animal — <strong>Shekru (Indian giant squirrel)</strong>; state bird — <strong>Yellow-footed green pigeon (हरियाल)</strong>; state butterfly — <strong>Blue Mormon</strong> (Maharashtra was the first state to declare one, 2015).</li>
+</ul>
+<h3>3. Agriculture-linked biology | शेतीशी संबंधित जीवशास्त्र</h3>
+<ul>
+<li><strong>Nitrogen cycle:</strong> atmospheric N₂ (78%) → <strong>nitrogen fixation</strong> by <em>Rhizobium</em> (legume root nodules), <em>Azotobacter</em>, blue-green algae (<em>Anabaena</em>, <em>Nostoc</em> — paddy), and lightning → <strong>nitrification</strong> (ammonia → nitrites → nitrates by <em>Nitrosomonas</em>, <em>Nitrobacter</em>) → absorbed by plants → <strong>ammonification</strong> (decomposition) → <strong>denitrification</strong> (<em>Pseudomonas</em>) back to N₂.</li>
+<li><strong>Crop rotation</strong> with <strong>legumes</strong> (gram, tur, soybean, groundnut) restores soil nitrogen.</li>
+<li><strong>Fertilisers:</strong> <strong>NPK</strong> — nitrogen (urea — 46% N; leaf growth), phosphorus (DAP, SSP; roots, flowering), potassium (MOP; disease resistance, fruit quality). Ideal NPK ratio <strong>4 : 2 : 1</strong>. <strong>Biofertilisers</strong> — Rhizobium, Azotobacter, Azolla, mycorrhiza; <strong>vermicompost</strong> (earthworms — "farmer's friend"). <strong>Soil Health Card</strong> scheme (19 Feb 2015, Suratgarh). <strong>Neem-coated urea</strong> (100% from 2015) to curb diversion. Nano urea (IFFCO, 2021).</li>
+<li><strong>Plant diseases:</strong> <strong>rust of wheat</strong> (fungus), <strong>blast of rice</strong> (fungus), <strong>late blight of potato</strong> (fungus — Irish famine 1845), <strong>citrus canker</strong> (bacteria), <strong>tobacco mosaic</strong> (virus — first virus discovered), <strong>pink bollworm</strong> in cotton (pest; Bt cotton approved <strong>2002</strong>, India's only GM crop allowed widely), <strong>wilt</strong> of tur/gram (fungus), <strong>grassy shoot</strong> of sugarcane. Pesticides — insecticides, fungicides, weedicides; <strong>Integrated Pest Management (IPM)</strong>; DDT banned in agriculture.</li>
+<li><strong>Revolutions:</strong> Green (food grains — <strong>M. S. Swaminathan</strong>, Norman Borlaug; HYV wheat), White (milk), Blue (fish), Yellow (oilseeds), Pink (onion/meat), Golden (horticulture/honey), Silver (eggs), Round (potato).</li>
+</ul>
+<h3>Animal kingdom and zoology basics | प्राणिसृष्टी व प्राणिशास्त्र</h3>
+<div class="tw"><table>
+<thead><tr><th>Group | गट</th><th>Features | वैशिष्ट्ये</th><th>Examples | उदाहरणे</th></tr></thead>
+<tbody>
+<tr><td>Porifera | सच्छिद्र प्राणी</td><td>Body with pores, mostly marine | शरीरावर छिद्रे</td><td>Sponge | स्पंज</td></tr>
+<tr><td>Cnidaria | निडारिया</td><td>Stinging cells | दंशपेशी</td><td>Hydra, jellyfish, coral | हायड्रा, जेलीफिश, प्रवाळ</td></tr>
+<tr><td>Platyhelminthes | चपटे कृमी</td><td>Flatworms, many parasitic | चपटे, अनेक परजीवी</td><td>Tapeworm, Planaria | पट्टकृमी</td></tr>
+<tr><td>Nematoda | गोलकृमी</td><td>Roundworms | गोल शरीर</td><td>Ascaris (roundworm) | जंत</td></tr>
+<tr><td>Annelida | वलयी कृमी</td><td>Segmented body | खंडित शरीर</td><td>Earthworm, leech | गांडूळ, जळू</td></tr>
+<tr><td>Arthropoda | संधिपाद</td><td>Jointed legs; largest phylum | सांधेयुक्त पाय; सर्वांत मोठा संघ</td><td>Insects, spider, crab, prawn | कीटक, कोळी, खेकडा</td></tr>
+<tr><td>Mollusca | मृदुकाय</td><td>Soft body, usually a shell | मऊ शरीर, बहुधा कवच</td><td>Snail, octopus | गोगलगाय, ऑक्टोपस</td></tr>
+<tr><td>Echinodermata | कंटकचर्मी</td><td>Spiny skin, all marine | काटेरी त्वचा, सागरी</td><td>Starfish, sea urchin | तारामत्स्य</td></tr>
+<tr><td>Chordata | पृष्ठवंशीय</td><td>Notochord at some stage | पृष्ठरज्जू</td><td>Fish to mammals | मासे ते सस्तन</td></tr>
+</tbody></table></div>
+<h4>Vertebrate classes | पृष्ठवंशीयांचे वर्ग</h4>
+<div class="tw"><table>
+<thead><tr><th>Class | वर्ग</th><th>Key points | मुख्य मुद्दे</th><th>Examples | उदाहरणे</th></tr></thead>
+<tbody>
+<tr><td>Pisces (fish) | मत्स्य</td><td>Gills, fins, cold-blooded; two-chambered heart | Rohu, shark, seahorse</td></tr>
+<tr><td>Amphibia | उभयचर</td><td>Live in water and on land; three-chambered heart; larvae breathe by gills</td><td>Frog, toad, salamander | बेडूक</td></tr>
+<tr><td>Reptilia | सरपटणारे</td><td>Dry scales, cold-blooded, lay eggs on land; crocodile has a four-chambered heart</td><td>Snake, lizard, crocodile, turtle | साप, सरडा, मगर</td></tr>
+<tr><td>Aves (birds) | पक्षी</td><td>Feathers, wings, warm-blooded, four-chambered heart, lay eggs; bones are hollow</td><td>Peacock, pigeon, ostrich | मोर, कबूतर, शहामृग</td></tr>
+<tr><td>Mammalia | सस्तन</td><td>Hair, mammary glands, warm-blooded, four-chambered heart; mostly give birth to young</td><td>Cow, bat, whale, human | गाय, वटवाघूळ, देवमासा</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>Warm-blooded</strong> (constant body temperature): birds and mammals. <strong>Cold-blooded</strong>: fish, amphibians, reptiles. / स्थिरोष्णी: पक्षी व सस्तन.</li>
+<li>Egg-laying mammals: <strong>platypus</strong> and echidna. Pouched mammal: <strong>kangaroo</strong>. / अंडी घालणारे सस्तन: प्लॅटिपस.</li>
+<li>Largest animal: <strong>blue whale</strong> (a mammal). Largest land animal: African elephant. Fastest land animal: cheetah. / सर्वांत मोठा प्राणी: निळा देवमासा.</li>
+<li>Flightless birds: ostrich, emu, penguin, kiwi. Ostrich is the largest bird; hummingbird is the smallest. / शहामृग हा सर्वांत मोठा पक्षी.</li>
+<li>Bat is the only mammal that truly flies. Whale and dolphin breathe through lungs, not gills. / वटवाघूळ हा उडणारा सस्तन प्राणी.</li>
+<li>Animals without a backbone are <strong>invertebrates</strong>; insects have 6 legs, spiders have 8. / कीटकांना ६ पाय, कोळ्याला ८.</li>
+<li>Study of birds: <strong>ornithology</strong>; insects: entomology; fish: ichthyology; snakes: herpetology (also amphibians). / पक्षीशास्त्र – ऑर्निथॉलॉजी.</li>
+</ul>
+<div class="callout co-trap"><div class="co-title"><span class="co-ico" aria-hidden="true">⚠</span> <span class="t-en">Traps</span> <span class="t-sep">·</span> <span class="t-mr">सापळे</span></div><div class="co-body"><ul>
+<li>Whale, dolphin and bat are <strong>mammals</strong>, not fish or birds. / देवमासा व वटवाघूळ हे सस्तन आहेत.</li>
+<li>Penguin and ostrich are <strong>birds</strong> even though they do not fly. / पेंग्विन हा पक्षी आहे.</li>
+<li>Crocodile is a reptile but has a four-chambered heart. / मगरीला चार कप्प्यांचे हृदय असते.</li>
+</ul></div></div>
+
+</div></details>
+<details class="topic sub" id="s5"><summary><span>5. Hygiene, Environment, Everyday Science &amp; Space Tech</span><small lang="mr">स्वच्छता, पर्यावरण, दैनंदिन विज्ञान व अवकाश तंत्रज्ञान</small></summary><div class="body note">
+<h3>4. Hygiene, sanitation, water and food safety | स्वच्छता व अन्नसुरक्षा</h3>
+<ul>
+<li><strong>Water-borne diseases:</strong> cholera, typhoid, jaundice (hepatitis A/E), dysentery, diarrhoea. Prevention — boiling, chlorination, <strong>ORS</strong> (oral rehydration solution: water + sugar + salt — saves lives in diarrhoea), handwashing with soap.</li>
+<li><strong>Safe drinking water:</strong> BIS standard <strong>IS 10500</strong>; fluoride above 1.5 mg/L → fluorosis; arsenic; nitrate.</li>
+<li><strong>Swachh Bharat Mission (2 Oct 2014)</strong> — India declared ODF (rural) on 2 Oct 2019; <strong>SBM-G Phase II — ODF Plus</strong>; <strong>Jal Jeevan Mission (2019)</strong> — tap water to every rural household ("<strong>Har Ghar Jal</strong>"). Maharashtra: <strong>Sant Gadge Baba Gram Swachhata Abhiyan (2000)</strong>.</li>
+<li><strong>Food safety:</strong> <strong>FSSAI</strong> (Food Safety and Standards Authority of India) under the <strong>Food Safety and Standards Act, 2006</strong>; <strong>AGMARK</strong> (agricultural produce), <strong>ISI</strong> (industrial), <strong>FPO</strong> (fruit products), <strong>Hallmark</strong> (gold — BIS), <strong>Eat Right India</strong>. Adulterants: metanil yellow in turmeric, papaya seeds in black pepper, chalk in flour, urea/detergent in milk; <strong>lathyrism</strong> — from <em>Khesari dal</em> (Lathyrus) — paralysis.</li>
+</ul>
+<h3>5. Public health, nutrition programmes, first aid | पोषण व प्रथमोपचार</h3>
+<ul>
+<li><strong>Integrated Child Development Services (ICDS)</strong> — <strong>2 Oct 1975</strong>; <strong>anganwadi</strong> centres; <strong>Saksham Anganwadi &amp; Poshan 2.0</strong>. <strong>POSHAN Abhiyaan (8 March 2018, Jhunjhunu)</strong> — National Nutrition Mission; <strong>Poshan Maah — September</strong>. <strong>PM POSHAN</strong> (mid-day meal; earlier MDM 1995). <strong>Anaemia Mukt Bharat</strong> (2018). <strong>Mission Indradhanush</strong>. <strong>Fortified rice</strong> through PDS.</li>
+<li>Malnutrition indicators: <strong>stunting</strong> (low height-for-age — chronic), <strong>wasting</strong> (low weight-for-height — acute), <strong>underweight</strong>. NFHS-5 (2019–21): stunting 35.5%, wasting 19.3%, underweight 32.1% (children under 5); anaemia among women 15–49 — 57%.</li>
+<li><strong>First aid:</strong> <strong>ABC</strong> — Airway, Breathing, Circulation; <strong>CPR</strong> — 30 chest compressions : 2 breaths; burns — cool running water (no ice/toothpaste); snake bite — keep calm, immobilise limb, rush to hospital for <strong>anti-snake venom</strong> (no cutting/sucking); dog bite — wash with soap and water 15 min, <strong>anti-rabies vaccine</strong>; heatstroke — shade, cool water, ORS; fracture — splint, do not move. Emergency numbers: <strong>112</strong> (all-in-one), <strong>108</strong> (ambulance), 102, 100/101.</li>
+</ul>
+<blockquote>
+<p><strong>वनस्पतीशास्त्र व सार्वजनिक आरोग्य (मराठी सारांश):</strong> प्रकाशसंश्लेषण हरितलवकात होते (हरितद्रव्यात मॅग्नेशियम); त्यातून ग्लुकोज व ऑक्सिजन तयार होतो (ऑक्सिजन पाण्यापासून). मायटोकॉन्ड्रिया — पेशीचे ऊर्जाकेंद्र. जलवाहिनी (xylem) पाणी वर नेते; रसवाहिनी (phloem) अन्न वाहून नेते. इथिलीन — फळे पिकवणारे संप्रेरक. व्हिटाकरचे पाच सृष्टी वर्गीकरण; लिनियस — द्विनाम पद्धती. ब्रायोफायटा — वनस्पतीसृष्टीतील उभयचर. रायझोबियम — कडधान्यांच्या मुळांवरील गाठींत नायट्रोजन स्थिरीकरण. NPK खते; बीटी कापूस २००२. महाराष्ट्र — राज्यवृक्ष आंबा, राज्यफूल ताम्हण, राज्यप्राणी शेकरू, राज्यपक्षी हरियाल, राज्य फुलपाखरू ब्लू मॉरमॉन. FSSAI — अन्नसुरक्षा कायदा २००६. ICDS — २ ऑक्टो. १९७५; पोषण अभियान — ८ मार्च २०१८. स्वच्छ भारत — २ ऑक्टो. २०१४; जलजीवन मिशन — २०१९. प्रथमोपचार — ABC; CPR — ३० दाब : २ श्वास; आपत्कालीन क्रमांक ११२.</p>
+</blockquote>
+<div class="callout co-mnem"><div class="co-title"><span class="co-ico" aria-hidden="true">💡</span> <span class="t-en">Memory tricks</span> <span class="t-sep">·</span> <span class="t-mr">स्मरणयुक्ती</span></div><div class="co-body"><ul>
+<li>Five kingdoms: "<strong>M</strong>y <strong>P</strong>retty <strong>F</strong>riend <strong>P</strong>lays <strong>A</strong>ll-day" — Monera, Protista, Fungi, Plantae, Animalia.</li>
+<li>Plant groups: "<strong>T</strong>hree <strong>B</strong>rothers <strong>P</strong>lay <strong>G</strong>ully <strong>A</strong>ll" — Thallophyta, Bryophyta, Pteridophyta, Gymnosperms, Angiosperms.</li>
+<li>Maharashtra symbols: "<strong>आंबा-ताम्हण-शेकरू-हरियाल-मॉरमॉन</strong>" — "<strong>A T S H M</strong>" → "<strong>A</strong>mazing <strong>T</strong>rees <strong>S</strong>helter <strong>H</strong>appy <strong>M</strong>ormons".</li>
+<li>Hormones: "<strong>E</strong>thylene <strong>E</strong>ats (ripens) fruit; <strong>A</strong>bscisic <strong>A</strong>larm (stress)".</li>
+</ul></div></div>
+<div class="callout co-trap"><div class="co-title"><span class="co-ico" aria-hidden="true">⚠</span> <span class="t-en">Traps</span> <span class="t-sep">·</span> <span class="t-mr">सापळे</span></div><div class="co-body"><ul>
+<li>Oxygen released in photosynthesis comes from <strong>water</strong>, not CO₂.</li>
+<li>Potato is a <strong>stem</strong> (tuber), carrot is a <strong>root</strong>, onion is a <strong>bulb (stem)</strong>.</li>
+<li>Saffron is the <strong>stigma</strong>; clove is the <strong>flower bud</strong>; cinnamon is <strong>bark</strong>.</li>
+<li>Bt <strong>cotton</strong> is India's GM crop (2002); Bt brinjal was not approved.</li>
+<li>Maharashtra state flower is <strong>Jarul (ताम्हण)</strong>, not the lotus (national flower).</li>
+</ul></div></div>
+<div class="callout co-key"><div class="co-title"><span class="co-ico" aria-hidden="true">⭐</span> <span class="t-en">Quick revision points</span> <span class="t-sep">·</span> <span class="t-mr">जलद उजळणी मुद्दे</span></div><div class="co-body"><ul>
+<li><mark>6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂; chlorophyll has Mg; mitochondria — powerhouse.</mark></li>
+<li><mark>Xylem — water up; phloem — food; ethylene — ripening; auxin — growth.</mark></li>
+<li><mark>Whittaker 5 kingdoms; Linnaeus binomial; bryophytes — amphibians of plants.</mark></li>
+<li><mark>Rhizobium — legume nodules; NPK 4:2:1; Bt cotton 2002; Soil Health Card 2015.</mark></li>
+<li><mark>FSSAI (2006 Act); ICDS 1975; POSHAN 2018; SBM 2014; JJM 2019; emergency 112.</mark></li>
+</ul></div></div>
+<h3>2. Multi-statement and match-the-following technique | बहुविधानी प्रश्न</h3>
+<ul>
+<li><strong>Elimination by one sure statement:</strong> if you are sure statement 2 is false, strike every option containing 2.</li>
+<li>Watch absolute words — "<strong>only, always, never, all</strong>" are usually false in science.</li>
+<li>Match-the-following: start with the pair you are <strong>most sure</strong> of; often two pairs fix the answer.</li>
+</ul>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Practice pattern</span> <span class="t-sep">·</span> <span class="t-mr">सराव नमुना</span></div><div class="co-body"><p><strong>Q.</strong> Consider: (1) Sound travels faster in water than in air. (2) Light needs a medium. (3) Ultrasound is above 20 kHz. Which are correct?<br />
+(a) 1 and 2 (b) 2 and 3 (c) 1 and 3 (d) all<br />
+→ (2) is false (light travels in vacuum) → eliminate a, b, d → <strong>(c)</strong>.</p>
+<p><strong>Q.</strong> Match: (A) Vitamin C (B) Vitamin D (C) Vitamin K (D) Vitamin B1 — (i) rickets (ii) beriberi (iii) scurvy (iv) clotting.<br />
+→ A-iii, B-i, C-iv, D-ii.</p></div></div>
+<h3>3. Units, instruments, discoveries and inventions | एकके, उपकरणे, शोध</h3>
+<p><strong>SI base units (7):</strong> metre (length), kilogram (mass), second (time), ampere (current), kelvin (temperature), mole (amount of substance), candela (luminous intensity).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Unit</th>
+<th>Quantity</th>
+<th>Unit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Force</td>
+<td>newton</td>
+<td>Frequency</td>
+<td>hertz</td>
+</tr>
+<tr>
+<td>Energy/work</td>
+<td>joule</td>
+<td>Power</td>
+<td>watt</td>
+</tr>
+<tr>
+<td>Pressure</td>
+<td>pascal</td>
+<td>Charge</td>
+<td>coulomb</td>
+</tr>
+<tr>
+<td>Resistance</td>
+<td>ohm</td>
+<td>Capacitance</td>
+<td>farad</td>
+</tr>
+<tr>
+<td>Magnetic flux</td>
+<td>weber</td>
+<td>Radioactivity</td>
+<td>becquerel</td>
+</tr>
+<tr>
+<td>Lens power</td>
+<td>dioptre</td>
+<td>Loudness</td>
+<td>decibel</td>
+</tr>
+<tr>
+<td>Sea distance</td>
+<td>nautical mile (1.852 km)</td>
+<td>Astronomical distance</td>
+<td>light year, parsec, AU</td>
+</tr>
+<tr>
+<td>Atmospheric pressure</td>
+<td>bar/atm (1 atm ≈ 1.013 × 10⁵ Pa)</td>
+<td>Depth of sea</td>
+<td>fathom (6 ft)</td>
+</tr>
+</tbody>
+</table></div>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Instrument</th>
+<th>Measures</th>
+<th>Instrument</th>
+<th>Measures</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Barometer</td>
+<td>atmospheric pressure (falling → storm)</td>
+<td>Hygrometer</td>
+<td>humidity</td>
+</tr>
+<tr>
+<td>Ammeter / voltmeter</td>
+<td>current / potential difference</td>
+<td>Galvanometer</td>
+<td>small current</td>
+</tr>
+<tr>
+<td>Anemometer</td>
+<td>wind speed</td>
+<td>Seismograph</td>
+<td>earthquake waves (Richter scale)</td>
+</tr>
+<tr>
+<td>Lactometer</td>
+<td>purity of milk</td>
+<td>Hydrometer</td>
+<td>density of liquids</td>
+</tr>
+<tr>
+<td>Odometer</td>
+<td>distance by vehicle</td>
+<td>Speedometer</td>
+<td>speed</td>
+</tr>
+<tr>
+<td>Sphygmomanometer</td>
+<td>blood pressure</td>
+<td>Stethoscope</td>
+<td>heart/lung sounds</td>
+</tr>
+<tr>
+<td>Pyrometer</td>
+<td>very high temperatures</td>
+<td>Altimeter</td>
+<td>altitude</td>
+</tr>
+<tr>
+<td>Audiometer</td>
+<td>hearing</td>
+<td>Tachometer</td>
+<td>rotation speed (rpm)</td>
+</tr>
+<tr>
+<td>ECG / EEG</td>
+<td>heart / brain electrical activity</td>
+<td>Manometer</td>
+<td>gas pressure</td>
+</tr>
+</tbody>
+</table></div>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Discovery / invention</th>
+<th>Scientist</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gravitation, laws of motion</td>
+<td>Isaac Newton</td>
+</tr>
+<tr>
+<td>Relativity (E = mc²), photoelectric effect</td>
+<td>Albert Einstein</td>
+</tr>
+<tr>
+<td>Radioactivity</td>
+<td>Henri Becquerel; radium &amp; polonium — Marie &amp; Pierre Curie</td>
+</tr>
+<tr>
+<td>Telephone</td>
+<td>Alexander Graham Bell</td>
+</tr>
+<tr>
+<td>Electric bulb, phonograph</td>
+<td>Thomas Edison</td>
+</tr>
+<tr>
+<td>Radio</td>
+<td>G. Marconi (J. C. Bose — microwaves, crescograph)</td>
+</tr>
+<tr>
+<td>X-rays</td>
+<td>W. C. Röntgen</td>
+</tr>
+<tr>
+<td>Penicillin</td>
+<td>Alexander Fleming</td>
+</tr>
+<tr>
+<td>DNA double helix</td>
+<td>Watson &amp; Crick (1953)</td>
+</tr>
+<tr>
+<td>Raman effect (28 Feb 1928 — <strong>National Science Day</strong>)</td>
+<td><strong>C. V. Raman</strong> (Nobel 1930)</td>
+</tr>
+<tr>
+<td>Chandrasekhar limit</td>
+<td>S. Chandrasekhar (Nobel 1983)</td>
+</tr>
+<tr>
+<td>Bose statistics</td>
+<td>S. N. Bose</td>
+</tr>
+<tr>
+<td>Theory of evolution</td>
+<td>Charles Darwin</td>
+</tr>
+<tr>
+<td>Laws of inheritance</td>
+<td>Gregor Mendel ("father of genetics")</td>
+</tr>
+<tr>
+<td>Cell</td>
+<td>Robert Hooke (1665)</td>
+</tr>
+<tr>
+<td>Vaccination</td>
+<td>Edward Jenner</td>
+</tr>
+<tr>
+<td>Periodic table</td>
+<td>Mendeleev</td>
+</tr>
+<tr>
+<td>Dynamite</td>
+<td>Alfred Nobel</td>
+</tr>
+<tr>
+<td>Aeroplane</td>
+<td>Wright brothers (1903)</td>
+</tr>
+<tr>
+<td>World Wide Web</td>
+<td>Tim Berners-Lee</td>
+</tr>
+</tbody>
+</table></div>
+<h3>1. Everyday applications | दैनंदिन जीवनातील विज्ञान</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Thing</th>
+<th>Science behind it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pressure cooker</td>
+<td>raised pressure → higher boiling point → faster cooking</td>
+</tr>
+<tr>
+<td>Refrigerator</td>
+<td>evaporation of refrigerant (earlier CFCs, now HFCs/HCs) absorbs heat</td>
+</tr>
+<tr>
+<td>Soap/detergent</td>
+<td>molecules with water-loving and oil-loving ends form <strong>micelles</strong></td>
+</tr>
+<tr>
+<td>Antacid</td>
+<td>weak base (Mg(OH)₂, NaHCO₃) neutralises stomach acid</td>
+</tr>
+<tr>
+<td>Fire extinguisher</td>
+<td>CO₂ cuts off oxygen; <strong>water not used on electrical or oil fires</strong></td>
+</tr>
+<tr>
+<td>Baking</td>
+<td>NaHCO₃ releases CO₂ → bread/cake rises</td>
+</tr>
+<tr>
+<td>Non-stick pan</td>
+<td>Teflon (PTFE)</td>
+</tr>
+<tr>
+<td>Toothpaste</td>
+<td>basic; fluoride prevents cavities</td>
+</tr>
+<tr>
+<td>Bleaching</td>
+<td>chlorine/bleaching powder (oxidation)</td>
+</tr>
+<tr>
+<td>Ice on roads</td>
+<td>salt lowers the freezing point</td>
+</tr>
+<tr>
+<td>Microwave oven</td>
+<td>microwaves make water molecules vibrate → heat</td>
+</tr>
+<tr>
+<td>LED</td>
+<td>semiconductor; energy-efficient (<strong>UJALA</strong> scheme, 2015)</td>
+</tr>
+<tr>
+<td>Mobile phones</td>
+<td>electromagnetic (radio) waves; lithium-ion batteries (Nobel Chemistry 2019)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Food preservation:</strong> drying, salting, sugaring, pickling (vinegar/oil), refrigeration, canning, pasteurisation, irradiation; preservatives — <strong>sodium benzoate</strong>, sodium metabisulphite, citric acid. <strong>Ripening:</strong> <strong>calcium carbide</strong> (banned for ripening — releases acetylene; arsenic/phosphorus impurities); ethylene is the permitted ripening agent.</p>
+<p><strong>Plastics:</strong> thermoplastics (polythene, PVC, polystyrene) vs thermosets (Bakelite, melamine). Biodegradable vs non-biodegradable. India banned identified <strong>single-use plastic items from 1 July 2022</strong>; Maharashtra banned many plastic items from <strong>23 June 2018</strong>.</p>
+<p><strong>Fuels:</strong> LPG (butane + propane), CNG (methane), <strong>biogas (methane)</strong>, <strong>ethanol blending</strong> — India reached <strong>20% ethanol blending (E20)</strong> target in 2025; green hydrogen (<strong>National Green Hydrogen Mission, 2023</strong>).</p>
+<h3>2. Scientific instruments (quick recap) | उपकरणे</h3>
+<p>Also remember: <strong>thermostat</strong> (keeps temperature constant), <strong>periscope</strong> (submarines; reflection), <strong>telescope</strong> (distant objects), <strong>microscope</strong> (small objects), <strong>dynamo</strong> (mechanical → electrical), <strong>transformer</strong> (changes AC voltage), <strong>LIDAR/RADAR</strong> (distance by light/radio waves), <strong>SONAR</strong> (sound waves underwater).</p>
+<h3>3. Space, ISRO and basic astronomy | अवकाश व इस्रो</h3>
+<p><strong>Solar system:</strong> 8 planets — Mercury (closest, smallest), Venus (<strong>hottest</strong>, brightest, rotates east→west, "Earth's twin"), Earth, Mars (red planet — iron oxide; Olympus Mons), Jupiter (largest; Great Red Spot; most moons along with Saturn), Saturn (rings, least dense), Uranus (rotates on its side), Neptune (farthest). <strong>Pluto</strong> reclassified as a dwarf planet (2006). Sun is a star (mainly hydrogen and helium; energy by <strong>nuclear fusion</strong>). Moon — 1/6 gravity; light from Moon reaches Earth in ~1.3 s.</p>
+<p><strong>ISRO</strong> — founded <strong>15 August 1969</strong> (INCOSPAR 1962 under <strong>Vikram Sarabhai</strong>, "father of the Indian space programme"); HQ <strong>Bengaluru</strong>; Department of Space 1972. <mark>Chairman: <strong>V. Narayanan</strong> (since January 2025)</mark>.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Mission</th>
+<th>Year</th>
+<th>Key fact</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Aryabhata</td>
+<td>1975</td>
+<td>first Indian satellite (Soviet rocket)</td>
+</tr>
+<tr>
+<td>Rohini (SLV-3)</td>
+<td>1980</td>
+<td>first by an Indian rocket (A. P. J. Abdul Kalam project director)</td>
+</tr>
+<tr>
+<td>Chandrayaan-1</td>
+<td>2008</td>
+<td>found water molecules on the Moon</td>
+</tr>
+<tr>
+<td><mark>Mangalyaan (MOM)</mark></td>
+<td>2013 (orbit Sept 2014)</td>
+<td>India first Asian nation to reach Mars orbit; first country to do so in the <strong>first attempt</strong></td>
+</tr>
+<tr>
+<td>PSLV-C37</td>
+<td>2017</td>
+<td><strong>104 satellites</strong> in one launch</td>
+</tr>
+<tr>
+<td><mark>Chandrayaan-3</mark></td>
+<td>landed <strong>23 Aug 2023</strong></td>
+<td>first landing near the Moon's <strong>south pole</strong>; site "<strong>Shiv Shakti point</strong>"; <strong>23 August = National Space Day</strong></td>
+</tr>
+<tr>
+<td>Aditya-L1</td>
+<td>launched Sept 2023; reached <strong>L1</strong> Jan 2024</td>
+<td>first Indian solar observatory</td>
+</tr>
+<tr>
+<td>SpaDeX</td>
+<td>docking Jan 2025</td>
+<td>India the 4th country to dock satellites in space</td>
+</tr>
+<tr>
+<td>Axiom-4</td>
+<td>June–July 2025</td>
+<td><strong>Shubhanshu Shukla</strong> — first Indian on the <strong>ISS</strong> (2nd Indian in space after Rakesh Sharma, 1984)</td>
+</tr>
+<tr>
+<td>NISAR</td>
+<td>July 2025</td>
+<td>NASA–ISRO Earth-observation radar satellite (GSLV)</td>
+</tr>
+<tr>
+<td><mark>Gaganyaan G1</mark></td>
+<td>targeted late 2026 (not yet launched as of 9 Dec 2026)</td>
+<td>first <strong>uncrewed</strong> test flight carrying humanoid robot <strong>Vyommitra</strong>, before the crewed mission</td>
+</tr>
+<tr>
+<td><strong>Bharatiya Antariksh Station (BAS)</strong></td>
+<td>first module planned <strong>2028</strong>; full station by <strong>2035</strong></td>
+<td>India's own space station</td>
+</tr>
+</tbody>
+</table></div>
+<p>Launch vehicles: <strong>PSLV</strong> (polar; "workhorse"), <strong>GSLV</strong> (geosynchronous; cryogenic stage), <strong>LVM3</strong> (heaviest; Chandrayaan-3, Gaganyaan), <strong>SSLV</strong> (small). Launch centre: <strong>Satish Dhawan Space Centre, Sriharikota</strong> (Andhra Pradesh); second spaceport at <strong>Kulasekarapattinam</strong> (Tamil Nadu) for SSLV. <strong>NavIC</strong> — India's regional navigation system (7–8 satellites).</p>
+<h3>4. Environment–science overlap | पर्यावरण विज्ञान</h3>
+<ul>
+<li><strong>Ecosystem:</strong> producers (plants) → primary consumers (herbivores) → secondary/tertiary consumers → decomposers. Energy flow is <strong>unidirectional</strong>; only ~<strong>10%</strong> passes to the next level (<strong>Lindeman's 10% law</strong>). <strong>Food chain</strong> vs <strong>food web</strong>. <strong>Biomagnification</strong> — toxins (DDT, mercury) increase up the chain.</li>
+<li><strong>Biodiversity:</strong> India is <strong>megadiverse</strong> (~7–8% of recorded species); <strong>4 of 36 global hotspots</strong> — Himalaya, Indo-Burma, <strong>Western Ghats &amp; Sri Lanka</strong>, Sundaland (Nicobar). In-situ (national parks, sanctuaries, biosphere reserves) vs ex-situ (zoos, seed banks). <strong>Wildlife Protection Act 1972</strong>; <strong>Biological Diversity Act 2002</strong>; <strong>Environment Protection Act 1986</strong> (after Bhopal). Maharashtra tiger reserves — <strong>Tadoba-Andhari</strong> (oldest in state), Melghat (first, 1973–74 Project Tiger batch), Pench, Sahyadri, Navegaon-Nagzira, Bor.</li>
+<li><strong>Pollution:</strong> air (PM2.5, PM10, SO₂, NOₓ, CO, ozone; <strong>AQI</strong> — 6 categories; <strong>NCAP 2019</strong>); water (BOD — higher BOD = more pollution; eutrophication); soil; noise (dB); e-waste. <strong>Ozone layer</strong> in the stratosphere absorbs UV-B; depleted by CFCs → <strong>Montreal Protocol (1987)</strong>; Kigali Amendment (2016) phases down HFCs. <strong>16 September — World Ozone Day</strong>.</li>
+<li><strong>Greenhouse effect:</strong> CO₂, CH₄, N₂O, water vapour, CFCs trap infrared heat → global warming. <strong>Kyoto Protocol (1997)</strong>; <strong>Paris Agreement (2015)</strong>. <strong>Acid rain</strong> (pH &lt; 5.6) — SO₂, NOₓ; damages the Taj Mahal ("marble cancer").</li>
+<li><strong>Days:</strong> World Environment Day <strong>5 June</strong> (1972 Stockholm); Earth Day 22 April; World Wildlife Day 3 March; Biodiversity Day 22 May; World Wetlands Day 2 February (Ramsar 1971).</li>
+</ul>
+<blockquote>
+<p><strong>दैनंदिन विज्ञान, अवकाश व पर्यावरण (मराठी सारांश):</strong> प्रेशर कुकरमध्ये दाब वाढल्याने उत्कलनांक वाढतो. विद्युत/तेलाच्या आगीवर पाणी वापरू नये. फळे पिकवण्यासाठी कॅल्शियम कार्बाइडवर बंदी; इथिलीनला परवानगी. महाराष्ट्रात प्लॅस्टिक बंदी — २३ जून २०१८. इस्रो — १५ ऑगस्ट १९६९; विक्रम साराभाई; अध्यक्ष व्ही. नारायणन. चांद्रयान-३ — २३ ऑगस्ट २०२३ ला दक्षिण ध्रुवाजवळ उतरले (शिवशक्ती बिंदू; राष्ट्रीय अवकाश दिन). मंगळयान — पहिल्याच प्रयत्नात यश. शुभांशू शुक्ला — ISS वर जाणारे पहिले भारतीय (२०२५). गगनयान G1 — व्योममित्र रोबोटसह मानवरहित उड्डाण (२०२६ अखेरीस नियोजित). भारतीय अंतराळ स्थानक — पहिला मॉड्यूल २०२८, पूर्ण २०३५. १०% ऊर्जा नियम (लिंडेमन). भारतात ४ जैवविविधता हॉटस्पॉट. ओझोन थर — मॉन्ट्रियल करार १९८७. जागतिक पर्यावरण दिन — ५ जून.</p>
+</blockquote>
+<div class="callout co-mnem"><div class="co-title"><span class="co-ico" aria-hidden="true">💡</span> <span class="t-en">Memory tricks</span> <span class="t-sep">·</span> <span class="t-mr">स्मरणयुक्ती</span></div><div class="co-body"><ul>
+<li>Planets: "<strong>M</strong>y <strong>V</strong>ery <strong>E</strong>ducated <strong>M</strong>other <strong>J</strong>ust <strong>S</strong>erved <strong>U</strong>s <strong>N</strong>oodles".</li>
+<li>ISRO firsts: "<strong>A</strong>ryabhata <strong>R</strong>ohini <strong>C</strong>handrayaan <strong>M</strong>angalyaan" → "<strong>ARCM</strong>" in order 1975, 1980, 2008, 2013.</li>
+<li>"<strong>23-23-23</strong>" → Chandrayaan-3 landed on <strong>23</strong> Aug 20<strong>23</strong>; National Space Day = 23 Aug.</li>
+</ul></div></div>
+<div class="callout co-trap"><div class="co-title"><span class="co-ico" aria-hidden="true">⚠</span> <span class="t-en">Traps</span> <span class="t-sep">·</span> <span class="t-mr">सापळे</span></div><div class="co-body"><ul>
+<li><strong>Venus</strong> is the hottest planet, not Mercury.</li>
+<li>Chandrayaan-3 landed near the <strong>south</strong> pole; Chandrayaan-1 found water.</li>
+<li>Ozone <strong>depletion</strong> (CFCs, UV) ≠ <strong>greenhouse effect</strong> (CO₂, infrared) — different problems.</li>
+<li>Shubhanshu Shukla went to the <strong>ISS</strong> (2025); Rakesh Sharma flew on a Soviet mission (1984) — first Indian in space.</li>
+<li>Gaganyaan G1 is the <strong>uncrewed</strong> test flight carrying the humanoid robot Vyommitra.</li>
+</ul></div></div>
+<h3>5. Final science fact card | अंतिम विज्ञान कार्ड</h3>
+<p>Write on one A4 sheet: SI units &amp; instruments; optics/electricity formulas; atomic discoverers; pH values; compound formulas; vitamins–diseases; pathogens–diseases–vectors; glands–hormones; blood groups; ISRO missions; environment days. Revise it often before the exam.</p>
+<div class="callout co-key"><div class="co-title"><span class="co-ico" aria-hidden="true">⭐</span> <span class="t-en">Quick revision points</span> <span class="t-sep">·</span> <span class="t-mr">जलद उजळणी मुद्दे</span></div><div class="co-body"><ul>
+<li><mark>ISRO 1969 (Sarabhai); chairman V. Narayanan; Chandrayaan-3 south pole 23 Aug 2023; Aditya-L1 at L1.</mark></li>
+<li><mark>Shubhanshu Shukla — ISS 2025; Gaganyaan G1 uncrewed (Vyommitra); BAS 2028/2035.</mark></li>
+<li><mark>10% law; 4 hotspots; Montreal 1987; Paris 2015; Environment Day 5 June.</mark></li>
+<li><mark>Maharashtra plastic ban 23 June 2018; India SUP ban 1 July 2022; E20 achieved 2025.</mark></li>
+</ul></div></div>
+</div></details>
+<div class="pager"><a class="btn sec" href="./economy.html">‹ Indian & Maharashtra Economy</a><a class="btn sec" href="./current-affairs.html">Current Affairs ›</a></div>
+<footer><span lang="en">Independent practice material. Not affiliated with or endorsed by MPSC or the Government of Maharashtra. MPSC is named only to identify the exam.</span><br><span lang="mr">हे स्वतंत्र सराव साहित्य आहे. MPSC किंवा महाराष्ट्र शासनाशी याचा कोणताही संबंध किंवा मान्यता नाही.</span></footer>
+</main>
+<script id="theme-toggle-script">(function(){
+var root=document.documentElement,b=document.getElementById('themeToggle');
+function apply(t){t=t==='dark'?'dark':'light';root.setAttribute('data-theme',t);root.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t);var label=t==='dark'?'Switch to light mode':'Switch to dark mode';b.setAttribute('aria-label',label);b.setAttribute('title',label);}
+function saved(){try{return localStorage.getItem('mpsc_hub_theme')==='dark'?'dark':'light'}catch(e){return root.getAttribute('data-theme')||'light'}}
+apply(root.getAttribute('data-theme'));
+b.addEventListener('click',function(){var t=root.getAttribute('data-theme')==='dark'?'light':'dark';apply(t);try{localStorage.setItem('mpsc_hub_theme',t)}catch(e){}});
+window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key===null)apply(e.newValue)});
+window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
+})();</script>
+<script>
+(function(){
+  var q=document.getElementById('q'), info=document.getElementById('qinfo');
+  var subs=[].slice.call(document.querySelectorAll('details.sub'));
+  var toc=[].slice.call(document.querySelectorAll('.toc li'));
+  function openHash(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(el&&el.tagName==='DETAILS'){el.open=true;el.scrollIntoView();}}
+  window.addEventListener('hashchange',openHash);openHash();
+  toc.forEach(function(li){li.querySelector('a').addEventListener('click',function(){var el=document.getElementById(this.getAttribute('data-open'));if(el)el.open=true;});});
+  var all=document.getElementById('toggleAll');
+  all.addEventListener('click',function(){var any=subs.some(function(d){return !d.open});subs.forEach(function(d){d.open=any});all.textContent=any?'Collapse all':'Expand all';});
+  function norm(s){return s.toLowerCase().replace(/\s+/g,' ');}
+  q.addEventListener('input',function(){
+    var v=norm(q.value.trim());
+    if(!v){subs.forEach(function(d,i){d.hidden=false;d.open=false;toc[i].hidden=false;});info.hidden=true;return;}
+    var n=0;
+    subs.forEach(function(d,i){
+      var hit=norm(d.textContent).indexOf(v)>-1;
+      d.hidden=!hit;toc[i].hidden=!hit;if(hit){d.open=true;n++;}
+    });
+    info.hidden=false;info.textContent=n?n+' subtopic(s) contain "'+q.value.trim()+'"':'No match in this topic · या विषयात सापडले नाही';
+  });
+})();
+</script>
+</body>
+</html>

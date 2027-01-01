@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Pharmacology, Physiology & Toxicology · Notes · Drug Inspector & Pharmacist</title>
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--tx:#1b2333;--mut:#5b6478;--bd:#dde2ec;--pri:#1f4fd1;--pri2:#e8eeff;--ok:#157a3a;--okbg:#e6f6ec;--bad:#b42318;--badbg:#fdecea;--warn:#8a5a00;--warnbg:#fff4dc;--chip:#eef1f7;--sh:0 1px 3px rgba(20,30,60,.08);color-scheme:light}
+:root[data-theme="dark"]{--bg:#0f1420;--card:#182032;--tx:#e7ebf5;--mut:#b0bad0;--bd:#3b4863;--pri:#8aafff;--pri2:#22304f;--ok:#6ee7a0;--okbg:#123524;--bad:#ff9b9b;--badbg:#431e25;--warn:#ffd27a;--warnbg:#3a2e12;--chip:#222c42;--sh:none;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;overflow-x:hidden}
+body{background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;line-height:1.6;-webkit-text-size-adjust:100%}
+a{color:var(--pri);overflow-wrap:anywhere}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+.wrap{max-width:780px;margin:0 auto;padding:12px 12px 40px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
+.back{display:inline-flex;align-items:center;min-height:44px;padding:4px 12px;border-radius:10px;background:var(--pri2);color:var(--pri);text-decoration:none;font-weight:600;font-size:.92rem}
+#themeToggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:44px;min-width:84px;padding:5px 12px;border:1px solid #c8d0df;border-radius:999px;background:#fff;color:#1b2333;font-size:14px;font-weight:600;line-height:1.2;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+#themeToggle:focus-visible{outline:3px solid #1f4fd1;outline-offset:2px}
+#themeToggle .to-light{display:none}
+:root[data-theme="dark"] #themeToggle .to-light{display:inline}
+:root[data-theme="dark"] #themeToggle .to-dark{display:none}
+:root[data-theme="dark"] #themeToggle{background:#222c42;color:#e7ebf5;border-color:#53617e}
+h1{font-size:1.35rem;line-height:1.3;margin:6px 0 2px}
+.sub{color:var(--mut);margin:0 0 12px;font-size:.95rem}
+.mr{color:var(--mut)}
+.panel{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px 14px;box-shadow:var(--sh);margin:0 0 12px}
+.searchbox{position:sticky;top:0;z-index:10;background:var(--bg);padding:6px 0 8px}
+.searchbox input{width:100%;min-height:46px;border:1px solid var(--bd);border-radius:12px;background:var(--card);padding:8px 12px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;border:1px solid var(--bd);border-radius:10px;background:var(--card);padding:4px 12px;font-weight:600;font-size:.9rem}
+.tlist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.tlist a{display:block;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px 14px;color:inherit;text-decoration:none;box-shadow:var(--sh)}
+.tlist a:hover,.tlist a:focus-visible{border-color:var(--pri);outline:none}
+.tlist .t{font-weight:700;font-size:1.02rem}
+.tlist .m{color:var(--mut);font-size:.92rem}
+.tlist .s{color:var(--mut);font-size:.84rem;margin-top:2px}
+.hits{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:6px}
+.hits a{display:block;background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:8px 12px;text-decoration:none;color:inherit}
+.hits .m{display:block;color:var(--mut);font-size:.82rem}
+details.topic{border:1px solid var(--bd);border-radius:14px;background:var(--card);margin:0 0 10px;padding:0 12px;box-shadow:var(--sh)}
+details.topic>summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-weight:700;font-size:1.02rem;padding:6px 0}
+details.sub{border:1px solid var(--bd);border-radius:10px;background:var(--bg);margin:0 0 8px;padding:0 10px}
+details.sub>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+h3{font-size:1rem;margin:14px 0 4px;color:var(--pri)}
+h4{font-size:.96rem;margin:10px 0 4px}
+p{margin:4px 0 8px}
+ul,ol{margin:0 0 10px;padding-left:20px}
+li{margin:3px 0}
+.tw{overflow-x:auto;margin:6px 0 10px;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{border:1px solid var(--bd);padding:6px 7px;text-align:left;vertical-align:top}
+th{background:var(--chip);font-weight:600}
+mark{background:#fff1a8;color:#1b2333;padding:0 2px;border-radius:3px}
+:root[data-theme="dark"] mark{background:#6b5a12;color:#fff}
+.callout{border-left:4px solid var(--pri);background:var(--pri2);border-radius:8px;padding:8px 10px;margin:8px 0 10px;font-size:.94rem}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p:last-child,.callout ul:last-child{margin-bottom:0}
+.co-trap{border-left-color:var(--bad);background:var(--badbg)}
+.co-mnem{border-left-color:var(--warn);background:var(--warnbg)}
+.co-key{border-left-color:var(--ok);background:var(--okbg)}
+.prac{display:inline-flex;align-items:center;min-height:44px;background:var(--pri);color:#fff;font-weight:600;border-radius:10px;padding:8px 14px;text-decoration:none;margin:4px 0 10px}
+:root[data-theme="dark"] .prac{color:#0f1420}
+.nav{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:12px}
+.nav a{display:inline-flex;align-items:center;min-height:44px;padding:6px 12px;border:1px solid var(--bd);border-radius:10px;background:var(--card);text-decoration:none;font-weight:600}
+.note-sm{font-size:.86rem;color:var(--mut)}
+.hidden{display:none!important}
+footer{color:var(--mut);font-size:.84rem;margin-top:22px;text-align:center}
+@media print{#themeToggle,.searchbox,.tools{display:none!important}}
+</style>
+<link rel="stylesheet" href="../../assets/exam-site.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="es" data-es-page="notes">
+<!-- es:chrome start -->
+<div class="es-top"><div class="es-bar">
+<a class="es-brand" href="../index.html"><span class="es-mark" aria-hidden="true">DI</span><span class="es-brand-text"><span class="es-title">Drug Inspector &amp; Pharmacist 2027 Prep</span><span class="es-sub" lang="mr">औषध निरीक्षक व औषध निर्माण अधिकारी</span></span></a>
+<div class="es-actions"><a class="es-all" href="../../all-exams/index.html">All Exams</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark">Dark</span><span class="to-light">Light</span></button></div>
+</div></div>
+<nav class="es-tabs" aria-label="Site sections"><div class="es-tabs-in"><a href="../index.html">Home</a><a href="../practice.html">Practice</a><a href="../model-papers.html">Model Papers</a><a href="../pyq.html">Previous Papers</a><a href="../notes.html" aria-current="page">Notes</a><a href="../planner.html">Planner</a></div></nav>
+<nav class="es-crumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep" aria-hidden="true">›</span><a href="../notes.html">Notes</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">Pharmacology, Physiology &amp; Toxicology</span></nav>
+<!-- es:chrome end -->
+<div class="sample-strip"><div class="sample-strip-in"><strong>500 sample questions</strong><span>Full bank: 7,010 questions</span><span lang="mr">५०० नमुना प्रश्न उपलब्ध</span></div></div>
+<main class="wrap">
+<div class="topbar"><a class="back" href="../notes.html">← नोट्स · Notes</a></div>
+<h1>Pharmacology, Physiology &amp; Toxicology</h1>
+<p class="sub" lang="mr">औषधगुणधर्म, शरीरक्रिया व विषशास्त्र · पूर्ण अभ्यास नोट्स · Full study notes</p>
+<a class="prac" href="../practice.html?topic=pharmacology-toxicology">या विषयाचे प्रश्न सोडवा · Practise this topic →</a>
+<div class="searchbox"><input type="search" id="q" placeholder="शोधा · Search headings (e.g. Schedule X, tablet)" aria-label="Search headings"><div id="status" class="note-sm" aria-live="polite"></div></div>
+<div class="tools"><button type="button" class="btn" id="openAll">सर्व उघडा · Open all</button><button type="button" class="btn" id="closeAll">सर्व बंद करा · Close all</button></div>
+<details class="topic" open>
+<summary id="1-physiology-blood-coagulation-blood-groups-and-blood-banks">1. Physiology — blood, coagulation, blood groups and blood banks</summary>
+
+<details class="sub" open>
+<summary id="1-1-composition-and-functions-of-blood">1.1 Composition and functions of blood</summary>
+<ul>
+<li>Blood = plasma (about 55%) + formed elements (about 45%). Plasma = water, proteins (albumin, globulins, fibrinogen), electrolytes, nutrients, hormones, waste.</li>
+<li><b>Serum</b> = plasma minus clotting factors (fibrinogen consumed).</li>
+<li>Functions: transport of oxygen, nutrients, hormones and wastes; defence; clotting; regulation of temperature, pH and fluid balance.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Cell</th><th>Normal adult value (approx.)</th><th>Function</th></tr>
+<tr><td>RBC (erythrocytes)</td><td>Men 4.5–5.5 million/µL; women 4.0–5.0 million/µL; lifespan about 120 days</td><td>Carry oxygen by haemoglobin</td></tr>
+<tr><td>Haemoglobin</td><td>Men 13–17 g/dL; women 12–15 g/dL</td><td>Oxygen transport</td></tr>
+<tr><td>WBC (leucocytes)</td><td>4,000–11,000/µL</td><td>Defence</td></tr>
+<tr><td>Neutrophils</td><td>40–70% of WBC</td><td>Phagocytosis of bacteria</td></tr>
+<tr><td>Lymphocytes</td><td>20–40% of WBC</td><td>Immunity (B and T cells)</td></tr>
+<tr><td>Monocytes</td><td>2–8%</td><td>Become macrophages</td></tr>
+<tr><td>Eosinophils</td><td>1–4%</td><td>Allergy, parasites</td></tr>
+<tr><td>Basophils</td><td>0–1%</td><td>Histamine, heparin</td></tr>
+<tr><td>Platelets</td><td>1.5–4.5 lakh/µL; lifespan about 8–10 days</td><td>Haemostasis</td></tr>
+</table></div>
+<ul>
+<li>Haematopoiesis occurs in red bone marrow. Erythropoietin from the kidney stimulates RBC production.</li>
+<li>ESR rises in inflammation, infection and pregnancy.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="1-2-coagulation-of-blood">1.2 Coagulation of blood</summary>
+<ul>
+<li>Haemostasis steps: vasoconstriction → platelet plug → coagulation cascade → fibrin clot → fibrinolysis.</li>
+<li><b>Intrinsic pathway:</b> starts with contact activation (factor XII). <b>Extrinsic pathway:</b> tissue factor (factor III) + factor VII. Both meet at factor X → common pathway: prothrombin (II) → thrombin → fibrinogen (I) → fibrin.</li>
+<li>Clotting factors: I fibrinogen, II prothrombin, III tissue factor, IV calcium, V, VII, VIII (antihaemophilic factor), IX (Christmas factor), X, XI, XII, XIII (fibrin stabilising factor).</li>
+<li><b>Vitamin K</b> is needed to make factors II, VII, IX and X in the liver. Deficiency prevents normal coagulation.</li>
+<li>Calcium ions (factor IV) are essential; citrate and EDTA prevent clotting in vitro by binding calcium.</li>
+<li>Tests: bleeding time, clotting time, prothrombin time (PT/INR — extrinsic and common pathway; monitors warfarin), activated partial thromboplastin time (aPTT — intrinsic pathway; monitors heparin).</li>
+<li>Haemophilia A: factor VIII deficiency; haemophilia B: factor IX deficiency.</li>
+</ul>
+<div class="callout"><div class="ct">📝 Frequently asked</div><p>The 2026 paper asked which vitamin deficiency prevents normal blood coagulation — <b>vitamin K</b>; and which is a natural anticoagulant — <b>heparin</b>.</p></div>
+</details>
+
+<details class="sub">
+<summary id="1-3-blood-groups">1.3 Blood groups</summary>
+<ul>
+<li><b>ABO system:</b> antigens on RBC and antibodies in plasma. Group A has A antigen and anti-B antibody; B has B antigen and anti-A; AB has both antigens and no antibodies (<b>universal recipient</b>); O has no antigens and both antibodies (<b>universal donor</b> for red cells).</li>
+<li><b>Rh system:</b> Rh-positive people have the D antigen. Rh incompatibility can cause haemolytic disease of the newborn (erythroblastosis fetalis) when an Rh-negative mother carries an Rh-positive baby; prevented by anti-D immunoglobulin.</li>
+<li>Landsteiner discovered ABO blood groups (1900).</li>
+<li>Cross-matching is done before transfusion.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="1-4-whole-human-blood-and-blood-components-ip">1.4 Whole human blood and blood components (IP)</summary>
+<ul>
+<li><b>Whole Human Blood (IP):</b> blood collected aseptically from a selected donor through a closed system into a sterile container with anticoagulant. No antimicrobial preservative is added. A separate sample mixed with anticoagulant is taken for compatibility and other tests.</li>
+<li>Anticoagulant-preservative solutions: <b>ACD</b> (acid citrate dextrose), <b>CPD</b> (citrate phosphate dextrose), <b>CPDA-1</b> (CPD with adenine). Storage of whole blood: <b>2°C to 6°C</b>. Shelf life about 21 days with ACD or CPD and 35 days with CPDA-1.</li>
+<li><b>Components:</b>
+<ul>
+<li><b>Packed red cells</b> — stored at 2–6°C;</li>
+<li><b>Platelet concentrate</b> — stored at 20–24°C with agitation, about 5 days;</li>
+<li><b>Fresh frozen plasma (FFP)</b> — stored at −18°C or colder, up to 1 year;</li>
+<li><b>Cryoprecipitate</b> — rich in factor VIII, fibrinogen, von Willebrand factor; frozen.</li>
+</ul></li>
+<li>Plasma fractions: human albumin, immunoglobulins, clotting factor concentrates.</li>
+</ul>
+<div class="callout co-trap"><div class="ct">⚠ Trap</div><p>Whole blood and red cells: 2–6°C. Platelets: room temperature (20–24°C), not refrigerated. Plasma: frozen.</p></div>
+</details>
+
+<details class="sub">
+<summary id="1-5-blood-banks-operation-requirements-and-standards">1.5 Blood banks — operation, requirements and standards</summary>
+<ul>
+<li>Blood banks are regulated under the Drugs and Cosmetics Act and Rules; requirements are in <b>Schedule F, Part XII-B</b>. Licence in <b>Form 28C</b>.</li>
+<li>Donor criteria (general): age 18–65 years; weight at least 45 kg; haemoglobin at least 12.5 g/dL; healthy, no high-risk behaviour; interval between donations usually 3 months.</li>
+<li>Each unit is tested for <b>HIV 1 and 2, hepatitis B (HBsAg), hepatitis C, syphilis and malaria</b>.</li>
+<li>Blood bank must have a medical officer, qualified technical staff, proper storage refrigerators with temperature recording, and records of donors and issues.</li>
+</ul>
+</details>
+</details>
+
+<details class="topic">
+<summary id="2-pathophysiology-and-immunology-std-aids-hypersensitivity-h">2. Pathophysiology and immunology — STD, AIDS, hypersensitivity, hepatitis</summary>
+
+<details class="sub">
+<summary id="2-1-sexually-transmitted-diseases-std">2.1 Sexually transmitted diseases (STD)</summary>
+<div class="tw"><table>
+<tr><th>Disease</th><th>Causative organism</th><th>Key feature</th></tr>
+<tr><td>Syphilis</td><td><i>Treponema pallidum</i> (spirochaete)</td><td>Primary chancre; tests VDRL, RPR; treated with benzathine penicillin</td></tr>
+<tr><td>Gonorrhoea</td><td><i>Neisseria gonorrhoeae</i> (Gram-negative diplococcus)</td><td>Urethral discharge</td></tr>
+<tr><td>Chancroid</td><td><i>Haemophilus ducreyi</i></td><td>Painful genital ulcer</td></tr>
+<tr><td>Lymphogranuloma venereum</td><td><i>Chlamydia trachomatis</i> L1–L3</td><td>Lymph node swelling</td></tr>
+<tr><td>Genital herpes</td><td>Herpes simplex virus (mostly HSV-2)</td><td>Painful vesicles; acyclovir</td></tr>
+<tr><td>Genital warts</td><td>Human papillomavirus (HPV)</td><td>Linked to cervical cancer</td></tr>
+<tr><td>Trichomoniasis</td><td><i>Trichomonas vaginalis</i> (protozoan)</td><td>Metronidazole</td></tr>
+<tr><td>HIV/AIDS</td><td>Human immunodeficiency virus</td><td>See below</td></tr>
+</table></div>
+</details>
+
+<details class="sub">
+<summary id="2-2-hiv-and-aids">2.2 HIV and AIDS</summary>
+<ul>
+<li>HIV is a <b>retrovirus</b> (family Retroviridae) with RNA genome and <b>reverse transcriptase</b>, which makes DNA from RNA.</li>
+<li>HIV infects cells with <b>CD4</b> receptors, mainly helper T lymphocytes. Loss of CD4 T cells causes <b>suppression of cell-mediated immunity</b>.</li>
+<li>Transmission: unprotected sex, infected blood or needles, mother to child (pregnancy, delivery, breastfeeding). Not spread by casual contact, food or mosquito bites.</li>
+<li>Diagnosis: ELISA screening, confirmed by Western blot; viral load by PCR; CD4 count for monitoring. AIDS is defined by low CD4 count (below 200/µL) or AIDS-defining illness.</li>
+<li>Opportunistic infections: tuberculosis, <i>Pneumocystis jirovecii</i> pneumonia, candidiasis, cryptococcal meningitis, toxoplasmosis.</li>
+<li>Antiretroviral drugs: NRTIs (zidovudine, lamivudine, tenofovir), NNRTIs (nevirapine, efavirenz), protease inhibitors (lopinavir, ritonavir), integrase inhibitors (dolutegravir). Treatment uses combinations (ART).</li>
+<li>National AIDS Control Organisation (NACO) runs the national programme in India.</li>
+</ul>
+<div class="callout"><div class="ct">📝 Frequently asked</div><p>The 2026 paper asked why cell-mediated immunity is suppressed in HIV infection — <b>deficiency of CD4 T cells</b>; and about reverse transcriptase (found in retroviruses; synthesises DNA from RNA).</p></div>
+</details>
+
+<details class="sub">
+<summary id="2-3-hypersensitivity-reactions">2.3 Hypersensitivity reactions</summary>
+<div class="tw"><table>
+<tr><th>Type</th><th>Name</th><th>Mechanism</th><th>Examples</th></tr>
+<tr><td>I</td><td>Immediate / anaphylactic / <b>atopic</b></td><td>IgE on mast cells → histamine release</td><td>Anaphylaxis, asthma, hay fever, urticaria, penicillin allergy</td></tr>
+<tr><td>II</td><td>Cytotoxic</td><td>IgG/IgM against cell-surface antigens</td><td>Transfusion reactions, haemolytic disease of newborn, autoimmune haemolytic anaemia</td></tr>
+<tr><td>III</td><td>Immune complex</td><td>Antigen–antibody complexes deposit in tissues</td><td>Serum sickness, Arthus reaction, SLE</td></tr>
+<tr><td>IV</td><td>Delayed / cell-mediated</td><td>T lymphocytes</td><td>Tuberculin (Mantoux) test, contact dermatitis, graft rejection</td></tr>
+</table></div>
+<p>Some classifications add Type V (stimulatory). Treatment of anaphylaxis: <b>adrenaline (epinephrine) IM</b>.</p>
+<div class="callout"><div class="ct">📝 Frequently asked</div><p>The 2026 paper asked which hypersensitivity is also called atopic hypersensitivity — <b>Type I</b>.</p></div>
+</details>
+
+<details class="sub">
+<summary id="2-4-hepatitis-and-hbsag">2.4 Hepatitis and HBsAg</summary>
+<div class="tw"><table>
+<tr><th>Virus</th><th>Genome</th><th>Spread</th><th>Notes</th></tr>
+<tr><td>Hepatitis A</td><td>RNA (picornavirus)</td><td>Faeco-oral</td><td>Acute only; vaccine available</td></tr>
+<tr><td>Hepatitis B</td><td>DNA (hepadnavirus)</td><td>Blood, sexual, mother to child</td><td>Can become chronic; cirrhosis, liver cancer; vaccine available</td></tr>
+<tr><td>Hepatitis C</td><td>RNA (flavivirus)</td><td>Blood</td><td>Often chronic; direct-acting antivirals (sofosbuvir)</td></tr>
+<tr><td>Hepatitis D</td><td>RNA</td><td>Blood</td><td>Needs hepatitis B to replicate</td></tr>
+<tr><td>Hepatitis E</td><td>RNA</td><td>Faeco-oral</td><td>Dangerous in pregnancy</td></tr>
+</table></div>
+<ul>
+<li><b>HBsAg</b> (hepatitis B surface antigen) was first called the <b>Australia antigen</b> (Blumberg). It is the surface (envelope) protein, not the core protein. It appears in the blood some weeks after infection and is the first marker of infection; persistence beyond 6 months indicates chronic infection.</li>
+<li>Anti-HBs indicates immunity (recovery or vaccination). HBeAg indicates high infectivity. IgM anti-HBc indicates acute infection.</li>
+</ul>
+<div class="callout"><div class="ct">📝 Frequently asked</div><p>The 2026 paper asked statements about HBsAg: it was termed Australia antigen, and it appears in blood after some weeks of infection.</p></div>
+</details>
+
+<details class="sub">
+<summary id="2-5-immunity-basics">2.5 Immunity basics</summary>
+<ul>
+<li>Innate immunity: skin, mucous membranes, phagocytes, complement, natural killer cells. Adaptive immunity: humoral (B cells, antibodies) and cell-mediated (T cells).</li>
+<li>Antibodies: IgG (most abundant, crosses placenta), IgM (first in infection, pentamer), IgA (secretions, breast milk), IgE (allergy, parasites), IgD (B-cell receptor).</li>
+<li>Active immunity: infection or vaccine — long lasting. Passive immunity: antibodies given (antisera, maternal antibodies) — immediate but short.</li>
+<li>Autoimmune diseases: rheumatoid arthritis, type 1 diabetes, SLE, Graves' disease.</li>
+</ul>
+</details>
+</details>
+
+<details class="topic">
+<summary id="3-general-pharmacology">3. General pharmacology</summary>
+
+<details class="sub">
+<summary id="3-1-basic-terms-and-mechanisms">3.1 Basic terms and mechanisms</summary>
+<ul>
+<li><b>Pharmacokinetics</b> — what the body does to the drug (ADME). <b>Pharmacodynamics</b> — what the drug does to the body.</li>
+<li>Drug targets: receptors, enzymes, ion channels, transporters.</li>
+<li><b>Agonist:</b> binds and activates a receptor. <b>Antagonist:</b> binds but does not activate; blocks the agonist. <b>Partial agonist:</b> produces a submaximal response. <b>Inverse agonist:</b> reduces basal activity.</li>
+<li><b>Affinity:</b> ability to bind. <b>Intrinsic activity / efficacy:</b> ability to produce a response.</li>
+<li>Competitive antagonist: shifts dose–response curve to the right, surmountable. Non-competitive: reduces maximum response.</li>
+<li><b>Therapeutic index</b> = LD50 / ED50; larger means safer.</li>
+<li>Receptor types: ligand-gated ion channels (nicotinic, GABA-A), G-protein coupled receptors (muscarinic, adrenergic), enzyme-linked (insulin), nuclear receptors (steroids, thyroid hormone).</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="3-2-factors-modifying-drug-action">3.2 Factors modifying drug action</summary>
+<ul>
+<li>Body size and weight, age (children and elderly need dose adjustment), sex, genetics (pharmacogenetics, e.g. slow acetylators of isoniazid, G6PD deficiency causing haemolysis with primaquine), route, diet, disease (liver and kidney impairment), tolerance, psychological factors, drug interactions.</li>
+<li><b>Tolerance:</b> reduced response with repeated use. <b>Tachyphylaxis:</b> rapid tolerance (e.g. ephedrine).</li>
+<li><b>Drug dependence:</b> psychological and/or physical; withdrawal symptoms on stopping.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="3-3-adverse-drug-reactions-pvpi-and-drug-interactions">3.3 Adverse drug reactions, PvPI and drug interactions</summary>
+<div class="tw"><table>
+<tr><th>ADR type</th><th>Feature</th><th>Example</th></tr>
+<tr><td>Type A (augmented)</td><td>Dose-related, predictable, common</td><td>Hypoglycaemia with insulin; bleeding with anticoagulants</td></tr>
+<tr><td>Type B (bizarre)</td><td>Not dose-related, unpredictable</td><td>Anaphylaxis to penicillin</td></tr>
+<tr><td>Type C (chronic)</td><td>Related to long-term use</td><td>Adrenal suppression with long-term steroids</td></tr>
+<tr><td>Type D (delayed)</td><td>Appears after a delay</td><td>Teratogenesis, carcinogenesis</td></tr>
+<tr><td>Type E (end of use)</td><td>Withdrawal reactions</td><td>Withdrawal seizures after stopping antiepileptics</td></tr>
+<tr><td>Type F (failure)</td><td>Unexpected failure of therapy</td><td>Failure of oral contraceptives due to enzyme inducers</td></tr>
+</table></div>
+<ul>
+<li><b>Pharmacovigilance</b> is the science and activities relating to the detection, assessment, understanding and prevention of adverse effects or any other drug-related problem (WHO).</li>
+<li><b>Pharmacovigilance Programme of India (PvPI)</b> was launched in 2010; the <b>Indian Pharmacopoeia Commission, Ghaziabad</b> is the National Coordination Centre. ADRs are reported on the suspected ADR reporting form.</li>
+<li>Teratogenic drugs: thalidomide (phocomelia), isotretinoin, valproate, warfarin, ACE inhibitors, methotrexate.</li>
+</ul>
+<div class="callout"><div class="ct">📝 Frequently asked</div><p>The 2026 paper defined pharmacovigilance as the science of collecting, monitoring, researching, assessing and evaluating information on adverse effects, and asked about Type D ADRs (delayed effects).</p></div>
+</details>
+
+<details class="sub">
+<summary id="3-4-drug-design-and-combinatorial-chemistry">3.4 Drug design and combinatorial chemistry</summary>
+<ul>
+<li>Drug discovery steps: target identification → hit identification → <b>lead discovery</b> → <b>lead optimisation</b> (improving potency, selectivity, pharmacokinetic and safety properties, ADMET) → preclinical studies → clinical trials.</li>
+<li><b>SAR (structure–activity relationship):</b> how changes in chemical structure change biological activity.</li>
+<li><b>QSAR:</b> mathematical relation between physicochemical properties and activity (Hansch analysis).</li>
+<li><b>Combinatorial chemistry:</b> making large libraries of related compounds quickly for screening.</li>
+<li><b>Prodrug:</b> inactive or less active form converted to active drug in the body (levodopa, enalapril, sulfasalazine, clopidogrel is activated).</li>
+<li><b>Bioisosteres:</b> groups with similar physical or chemical properties that give similar biological properties.</li>
+</ul>
+<div class="callout"><div class="ct">📝 Frequently asked</div><p>The 2026 paper asked in which drug discovery step pharmacokinetic and safety properties (ADMET) are assessed — <b>lead optimisation</b>.</p></div>
+</details>
+</details>
+
+<details class="topic">
+<summary id="4-systemic-pharmacology">4. Systemic pharmacology</summary>
+
+<details class="sub">
+<summary id="4-1-autonomic-nervous-system-drugs">4.1 Autonomic nervous system drugs</summary>
+<ul>
+<li><b>Cholinergic agonists:</b> acetylcholine, pilocarpine (glaucoma), bethanechol. <b>Anticholinesterases:</b> neostigmine, physostigmine, pyridostigmine (myasthenia gravis); organophosphates are irreversible inhibitors.</li>
+<li><b>Anticholinergics:</b> atropine (antidote for organophosphate poisoning), hyoscine, ipratropium (asthma/COPD), dicyclomine.</li>
+<li><b>Adrenergic agonists:</b> adrenaline (anaphylaxis, cardiac arrest), noradrenaline, dopamine, dobutamine, salbutamol (β2, asthma), clonidine (α2).</li>
+<li><b>Adrenergic blockers:</b> prazosin (α1), propranolol (non-selective β), atenolol, metoprolol, esmolol (cardioselective β1), labetalol and carvedilol (α and β).</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="4-2-coagulation-and-haematinics">4.2 Coagulation and haematinics</summary>
+<ul>
+<li><b>Anticoagulants:</b> <b>heparin</b> (natural; activates antithrombin III; given parenterally; antidote protamine sulphate), low molecular weight heparins (enoxaparin), <b>warfarin</b> and acenocoumarol (oral; vitamin K antagonists; antidote vitamin K), direct oral anticoagulants (dabigatran, rivaroxaban).</li>
+<li>In-vitro anticoagulants: EDTA, citrate, oxalate, heparin.</li>
+<li><b>Antiplatelet drugs:</b> aspirin (low dose, inhibits COX-1 and thromboxane A2), clopidogrel (P2Y12 blocker), dipyridamole.</li>
+<li><b>Fibrinolytics:</b> streptokinase, urokinase, alteplase. <b>Antifibrinolytics:</b> tranexamic acid, aminocaproic acid.</li>
+<li><b>Haematinics:</b> iron (ferrous sulphate; oral iron causes constipation; antidote for iron poisoning desferrioxamine), folic acid, vitamin B12 (cyanocobalamin; deficiency causes megaloblastic anaemia and neuropathy), erythropoietin.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="4-3-antihypertensives-heart-failure-angina-antiarrhythmics-d">4.3 Antihypertensives, heart failure, angina, antiarrhythmics, diuretics</summary>
+<ul>
+<li><b>ACE inhibitors</b> (captopril, enalapril, ramipril, lisinopril): block conversion of angiotensin I to II; adverse effects dry cough, hyperkalaemia, angioedema; contraindicated in pregnancy. The zinc-binding group in many ACE inhibitors is a <b>sulfhydryl</b> (captopril), carboxyl or phosphinyl group.</li>
+<li><b>ARBs:</b> losartan, telmisartan — block AT1 receptors. <b>Direct renin inhibitor:</b> aliskiren.</li>
+<li><b>Calcium channel blockers:</b> dihydropyridines (amlodipine, nifedipine) act mainly on vascular smooth muscle; verapamil and diltiazem act more on the heart.</li>
+<li>Beta blockers, alpha blockers (prazosin), central agents (clonidine, methyldopa — preferred in pregnancy), vasodilators (hydralazine, sodium nitroprusside).</li>
+<li><b>Heart failure:</b> digoxin (cardiac glycoside; inhibits Na+/K+ ATPase; toxicity increased by hypokalaemia), diuretics, ACE inhibitors, beta blockers, spironolactone.</li>
+<li><b>Angina:</b> nitrates (nitroglycerin, isosorbide dinitrate), beta blockers, calcium channel blockers.</li>
+<li><b>Antiarrhythmics (Vaughan-Williams):</b> Class I sodium channel blockers (quinidine, lignocaine, flecainide); Class II beta blockers; Class III potassium channel blockers (amiodarone); <b>Class IV calcium channel blockers (verapamil, diltiazem)</b>.</li>
+<li><b>Diuretics:</b> loop (furosemide — loop of Henle; hypokalaemia), thiazides (hydrochlorothiazide — distal convoluted tubule), potassium-sparing (spironolactone — aldosterone antagonist; amiloride), carbonic anhydrase inhibitors (acetazolamide), osmotic (mannitol).</li>
+</ul>
+<div class="callout"><div class="ct">📝 Frequently asked</div><p>The 2026 paper asked: aliskiren inhibits <b>renin</b>; verapamil is a <b>Class IV</b> antiarrhythmic; esmolol is a <b>cardioselective β-blocker</b>; the zinc-binding group in ACE inhibitors.</p></div>
+</details>
+
+<details class="sub">
+<summary id="4-4-cns-drugs-sedatives-hypnotics-anaesthetics-analgesics-op">4.4 CNS drugs — sedatives, hypnotics, anaesthetics, analgesics, opioids, antiepileptics</summary>
+<ul>
+<li><b>Benzodiazepines</b> (diazepam, alprazolam, midazolam, nitrazepam) enhance GABA action at the GABA-A receptor; antidote <b>flumazenil</b>. Z-drugs (zolpidem, zopiclone, eszopiclone) are short-acting hypnotics acting at the benzodiazepine site of the GABA-A receptor.</li>
+<li>Barbiturates (phenobarbitone, thiopentone) — enzyme inducers; no specific antidote.</li>
+<li><b>Local anaesthetics:</b> lignocaine, bupivacaine, procaine — block voltage-gated sodium channels. Esters (procaine) and amides (lignocaine, bupivacaine).</li>
+<li>General anaesthetics: inhalational (nitrous oxide, halothane, isoflurane, sevoflurane), IV (thiopentone, propofol, ketamine).</li>
+<li><b>NSAIDs:</b> aspirin, ibuprofen, diclofenac, paracetamol (antipyretic and analgesic, weak anti-inflammatory), COX-2 selective (celecoxib). Aspirin inhibits cyclo-oxygenase; its gastric toxicity is linked to ion trapping of the acidic drug in gastric mucosal cells and loss of protective prostaglandins.</li>
+<li><b>Opioids:</b> morphine, codeine, pethidine, fentanyl, tramadol; act on µ receptors; antidote <b>naloxone</b>. Adverse effects: respiratory depression, constipation, miosis, dependence.</li>
+<li><b>Antiepileptics:</b> phenytoin, carbamazepine, valproate, phenobarbitone, lamotrigine, levetiracetam. Status epilepticus: IV lorazepam or diazepam.</li>
+<li><b>Parkinson's disease:</b> levodopa + carbidopa, anticholinergics, dopamine agonists.</li>
+<li>Antipsychotics: chlorpromazine, haloperidol, risperidone, olanzapine, clozapine. Antidepressants: TCAs (imipramine, amitriptyline), SSRIs (fluoxetine, sertraline), MAO inhibitors.</li>
+<li>Antitussives: codeine, dextromethorphan. Expectorants: guaifenesin.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="4-5-chemotherapy-antibiotics-antifungals-antivirals-anti-tb-">4.5 Chemotherapy — antibiotics, antifungals, antivirals, anti-TB, anticancer, antiparasitic</summary>
+<div class="tw"><table>
+<tr><th>Class</th><th>Mechanism</th><th>Examples</th></tr>
+<tr><td>Penicillins, cephalosporins, carbapenems</td><td>Inhibit cell-wall synthesis (bind penicillin-binding proteins)</td><td>Amoxicillin, ceftriaxone, imipenem</td></tr>
+<tr><td>Glycopeptides</td><td>Inhibit cell-wall synthesis</td><td>Vancomycin</td></tr>
+<tr><td>Aminoglycosides</td><td>Inhibit protein synthesis (30S); bactericidal</td><td>Gentamicin, amikacin, streptomycin (ototoxic, nephrotoxic)</td></tr>
+<tr><td>Tetracyclines</td><td>Inhibit protein synthesis (30S)</td><td>Doxycycline (avoid in children and pregnancy — teeth staining)</td></tr>
+<tr><td>Macrolides</td><td>Inhibit protein synthesis (50S)</td><td>Erythromycin, azithromycin</td></tr>
+<tr><td>Chloramphenicol</td><td>50S</td><td>Gray baby syndrome, bone marrow suppression</td></tr>
+<tr><td>Fluoroquinolones</td><td>Inhibit DNA gyrase / topoisomerase</td><td>Ciprofloxacin, levofloxacin</td></tr>
+<tr><td>Sulfonamides</td><td>Inhibit folate synthesis</td><td>Sulfamethoxazole + trimethoprim (cotrimoxazole)</td></tr>
+<tr><td>Rifampicin</td><td>Inhibits DNA-dependent RNA polymerase</td><td>Anti-TB; orange-red urine</td></tr>
+</table></div>
+<ul>
+<li><b>Anti-TB:</b> first-line isoniazid, rifampicin, pyrazinamide, ethambutol (optic neuritis), streptomycin. Isoniazid can cause peripheral neuropathy (prevented by pyridoxine). Second-line: kanamycin, cycloserine, ethionamide, PAS.</li>
+<li><b>Antifungals:</b> azoles (fluconazole, ketoconazole — inhibit ergosterol synthesis), amphotericin B (binds ergosterol), griseofulvin, terbinafine, <b>flucytosine</b> (converted to 5-fluorouracil; disrupts RNA and DNA synthesis), echinocandins (caspofungin).</li>
+<li><b>Antivirals:</b> acyclovir (herpes), oseltamivir (influenza), antiretroviral drugs, sofosbuvir (hepatitis C).</li>
+<li><b>Anticancer:</b> alkylating agents (cyclophosphamide), antimetabolites (methotrexate, 5-FU), plant alkaloids (vincristine, paclitaxel), antibiotics (doxorubicin), platinum (cisplatin), <b>imatinib</b> (inhibits <b>BCR-ABL</b> tyrosine kinase; chronic myeloid leukaemia), monoclonal antibodies (rituximab, trastuzumab).</li>
+<li><b>Anthelmintics:</b> albendazole, mebendazole (inhibit tubulin), ivermectin, praziquantel, diethylcarbamazine. Metronidazole is antiprotozoal/anaerobic antibacterial and does <b>not</b> inhibit tubulin.</li>
+<li>Antimalarials: chloroquine, artemisinin derivatives, primaquine, quinine.</li>
+<li><b>Antimicrobial resistance (AMR)</b> is a global threat; WHO promotes rational antibiotic use. Mechanisms: enzyme inactivation (β-lactamase), altered target, efflux pumps, reduced permeability.</li>
+</ul>
+<div class="callout"><div class="ct">📝 Frequently asked</div><p>The 2026 paper asked: imatinib inhibits <b>BCR-ABL</b> kinase; flucytosine disrupts <b>RNA and DNA synthesis</b>; which anthelmintic does not inhibit tubulin — <b>metronidazole</b>; features of rifampicin needed for enzyme binding.</p></div>
+</details>
+
+<details class="sub">
+<summary id="4-6-antidiabetics-hormones-contraceptives-and-uterine-drugs">4.6 Antidiabetics, hormones, contraceptives and uterine drugs</summary>
+<ul>
+<li><b>Insulin:</b> lowers blood glucose; given SC; adverse effect hypoglycaemia. Types: rapid-acting (lispro, aspart), short-acting (regular), intermediate (NPH), long-acting (glargine, detemir).</li>
+<li><b>Oral antidiabetics:</b> sulfonylureas (glibenclamide/glyburide, glimepiride) and meglitinides (repaglinide, nateglinide) are <b>insulin secretagogues</b>; biguanide metformin; thiazolidinediones (pioglitazone); DPP-4 inhibitors (sitagliptin); SGLT2 inhibitors (dapagliflozin); <b>alpha-glucosidase inhibitors (acarbose, miglitol)</b> delay carbohydrate absorption and are not secretagogues.</li>
+<li>Thyroid: levothyroxine (hypothyroidism), carbimazole, propylthiouracil (hyperthyroidism).</li>
+<li>Corticosteroids: glucocorticoids (hydrocortisone, prednisolone, dexamethasone), mineralocorticoid (aldosterone, fludrocortisone).</li>
+<li><b>Contraceptives:</b> combined oral pills (ethinylestradiol + progestogen), progestogen-only pills, emergency contraception (levonorgestrel), injectables (DMPA), implants, IUDs.</li>
+<li><b>Uterine drugs:</b> oxytocics — oxytocin, ergometrine, prostaglandins (misoprostol, carboprost); tocolytics — relax uterus (isoxsuprine, nifedipine, atosiban).</li>
+</ul>
+<div class="callout"><div class="ct">📝 Frequently asked</div><p>The 2026 paper asked which is not an insulin secretagogue — <b>miglitol</b>.</p></div>
+</details>
+
+<details class="sub">
+<summary id="4-7-respiratory-and-git-drugs">4.7 Respiratory and GIT drugs</summary>
+<ul>
+<li><b>Asthma:</b> β2 agonists (salbutamol, terbutaline; long-acting salmeterol, formoterol), inhaled corticosteroids (beclomethasone, budesonide), anticholinergics (ipratropium, tiotropium), methylxanthines (theophylline), leukotriene antagonists (montelukast), mast cell stabilisers (sodium cromoglycate).</li>
+<li>COPD: bronchodilators, inhaled steroids.</li>
+<li><b>Antiulcer:</b> proton pump inhibitors (omeprazole, pantoprazole), H2 blockers (ranitidine, famotidine), antacids, sucralfate, misoprostol. <i>H. pylori</i>: PPI + clarithromycin + amoxicillin.</li>
+<li>Laxatives: bulk (ispaghula), osmotic (lactulose, magnesium salts), stimulant (bisacodyl, senna), stool softeners.</li>
+<li>Diarrhoea: oral rehydration salts, zinc (children), loperamide; antibiotics only when indicated.</li>
+<li>Antiemetics: ondansetron (5-HT3 antagonist), metoclopramide, domperidone, promethazine. Emetics: ipecacuanha (rarely used now).</li>
+<li>Digestants: pepsin, pancreatic enzymes.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="4-8-autacoids-immunostimulants-and-immunosuppressants">4.8 Autacoids, immunostimulants and immunosuppressants</summary>
+<ul>
+<li><b>Autacoids</b> are locally acting substances: histamine, serotonin (5-HT), prostaglandins, leukotrienes, bradykinin, angiotensin.</li>
+<li>Antihistamines: first generation (chlorpheniramine, diphenhydramine — sedating), second generation (cetirizine, loratadine, fexofenadine — less sedating).</li>
+<li>Prostaglandin analogues: misoprostol, dinoprostone, latanoprost (glaucoma).</li>
+<li><b>Immunosuppressants:</b> cyclosporine, tacrolimus, azathioprine, mycophenolate mofetil, corticosteroids, methotrexate, monoclonal antibodies.</li>
+<li><b>Immunostimulants:</b> BCG, levamisole, interferons, vaccines.</li>
+</ul>
+</details>
+</details>
+
+<details class="topic">
+<summary id="5-toxicology-poisons-antidotes-and-toxicity-testing">5. Toxicology — poisons, antidotes and toxicity testing</summary>
+
+<details class="sub">
+<summary id="5-1-classification-of-poisons">5.1 Classification of poisons</summary>
+<ul>
+<li>By origin: animal (snake, scorpion venom), vegetable (alkaloids, glycosides), mineral (arsenic, lead, mercury), synthetic (pesticides, drugs).</li>
+<li>By mode of action: corrosive (acids, alkalis), irritant (arsenic), systemic — affecting nervous system (opioids, barbiturates, organophosphates), heart, lungs, liver or kidney.</li>
+<li>Medicolegal: homicidal, suicidal, accidental, occupational.</li>
+<li>Forensic toxicology deals with detection of poisons in legal cases.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="5-2-general-management-of-poisoning">5.2 General management of poisoning</summary>
+<ul>
+<li>Support airway, breathing, circulation; remove the patient from exposure; remove unabsorbed poison (gastric lavage in selected cases, activated charcoal).</li>
+<li><b>Activated charcoal</b> adsorbs many poisons if given early.</li>
+<li>Enhance elimination: alkaline diuresis (salicylates, phenobarbitone), <b>haemodialysis</b> (for small, water-soluble, poorly protein-bound toxins), <b>haemoperfusion</b> (for toxins tightly bound to protein or highly lipid-soluble), haemofiltration.</li>
+<li>Specific antidotes where available.</li>
+</ul>
+<div class="callout"><div class="ct">📝 Frequently asked</div><p>The 2026 paper asked how toxins bound tightly to protein or highly lipid-soluble are removed — <b>haemoperfusion</b>.</p></div>
+</details>
+
+<details class="sub">
+<summary id="5-3-heavy-metals-and-chelating-agents">5.3 Heavy metals and chelating agents</summary>
+<div class="tw"><table>
+<tr><th>Metal</th><th>Features</th><th>Chelator / antidote</th></tr>
+<tr><td>Lead</td><td>Anaemia, abdominal colic, lead line on gums, wrist drop, basophilic stippling</td><td>Calcium disodium EDTA, dimercaprol (BAL), penicillamine, succimer</td></tr>
+<tr><td>Mercury</td><td>Corrosive, kidney damage, tremors</td><td>Dimercaprol, penicillamine, succimer</td></tr>
+<tr><td>Arsenic</td><td>Garlic odour, rice-water stools, Mees' lines</td><td>Dimercaprol, succimer</td></tr>
+<tr><td>Iron</td><td>GI bleeding, shock</td><td><b>Desferrioxamine</b></td></tr>
+<tr><td>Copper (Wilson's disease)</td><td>Liver and brain damage</td><td><b>Penicillamine</b>, trientine</td></tr>
+</table></div>
+<p><b>Chelating agents</b> form stable complexes with metal ions that are excreted. Examples: dimercaprol (BAL), EDTA, penicillamine, desferrioxamine, deferiprone, succimer.</p>
+</details>
+
+<details class="sub">
+<summary id="5-4-insecticide-and-pesticide-poisoning">5.4 Insecticide and pesticide poisoning</summary>
+<ul>
+<li><b>Organophosphates</b> (malathion, parathion) inhibit acetylcholinesterase irreversibly → cholinergic signs: salivation, lacrimation, urination, defaecation, miosis, bradycardia, bronchospasm (SLUDGE). Antidotes: <b>atropine</b> and <b>pralidoxime (2-PAM)</b>.</li>
+<li><b>Carbamates</b> (carbaryl) inhibit cholinesterase reversibly; atropine is used, pralidoxime is not recommended.</li>
+<li><b>Organochlorines</b> (DDT, endrin) act at the GABA-gated chloride channel (picrotoxin binding site); cause seizures; no specific antidote.</li>
+<li>Pyrethroids: paraesthesia; supportive treatment.</li>
+<li>Aluminium phosphide: severe toxicity; supportive care.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="5-5-antidotes-quick-table">5.5 Antidotes — quick table</summary>
+<div class="tw"><table>
+<tr><th>Poison / drug</th><th>Antidote</th></tr>
+<tr><td>Opioids</td><td>Naloxone</td></tr>
+<tr><td>Benzodiazepines</td><td>Flumazenil</td></tr>
+<tr><td>Paracetamol</td><td>N-acetylcysteine</td></tr>
+<tr><td>Organophosphates</td><td>Atropine + pralidoxime</td></tr>
+<tr><td>Methanol, ethylene glycol</td><td><b>Fomepizole</b> or <b>ethanol</b> (inhibit alcohol dehydrogenase); haemodialysis</td></tr>
+<tr><td>Cyanide</td><td>Hydroxocobalamin, sodium nitrite + sodium thiosulphate</td></tr>
+<tr><td>Heparin</td><td>Protamine sulphate</td></tr>
+<tr><td>Warfarin</td><td>Vitamin K (phytomenadione), fresh frozen plasma</td></tr>
+<tr><td>Iron</td><td>Desferrioxamine</td></tr>
+<tr><td>Digoxin</td><td>Digoxin-specific antibody fragments</td></tr>
+<tr><td>Atropine / anticholinergics</td><td>Physostigmine</td></tr>
+<tr><td>Beta blockers</td><td>Glucagon</td></tr>
+<tr><td>Carbon monoxide</td><td>100% oxygen, hyperbaric oxygen</td></tr>
+<tr><td>Nitrites (methaemoglobinaemia)</td><td>Methylene blue</td></tr>
+<tr><td>Insulin / hypoglycaemia</td><td>Glucose, glucagon</td></tr>
+<tr><td>Snake bite</td><td>Polyvalent anti-snake venom</td></tr>
+</table></div>
+<div class="callout"><div class="ct">📝 Frequently asked</div><p>The 2026 paper asked the antidote of methanol poisoning — <b>ethanol</b> (among the options given).</p></div>
+</details>
+
+<details class="sub">
+<summary id="5-6-cns-drug-poisoning-signs-and-management">5.6 CNS drug poisoning — signs and management</summary>
+<ul>
+<li><b>Opioid poisoning:</b> pinpoint pupils, respiratory depression, coma. Treat with naloxone and support breathing.</li>
+<li><b>Barbiturate poisoning:</b> CNS and respiratory depression, hypotension; supportive care, alkaline diuresis for phenobarbitone, dialysis in severe cases.</li>
+<li><b>Benzodiazepine poisoning:</b> drowsiness, ataxia; flumazenil if needed.</li>
+<li><b>Alcohol:</b> intoxication, hypoglycaemia; supportive care, thiamine.</li>
+<li><b>Tricyclic antidepressant overdose:</b> anticholinergic effects, arrhythmias; sodium bicarbonate.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="5-7-genotoxicity-mutagenicity-carcinogenicity-teratogenicity">5.7 Genotoxicity, mutagenicity, carcinogenicity, teratogenicity</summary>
+<ul>
+<li><b>Mutagenicity:</b> ability to cause permanent changes in genetic material. Tested by the <b>Ames test</b> (bacterial reverse mutation using <i>Salmonella typhimurium</i>).</li>
+<li><b>Genotoxicity:</b> damage to genetic information, including DNA damage that may or may not lead to mutation. Tests: Ames test, chromosomal aberration test, micronucleus test, comet assay.</li>
+<li><b>Carcinogenicity:</b> ability to cause cancer; long-term animal studies.</li>
+<li><b>Teratogenicity:</b> ability to cause birth defects when exposure occurs during pregnancy, especially organogenesis (first trimester). Thalidomide caused phocomelia; its teratogenicity is linked to <b>anti-angiogenic</b> effects and binding to the protein cereblon.</li>
+<li>FDA pregnancy categories: A, B, C, D, X (X = contraindicated).</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="5-8-quick-revision-pharmacology">5.8 Quick revision — pharmacology</summary>
+<div class="callout co-key"><div class="ct">✔ Quick revision</div><ul>
+<li>Heparin = natural anticoagulant; vitamin K needed for factors II, VII, IX, X.</li>
+<li>Verapamil = Class IV antiarrhythmic; aliskiren = renin inhibitor; esmolol = cardioselective β1 blocker.</li>
+<li>ACE inhibitors → dry cough; digoxin toxicity ↑ with hypokalaemia.</li>
+<li>Naloxone → opioids; flumazenil → benzodiazepines; atropine + PAM → organophosphates; N-acetylcysteine → paracetamol.</li>
+<li>Type I hypersensitivity = atopic/immediate; HBsAg = Australia antigen.</li>
+<li>HIV destroys CD4 T cells; reverse transcriptase makes DNA from RNA.</li>
+</ul></div>
+</details>
+</details>
+
+<div class="nav"><a href="./pharmaceutics-gmp-hosp.html">← Pharmaceutics, GMP, QC &amp; Hospital Pharmacy</a><a href="./pharmaceutical-chemistry.html">Pharmaceutical Chemistry, Analysis &amp; Pharmacopoeia →</a></div>
+<footer>औषध निरीक्षक व औषध निर्माण अधिकारी · Drug Inspector &amp; Pharmacist practice<br><span class="disc-en" lang="en">Independent practice material. Not affiliated with or endorsed by MPSC or the Government of Maharashtra. MPSC is named only to identify the exam.</span><br><span class="disc-mr" lang="mr">हे स्वतंत्र सराव साहित्य आहे. MPSC किंवा महाराष्ट्र शासनाशी याचा कोणताही संबंध किंवा मान्यता नाही.</span></footer>
+</main>
+<script id="theme-toggle-script">(function(){
+var root=document.documentElement,b=document.getElementById('themeToggle');
+function apply(t){
+ t=t==='dark'?'dark':'light';
+ root.setAttribute('data-theme',t);root.style.colorScheme=t;
+ var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t);
+ var label=t==='dark'?'Switch to light mode':'Switch to dark mode';
+ b.setAttribute('aria-label',label);b.setAttribute('title',label);
+}
+function saved(){try{return localStorage.getItem('mpsc_hub_theme')==='dark'?'dark':'light'}catch(e){return root.getAttribute('data-theme')||'light'}}
+apply(root.getAttribute('data-theme'));
+b.addEventListener('click',function(){
+ var t=root.getAttribute('data-theme')==='dark'?'light':'dark';
+ apply(t);try{localStorage.setItem('mpsc_hub_theme',t)}catch(e){}
+});
+window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key===null)apply(e.newValue)});
+window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
+})();</script>
+<script>(function(){
+var q=document.getElementById('q'),ds=[].slice.call(document.querySelectorAll('details')),st=document.getElementById('status');
+function norm(s){return (s||'').toLowerCase().replace(/\s+/g,' ').trim()}
+function run(){
+ var t=norm(q.value),n=0;
+ ds.forEach(function(d){d.classList.remove('hidden')});
+ if(!t){ds.forEach(function(d){d.open=d.dataset.was==='1'});if(st)st.textContent='';return}
+ ds.forEach(function(d){
+  var s=d.querySelector(':scope>summary');var hit=norm(s.textContent).indexOf(t)>=0;
+  var inner=[].slice.call(d.querySelectorAll('summary,h3,h4')).some(function(h){return norm(h.textContent).indexOf(t)>=0});
+  if(hit||inner){d.open=true;n++;if(d.classList.contains('sub')&&!hit){/* keep */}}
+  else d.classList.add('hidden');
+ });
+ if(st)st.textContent=n?n+' section(s) match · जुळणारे भाग: '+n:'No heading matches · जुळणारे शीर्षक नाही';
+}
+ds.forEach(function(d){d.dataset.was=d.open?'1':'0'});
+q.addEventListener('input',run);
+document.getElementById('openAll').addEventListener('click',function(){ds.forEach(function(d){d.open=true})});
+document.getElementById('closeAll').addEventListener('click',function(){ds.forEach(function(d){d.open=false})});
+function fromHash(){var h=decodeURIComponent(location.hash.slice(1));if(!h)return;var el=document.getElementById(h);if(!el)return;var p=el;while(p){if(p.tagName==='DETAILS')p.open=true;p=p.parentElement}setTimeout(function(){el.scrollIntoView({block:'start'})},50)}
+window.addEventListener('hashchange',fromHash);fromHash();
+var p=new URLSearchParams(location.search).get('q');if(p){q.value=p;run()}
+})();</script>
+</body>
+</html>

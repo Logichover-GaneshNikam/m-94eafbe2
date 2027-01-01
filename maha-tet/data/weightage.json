@@ -1,0 +1,90 @@
+{
+ "exam": "MAHA TET (Maharashtra Teacher Eligibility Test)",
+ "conductingBody": "Maharashtra State Council of Examination, Pune (MSCE)",
+ "lastVerified": "31 Dec 2026 IST",
+ "heldOut": {
+  "paper": "MAHA TET 2025 (Paper I and Paper II, Maths & Science and Social Studies)",
+  "reason": "Most recent official paper, reserved for a later backtest of topic weightage.",
+  "usedForWeightage": false,
+  "questionsRead": false,
+  "officialArchive": "https://mahatet.in/Notices/QuestionPaper/ShowPreviousQuestionPapers"
+ },
+ "officialPattern": {
+  "questions": 150,
+  "marks": 150,
+  "durationMinutes": 150,
+  "negativeMarking": "Not mentioned in the official syllabus or the GR dated 23 Aug 2013.",
+  "qualifyingMarks": "60%; 55% for SC, ST, VJ/NT, SBC, OBC and persons with disabilities",
+  "paperI": {
+   "Child Development & Pedagogy": 30,
+   "Language I": 30,
+   "Language II": 30,
+   "Mathematics": 30,
+   "Environmental Studies": 30
+  },
+  "paperII_mathsScience": {
+   "Child Development & Pedagogy": 30,
+   "Language I": 30,
+   "Language II": 30,
+   "Mathematics": 30,
+   "Science": 30
+  },
+  "paperII_socialStudies": {
+   "Child Development & Pedagogy": 30,
+   "Language I": 30,
+   "Language II": 30,
+   "Social Studies": 60
+  },
+  "sources": [
+   "https://mahatet.in/Main/DownloadMedia?folderName=ImportantDocuments&fileName=MAHATET_Syllabus.pdf",
+   "https://mahatet.in/Images/ImportantDocuments/Sep%2019,%202024%205-59%20PM.pdf",
+   "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/201308231602141021.pdf"
+  ]
+ },
+ "method": "Section weights are the fixed official section sizes. The official syllabus does not fix topic shares inside a section. Past papers from 2013-2024 were collected for within-section analysis, but OCR of the scanned papers was not completed, so no within-section percentages from past papers are claimed. MAHA TET 2025 was held out and not read.",
+ "papersConsideredForWeightage": [
+  "2013 Paper I",
+  "2013 Paper II MS",
+  "2014 Paper I",
+  "2014 Paper II MS",
+  "2016 Paper I",
+  "2017 Paper I",
+  "2021 Paper I",
+  "2024 Paper I",
+  "2024 Paper II MS",
+  "2024 Paper II SS"
+ ],
+ "withinSectionAnalysisStatus": "not completed",
+ "bankCounts": {
+  "cdp": {
+   "count": 405,
+   "shareOfBankPercent": 15.6
+  },
+  "marathi": {
+   "count": 403,
+   "shareOfBankPercent": 15.5
+  },
+  "english": {
+   "count": 603,
+   "shareOfBankPercent": 23.2
+  },
+  "mathematics": {
+   "count": 362,
+   "shareOfBankPercent": 13.9
+  },
+  "evs": {
+   "count": 241,
+   "shareOfBankPercent": 9.3
+  },
+  "science": {
+   "count": 310,
+   "shareOfBankPercent": 11.9
+  },
+  "social-studies": {
+   "count": 272,
+   "shareOfBankPercent": 10.5
+  }
+ },
+ "bankTotal": 2596,
+ "highProbability": "Questions are tagged hp=true where the area is a core, repeatedly tested part of the official syllabus (for example learning theories, sandhi, grammar, number system, body and health, Constitution)."
+}

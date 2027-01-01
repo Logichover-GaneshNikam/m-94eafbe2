@@ -5,9 +5,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<title>GPAT Notes · High-Yield Subject Notes</title>
+<title>GPAT &amp; NIPER JEE Notes · Full Topic-wise Notes</title>
 <script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
 <style>
+
 :root{--navy:#12355b;--navy2:#1d4e89;--saffron:#f28c28;--bg:#f3f5f9;--card:#fff;--line:#e2e8f0;--txt:#0f172a;--mut:#526077;
 --green:#15803d;--greenbg:#dcfce7;--red:#b91c1c;--redbg:#fee2e2;--blue:#1d4ed8;--bluebg:#dbeafe;--amber:#b45309;--amberbg:#fef3c7;
 --soft:#f8fafc;--r:14px;--sh:0 1px 3px rgba(15,23,42,.08),0 1px 2px rgba(15,23,42,.04)}
@@ -113,277 +114,97 @@ input[type=search]{width:100%;min-height:44px;border:1px solid var(--line);borde
 .pager .btn{flex:1}
 @media (min-width:640px){.grid.two{grid-template-columns:1fr 1fr}}
 @media print{#themeToggle{display:none!important}}
-</style>
 
+
+.toc{list-style:none;padding:0;margin:8px 0}
+.toc li{margin:0 0 8px}
+.toc a.t{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;color:inherit;text-decoration:none;box-shadow:var(--sh)}
+.toc a.t b{display:block;font-size:16px;color:var(--navy)}
+.toc a.t span{display:block;color:var(--mut);font-size:13.5px;margin-top:2px}
+.toc .subs{margin:4px 0 0 6px;padding:0;list-style:none;font-size:14px}
+.toc .subs li{margin:2px 0}
+details.topic{background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin:0 0 12px;box-shadow:var(--sh)}
+details.topic>summary{cursor:pointer;list-style:none;padding:14px 16px;font-weight:700;font-size:17px;min-height:48px;display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--navy)}
+details.topic>summary::-webkit-details-marker{display:none}
+details.topic>summary::after{content:"▾";color:var(--mut)}
+details.topic[open]>summary::after{content:"▴"}
+details.topic>summary small{display:block;font-weight:500;color:var(--mut);font-size:13px}
+details.topic>.body{padding:0 12px 12px}
+details.part{border:1px solid var(--line);border-radius:10px;margin:8px 0;background:var(--soft)}
+details.part>summary{cursor:pointer;padding:10px 12px;font-weight:600;font-size:15.5px;min-height:44px}
+details.part>.pb{padding:0 12px 10px}
+.callout{border-radius:10px;padding:8px 12px;margin:10px 0;font-size:14.5px;border:1px solid var(--line)}
+.callout b.lbl{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.03em;margin-bottom:2px}
+.callout ul{margin:4px 0;padding-left:18px}
+.co-rev{background:var(--greenbg);border-color:var(--green)} .co-rev b.lbl{color:var(--green)}
+.co-trap{background:var(--redbg);border-color:var(--red)} .co-trap b.lbl{color:var(--red)}
+.co-mnem{background:var(--amberbg);border-color:var(--amber)} .co-mnem b.lbl{color:var(--amber)}
+.co-faq{background:var(--bluebg);border-color:var(--blue)} .co-faq b.lbl{color:var(--blue)}
+.formula{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--soft);border:1px dashed var(--line);border-radius:8px;padding:6px 10px;margin:6px 0;font-size:14.5px;overflow-x:auto}
+.practice{display:inline-flex;align-items:center;min-height:44px;background:#1d4e89;color:#fff!important;font-weight:600;border-radius:10px;padding:8px 14px;font-size:14.5px;text-decoration:none;margin:4px 0 8px}
+:root[data-theme="dark"] .practice{background:#2b5aa8}
+.tw{overflow-x:auto}
+mark{background:var(--amberbg);color:inherit;padding:0 2px;border-radius:3px}
+.searchrow{margin:8px 0}
+#searchCount{font-size:13.5px;color:var(--mut);margin:4px 0}
+.crumb{font-size:14px;margin:0 0 8px}
+h4{font-size:15px;margin:10px 0 4px}
+
+</style>
+<link rel="stylesheet" href="../assets/exam-site.css">
+<link rel="icon" href="data:,">
 </head>
-<body>
+<body class="es" data-es-page="notes">
+<!-- es:chrome start -->
+<div class="es-top"><div class="es-bar">
+<a class="es-brand" href="index.html"><span class="es-mark" aria-hidden="true">GP</span><span class="es-brand-text"><span class="es-title">GPAT + NIPER JEE 2027 Prep</span><span class="es-sub" lang="mr">GPAT व NIPER JEE</span></span></a>
+<div class="es-actions"><a class="es-all" href="../all-exams/index.html">All Exams</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark">Dark</span><span class="to-light">Light</span></button></div>
+</div></div>
+<nav class="es-tabs" aria-label="Site sections"><div class="es-tabs-in"><a href="index.html">Home</a><a href="practice.html">Practice</a><a href="model-papers.html">Model Papers</a><a href="pyq.html">Previous Papers</a><a href="notes.html" aria-current="page">Notes</a><a href="planner.html">Planner</a></div></nav>
+<nav class="es-crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">Notes</span></nav>
+<!-- es:chrome end -->
+<div class="sample-strip"><div class="sample-strip-in"><strong>505 sample questions</strong><span>Full bank: 8,030 questions</span></div></div>
 <header class="top"><div class="wrap">
-<div class="toprow"><div class="tt"><h1>High-Yield Notes</h1><div class="sub">GPAT &amp; NIPER JEE · subject-wise revision</div></div>
-<button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark"><span aria-hidden="true">🌙</span> Dark</span><span class="to-light"><span aria-hidden="true">☀️</span> Light</span></button></div>
-<nav class="tabs" aria-label="GPAT pages"><a href="./index.html">Home</a><a href="./notes.html" aria-current="page">Notes</a><a href="./practice.html">Practice MCQs</a><a href="./model-papers.html">Model Papers</a><a href="./past-papers.html">Past Papers</a></nav>
+<div class="toprow"><div class="tt"><h1>GPAT &amp; NIPER JEE Notes</h1><div class="sub">Full topic-wise revision notes</div></div>
+</div>
+<nav class="tabs" aria-label="GPAT pages"><a href="./index.html">Home</a><a href="./notes.html" aria-current="page">Notes</a><a href="./practice.html">Practice MCQs</a><a href="./planner.html">Study Planner</a><a href="./model-papers.html">Model Papers</a><a href="./past-papers.html">Past Papers</a></nav>
 </div></header>
 <main class="wrap">
-<section class="card"><h2>High-Yield Notes</h2><p class="small muted">Tap a subject to open it. Original summary notes for revision; always cross-check with standard textbooks and the official syllabus.</p>
-<div class="btnrow"><button type="button" class="btn" id="expandAll">Expand all</button><button type="button" class="btn" id="collapseAll">Collapse all</button></div></section>
-
-<details class="sub" open><summary><span>1. Pharmaceutics<small>Dosage forms, physical pharmacy, unit operations</small></span></summary><div class="body">
-<h3>Micromeritics and powders</h3>
-<ul>
-<li>Particle size methods: optical microscopy (0.2–100 µm), sieving (about 40 µm and above), sedimentation (Andreasen pipette, Stokes' law), Coulter counter (change in electrical resistance), laser diffraction.</li>
-<li>Derived diameters: projected area diameter, Feret, Martin; surface diameter d<sub>s</sub> = √(Σnd²/Σn); volume diameter d<sub>v</sub>.</li>
-<li>Porosity ε = (bulk volume − true volume)/bulk volume. Carr's index = (tapped density − bulk density)/tapped density × 100; Hausner ratio = tapped/bulk density. Carr's index ≤10% and Hausner ratio ≤1.11 indicate excellent flow; &gt;25% and &gt;1.34 indicate poor flow.</li>
-<li>Angle of repose tan θ = h/r; below about 25° excellent flow, above about 40° poor flow.</li>
-</ul>
-<h3>Rheology</h3>
-<ul>
-<li>Newtonian: shear rate proportional to shear stress (water, glycerin, simple solutions). Non-Newtonian: plastic (Bingham bodies, flocculated suspensions; needs yield value), pseudoplastic (shear-thinning; polymer solutions), dilatant (shear-thickening; deflocculated suspensions with high solids).</li>
-<li>Thixotropy: isothermal, time-dependent fall in viscosity on shearing and slow recovery (a desirable property for suspensions). Rheopexy is the opposite (rare).</li>
-</ul>
-<h3>Surface and interfacial phenomena</h3>
-<ul>
-<li>Surfactant classification by hydrophilic head: anionic (sodium lauryl sulphate), cationic (benzalkonium chloride, cetrimide), non-ionic (polysorbates/Tweens, sorbitan esters/Spans), amphoteric (lecithin).</li>
-<li>HLB scale 0–20 (Griffin): antifoaming 1–3, w/o emulsifiers 3–6, wetting agents 7–9, o/w emulsifiers 8–16, detergents 13–16, solubilisers 15–18.</li>
-<li>Critical micelle concentration (CMC): concentration above which surfactant molecules aggregate into micelles; surface tension stops falling appreciably.</li>
-</ul>
-<h3>Disperse systems</h3>
-<ul>
-<li>Suspensions: flocculated (loose clusters, rapid sedimentation, large sediment volume, easy redispersion) vs deflocculated (slow settling, compact cake, caking). Controlled flocculation uses electrolytes, surfactants or polymers.</li>
-<li>Emulsion instability: creaming (reversible), flocculation, coalescence, cracking/breaking (irreversible), phase inversion. Tests for emulsion type: dilution test, dye test (Sudan III colours oil), conductivity test (o/w conducts), cobalt chloride paper.</li>
-<li>Colloids: lyophilic (solvent-loving, e.g. gelatin), lyophobic (e.g. gold sol), association (micelles). Zeta potential relates to stability; Tyndall effect; Brownian motion.</li>
-</ul>
-<h3>Solutions, solubility and complexes</h3>
-<ul>
-<li>Solubility enhancement: cosolvency, pH adjustment, surfactants/micelles, complexation (cyclodextrins), solid dispersions, particle size reduction, salt formation.</li>
-<li>Colligative properties: lowering of vapour pressure, elevation of boiling point, depression of freezing point, osmotic pressure. 0.9% w/v NaCl is approximately isotonic with blood/tears.</li>
-<li>pH and buffers: Henderson–Hasselbalch, weak acid: pH = pKa + log([A⁻]/[HA]); buffer capacity is maximum when pH = pKa.</li>
-</ul>
-<h3>Tablets and capsules</h3>
-<ul>
-<li>Excipients: diluents (lactose, microcrystalline cellulose, starch, dicalcium phosphate), binders (PVP, starch paste, HPMC), disintegrants (starch, croscarmellose sodium, sodium starch glycolate, crospovidone), lubricants (magnesium stearate), glidants (colloidal silicon dioxide, talc), antiadherents.</li>
-<li>Granulation: wet granulation, dry granulation (slugging/roller compaction), direct compression. Superdisintegrants swell or wick water to break tablets quickly.</li>
-<li>Tablet defects: capping, lamination, chipping, picking, sticking, mottling, weight variation.</li>
-<li>Tablet evaluation: hardness, friability (Roche friabilator, 100 revolutions at 25 rpm; loss ≤1% generally acceptable), disintegration, dissolution, weight variation, content uniformity.</li>
-<li>Coating: sugar, film (HPMC, plasticisers like PEG), enteric (cellulose acetate phthalate, HPMC phthalate, methacrylic acid copolymers such as Eudragit L/S, shellac). Enteric coats resist gastric acid and dissolve at higher intestinal pH.</li>
-<li>Hard gelatin capsules: sizes 000 (largest) to 5 (smallest). Soft gelatin capsules hold liquids/suspensions; shell contains gelatin, plasticiser (glycerin, sorbitol) and water.</li>
-</ul>
-<h3>Semisolids, suppositories, sterile products</h3>
-<ul>
-<li>Ointment bases: hydrocarbon (petrolatum), absorption (wool fat, hydrophilic petrolatum), water-removable (o/w creams), water-soluble (PEGs). Creams are emulsions; gels are semisolid systems with a gelling agent (carbomer, HPMC).</li>
-<li>Suppository bases: cocoa butter (theobroma oil, melts near body temperature, shows polymorphism), glycerinated gelatin, PEGs.</li>
-<li>Sterilisation: moist heat autoclave 121 °C, 15 psi, 15 min; dry heat 160 °C for 2 h (or 170 °C for 1 h); filtration 0.22 µm for heat-sensitive solutions; gaseous ethylene oxide; radiation (gamma). Biological indicators: <i>Geobacillus stearothermophilus</i> (moist heat), <i>Bacillus atrophaeus</i> (dry heat/EO).</li>
-<li>Pyrogens: mainly bacterial endotoxins (lipopolysaccharides); removed by dry heat depyrogenation (e.g. 250 °C for 30 min); detected by rabbit test or LAL (Limulus amoebocyte lysate) test.</li>
-<li>Parenteral routes: IV, IM, SC, intradermal. Water for Injection and preservatives; isotonicity and pH considered.</li>
-</ul>
-<h3>Aerosols, packaging, novel delivery</h3>
-<ul>
-<li>Aerosols: propellants historically CFCs, now HFAs (HFA-134a, HFA-227); metered-dose inhalers, dry powder inhalers, nebulisers.</li>
-<li>Packaging materials: glass types I (borosilicate), II (treated soda-lime), III (soda-lime), NP (general purpose, not for parenterals); plastics; blister packs (PVC, PVDC, aluminium).</li>
-<li>Controlled release: reservoir and matrix systems, osmotic pumps (OROS), ion-exchange resins. Transdermal patches: reservoir, matrix, drug-in-adhesive.</li>
-<li>Liposomes: phospholipid vesicles; niosomes: non-ionic surfactant vesicles; nanoparticles, microspheres.</li>
-</ul>
-</div></details>
-
-<details class="sub"><summary><span>2. Biopharmaceutics and Pharmacokinetics<small>ADME, models, parameters</small></span></summary><div class="body">
-<ul>
-<li>ADME: absorption, distribution, metabolism, excretion. Bioavailability (F) is the fraction of dose reaching systemic circulation unchanged; IV F = 1.</li>
-<li>Absolute bioavailability = (AUC<sub>oral</sub>/Dose<sub>oral</sub>) ÷ (AUC<sub>IV</sub>/Dose<sub>IV</sub>). Relative bioavailability compares with a non-IV reference.</li>
-<li>BCS: Class I high solubility/high permeability; II low solubility/high permeability; III high solubility/low permeability; IV low/low.</li>
-<li>Noyes–Whitney: dissolution rate dC/dt = kA(C<sub>s</sub> − C); increased by larger surface area (smaller particles) and sink conditions.</li>
-<li>First-order kinetics: rate proportional to concentration; constant half-life. Zero-order: constant amount eliminated per unit time (e.g. ethanol, high-dose phenytoin/salicylate show capacity-limited kinetics).</li>
-<li>t½ = 0.693/k; after about 4–5 half-lives ~94–97% of drug is eliminated. Time to steady state depends on half-life, not dosing frequency.</li>
-<li>Clearance CL = Dose × F / AUC; CL = k × Vd. Loading dose = (Vd × C<sub>target</sub>)/F; maintenance dose rate = CL × C<sub>ss</sub> / F.</li>
-<li>One-compartment IV bolus: C = C₀e<sup>−kt</sup>. Volume of distribution Vd = Dose/C₀ (IV).</li>
-<li>Protein binding: only unbound drug is active and filtered; albumin binds acidic drugs, alpha-1 acid glycoprotein binds basic drugs.</li>
-<li>Phase I metabolism: oxidation (CYP450), reduction, hydrolysis. Phase II: conjugation (glucuronidation, sulfation, acetylation, glutathione, methylation). CYP3A4 metabolises a large share of drugs; inducers (rifampicin, carbamazepine), inhibitors (ketoconazole, grapefruit juice, erythromycin).</li>
-<li>Renal excretion = filtration + secretion − reabsorption. Probenecid blocks tubular secretion of penicillins.</li>
-<li>Bioequivalence: 90% confidence interval for test/reference ratio of AUC and Cmax within 80–125%.</li>
-</ul>
-</div></details>
-
-<details class="sub"><summary><span>3. Pharmaceutical Chemistry<small>Inorganic, organic, medicinal chemistry, SAR</small></span></summary><div class="body">
-<h3>Inorganic pharmaceutical chemistry</h3>
-<ul>
-<li>Limit tests (IP): chloride (silver nitrate, opalescence), sulphate (barium chloride), iron (thioglycollic acid, purple), heavy metals (hydrogen sulphide/thioacetamide), arsenic (Gutzeit test, mercuric chloride paper stain), lead.</li>
-<li>Gastrointestinal agents: antacids (aluminium hydroxide, magnesium hydroxide, calcium carbonate, sodium bicarbonate), cathartics (magnesium sulphate). Haematinics: ferrous sulphate, ferrous fumarate. Dental products: sodium fluoride, stannous fluoride.</li>
-<li>Radiopharmaceuticals: technetium-99m (most used diagnostic), iodine-131, cobalt-60. Units: becquerel (SI), curie.</li>
-<li>Major intra/extracellular ions: sodium (major extracellular cation), potassium (major intracellular cation); calcium for bones, clotting, signalling.</li>
-</ul>
-<h3>Organic and medicinal chemistry basics</h3>
-<ul>
-<li>Isomerism: structural, geometric (cis/trans, E/Z), optical (enantiomers, diastereomers). Chirality matters: e.g. S-ibuprofen is the more active enantiomer; levodopa is the L-isomer used.</li>
-<li>Drug–receptor forces: covalent (rare, irreversible), ionic, ion–dipole, hydrogen bonds, van der Waals, hydrophobic interactions.</li>
-<li>Bioisosterism: replacement with groups of similar properties (e.g. –OH/–NH₂, halogens). Prodrugs: inactive/less active forms converted in body (enalapril → enalaprilat, levodopa → dopamine, sulfasalazine).</li>
-<li>QSAR: Hansch analysis relates activity to lipophilicity (log P, π), electronic (Hammett σ) and steric (Taft E<sub>s</sub>) parameters; Lipinski's rule of five for oral drug-likeness (MW ≤500, log P ≤5, H-bond donors ≤5, acceptors ≤10).</li>
-</ul>
-<h3>Drug classes and key points</h3>
-<ul>
-<li>Local anaesthetics: esters (procaine, benzocaine, cocaine) hydrolysed by plasma esterases; amides (lidocaine, bupivacaine) metabolised in liver, longer acting. Structure: lipophilic aromatic ring – linker – hydrophilic amine.</li>
-<li>General anaesthetics: inhalational (halothane, isoflurane, sevoflurane, nitrous oxide), IV (thiopental, propofol, ketamine – dissociative).</li>
-<li>Sedative-hypnotics: barbiturates (phenobarbital), benzodiazepines (diazepam – 1,4-benzodiazepine with 7-chloro and 5-phenyl), Z-drugs (zolpidem).</li>
-<li>Antipsychotics: phenothiazines (chlorpromazine), butyrophenones (haloperidol), atypicals (clozapine, risperidone, olanzapine).</li>
-<li>NSAIDs: salicylates (aspirin – irreversible COX acetylation), propionic acids (ibuprofen, naproxen), acetic acids (diclofenac, indomethacin), oxicams (piroxicam), selective COX-2 (celecoxib). Paracetamol is analgesic/antipyretic with weak anti-inflammatory action.</li>
-<li>Opioids: morphine (phenanthrene), codeine (3-methyl morphine), pethidine, fentanyl, methadone; antagonists naloxone, naltrexone; partial agonist-antagonist pentazocine, buprenorphine.</li>
-<li>Cholinergics: acetylcholine, pilocarpine, neostigmine, physostigmine; anticholinergics: atropine, scopolamine, ipratropium. Adrenergics: adrenaline, salbutamol; beta blockers: propranolol (non-selective), atenolol/metoprolol (β1-selective).</li>
-<li>Antibiotics: beta-lactams (penicillins – 6-APA; cephalosporins – 7-ACA; carbapenems; monobactams), aminoglycosides (streptomycin, gentamicin), tetracyclines, macrolides (erythromycin), chloramphenicol, fluoroquinolones (ciprofloxacin), sulphonamides (PABA analogues).</li>
-<li>Antitubercular: isoniazid, rifampicin, pyrazinamide, ethambutol, streptomycin. Antileprotics: dapsone, clofazimine. Antifungals: azoles, amphotericin B, griseofulvin.</li>
-<li>Anticancer: alkylating agents (cyclophosphamide, chlorambucil), antimetabolites (methotrexate, 5-fluorouracil, 6-mercaptopurine), antibiotics (doxorubicin), plant alkaloids (vincristine, paclitaxel), platinum compounds (cisplatin).</li>
-<li>Steroids: cyclopentanoperhydrophenanthrene nucleus; glucocorticoids, mineralocorticoids, sex hormones.</li>
-<li>Diuretics: thiazides (hydrochlorothiazide), loop (furosemide), potassium-sparing (spironolactone – aldosterone antagonist; amiloride), carbonic anhydrase inhibitors (acetazolamide), osmotic (mannitol).</li>
-<li>Antihypertensives/CVS: ACE inhibitors (captopril, enalapril), ARBs (losartan), calcium channel blockers (nifedipine – dihydropyridine; verapamil; diltiazem), cardiac glycosides (digoxin), nitrates (nitroglycerin), statins (atorvastatin – HMG-CoA reductase inhibitors).</li>
-<li>Antidiabetics: insulin, sulfonylureas (glibenclamide, glimepiride), biguanides (metformin), thiazolidinediones (pioglitazone), DPP-4 inhibitors (sitagliptin), SGLT2 inhibitors.</li>
-<li>Antihistamines: H1 (diphenhydramine, chlorpheniramine, cetirizine, loratadine); H2 blockers (cimetidine, ranitidine, famotidine) reduce gastric acid. PPIs: omeprazole, pantoprazole (irreversible H⁺/K⁺-ATPase inhibition).</li>
-</ul>
-</div></details>
-
-<details class="sub"><summary><span>4. Pharmacology<small>General, ANS, CNS, CVS, endocrine, chemotherapy</small></span></summary><div class="body">
-<h3>General pharmacology</h3>
-<ul>
-<li>Pharmacodynamics: what the drug does to the body; pharmacokinetics: what the body does to the drug.</li>
-<li>Agonist: affinity + intrinsic activity; antagonist: affinity, no intrinsic activity. Partial agonist has submaximal intrinsic activity. Competitive antagonist shifts dose–response curve right (surmountable); non-competitive lowers maximum.</li>
-<li>Therapeutic index = LD₅₀/ED₅₀ (animal); in humans often TD₅₀/ED₅₀. Higher TI = safer.</li>
-<li>Receptor types: ligand-gated ion channels (nicotinic, GABA-A; milliseconds), G-protein coupled (muscarinic, adrenergic; seconds), enzyme-linked/kinase (insulin; minutes), nuclear/intracellular (steroids, thyroid; hours).</li>
-<li>G proteins: Gs ↑ adenylyl cyclase (β receptors), Gi ↓ adenylyl cyclase (M2, α2, opioid), Gq ↑ phospholipase C → IP₃/DAG (α1, M1, M3).</li>
-</ul>
-<h3>Autonomic nervous system</h3>
-<ul>
-<li>Muscarinic receptors: M1 (gastric, CNS), M2 (heart, decreases rate), M3 (smooth muscle, glands). Atropine: mydriasis, tachycardia, dry mouth, urinary retention; antidote for organophosphate poisoning (with pralidoxime, a cholinesterase reactivator).</li>
-<li>Adrenergic: α1 vasoconstriction; α2 presynaptic inhibition of noradrenaline release (clonidine); β1 heart (↑ rate/force) and renin release; β2 bronchodilation, vasodilation, uterine relaxation; β3 lipolysis.</li>
-<li>Adrenaline is the drug of choice for anaphylactic shock. Phenylephrine is selective α1; dobutamine mainly β1; salbutamol β2.</li>
-</ul>
-<h3>Autacoids and inflammation</h3>
-<ul>
-<li>Histamine: H1 allergy/bronchoconstriction; H2 gastric acid secretion. First-generation H1 antihistamines are sedating (cross BBB).</li>
-<li>Prostaglandins from arachidonic acid via COX; leukotrienes via lipoxygenase. Aspirin irreversibly inhibits COX; low-dose aspirin inhibits platelet TXA₂.</li>
-</ul>
-<h3>Central nervous system</h3>
-<ul>
-<li>Benzodiazepines potentiate GABA at GABA-A receptors (increase frequency of chloride channel opening); barbiturates increase duration of opening. Flumazenil is the benzodiazepine antagonist.</li>
-<li>Antiepileptics: phenytoin, carbamazepine, valproate, ethosuximide (absence seizures), phenobarbital, newer agents (levetiracetam, lamotrigine). Phenytoin shows zero-order kinetics at high levels.</li>
-<li>Antipsychotics block D2 receptors; extrapyramidal effects (parkinsonism, dystonia, akathisia, tardive dyskinesia). Clozapine: agranulocytosis risk.</li>
-<li>Antidepressants: TCAs (imipramine, amitriptyline), SSRIs (fluoxetine, sertraline), MAO inhibitors (phenelzine), SNRIs. Lithium for bipolar disorder (narrow therapeutic index).</li>
-<li>Parkinson's: levodopa + carbidopa (peripheral dopa decarboxylase inhibitor), dopamine agonists, anticholinergics, MAO-B inhibitors (selegiline), COMT inhibitors.</li>
-<li>Opioid receptors: mu, kappa, delta. Morphine: analgesia, respiratory depression, miosis, constipation, dependence. Naloxone: opioid antagonist.</li>
-</ul>
-<h3>Cardiovascular, renal, blood</h3>
-<ul>
-<li>Heart failure: ACE inhibitors, beta blockers, diuretics, digoxin (inhibits Na⁺/K⁺-ATPase; narrow TI; toxicity enhanced by hypokalaemia).</li>
-<li>Angina: nitrates, beta blockers, calcium channel blockers. Nitrates release NO → cGMP → vasodilation; contraindicated with PDE-5 inhibitors (sildenafil).</li>
-<li>Anticoagulants: heparin (potentiates antithrombin III; antidote protamine sulphate), warfarin (vitamin K epoxide reductase inhibitor; antidote vitamin K), DOACs. Antiplatelets: aspirin, clopidogrel. Fibrinolytics: streptokinase, alteplase.</li>
-<li>Loop diuretics act on Na-K-2Cl cotransporter in thick ascending limb; thiazides on Na-Cl cotransporter in distal convoluted tubule.</li>
-</ul>
-<h3>Endocrine and chemotherapy</h3>
-<ul>
-<li>Insulin types: rapid (lispro, aspart), short (regular), intermediate (NPH), long (glargine, detemir). Hypoglycaemia is the main adverse effect.</li>
-<li>Thyroid: levothyroxine; antithyroid carbimazole, methimazole, propylthiouracil (inhibit thyroid peroxidase).</li>
-<li>Corticosteroids: anti-inflammatory, immunosuppressive; long-term use: Cushingoid features, osteoporosis, hyperglycaemia, adrenal suppression.</li>
-<li>Antibacterial mechanisms: cell wall (beta-lactams, vancomycin), protein synthesis 30S (aminoglycosides, tetracyclines), 50S (macrolides, chloramphenicol, clindamycin), folate synthesis (sulphonamides, trimethoprim), DNA gyrase (fluoroquinolones), membrane (polymyxins), RNA polymerase (rifampicin).</li>
-<li>Beta-lactamase inhibitors: clavulanic acid, sulbactam, tazobactam. Amoxicillin + clavulanic acid.</li>
-<li>Antimalarials: chloroquine, artemisinin derivatives, primaquine (hypnozoites; G6PD haemolysis risk). Antiamoebic: metronidazole.</li>
-<li>Antivirals: acyclovir (herpes), zidovudine and others (HIV), oseltamivir (influenza). Antiretroviral classes: NRTIs, NNRTIs, protease inhibitors, integrase inhibitors.</li>
-<li>Anticancer adverse effects: myelosuppression (most), doxorubicin (cardiotoxicity), bleomycin (pulmonary fibrosis), cisplatin (nephrotoxicity, ototoxicity), vincristine (peripheral neuropathy), cyclophosphamide (haemorrhagic cystitis; prevented by mesna).</li>
-</ul>
-</div></details>
-
-<details class="sub"><summary><span>5. Pharmacognosy<small>Crude drugs, phytochemistry, evaluation</small></span></summary><div class="body">
-<ul>
-<li>Classification of crude drugs: alphabetical, morphological, taxonomical, chemical, pharmacological.</li>
-<li>Alkaloids: nitrogenous, basic, often bitter; tests: Mayer's (potassium mercuric iodide, cream precipitate), Dragendorff's (potassium bismuth iodide, orange/red), Wagner's (iodine in KI, reddish-brown), Hager's (picric acid, yellow).</li>
-<li>Alkaloid sources: tropane (atropine, hyoscine – <i>Atropa belladonna</i>, <i>Datura</i>, <i>Hyoscyamus</i>), indole (reserpine – <i>Rauwolfia serpentina</i>; vincristine/vinblastine – <i>Catharanthus roseus</i>; strychnine – <i>Strychnos nux-vomica</i>; ergot – <i>Claviceps purpurea</i>), quinoline (quinine – cinchona), isoquinoline (morphine, codeine, papaverine – opium poppy <i>Papaver somniferum</i>; emetine – ipecac), pyridine-piperidine (nicotine, lobeline), purine (caffeine – tea, coffee), imidazole (pilocarpine – <i>Pilocarpus</i>), steroidal (solasodine), proto/pseudo alkaloids.</li>
-<li>Glycosides: sugar (glycone) + non-sugar (aglycone). Cardiac glycosides: digitoxin/digoxin (<i>Digitalis</i>), ouabain (strophanthus); tests: Keller–Kiliani (digitoxose, deoxysugar), Legal's (cardenolide lactone), Baljet. Anthraquinone glycosides: senna, cascara, aloe, rhubarb (Bornträger's test). Saponin glycosides: liquorice (glycyrrhizin), dioscorea; foam test, haemolysis. Cyanogenetic: bitter almond (amygdalin). Isothiocyanate: black mustard (sinigrin). Flavonoid: rutin, hesperidin (Shinoda test). Bitter glycosides: gentian.</li>
-<li>Tannins: hydrolysable and condensed; astringent; ferric chloride test (blue-black/green), gelatin precipitation.</li>
-<li>Volatile oils/terpenoids: mentha, clove (eugenol), cinnamon, fennel, eucalyptus, lemon grass. Resins: benzoin, asafoetida, colophony.</li>
-<li>Lipids: castor oil (ricinoleic acid), olive oil, chaulmoogra oil; constants: acid value, saponification value, iodine value (unsaturation), ester value.</li>
-<li>Fibres: cotton, jute, hemp, flax; surgical dressings.</li>
-<li>Evaluation of crude drugs: organoleptic, microscopic, physical, chemical, biological. Ash values (total, acid-insoluble, water-soluble) detect inorganic contamination; extractive values; moisture content; foreign organic matter.</li>
-<li>Adulteration: substitution with inferior/exhausted drug, addition of worthless material, spoilage.</li>
-<li>Marine, plant tissue culture, and herbal formulations; WHO guidelines on quality of herbal medicines. Ayurvedic systems and Schedule T GMP for ASU drugs.</li>
-<li>Important sources: senna (<i>Cassia angustifolia</i>), aloe (<i>Aloe barbadensis</i>), liquorice (<i>Glycyrrhiza glabra</i>), ginger (<i>Zingiber officinale</i>), turmeric (<i>Curcuma longa</i>), tulsi (<i>Ocimum sanctum</i>), ashwagandha (<i>Withania somnifera</i>), guggul (<i>Commiphora mukul</i>), psoralea, gymnema, shatavari, brahmi.</li>
-</ul>
-</div></details>
-
-<details class="sub"><summary><span>6. Pharmaceutical Analysis<small>Titrimetry, spectroscopy, chromatography</small></span></summary><div class="body">
-<ul>
-<li>Titrimetric methods: acid–base (neutralisation), redox (permanganometry, iodometry/iodimetry, cerimetry), precipitation (Mohr, Volhard, Fajans), complexometric (EDTA), non-aqueous (perchloric acid in glacial acetic acid for weak bases).</li>
-<li>Primary standards: potassium hydrogen phthalate (base standardisation), sodium carbonate, oxalic acid, potassium dichromate. Indicators: phenolphthalein (8.3–10), methyl orange (3.1–4.4), starch (iodine), Eriochrome black T (EDTA).</li>
-<li>Errors: determinate (systematic) and indeterminate (random). Accuracy vs precision. Calibration, blank determination.</li>
-<li>Beer–Lambert law: A = εcl = log(I₀/I); absorbance proportional to concentration and path length.</li>
-<li>UV-visible: 200–400 nm UV, 400–800 nm visible; chromophores and auxochromes; shifts: bathochromic (red), hypsochromic (blue), hyperchromic, hypochromic. Sources: deuterium/hydrogen lamp (UV), tungsten lamp (visible).</li>
-<li>IR: 4000–400 cm⁻¹; functional group region and fingerprint region (below ~1500 cm⁻¹). Sample preparation: KBr pellet, Nujol mull.</li>
-<li>Fluorimetry: emission at longer wavelength than excitation (Stokes shift); more sensitive than UV.</li>
-<li>NMR: chemical shift in ppm (TMS reference); spin-spin coupling; proton environments. Mass spectrometry: molecular ion, fragmentation; m/z.</li>
-<li>Chromatography: TLC (Rf = distance travelled by solute / distance travelled by solvent front), paper, column, HPLC (normal phase: polar stationary; reverse phase: non-polar stationary like C18 with polar mobile phase), GC (volatile, thermally stable analytes; FID, TCD, ECD detectors), ion-exchange, size exclusion, affinity, HPTLC.</li>
-<li>HPLC terms: retention time, resolution, theoretical plates, tailing factor, capacity factor. Detectors: UV, PDA, fluorescence, RI, MS.</li>
-<li>Electrophoresis, polarography, potentiometry, conductometry, flame photometry (Na, K), atomic absorption spectroscopy.</li>
-<li>Thermal analysis: DSC, TGA, DTA – polymorphism, purity, moisture.</li>
-<li>Validation parameters (ICH Q2): accuracy, precision (repeatability, intermediate precision), specificity, LOD, LOQ, linearity, range, robustness.</li>
-</ul>
-</div></details>
-
-<details class="sub"><summary><span>7. Biochemistry and Microbiology<small>Biomolecules, metabolism, microbes, immunology</small></span></summary><div class="body">
-<h3>Biochemistry</h3>
-<ul>
-<li>Carbohydrates: monosaccharides (glucose, fructose, galactose), disaccharides (sucrose = glucose + fructose; lactose = glucose + galactose; maltose = glucose + glucose), polysaccharides (starch, glycogen, cellulose). Reducing sugars: all except sucrose.</li>
-<li>Proteins: 20 standard amino acids; essential amino acids must come from diet. Primary to quaternary structure. Denaturation.</li>
-<li>Enzymes: lower activation energy; Michaelis–Menten kinetics; Km is substrate concentration at half Vmax (lower Km = higher affinity). Competitive inhibition increases apparent Km; non-competitive lowers Vmax.</li>
-<li>Lipids: fatty acids, triglycerides, phospholipids, cholesterol. Saturated vs unsaturated.</li>
-<li>Vitamins: fat-soluble A, D, E, K; water-soluble B complex and C. Deficiencies: A (night blindness), D (rickets/osteomalacia), C (scurvy), B1 (beriberi), B3 (pellagra), B12 (pernicious anaemia), K (bleeding).</li>
-<li>Metabolism: glycolysis (glucose → 2 pyruvate, net 2 ATP), TCA cycle, oxidative phosphorylation; gluconeogenesis; glycogenesis/glycogenolysis; beta-oxidation of fatty acids; urea cycle (liver) for ammonia disposal.</li>
-<li>Nucleic acids: DNA (A-T, G-C), RNA (A-U, G-C). Replication, transcription, translation. ATP is the energy currency.</li>
-<li>Clinical biochemistry: blood glucose, liver function tests (ALT, AST, bilirubin, ALP), kidney function (creatinine, urea), lipid profile, electrolytes.</li>
-</ul>
-<h3>Microbiology and immunology</h3>
-<ul>
-<li>Bacteria shapes: cocci, bacilli, spirilla, vibrio. Gram staining: Gram-positive retain crystal violet (purple), Gram-negative take safranin (pink). Acid-fast stain (Ziehl–Neelsen) for mycobacteria.</li>
-<li>Sterilisation vs disinfection vs antisepsis. Culture media: nutrient agar, selective/differential media (MacConkey for Gram-negative; mannitol salt agar for staphylococci).</li>
-<li>Microbial assays of antibiotics; sterility testing (fluid thioglycollate medium for bacteria, soyabean casein digest medium for fungi/aerobes); pyrogen tests.</li>
-<li>Antibiotics sources: penicillin (<i>Penicillium</i>), streptomycin (<i>Streptomyces griseus</i>). Fermentation products.</li>
-<li>Immunity: innate and adaptive; humoral (B cells, antibodies) and cell-mediated (T cells). Antibodies: IgG (most abundant, crosses placenta), IgM (first response), IgA (secretions), IgE (allergy), IgD.</li>
-<li>Hypersensitivity: type I immediate (IgE, anaphylaxis), II cytotoxic, III immune complex, IV delayed (T cell).</li>
-<li>Vaccines: live attenuated (BCG, OPV, MMR), inactivated (IPV), toxoids (tetanus, diphtheria), subunit/recombinant (hepatitis B).</li>
-</ul>
-</div></details>
-
-<details class="sub"><summary><span>8. Pharmaceutical Jurisprudence and Quality<small>Acts, schedules, ethics, GMP</small></span></summary><div class="body">
-<ul>
-<li>Drugs and Cosmetics Act, 1940 and Rules, 1945 regulate import, manufacture, distribution and sale of drugs and cosmetics in India. Pharmacy Act, 1948 regulates the profession of pharmacy (PCI, State Pharmacy Councils, registration).</li>
-<li>Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954; Narcotic Drugs and Psychotropic Substances Act, 1985; Drugs (Prices Control) Order; Medicinal and Toilet Preparations (Excise Duties) Act, 1955.</li>
-<li>Schedules to D&amp;C Rules: Schedule C and C1 (biological and special products), Schedule G (caution "to be taken under medical supervision"), Schedule H (prescription drugs; sold by retail only on prescription of an RMP), Schedule H1 (certain antibiotics and habit-forming drugs, separate register), Schedule M (GMP requirements for premises, plant and equipment), Schedule N (minimum equipment for pharmacy), Schedule P (life period/shelf life of drugs), Schedule T (GMP for Ayurvedic, Siddha, Unani), Schedule X (narcotic and psychotropic drugs, special licence and records), Schedule Y (requirements and guidelines for clinical trials and import/manufacture of new drugs; largely superseded by the New Drugs and Clinical Trials Rules, 2019).</li>
-<li>Drug inspectors, licensing authorities; manufacture licences, sale licences (retail and wholesale), registered pharmacist required for retail sale.</li>
-<li>Pharmacopoeias: Indian Pharmacopoeia (IP), British Pharmacopoeia (BP), United States Pharmacopeia (USP), European Pharmacopoeia (Ph. Eur.). IP is published by the Indian Pharmacopoeia Commission.</li>
-<li>Pharmacy ethics: Pharmacist Oath and Code of Pharmaceutical Ethics (PCI).</li>
-<li>Quality concepts: GMP, GLP, GDP; validation (IQ, OQ, PQ), calibration, SOPs, batch records; ICH stability guidelines (Q1A).</li>
-<li>Patents: product and process patents; TRIPS; Indian Patents Act, 1970 (product patents for pharmaceuticals reintroduced from 2005).</li>
-</ul>
-</div></details>
-
-<details class="sub"><summary><span>9. Biotechnology, Industrial Pharmacy and Clinical Basics<small>Other B.Pharm subjects</small></span></summary><div class="body">
-<ul>
-<li>Recombinant DNA technology: restriction enzymes (cut), DNA ligase (join), vectors (plasmids), host (<i>E. coli</i>). Recombinant human insulin, hepatitis B vaccine, erythropoietin, interferons.</li>
-<li>Monoclonal antibodies produced by hybridoma technology (Kohler and Milstein); PCR amplifies DNA.</li>
-<li>Enzyme immobilisation, biosimilars, gene therapy basics.</li>
-<li>Industrial pharmacy: scale-up, pilot plant, technology transfer; tablet compression machines; coating pans/fluid bed coaters; capsule filling.</li>
-<li>Clinical pharmacy: adverse drug reactions (pharmacovigilance; PvPI in India), therapeutic drug monitoring (digoxin, lithium, phenytoin, aminoglycosides), drug interactions, rational drug use, essential medicines (NLEM).</li>
-<li>Hospital pharmacy: hospital formulary, drug distribution systems, pharmacy and therapeutics committee.</li>
-<li>Pathophysiology basics: hypertension, diabetes mellitus (type 1 insulin-dependent, type 2), asthma, peptic ulcer (<i>H. pylori</i>), tuberculosis, anaemia types.</li>
-</ul>
-</div></details>
-
-<details class="sub"><summary><span>10. NIPER JEE add-on: General Aptitude<small>Section A skills: English, reasoning, quantitative aptitude, GK</small></span></summary><div class="body">
-<p>As per the NIPER JEE 2026 Master's brochure, Section A has 80 questions from General English, Aptitude, Reasoning, General Knowledge, etc. Practise these skills alongside pharmacy:</p>
-<ul>
-<li>Quantitative: percentages, ratios, averages, profit and loss, time–speed–distance, time and work, permutations and combinations, probability, data interpretation.</li>
-<li>Reasoning: series, analogies, coding–decoding, blood relations, syllogisms, seating arrangements, directions, clocks and calendars.</li>
-<li>English: synonyms/antonyms, sentence correction, reading comprehension, para jumbles, idioms.</li>
-<li>General knowledge: current affairs (science, awards, sports, government schemes), basic science facts, important days.</li>
-</ul>
-<p class="muted small">Version 1 of this site focuses on pharmacy subjects; a dedicated aptitude practice set can be added later.</p>
-</div></details>
-
+<section class="card"><h2>GPAT &amp; NIPER JEE Notes</h2>
+<p class="small muted">Full topic-wise notes for every B.Pharm subject area in the GPAT syllabus, plus a NIPER JEE aptitude section. Tap a topic to open its notes. Each topic loads as its own page so it stays fast on a phone.</p>
+<div class="searchrow"><input type="search" id="noteSearch" placeholder="Search topics (e.g. alkaloids, diuretics, Schedule X)" aria-label="Search notes"></div>
+<div id="searchCount" aria-live="polite"></div>
+<ol class="toc"><li><a class="t" href="notes/pharmaceutical-chemistry-analysis.html"><b>Pharmaceutical Chemistry &amp; Analysis</b><span>Organic chemistry &amp; mechanisms, medicinal chemistry &amp; SAR, analysis &amp; spectroscopy, inorganic &amp; physical chemistry</span></a><ul class="subs"><li><a href="notes/pharmaceutical-chemistry-analysis.html#1-1-classification-nomenclature-and-isomerism">1.1 Classification, nomenclature and isomerism</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#1-2-electronic-effects-and-reactive-intermediates">1.2 Electronic effects and reactive intermediates</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#1-3-alkanes-alkenes-alkynes-and-dienes">1.3 Alkanes, alkenes, alkynes and dienes</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#1-4-alkyl-halides-nucleophilic-substitution">1.4 Alkyl halides: nucleophilic substitution</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#1-5-alcohols">1.5 Alcohols</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#1-6-aldehydes-and-ketones">1.6 Aldehydes and ketones</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#1-7-carboxylic-acids-and-aliphatic-amines">1.7 Carboxylic acids and aliphatic amines</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#1-8-aromatic-chemistry-benzene-and-derivatives">1.8 Aromatic chemistry: benzene and derivatives</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#1-9-phenols-aromatic-amines-and-aromatic-acids">1.9 Phenols, aromatic amines and aromatic acids</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#1-10-fats-and-oils-analytical-constants">1.10 Fats and oils: analytical constants</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#1-11-polynuclear-hydrocarbons-and-cycloalkanes">1.11 Polynuclear hydrocarbons and cycloalkanes</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#1-12-stereochemistry">1.12 Stereochemistry</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#1-13-heterocyclic-compounds">1.13 Heterocyclic compounds</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#1-14-named-reactions-of-synthetic-importance">1.14 Named reactions of synthetic importance</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#2-1-physicochemical-properties-bioisosterism-and-drug-metabo">2.1 Physicochemical properties, bioisosterism and drug metabolism</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#2-2-adrenergic-drugs">2.2 Adrenergic drugs</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#2-3-cholinergic-drugs-and-anticholinergics">2.3 Cholinergic drugs and anticholinergics</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#2-4-sedative-hypnotics-antipsychotics-and-anticonvulsants-me">2.4 Sedative-hypnotics, antipsychotics and anticonvulsants (medicinal chemistry)</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#2-5-general-anaesthetics-opioid-analgesics-and-nsaids-medici">2.5 General anaesthetics, opioid analgesics and NSAIDs (medicinal chemistry)</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#2-6-antihistamines-antiulcer-drugs-and-anticancer-drugs">2.6 Antihistamines, antiulcer drugs and anticancer drugs</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#2-7-cardiovascular-drugs-medicinal-chemistry">2.7 Cardiovascular drugs (medicinal chemistry)</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#2-8-steroids-sex-hormones-thyroid-and-antidiabetic-drugs-med">2.8 Steroids, sex hormones, thyroid and antidiabetic drugs (medicinal chemistry)</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#2-9-local-anaesthetics-medicinal-chemistry">2.9 Local anaesthetics (medicinal chemistry)</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#2-10-antibiotics-medicinal-chemistry">2.10 Antibiotics (medicinal chemistry)</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#2-11-antimalarials-antitubercular-antiviral-antifungal-and-o">2.11 Antimalarials, antitubercular, antiviral, antifungal and other anti-infectives</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#2-12-prodrugs-qsar-drug-design-and-combinatorial-chemistry">2.12 Prodrugs, QSAR, drug design and combinatorial chemistry</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#3-1-basics-concentration-standards-errors-and-impurities">3.1 Basics: concentration, standards, errors and impurities</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#3-2-limit-tests">3.2 Limit tests</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#3-3-acid-base-and-non-aqueous-titrations">3.3 Acid–base and non-aqueous titrations</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#3-4-precipitation-complexometric-gravimetric-and-diazotisati">3.4 Precipitation, complexometric, gravimetric and diazotisation titrations</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#3-5-redox-titrations">3.5 Redox titrations</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#3-6-electrochemical-methods">3.6 Electrochemical methods</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#3-7-uv-visible-spectroscopy">3.7 UV–visible spectroscopy</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#3-8-fluorimetry-ir-flame-photometry-aas-nepheloturbidimetry">3.8 Fluorimetry, IR, flame photometry, AAS, nepheloturbidimetry</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#3-9-nmr-and-mass-spectrometry">3.9 NMR and mass spectrometry</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#3-10-chromatography-and-electrophoresis">3.10 Chromatography and electrophoresis</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#4-1-pharmacopoeias-and-impurities">4.1 Pharmacopoeias and impurities</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#4-2-acids-bases-buffers-electrolytes-and-dental-products">4.2 Acids, bases, buffers, electrolytes and dental products</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#4-3-gastrointestinal-agents-and-inorganic-antimicrobials">4.3 Gastrointestinal agents and inorganic antimicrobials</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#4-4-miscellaneous-inorganic-compounds">4.4 Miscellaneous inorganic compounds</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#4-5-radiopharmaceuticals">4.5 Radiopharmaceuticals</a></li><li><a href="notes/pharmaceutical-chemistry-analysis.html#4-6-physical-chemistry-states-of-matter-thermodynamics-kinet">4.6 Physical chemistry: states of matter, thermodynamics, kinetics and conductance</a></li></ul><a class="small" href="practice.html?topic=pharmaceutical-chemistry-analysis">Practise 143 sample questions →</a></li><li><a class="t" href="notes/pharmaceutics-biopharmaceutics.html"><b>Pharmaceutics &amp; Biopharmaceutics</b><span>Physical pharmacy &amp; micromeritics, dosage forms, biopharmaceutics, pharmacokinetics &amp; NDDS, engineering &amp; dispensing</span></a><ul class="subs"><li><a href="notes/pharmaceutics-biopharmaceutics.html#1-1-solubility-and-solutions">1.1 Solubility and solutions</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#1-2-states-of-matter-and-physicochemical-properties">1.2 States of matter and physicochemical properties</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#1-3-surface-and-interfacial-phenomena">1.3 Surface and interfacial phenomena</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#1-4-complexation-and-protein-binding">1.4 Complexation and protein binding</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#1-5-ph-buffers-and-isotonic-solutions">1.5 pH, buffers and isotonic solutions</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#1-6-colloids">1.6 Colloids</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#1-7-rheology-and-deformation-of-solids">1.7 Rheology and deformation of solids</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#1-8-coarse-dispersions-suspensions-and-emulsions">1.8 Coarse dispersions: suspensions and emulsions</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#1-9-micromeritics">1.9 Micromeritics</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#1-10-drug-stability-and-reaction-kinetics">1.10 Drug stability and reaction kinetics</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#2-1-preformulation">2.1 Preformulation</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#2-2-tablets">2.2 Tablets</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#2-3-tablet-coating">2.3 Tablet coating</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#2-4-capsules-and-pellets">2.4 Capsules and pellets</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#2-5-liquid-dosage-forms-monophasic-and-biphasic">2.5 Liquid dosage forms: monophasic and biphasic</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#2-6-powders-granules-and-semisolid-dosage-forms">2.6 Powders, granules and semisolid dosage forms</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#2-7-suppositories">2.7 Suppositories</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#2-8-parenteral-products">2.8 Parenteral products</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#2-9-sterilisation-sterility-testing-and-pyrogens">2.9 Sterilisation, sterility testing and pyrogens</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#2-10-ophthalmic-preparations">2.10 Ophthalmic preparations</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#2-11-pharmaceutical-aerosols">2.11 Pharmaceutical aerosols</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#2-12-cosmetics-and-packaging-materials">2.12 Cosmetics and packaging materials</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#3-1-drug-absorption">3.1 Drug absorption</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#3-2-distribution-and-protein-binding">3.2 Distribution and protein binding</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#3-3-elimination-metabolism-and-excretion">3.3 Elimination: metabolism and excretion</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#3-4-bioavailability-and-bioequivalence">3.4 Bioavailability and bioequivalence</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#3-5-pharmacokinetic-models-and-one-compartment-kinetics">3.5 Pharmacokinetic models and one-compartment kinetics</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#3-6-multicompartment-models-multiple-dosing-and-nonlinear-ki">3.6 Multicompartment models, multiple dosing and nonlinear kinetics</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#3-7-controlled-drug-delivery-systems">3.7 Controlled drug delivery systems</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#3-8-microencapsulation-mucoadhesive-and-implantable-systems">3.8 Microencapsulation, mucoadhesive and implantable systems</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#3-9-transdermal-gastroretentive-and-nasopulmonary-delivery">3.9 Transdermal, gastroretentive and nasopulmonary delivery</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#3-10-targeted-ocular-and-intrauterine-delivery">3.10 Targeted, ocular and intrauterine delivery</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#4-1-fluid-flow">4.1 Fluid flow</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#4-2-size-reduction-and-size-separation">4.2 Size reduction and size separation</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#4-3-heat-transfer-evaporation-and-distillation">4.3 Heat transfer, evaporation and distillation</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#4-4-drying-and-mixing">4.4 Drying and mixing</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#4-5-filtration-and-centrifugation">4.5 Filtration and centrifugation</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#4-6-materials-of-construction-and-corrosion">4.6 Materials of construction and corrosion</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#4-7-dispensing-prescriptions-posology-and-pharmaceutical-cal">4.7 Dispensing: prescriptions, posology and pharmaceutical calculations</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#4-8-pharmaceutical-incompatibilities">4.8 Pharmaceutical incompatibilities</a></li><li><a href="notes/pharmaceutics-biopharmaceutics.html#4-9-industrial-pharmacy-scale-up-technology-transfer-and-reg">4.9 Industrial pharmacy: scale-up, technology transfer and regulatory affairs</a></li></ul><a class="small" href="practice.html?topic=pharmaceutics-biopharmaceutics">Practise 136 sample questions →</a></li><li><a class="t" href="notes/pharmacology-toxicology.html"><b>Pharmacology &amp; Toxicology</b><span>General pharmacology &amp; ANS, CNS, autacoids &amp; respiratory, CVS, renal, blood &amp; GIT, endocrine, chemotherapy &amp; toxicology</span></a><ul class="subs"><li><a href="notes/pharmacology-toxicology.html#1-1-introduction-routes-and-basic-terms">1.1 Introduction, routes and basic terms</a></li><li><a href="notes/pharmacology-toxicology.html#1-2-pharmacokinetics-basics">1.2 Pharmacokinetics basics</a></li><li><a href="notes/pharmacology-toxicology.html#1-3-pharmacodynamics-receptors-and-drug-action">1.3 Pharmacodynamics: receptors and drug action</a></li><li><a href="notes/pharmacology-toxicology.html#1-4-adverse-drug-reactions-interactions-and-drug-development">1.4 Adverse drug reactions, interactions and drug development</a></li><li><a href="notes/pharmacology-toxicology.html#1-5-autonomic-nervous-system">1.5 Autonomic nervous system</a></li><li><a href="notes/pharmacology-toxicology.html#1-6-cholinergic-and-anticholinergic-drugs">1.6 Cholinergic and anticholinergic drugs</a></li><li><a href="notes/pharmacology-toxicology.html#1-7-adrenergic-and-antiadrenergic-drugs">1.7 Adrenergic and antiadrenergic drugs</a></li><li><a href="notes/pharmacology-toxicology.html#1-8-neuromuscular-blockers-skeletal-muscle-relaxants-and-loc">1.8 Neuromuscular blockers, skeletal muscle relaxants and local anaesthetics</a></li><li><a href="notes/pharmacology-toxicology.html#1-9-drugs-used-in-glaucoma">1.9 Drugs used in glaucoma</a></li><li><a href="notes/pharmacology-toxicology.html#2-1-cns-neurotransmitters-and-general-anaesthetics">2.1 CNS neurotransmitters and general anaesthetics</a></li><li><a href="notes/pharmacology-toxicology.html#2-2-sedative-hypnotics-and-centrally-acting-muscle-relaxants">2.2 Sedative-hypnotics and centrally acting muscle relaxants</a></li><li><a href="notes/pharmacology-toxicology.html#2-3-antiepileptic-drugs">2.3 Antiepileptic drugs</a></li><li><a href="notes/pharmacology-toxicology.html#2-4-alcohols-and-disulfiram">2.4 Alcohols and disulfiram</a></li><li><a href="notes/pharmacology-toxicology.html#2-5-psychopharmacology">2.5 Psychopharmacology</a></li><li><a href="notes/pharmacology-toxicology.html#2-6-parkinson-s-disease-alzheimer-s-disease-cns-stimulants">2.6 Parkinson's disease, Alzheimer's disease, CNS stimulants</a></li><li><a href="notes/pharmacology-toxicology.html#2-7-opioid-analgesics-and-antagonists">2.7 Opioid analgesics and antagonists</a></li><li><a href="notes/pharmacology-toxicology.html#2-8-drug-addiction-and-dependence">2.8 Drug addiction and dependence</a></li><li><a href="notes/pharmacology-toxicology.html#2-9-autacoids-histamine-serotonin-and-eicosanoids">2.9 Autacoids: histamine, serotonin and eicosanoids</a></li><li><a href="notes/pharmacology-toxicology.html#2-10-angiotensin-bradykinin-substance-p-nsaids-gout-and-rheu">2.10 Angiotensin, bradykinin, substance P, NSAIDs, gout and rheumatoid arthritis</a></li><li><a href="notes/pharmacology-toxicology.html#2-11-respiratory-system-drugs">2.11 Respiratory system drugs</a></li><li><a href="notes/pharmacology-toxicology.html#3-1-cardiac-physiology-and-heart-failure-drugs">3.1 Cardiac physiology and heart failure drugs</a></li><li><a href="notes/pharmacology-toxicology.html#3-2-antihypertensive-drugs">3.2 Antihypertensive drugs</a></li><li><a href="notes/pharmacology-toxicology.html#3-3-antianginal-and-antiarrhythmic-drugs">3.3 Antianginal and antiarrhythmic drugs</a></li><li><a href="notes/pharmacology-toxicology.html#3-4-antihyperlipidaemic-drugs">3.4 Antihyperlipidaemic drugs</a></li><li><a href="notes/pharmacology-toxicology.html#3-5-shock-plasma-expanders-haematinics-coagulants-and-antico">3.5 Shock, plasma expanders, haematinics, coagulants and anticoagulants</a></li><li><a href="notes/pharmacology-toxicology.html#3-6-diuretics-and-antidiuretics">3.6 Diuretics and antidiuretics</a></li><li><a href="notes/pharmacology-toxicology.html#3-7-gastrointestinal-drugs">3.7 Gastrointestinal drugs</a></li><li><a href="notes/pharmacology-toxicology.html#4-1-pituitary-thyroid-and-calcium-regulating-hormones">4.1 Pituitary, thyroid and calcium-regulating hormones</a></li><li><a href="notes/pharmacology-toxicology.html#4-2-insulin-oral-antidiabetics-and-corticosteroids">4.2 Insulin, oral antidiabetics and corticosteroids</a></li><li><a href="notes/pharmacology-toxicology.html#4-3-sex-hormones-and-drugs-acting-on-the-uterus">4.3 Sex hormones and drugs acting on the uterus</a></li><li><a href="notes/pharmacology-toxicology.html#4-4-general-principles-of-chemotherapy-and-sulphonamides">4.4 General principles of chemotherapy and sulphonamides</a></li><li><a href="notes/pharmacology-toxicology.html#4-5-antibiotics">4.5 Antibiotics</a></li><li><a href="notes/pharmacology-toxicology.html#4-6-antitubercular-antileprotic-antifungal-antiviral-antimal">4.6 Antitubercular, antileprotic, antifungal, antiviral, antimalarial, antiprotozoal and anthelmintic drugs</a></li><li><a href="notes/pharmacology-toxicology.html#4-7-anticancer-drugs-and-immunopharmacology">4.7 Anticancer drugs and immunopharmacology</a></li><li><a href="notes/pharmacology-toxicology.html#4-8-bioassay">4.8 Bioassay</a></li><li><a href="notes/pharmacology-toxicology.html#4-9-toxicology-and-chronopharmacology">4.9 Toxicology and chronopharmacology</a></li></ul><a class="small" href="practice.html?topic=pharmacology-toxicology">Practise 112 sample questions →</a></li><li><a class="t" href="notes/other-bpharm-subjects.html"><b>Other B.Pharm Subjects</b><span>Microbiology &amp; immunology, biochemistry &amp; biotechnology, jurisprudence &amp; management, anatomy, pathophysiology, biostatistics, NIPER aptitude</span></a><ul class="subs"><li><a href="notes/other-bpharm-subjects.html#1-1-introduction-classification-and-structure-of-bacteria">1.1 Introduction, classification and structure of bacteria</a></li><li><a href="notes/other-bpharm-subjects.html#1-2-fungi-and-viruses">1.2 Fungi and viruses</a></li><li><a href="notes/other-bpharm-subjects.html#1-3-sterilisation-and-disinfection">1.3 Sterilisation and disinfection</a></li><li><a href="notes/other-bpharm-subjects.html#1-4-microbiological-assays-spoilage-and-preservation">1.4 Microbiological assays, spoilage and preservation</a></li><li><a href="notes/other-bpharm-subjects.html#1-5-immunology">1.5 Immunology</a></li><li><a href="notes/other-bpharm-subjects.html#1-6-vaccines-sera-and-blood-products">1.6 Vaccines, sera and blood products</a></li><li><a href="notes/other-bpharm-subjects.html#2-1-biomolecules-and-bioenergetics">2.1 Biomolecules and bioenergetics</a></li><li><a href="notes/other-bpharm-subjects.html#2-2-carbohydrate-metabolism-and-biological-oxidation">2.2 Carbohydrate metabolism and biological oxidation</a></li><li><a href="notes/other-bpharm-subjects.html#2-3-lipid-and-amino-acid-metabolism">2.3 Lipid and amino acid metabolism</a></li><li><a href="notes/other-bpharm-subjects.html#2-4-nucleic-acid-metabolism-and-genetic-information-transfer">2.4 Nucleic acid metabolism and genetic information transfer</a></li><li><a href="notes/other-bpharm-subjects.html#2-5-enzymes-vitamins-and-coenzymes">2.5 Enzymes, vitamins and coenzymes</a></li><li><a href="notes/other-bpharm-subjects.html#2-6-biotechnology-enzymes-genetic-engineering-and-fermentati">2.6 Biotechnology: enzymes, genetic engineering and fermentation</a></li><li><a href="notes/other-bpharm-subjects.html#3-1-drugs-and-cosmetics-act-1940-and-rules-1945">3.1 Drugs and Cosmetics Act, 1940 and Rules, 1945</a></li><li><a href="notes/other-bpharm-subjects.html#3-2-schedules-to-the-drugs-and-cosmetics-rules">3.2 Schedules to the Drugs and Cosmetics Rules</a></li><li><a href="notes/other-bpharm-subjects.html#3-3-administration-of-the-act">3.3 Administration of the Act</a></li><li><a href="notes/other-bpharm-subjects.html#3-4-pharmacy-act-1948">3.4 Pharmacy Act, 1948</a></li><li><a href="notes/other-bpharm-subjects.html#3-5-other-pharmaceutical-laws">3.5 Other pharmaceutical laws</a></li><li><a href="notes/other-bpharm-subjects.html#3-6-pharmaceutical-ethics">3.6 Pharmaceutical ethics</a></li><li><a href="notes/other-bpharm-subjects.html#3-7-quality-assurance-and-management">3.7 Quality assurance and management</a></li><li><a href="notes/other-bpharm-subjects.html#4-1-cells-tissues-skeletal-system-and-blood">4.1 Cells, tissues, skeletal system and blood</a></li><li><a href="notes/other-bpharm-subjects.html#4-2-cardiovascular-and-respiratory-systems">4.2 Cardiovascular and respiratory systems</a></li><li><a href="notes/other-bpharm-subjects.html#4-3-nervous-system-and-special-senses">4.3 Nervous system and special senses</a></li><li><a href="notes/other-bpharm-subjects.html#4-4-digestive-urinary-endocrine-and-reproductive-systems">4.4 Digestive, urinary, endocrine and reproductive systems</a></li><li><a href="notes/other-bpharm-subjects.html#4-5-general-pathology-bones-joints-cancer-and-infections">4.5 General pathology, bones, joints, cancer and infections</a></li><li><a href="notes/other-bpharm-subjects.html#5-1-descriptive-statistics">5.1 Descriptive statistics</a></li><li><a href="notes/other-bpharm-subjects.html#5-2-probability-distributions-and-hypothesis-testing">5.2 Probability, distributions and hypothesis testing</a></li><li><a href="notes/other-bpharm-subjects.html#5-3-hospital-and-community-pharmacy-clinical-pharmacy">5.3 Hospital and community pharmacy, clinical pharmacy</a></li><li><a href="notes/other-bpharm-subjects.html#6-1-niper-jee-pattern">6.1 NIPER JEE pattern</a></li><li><a href="notes/other-bpharm-subjects.html#6-2-quantitative-aptitude">6.2 Quantitative aptitude</a></li><li><a href="notes/other-bpharm-subjects.html#6-3-reasoning">6.3 Reasoning</a></li><li><a href="notes/other-bpharm-subjects.html#6-4-english-and-general-knowledge">6.4 English and general knowledge</a></li></ul><a class="small" href="practice.html?topic=other-bpharm-subjects">Practise 60 sample questions →</a></li><li><a class="t" href="notes/pharmacognosy-phytochemistry.html"><b>Pharmacognosy &amp; Phytochemistry</b><span>Alkaloids &amp; glycosides, volatile oils, tannins, resins, lipids &amp; carbohydrates, microscopy, cultivation, tissue culture &amp; biogenesis</span></a><ul class="subs"><li><a href="notes/pharmacognosy-phytochemistry.html#1-1-introduction-to-secondary-metabolites">1.1 Introduction to secondary metabolites</a></li><li><a href="notes/pharmacognosy-phytochemistry.html#1-2-tropane-alkaloids-belladonna-and-related-drugs">1.2 Tropane alkaloids: Belladonna and related drugs</a></li><li><a href="notes/pharmacognosy-phytochemistry.html#1-3-quinoline-and-isoquinoline-alkaloids-cinchona-opium-ipec">1.3 Quinoline and isoquinoline alkaloids: Cinchona, Opium, Ipecac</a></li><li><a href="notes/pharmacognosy-phytochemistry.html#1-4-indole-alkaloids-rauwolfia-vinca-nux-vomica-ergot">1.4 Indole alkaloids: Rauwolfia, Vinca, Nux vomica, Ergot</a></li><li><a href="notes/pharmacognosy-phytochemistry.html#1-5-pyridine-purine-steroidal-and-other-alkaloids">1.5 Pyridine, purine, steroidal and other alkaloids</a></li><li><a href="notes/pharmacognosy-phytochemistry.html#1-6-glycosides-general">1.6 Glycosides: general</a></li><li><a href="notes/pharmacognosy-phytochemistry.html#1-7-anthraquinone-glycosides">1.7 Anthraquinone glycosides</a></li><li><a href="notes/pharmacognosy-phytochemistry.html#1-8-cardiac-glycosides">1.8 Cardiac glycosides</a></li><li><a href="notes/pharmacognosy-phytochemistry.html#1-9-saponin-cyanogenetic-and-isothiocyanate-glycosides">1.9 Saponin, cyanogenetic and isothiocyanate glycosides</a></li><li><a href="notes/pharmacognosy-phytochemistry.html#1-10-flavonoid-coumarin-and-other-glycosides">1.10 Flavonoid, coumarin and other glycosides</a></li><li><a href="notes/pharmacognosy-phytochemistry.html#2-1-volatile-oils-general">2.1 Volatile oils: general</a></li><li><a href="notes/pharmacognosy-phytochemistry.html#2-2-volatile-oil-drugs">2.2 Volatile oil drugs</a></li><li><a href="notes/pharmacognosy-phytochemistry.html#2-3-tannins">2.3 Tannins</a></li><li><a href="notes/pharmacognosy-phytochemistry.html#2-4-resins-and-resin-combinations">2.4 Resins and resin combinations</a></li><li><a href="notes/pharmacognosy-phytochemistry.html#2-5-lipids-fixed-oils-fats-and-waxes">2.5 Lipids: fixed oils, fats and waxes</a></li><li><a href="notes/pharmacognosy-phytochemistry.html#2-6-carbohydrates-and-gums">2.6 Carbohydrates and gums</a></li><li><a href="notes/pharmacognosy-phytochemistry.html#2-7-proteins-enzymes-fibres-and-other-natural-products">2.7 Proteins, enzymes, fibres and other natural products</a></li><li><a href="notes/pharmacognosy-phytochemistry.html#3-1-pharmacognosy-definition-history-sources-and-classificat">3.1 Pharmacognosy: definition, history, sources and classification</a></li><li><a href="notes/pharmacognosy-phytochemistry.html#3-2-adulteration-and-evaluation-of-crude-drugs">3.2 Adulteration and evaluation of crude drugs</a></li><li><a href="notes/pharmacognosy-phytochemistry.html#3-3-quantitative-microscopy-and-leaf-constants">3.3 Quantitative microscopy and leaf constants</a></li><li><a href="notes/pharmacognosy-phytochemistry.html#3-4-cultivation-collection-processing-and-storage">3.4 Cultivation, collection, processing and storage</a></li><li><a href="notes/pharmacognosy-phytochemistry.html#3-5-plant-tissue-culture">3.5 Plant tissue culture</a></li><li><a href="notes/pharmacognosy-phytochemistry.html#3-6-biogenesis-of-secondary-metabolites">3.6 Biogenesis of secondary metabolites</a></li><li><a href="notes/pharmacognosy-phytochemistry.html#3-7-traditional-systems-of-medicine">3.7 Traditional systems of medicine</a></li><li><a href="notes/pharmacognosy-phytochemistry.html#3-8-herbal-drug-technology">3.8 Herbal drug technology</a></li><li><a href="notes/pharmacognosy-phytochemistry.html#3-9-isolation-industrial-production-and-analysis-of-phytocon">3.9 Isolation, industrial production and analysis of phytoconstituents</a></li></ul><a class="small" href="practice.html?topic=pharmacognosy-phytochemistry">Practise 54 sample questions →</a></li></ol>
+</section>
+<section class="card"><h2>GPAT blueprint (indicative, GPAT 2026)</h2>
+<div class="tw"><table><tr><th>Area</th><th>Questions</th></tr>
+<tr><td>Pharmaceutical Chemistry &amp; Allied</td><td>38</td></tr>
+<tr><td>Pharmaceutics &amp; Allied</td><td>38</td></tr>
+<tr><td>Pharmacology &amp; Allied</td><td>28</td></tr>
+<tr><td>Other B.Pharm subjects</td><td>11</td></tr>
+<tr><td>Pharmacognosy &amp; Allied</td><td>10</td></tr>
+<tr><td><b>Total</b></td><td><b>125</b></td></tr></table></div>
+<p class="small muted">125 MCQs, +4 for a correct answer and −1 for a wrong one, 3 hours, English only. NIPER JEE (Master's) Section B draws mainly on the same B.Pharm subjects; Section A tests English, aptitude, reasoning and general knowledge (see the aptitude section inside Other B.Pharm Subjects).</p>
+<p><a class="btn" href="planner.html">Study Planner →</a></p>
+</section>
 </main>
-<footer>Independent practice material. Not affiliated with or endorsed by NBEMS, NIPER, NTA, PCI, AICTE or the Government of India. GPAT and NIPER JEE are named only to identify the exams. Always check the latest official information bulletin.</footer>
-<script>(function(){var d=document.querySelectorAll('details.sub');
-document.getElementById('expandAll').onclick=function(){d.forEach(function(x){x.open=true})};
-document.getElementById('collapseAll').onclick=function(){d.forEach(function(x){x.open=false})};})();</script>
+<footer>Independent practice material. Not affiliated with or endorsed by NBEMS, NIPER, NTA, PCI, AICTE or the Government of India. GPAT and NIPER JEE are named only to identify the exams. Always check the latest official information bulletin.<br lang="mr">ही स्वतंत्र सराव सामग्री आहे. NBEMS, NIPER, NTA, PCI, AICTE किंवा भारत सरकारशी संबंधित अथवा त्यांच्याकडून मान्यताप्राप्त नाही.</footer>
+<script>(function(){
+var box=document.getElementById('noteSearch'),cnt=document.getElementById('searchCount');
+var items=[].slice.call(document.querySelectorAll('.toc > li'));
+box.addEventListener('input',function(){
+ var q=box.value.trim().toLowerCase();var hits=0;
+ items.forEach(function(li){
+  var subs=[].slice.call(li.querySelectorAll('.subs li'));
+  if(!q){li.classList.remove('hidden');subs.forEach(function(s){s.classList.remove('hidden')});return}
+  var any=false;
+  subs.forEach(function(s){var m=s.textContent.toLowerCase().indexOf(q)>=0;s.classList.toggle('hidden',!m);if(m){any=true;hits++}});
+  if(li.querySelector('a.t').textContent.toLowerCase().indexOf(q)>=0)any=true;
+  li.classList.toggle('hidden',!any);
+ });
+ cnt.textContent=q?(hits?hits+' matching section'+(hits>1?'s':''):'No matching section'):'';
+});
+})();</script>
 <script id="theme-toggle-script">(function(){
 var root=document.documentElement,b=document.getElementById('themeToggle');
 function apply(t){

@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Physics Notes · Nursing &amp; GNM CET</title>
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
+<style>
+
+:root{--bg:#f4f6fb;--card:#fff;--tx:#1b2333;--mut:#5b6478;--bd:#dde2ec;--pri:#1f4fd1;--pri2:#e8eeff;--ok:#137a3a;--okbg:#e6f6ec;--bad:#b42318;--badbg:#fdecea;--sh:0 1px 3px rgba(20,30,60,.08);color-scheme:light}
+:root[data-theme="dark"]{--bg:#0f1420;--card:#182032;--tx:#e7ebf5;--mut:#9aa4ba;--bd:#2b3650;--pri:#7aa2ff;--pri2:#22304f;--ok:#5fd38a;--okbg:#16301f;--bad:#ff8a80;--badbg:#3a1d1d;--sh:none;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;overflow-x:hidden}
+body{background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;line-height:1.55;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:12px 14px 40px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.back{display:inline-flex;align-items:center;min-height:44px;color:var(--pri);text-decoration:none;font-weight:600;font-size:.95rem}
+#themeToggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:44px;min-width:84px;padding:5px 12px;border:1px solid #c8d0df;border-radius:999px;background:#fff;color:#1b2333;font:600 13px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;white-space:nowrap;cursor:pointer;touch-action:manipulation}
+#themeToggle .to-light{display:none}
+:root[data-theme="dark"] #themeToggle .to-light{display:inline}
+:root[data-theme="dark"] #themeToggle .to-dark{display:none}
+:root[data-theme="dark"] #themeToggle{background:#222c42;color:#e7ebf5;border-color:#53617e}
+:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+h1{font-size:1.4rem;margin:4px 0 4px;line-height:1.3}
+h2{font-size:1.12rem;margin:0 0 6px}
+h3{font-size:1rem;margin:12px 0 4px}
+.sub{color:var(--mut);margin:0 0 14px;font-size:.96rem}
+.mr{color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px;box-shadow:var(--sh);margin-bottom:14px}
+a.card{display:block;color:inherit;text-decoration:none}
+a.card:hover{border-color:var(--pri)}
+.badge{display:inline-block;background:var(--pri2);color:var(--pri);font-weight:600;font-size:.78rem;border-radius:999px;padding:3px 10px;margin-bottom:8px}
+.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 16px;border-radius:10px;border:1px solid var(--pri);background:var(--pri);color:#fff;font:600 .95rem inherit;font-family:inherit;cursor:pointer;text-decoration:none;touch-action:manipulation}
+.btn.sec{background:transparent;color:var(--pri)}
+:root[data-theme="dark"] .btn{color:#0f1420}
+:root[data-theme="dark"] .btn.sec{color:var(--pri);background:transparent}
+.btn:disabled{opacity:.5;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+ul{padding-left:20px;margin:6px 0}
+li{margin:4px 0}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{border-bottom:1px solid var(--bd);padding:9px 6px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+th{color:var(--mut);font-weight:600}
+.kv{display:grid;grid-template-columns:minmax(110px,38%) 1fr;gap:6px 10px;font-size:.95rem}
+.kv div:nth-child(odd){color:var(--mut)}
+footer{color:var(--mut);font-size:.86rem;text-align:center;margin-top:26px}
+a{color:var(--pri)}
+.note{font-size:.9rem;color:var(--mut)}
+/* topics */
+details.topic{background:var(--card);border:1px solid var(--bd);border-radius:14px;margin-bottom:10px;box-shadow:var(--sh)}
+details.topic>summary{cursor:pointer;list-style:none;padding:14px 16px;min-height:44px;font-weight:600;display:flex;flex-direction:column;gap:2px}
+details.topic>summary::-webkit-details-marker{display:none}
+details.topic>summary small{font-weight:400;color:var(--mut);font-size:.88rem}
+details.topic .body{padding:0 16px 14px}
+details.topic .body p.mr{margin-top:4px}
+/* questions */
+.q{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;margin-bottom:12px}
+.qn{font-size:.8rem;color:var(--mut);font-weight:600;margin-bottom:4px}
+.qt{white-space:pre-line;font-weight:600}
+.qt.en{font-weight:500;color:var(--mut);margin-top:4px}
+.opts{display:grid;gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;min-height:44px;padding:10px 12px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);font:inherit;cursor:pointer;touch-action:manipulation}
+.opt .k{font-weight:700;color:var(--pri);flex:0 0 auto}
+.opt .en{display:block;color:var(--mut);font-size:.92rem}
+.opt.sel{border-color:var(--pri);box-shadow:inset 0 0 0 1px var(--pri)}
+.opt.correct{border-color:var(--ok);background:var(--okbg)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.opt:disabled{cursor:default}
+.exp{margin-top:10px;padding:10px 12px;border-left:3px solid var(--pri);background:var(--pri2);border-radius:8px;font-size:.94rem}
+.exp .en{color:var(--mut)}
+.small-btn{min-height:44px;padding:8px 14px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--pri);font:600 .92rem inherit;font-family:inherit;cursor:pointer}
+.sticky{position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--bd);margin-bottom:12px}
+.score{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.92rem;font-weight:600}
+.score span b{color:var(--pri)}
+.sets{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.setbtn{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:64px;padding:10px 12px;border-radius:12px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:inherit;cursor:pointer;text-align:left}
+.setbtn small{color:var(--mut)}
+.setbtn.done{border-color:var(--ok)}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.05rem}
+.timer.low{color:var(--bad)}
+label.chk{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
+label.chk input{width:20px;height:20px}
+.pager{display:flex;justify-content:space-between;gap:8px;margin:10px 0}
+.pal{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin:8px 0 12px}
+.pal button{min-height:36px;border-radius:8px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:600 .8rem inherit;font-family:inherit;cursor:pointer;padding:0}
+.pal button.ans{background:var(--pri2);border-color:var(--pri);color:var(--pri)}
+.pal button.cur{outline:2px solid var(--pri)}
+.res{font-size:1rem}
+.res .big{font-size:1.6rem;font-weight:700;color:var(--pri)}
+.hidden{display:none!important}
+.tag{display:inline-block;font-size:.78rem;border-radius:999px;padding:2px 8px;background:var(--pri2);color:var(--pri);font-weight:600}
+.np{color:var(--mut);font-style:italic}
+@media (max-width:380px){.sets{grid-template-columns:1fr}.pal{grid-template-columns:repeat(8,1fr)}}
+
+/* notes */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.search{width:100%;min-height:44px;padding:10px 12px;border:1px solid var(--bd);border-radius:12px;background:var(--card);color:var(--tx);font:inherit;margin:0 0 12px}
+details.topic[open]>summary{border-bottom:1px solid var(--bd)}
+.toc{list-style:none;padding-left:0;margin:6px 0 10px}
+.toc li{margin:0;border-bottom:1px solid var(--bd)}
+.toc li:last-child{border-bottom:0}
+.toc a{display:block;padding:10px 2px;min-height:44px;text-decoration:none;color:var(--tx)}
+ol.toc{padding-left:0}
+.note h3{font-size:1.05rem;margin:20px 0 8px;padding:6px 0 6px 10px;border-left:4px solid var(--pri);line-height:1.4}
+.note h4{font-size:1rem;margin:14px 0 6px;color:var(--pri)}
+.note p{margin:8px 0}
+.note blockquote{margin:10px 0;padding:8px 12px;border-left:4px solid var(--bd);background:var(--bg);border-radius:0 8px 8px 0}
+.note blockquote p{margin:0}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:10px 0;border:1px solid var(--bd);border-radius:8px}
+.tw table{border-collapse:collapse;width:100%;font-size:.92rem}
+.tw th,.tw td{border:1px solid var(--bd);padding:6px 8px;text-align:left;vertical-align:top}
+.tw th{background:var(--pri2);color:var(--tx)}
+mark{background:#fff27a;padding:0 2px;border-radius:2px}
+:root[data-theme="dark"] mark{background:#5b4b12;color:#fff6c7}
+pre.ascii{overflow-x:auto;background:var(--bg);border:1px solid var(--bd);border-radius:8px;padding:8px;font-size:.85rem;line-height:1.3}
+.callout{margin:12px 0;border-radius:8px;border:1px solid var(--bd);border-left:4px solid var(--bd);background:var(--bg);padding:8px 10px}
+.co-title{font-weight:700;font-size:.95rem;margin-bottom:4px}
+.co-body>:first-child{margin-top:0}.co-body>:last-child{margin-bottom:0}
+.co-key{background:#fffbe0;border-left-color:#d4a800}.co-key .co-title{color:#7a5b00}
+.co-trap{background:#fdecec;border-left-color:#c62828}.co-trap .co-title{color:#a31d1d}
+.co-mnem{background:#f3ecfb;border-left-color:#6a3fb0}.co-mnem .co-title{color:#5b2a86}
+.co-ex{background:#eaf6ee;border-left-color:#2e7d32}.co-ex .co-title{color:#1b5e20}
+.co-ca{background:#fff3e6;border-left-color:#e65100}.co-ca .co-title{color:#bf360c}
+.co-tip{background:#e6f6f6;border-left-color:#00796b}
+:root[data-theme="dark"] .co-key{background:#38321b;border-left-color:#e5c451}:root[data-theme="dark"] .co-key .co-title{color:#ffe58a}
+:root[data-theme="dark"] .co-trap{background:#431e25;border-left-color:#ff8a8a}:root[data-theme="dark"] .co-trap .co-title{color:#ffb3b3}
+:root[data-theme="dark"] .co-mnem{background:#302447;border-left-color:#b99af0}:root[data-theme="dark"] .co-mnem .co-title{color:#ddc8ff}
+:root[data-theme="dark"] .co-ex{background:#153526;border-left-color:#6ee7a0}:root[data-theme="dark"] .co-ex .co-title{color:#a7f3c5}
+:root[data-theme="dark"] .co-ca{background:#422b1b;border-left-color:#ffab66}:root[data-theme="dark"] .co-ca .co-title{color:#ffc99c}
+.pager a{flex:1 1 auto}
+</style>
+<link rel="stylesheet" href="../../assets/exam-site.css">
+</head>
+<body class="es" data-es-page="notes">
+<!-- es:chrome start -->
+<div class="es-top"><div class="es-bar">
+<a class="es-brand" href="../index.html"><span class="es-mark" aria-hidden="true">NC</span><span class="es-brand-text"><span class="es-title">Nursing &amp; GNM CET 2027 Prep</span></span></a>
+<div class="es-actions"><a class="es-all" href="../../all-exams/index.html">All Exams</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark">Dark</span><span class="to-light">Light</span></button></div>
+</div></div>
+<nav class="es-tabs" aria-label="Site sections"><div class="es-tabs-in"><a href="../index.html">Home</a><a href="../practice.html">Practice</a><a href="../model-papers.html">Model Papers</a><a href="../pyq.html">Previous Papers</a><a href="../notes.html" aria-current="page">Notes</a><a href="../planner.html">Planner</a></div></nav>
+<nav class="es-crumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep" aria-hidden="true">›</span><a href="../notes.html">Notes</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">Physics</span></nav>
+<!-- es:chrome end -->
+<div class="sample-strip"><div class="sample-strip-in"><strong>500 sample questions</strong><span>Full bank: 1,093 questions</span></div></div>
+<main class="wrap">
+<header><h1>Physics</h1><p class="sub">Nursing &amp; GNM CET notes · 101 practice questions</p></header>
+
+<p><a href="../notes.html">← All notes</a> · <a href="../practice.html?topic=physics">Practise this topic →</a></p>
+<nav class="card" aria-label="Contents"><h2>Contents</h2><p><a href="#0">Mechanical Properties of Fluids</a> · <a href="#1">Rotational Dynamics</a> · <a href="#2">Electromagnetic Induction and AC</a> · <a href="#3">Semiconductors</a> · <a href="#4">Kinetic Theory of Gases and Radiation</a> · <a href="#5">Electrostatics</a> · <a href="#6">Current Electricity</a> · <a href="#7">Atoms, Molecules and Nuclei</a> · <a href="#8">Oscillations</a> · <a href="#9">Superposition of Waves</a> · <a href="#10">Magnetic Effects of Current and Magnetism</a> · <a href="#11">Thermodynamics</a> · <a href="#12">Wave Optics</a> · <a href="#13">Ray Optics</a> · <a href="#14">Dual Nature of Radiation and Matter</a> · <a href="#15">Electromagnetic Waves</a></p></nav>
+<section class="card" id="0"><h2>Mechanical Properties of Fluids</h2><p class="note">19 questions in this bank</p><ul class="keypoints"><li><strong>pascal</strong> — Pressure is force per unit area, and 1 N/m² = 1 pascal.</li>
+<li><strong>transmitted equally in all directions</strong> — Pascal&#x27;s law says an external pressure on a confined fluid is transmitted undiminished throughout the fluid.</li>
+<li><strong>Pascal&#x27;s law</strong> — A small force on a small piston produces a large force on a large piston because pressure is transmitted equally.</li>
+<li><strong>4T/r</strong> — A soap bubble has two surfaces, so the excess pressure is 4T/r.</li>
+<li><strong>2T/r</strong> — An air bubble in a liquid has one surface, so the excess pressure is 2T/r.</li>
+<li><strong>h = 2T cosθ /(rρg)</strong> — Capillary rise h = 2T cosθ/(rρg); it is larger for narrower tubes.</li>
+<li><strong>acute (less than 90°)</strong> — For an acute angle of contact cosθ is positive, so h is positive and the liquid rises.</li>
+<li><strong>obtuse</strong> — Mercury does not wet glass; the obtuse contact angle makes cosθ negative, so the level falls.</li>
+<li><strong>energy</strong> — Bernoulli&#x27;s equation states that pressure energy, kinetic energy and potential energy per unit volume add to a constant.</li>
+<li><strong>Bernoulli&#x27;s principle</strong> — Fast air flow lowers pressure above the tube, and atmospheric pressure pushes the liquid up.</li>
+<li><strong>Av = constant</strong> — Mass conservation requires that the volume flow rate Av is the same at every cross-section.</li>
+<li><strong>6πηrv</strong> — Stokes&#x27; law: F = 6πηrv.</li>
+<li><strong>the square of its radius</strong> — Terminal velocity v = 2r²(ρ − σ)g/(9η), so it varies as r².</li>
+<li><strong>Pa·s</strong> — Viscosity has the unit pascal second (also called poiseuille); 1 Pa·s = 10 poise.</li>
+<li><strong>streamline or turbulent</strong> — A low Reynolds number indicates streamline flow and a high value indicates turbulence.</li>
+<li><strong>tangentially to the surface</strong> — Surface tension is the force per unit length acting in the plane of the surface, perpendicular to a line drawn on it.</li>
+<li><strong>√20 cm</strong> — Excess pressure times volume is conserved for isothermal coalescence in vacuum, so R² = r1² + r2² = 4 + 16 = 20.</li>
+<li><strong>decreases with rise in temperature</strong> — As temperature rises, cohesive forces weaken, so surface tension falls and becomes zero at the critical temperature.</li>
+<li><strong>√(2gh)</strong> — Torricelli&#x27;s theorem gives the efflux speed equal to the speed of free fall from height h, √(2gh).</li></ul><p><a href="../practice.html?topic=physics">Practise Physics →</a></p></section>
+<section class="card" id="1"><h2>Rotational Dynamics</h2><p class="note">18 questions in this bank</p><ul class="keypoints"><li><strong>rω²</strong> — Centripetal acceleration is v²/r, and v = rω, so it equals rω².</li>
+<li><strong>½MR²</strong> — For a disc, I = ½MR² about the central axis perpendicular to its plane.</li>
+<li><strong>I_cm + Md²</strong> — The parallel-axis theorem states I = I_cm + Md², where d is the distance between the two parallel axes.</li>
+<li><strong>planar (lamina) bodies</strong> — The perpendicular-axis theorem, I_z = I_x + I_y, holds only for a plane lamina.</li>
+<li><strong>kg·m²</strong> — Moment of inertia is mass times distance squared, so its unit is kg·m².</li>
+<li><strong>½Iω²</strong> — Rotational kinetic energy is ½Iω², analogous to ½mv² for translation.</li>
+<li><strong>L = Iω</strong> — Angular momentum is the rotational analogue of linear momentum, L = Iω.</li>
+<li><strong>The solid sphere</strong> — The solid sphere has the smaller I/MR² (2/5 against 2/3), so more of its energy goes into translation and it arrives first.</li>
+<li><strong>I = Mk²</strong> — Radius of gyration is the distance from the axis at which the whole mass could be placed to give the same moment of inertia: I = Mk².</li>
+<li><strong>Angular momentum</strong> — Torque equals the rate of change of angular momentum, so zero external torque means angular momentum is conserved.</li>
+<li><strong>It increases</strong> — With no external torque, Iω is constant; pulling the arms in reduces I, so ω increases.</li>
+<li><strong>r × F</strong> — Torque is the vector product of the position vector and the force, τ = r × F.</li>
+<li><strong>the right-hand rule</strong> — Curl the fingers of the right hand along the rotation; the thumb gives the direction of angular velocity.</li>
+<li><strong>The ring</strong> — I = MR² for a ring, ½MR² for a disc and 2/5 MR² for a solid sphere, so the ring is largest.</li>
+<li><strong>zero</strong> — In pure rolling the contact point is instantaneously at rest, since v = Rω.</li>
+<li><strong>v = rω</strong> — Arc length s = rθ, so differentiating gives v = rω.</li>
+<li><strong>ML²/3</strong> — About the centre the rod has ML²/12; by the parallel-axis theorem, adding M(L/2)² gives ML²/3.</li>
+<li><strong>rp</strong> — The magnitude of angular momentum is r × p, which is rp sinθ; for perpendicular distance it is rp.</li></ul><p><a href="../practice.html?topic=physics">Practise Physics →</a></p></section>
+<section class="card" id="2"><h2>Electromagnetic Induction and AC</h2><p class="note">18 questions in this bank</p><ul class="keypoints"><li><strong>the negative rate of change of magnetic flux</strong> — ε = −dΦ/dt.</li>
+<li><strong>energy</strong> — The induced current opposes the change causing it, so mechanical work must be done, conserving energy.</li>
+<li><strong>weber</strong> — Magnetic flux is measured in weber; 1 Wb = 1 T·m².</li>
+<li><strong>henry</strong> — Inductance is measured in henry.</li>
+<li><strong>I₀/√2</strong> — I_rms = I₀/√2 ≈ 0.707 I₀.</li>
+<li><strong>zero</strong> — Positive and negative halves cancel over a full cycle.</li>
+<li><strong>2πfL</strong> — X_L = ωL = 2πfL.</li>
+<li><strong>1/(2πfC)</strong> — X_C = 1/(ωC) = 1/(2πfC).</li>
+<li><strong>minimum and equal to R</strong> — At resonance X_L = X_C, so Z = R, its minimum value, and current is maximum.</li>
+<li><strong>1/(2π√(LC))</strong> — f₀ = 1/(2π√(LC)).</li>
+<li><strong>lags the voltage by π/2</strong> — In a pure inductor the voltage leads the current by 90°.</li>
+<li><strong>leads the voltage by π/2</strong> — In a pure capacitor the current leads the voltage by 90°.</li>
+<li><strong>1</strong> — Voltage and current are in phase, so cosφ = 1.</li>
+<li><strong>0</strong> — The phase difference is 90°, so cosφ = 0 and average power is zero.</li>
+<li><strong>mutual induction</strong> — A changing current in the primary induces an emf in the secondary through mutual induction.</li>
+<li><strong>increases voltage and decreases current</strong> — Power is conserved (ideally), so raising voltage lowers current.</li>
+<li><strong>laminating the core</strong> — Thin insulated laminations increase resistance to eddy current paths and reduce losses.</li>
+<li><strong>50 Hz</strong> — Indian mains supply is 50 Hz, 230 V.</li></ul><p><a href="../practice.html?topic=physics">Practise Physics →</a></p></section>
+<section class="card" id="3"><h2>Semiconductors</h2><p class="note">17 questions in this bank</p><ul class="keypoints"><li><strong>equal to the number of holes</strong> — Thermal excitation creates electron–hole pairs, so n_e = n_h.</li>
+<li><strong>pentavalent impurity</strong> — Pentavalent dopants such as phosphorus provide extra electrons.</li>
+<li><strong>trivalent impurity</strong> — Trivalent dopants such as boron create holes.</li>
+<li><strong>phosphorus and arsenic</strong> — P, As and Sb have five valence electrons.</li>
+<li><strong>immobile ions</strong> — Diffusion of carriers leaves uncovered donor and acceptor ions near the junction.</li>
+<li><strong>forward biased</strong> — Forward bias narrows the depletion region and allows current to flow.</li>
+<li><strong>voltage regulator</strong> — In reverse breakdown a Zener diode keeps a nearly constant voltage across the load.</li>
+<li><strong>AC into DC</strong> — Rectifiers use diodes to convert alternating current into direct current.</li>
+<li><strong>100 Hz</strong> — Each half cycle produces a pulse, so the ripple frequency is twice the input frequency.</li>
+<li><strong>forward biased</strong> — In forward bias, recombination of electrons and holes releases photons.</li>
+<li><strong>reverse bias</strong> — Reverse bias widens the depletion region and the photocurrent changes with light intensity.</li>
+<li><strong>about 1 eV</strong> — Semiconductors have a small forbidden gap, around 1 eV, while insulators have more than 3 eV.</li>
+<li><strong>decreases with rise in temperature</strong> — More carriers are generated at higher temperature, so resistance falls; semiconductors have a negative temperature coefficient.</li>
+<li><strong>emitter</strong> — The emitter is heavily doped to supply a large number of charge carriers.</li>
+<li><strong>perform logical operations</strong> — Logic gates implement Boolean operations such as AND, OR and NOT.</li>
+<li><strong>all inputs are high</strong> — NAND is the inverse of AND, so it gives 0 only when every input is 1.</li>
+<li><strong>all inputs are low</strong> — NOR is the inverse of OR, so it gives 1 only when every input is 0.</li></ul><p><a href="../practice.html?topic=physics">Practise Physics →</a></p></section>
+<section class="card" id="4"><h2>Kinetic Theory of Gases and Radiation</h2><p class="note">14 questions in this bank</p><ul class="keypoints"><li><strong>3/2 kT</strong> — Each molecule has three translational degrees of freedom, each contributing ½kT, giving 3/2 kT.</li>
+<li><strong>√T</strong> — v_rms = √(3RT/M), so it is proportional to the square root of absolute temperature.</li>
+<li><strong>3</strong> — A monatomic molecule has only three translational degrees of freedom.</li>
+<li><strong>5</strong> — A diatomic molecule has three translational and two rotational degrees of freedom at room temperature.</li>
+<li><strong>½kT</strong> — Each degree of freedom contributes an average energy of ½kT per molecule.</li>
+<li><strong>5/3</strong> — For f = 3, γ = 1 + 2/f = 5/3.</li>
+<li><strong>7/5</strong> — For f = 5, γ = 1 + 2/f = 7/5.</li>
+<li><strong>λ_max T = constant</strong> — The wavelength of maximum emission is inversely proportional to absolute temperature.</li>
+<li><strong>T⁴</strong> — Stefan&#x27;s law: E = σT⁴.</li>
+<li><strong>the temperature difference between the body and its surroundings</strong> — dT/dt ∝ (T − T₀), valid for small temperature differences.</li>
+<li><strong>absorbs all the radiation incident on it</strong> — A black body absorbs all incident radiation of every wavelength and is also the best emitter.</li>
+<li><strong>the number density of molecules</strong> — Mean free path λ = 1/(√2 π d² n); it decreases as the number of molecules per unit volume increases.</li>
+<li><strong>emitter</strong> — The ratio of emissive power to absorptive power is the same for all bodies, so good absorbers are good emitters.</li>
+<li><strong>−273.15 °C</strong> — 0 K corresponds to −273.15 °C.</li></ul><p><a href="../practice.html?topic=physics">Practise Physics →</a></p></section>
+<section class="card" id="5"><h2>Electrostatics</h2><p class="note">14 questions in this bank</p><ul class="keypoints"><li><strong>the square of the distance between them</strong> — F = q1q2/(4πε₀r²).</li>
+<li><strong>coulomb</strong> — Charge is measured in coulombs; 1 C is the charge carried by 1 A in 1 s.</li>
+<li><strong>q/(4πε₀r²)</strong> — E = F/q₀ = q/(4πε₀r²).</li>
+<li><strong>q/ε₀</strong> — Gauss&#x27;s law: total flux = enclosed charge divided by ε₀.</li>
+<li><strong>ε₀A/d</strong> — C = ε₀A/d in vacuum.</li>
+<li><strong>becomes K times</strong> — A dielectric reduces the field, so capacitance increases to KC.</li>
+<li><strong>½CV²</strong> — U = ½CV² = Q²/2C = ½QV.</li>
+<li><strong>zero</strong> — Charges reside on the surface and the field inside a conductor is zero.</li>
+<li><strong>1/r</strong> — V = q/(4πε₀r).</li>
+<li><strong>perpendicular to the electric field lines</strong> — No work is done moving a charge along an equipotential, so the field must be normal to it.</li>
+<li><strong>negative charge to positive charge</strong> — By convention the dipole moment points from the negative to the positive charge.</li>
+<li><strong>1.2 µF</strong> — 1/C = 1/2 + 1/3 = 5/6, so C = 1.2 µF.</li>
+<li><strong>5 µF</strong> — In parallel, capacitances add: C = 2 + 3 = 5 µF.</li>
+<li><strong>farad</strong> — Capacitance is measured in farads.</li></ul><p><a href="../practice.html?topic=physics">Practise Physics →</a></p></section>
+<section class="card" id="6"><h2>Current Electricity</h2><p class="note">14 questions in this bank</p><ul class="keypoints"><li><strong>V = IR</strong> — The potential difference across a conductor is proportional to the current through it.</li>
+<li><strong>the material and temperature</strong> — Resistivity is a material property that changes with temperature; it does not depend on dimensions.</li>
+<li><strong>ρL/A</strong> — R = ρL/A.</li>
+<li><strong>charge</strong> — The algebraic sum of currents at a junction is zero because charge cannot accumulate.</li>
+<li><strong>energy</strong> — The sum of potential changes around a closed loop is zero, expressing energy conservation.</li>
+<li><strong>P/Q = R/S</strong> — The bridge is balanced when P/Q = R/S, and no current flows through the galvanometer.</li>
+<li><strong>E − Ir</strong> — Internal resistance causes a drop Ir, so terminal voltage = E − Ir.</li>
+<li><strong>of the order of mm/s</strong> — Drift velocity is very small, typically a fraction of a millimetre per second.</li>
+<li><strong>1 Ω</strong> — 1/R = 1/2 + 1/3 + 1/6 = 1, so R = 1 Ω.</li>
+<li><strong>Wheatstone bridge</strong> — A metre bridge compares resistances using the balanced Wheatstone bridge condition.</li>
+<li><strong>it draws no current from the cell at balance</strong> — At the balance point no current flows through the cell, so the true emf is measured.</li>
+<li><strong>I²R</strong> — P = VI = I²R.</li>
+<li><strong>four times</strong> — Volume is constant, so length doubles and area halves; R = ρL/A becomes four times.</li>
+<li><strong>ohm</strong> — Resistance is measured in ohms.</li></ul><p><a href="../practice.html?topic=physics">Practise Physics →</a></p></section>
+<section class="card" id="7"><h2>Atoms, Molecules and Nuclei</h2><p class="note">14 questions in this bank</p><ul class="keypoints"><li><strong>nh/2π</strong> — Bohr&#x27;s postulate: mvr = nh/2π.</li>
+<li><strong>−13.6/n² eV</strong> — E_n = −13.6/n² eV.</li>
+<li><strong>Balmer series</strong> — Balmer lines arise from transitions to n = 2 and lie in the visible region.</li>
+<li><strong>ultraviolet region</strong> — Transitions to n = 1 give ultraviolet lines.</li>
+<li><strong>A^(1/3)</strong> — R = R₀A^(1/3), where A is the mass number.</li>
+<li><strong>its stability</strong> — Greater binding energy per nucleon means a more stable nucleus.</li>
+<li><strong>decreases by 4</strong> — An alpha particle is a helium nucleus with 2 protons and 2 neutrons, so A falls by 4 and Z by 2.</li>
+<li><strong>increases by 1</strong> — A neutron changes into a proton, emitting an electron, so Z increases by 1 while A is unchanged.</li>
+<li><strong>electromagnetic waves</strong> — Gamma rays are high-energy photons emitted by excited nuclei.</li>
+<li><strong>half of the nuclei decay</strong> — After one half-life, half of the original nuclei remain.</li>
+<li><strong>1/8</strong> — 15 days is three half-lives, so (1/2)³ = 1/8 remains.</li>
+<li><strong>light nuclei combine to form a heavier nucleus</strong> — Fusion joins light nuclei, releasing energy, as in the Sun.</li>
+<li><strong>different mass numbers</strong> — Isotopes have the same Z but different numbers of neutrons, hence different A.</li>
+<li><strong>short range and attractive</strong> — The strong nuclear force acts over a few femtometres and holds nucleons together.</li></ul><p><a href="../practice.html?topic=physics">Practise Physics →</a></p></section>
+<section class="card" id="8"><h2>Oscillations</h2><p class="note">13 questions in this bank</p><ul class="keypoints"><li><strong>2π√(L/g)</strong> — T = 2π√(L/g) for small oscillations.</li>
+<li><strong>2 s</strong> — A seconds pendulum takes one second for each swing, so its full period is 2 s.</li>
+<li><strong>2π√(m/k)</strong> — T = 2π√(m/k) for a spring–mass system.</li>
+<li><strong>proportional to displacement and directed towards the mean position</strong> — SHM is defined by a = −ω²x.</li>
+<li><strong>the mean position</strong> — At the mean position all energy is kinetic, so speed is maximum (Aω).</li>
+<li><strong>½mω²A²</strong> — Total energy = ½mω²A², constant throughout the motion.</li>
+<li><strong>zero</strong> — At the extreme, velocity is zero, so kinetic energy is zero and potential energy is maximum.</li>
+<li><strong>π/2</strong> — Velocity leads displacement by a quarter cycle, π/2.</li>
+<li><strong>π</strong> — Acceleration a = −ω²x is opposite to displacement, a phase difference of π.</li>
+<li><strong>twice</strong> — T ∝ √L, so quadrupling L doubles T.</li>
+<li><strong>√6 times</strong> — T ∝ 1/√g, so T becomes √6 times larger.</li>
+<li><strong>f = 1/T</strong> — Frequency is the number of oscillations per second, the reciprocal of the period.</li>
+<li><strong>decreases with time</strong> — Resistive forces dissipate energy, so the amplitude gradually falls.</li></ul><p><a href="../practice.html?topic=physics">Practise Physics →</a></p></section>
+<section class="card" id="9"><h2>Superposition of Waves</h2><p class="note">13 questions in this bank</p><ul class="keypoints"><li><strong>superposition of two waves of slightly different frequencies</strong> — Two close frequencies alternately reinforce and cancel, producing beats.</li>
+<li><strong>the difference of the two frequencies</strong> — Beat frequency = the absolute difference n1 − n2.</li>
+<li><strong>v/4L</strong> — A closed pipe has a node at the closed end and an antinode at the open end, so L = λ/4 and n = v/4L.</li>
+<li><strong>v/2L</strong> — An open pipe has antinodes at both ends, so L = λ/2 and n = v/2L.</li>
+<li><strong>only odd harmonics</strong> — The boundary conditions of a closed pipe allow only odd multiples of the fundamental.</li>
+<li><strong>1/(2L) √(T/m)</strong> — n = (1/2L)√(T/m).</li>
+<li><strong>same frequency and amplitude travelling in opposite directions</strong> — Two identical waves moving in opposite directions interfere to form nodes and antinodes.</li>
+<li><strong>λ/2</strong> — Nodes are spaced half a wavelength apart.</li>
+<li><strong>λ/4</strong> — An antinode lies midway between two nodes, so the node–antinode distance is λ/4.</li>
+<li><strong>apparent frequency due to relative motion of source and listener</strong> — Relative motion changes the number of wavefronts reaching the listener per second, changing the apparent pitch.</li>
+<li><strong>increases</strong> — The waves are compressed in front of the moving source, so the listener hears a higher frequency.</li>
+<li><strong>longitudinal</strong> — In air, particles vibrate along the direction of propagation, so sound is longitudinal.</li>
+<li><strong>increases with temperature</strong> — v = √(γP/ρ) rises as temperature increases, roughly 0.61 m/s per °C.</li></ul><p><a href="../practice.html?topic=physics">Practise Physics →</a></p></section>
+<section class="card" id="10"><h2>Magnetic Effects of Current and Magnetism</h2><p class="note">13 questions in this bank</p><ul class="keypoints"><li><strong>μ₀NI/(2R)</strong> — B = μ₀NI/(2R) at the centre of a coil.</li>
+<li><strong>μ₀I/(2πd)</strong> — B = μ₀I/(2πd).</li>
+<li><strong>qvB sinθ</strong> — F = q(v × B), magnitude qvB sinθ.</li>
+<li><strong>no magnetic force</strong> — sinθ = 0 when v is parallel to B, so the force is zero.</li>
+<li><strong>μ₀I1I2/(2πd)</strong> — F/L = μ₀I1I2/(2πd); parallel currents attract.</li>
+<li><strong>NIA</strong> — Magnetic moment m = NIA, directed perpendicular to the plane of the loop.</li>
+<li><strong>mB sinθ</strong> — τ = m × B, magnitude mB sinθ.</li>
+<li><strong>a low resistance in parallel</strong> — A shunt of low resistance in parallel lets most of the current bypass the coil.</li>
+<li><strong>a high resistance in series</strong> — A large series resistance limits current so the meter can be placed across a voltage.</li>
+<li><strong>weakly repelled by a magnet</strong> — Diamagnetic materials have negative susceptibility and are repelled by magnetic fields.</li>
+<li><strong>tesla</strong> — Magnetic field (flux density) is measured in tesla.</li>
+<li><strong>μ₀nI</strong> — B = μ₀nI inside a long solenoid, uniform and along the axis.</li>
+<li><strong>neutrons</strong> — A cyclotron works only on charged particles; neutrons have no charge.</li></ul><p><a href="../practice.html?topic=physics">Practise Physics →</a></p></section>
+<section class="card" id="11"><h2>Thermodynamics</h2><p class="note">12 questions in this bank</p><ul class="keypoints"><li><strong>energy</strong> — The first law, ΔQ = ΔU + ΔW, expresses conservation of energy.</li>
+<li><strong>Temperature</strong> — Isothermal means constant temperature; for an ideal gas the internal energy also stays constant.</li>
+<li><strong>no heat is exchanged with the surroundings</strong> — Adiabatic means Q = 0; the system is thermally insulated.</li>
+<li><strong>zero</strong> — At constant volume ΔV = 0, so W = PΔV = 0.</li>
+<li><strong>Cp − Cv = R</strong> — Mayer&#x27;s relation: Cp − Cv = R.</li>
+<li><strong>1 − T2/T1</strong> — Carnot efficiency η = 1 − T2/T1, with temperatures in kelvin.</li>
+<li><strong>equal to the work done</strong> — Since ΔU = 0 at constant temperature, Q = W.</li>
+<li><strong>heat cannot flow spontaneously from a colder to a hotter body</strong> — The Clausius statement says heat does not pass from cold to hot without external work.</li>
+<li><strong>P–V diagram</strong> — Work W = ∫P dV is the area under the P–V curve.</li>
+<li><strong>PV^γ = constant</strong> — For an adiabatic change, PV^γ = constant, where γ = Cp/Cv.</li>
+<li><strong>isobaric</strong> — Isobaric means constant pressure.</li>
+<li><strong>joule</strong> — Heat is a form of energy, so its SI unit is the joule.</li></ul><p><a href="../practice.html?topic=physics">Practise Physics →</a></p></section>
+<section class="card" id="12"><h2>Wave Optics</h2><p class="note">12 questions in this bank</p><ul class="keypoints"><li><strong>δ = nλ</strong> — Constructive interference occurs when the path difference is a whole number of wavelengths.</li>
+<li><strong>λD/d</strong> — Fringe width β = λD/d, where d is the slit separation and D the screen distance.</li>
+<li><strong>decreases</strong> — Wavelength decreases in water (λ/μ), so β = λD/d decreases.</li>
+<li><strong>a source of secondary wavelets</strong> — Secondary wavelets spread out and their envelope gives the new wavefront.</li>
+<li><strong>transverse</strong> — Only transverse waves can be polarised.</li>
+<li><strong>μ = tan i_p</strong> — At Brewster&#x27;s angle the reflected and refracted rays are perpendicular, giving μ = tan i_p.</li>
+<li><strong>the wavelength of light used decreases</strong> — Smaller wavelength gives a smaller resolvable separation, so resolving power rises.</li>
+<li><strong>comparable to the wavelength of light</strong> — Diffraction is significant when the obstacle or aperture is of the order of the wavelength.</li>
+<li><strong>maintain a constant phase difference</strong> — A constant phase difference is needed for a stable interference pattern.</li>
+<li><strong>2:1</strong> — I_max/I_min = (a1+a2)²/(a1−a2)² = 9, so (a1+a2)/(a1−a2) = 3, giving a1/a2 = 2.</li>
+<li><strong>white</strong> — At the centre the path difference is zero for all wavelengths, so all colours add to give white.</li>
+<li><strong>3 × 10⁸ m/s</strong> — c ≈ 3 × 10⁸ m/s.</li></ul><p><a href="../practice.html?topic=physics">Practise Physics →</a></p></section>
+<section class="card" id="13"><h2>Ray Optics</h2><p class="note">12 questions in this bank</p><ul class="keypoints"><li><strong>1/f = (μ − 1)(1/R1 − 1/R2)</strong> — The lens maker&#x27;s formula relates focal length to refractive index and radii of curvature.</li>
+<li><strong>2 D</strong> — P = 1/f in metres = 1/0.5 = 2 D.</li>
+<li><strong>dioptre</strong> — Lens power is measured in dioptres, where 1 D = 1 m⁻¹.</li>
+<li><strong>denser to rarer medium at an angle greater than the critical angle</strong> — For TIR, light must go from denser to rarer medium and strike at more than the critical angle.</li>
+<li><strong>sin c = 1/μ</strong> — At the critical angle the refracted ray grazes the surface, so μ = 1/sin c.</li>
+<li><strong>atmospheric refraction</strong> — Changing density of air layers bends starlight irregularly, causing twinkling.</li>
+<li><strong>scattering of light</strong> — Rayleigh scattering is stronger for shorter wavelengths, so blue light is scattered most.</li>
+<li><strong>between the optical centre and the focus</strong> — When the object is within the focal length, a convex lens acts as a magnifying glass.</li>
+<li><strong>concave lens</strong> — A short-sighted eye focuses distant objects in front of the retina; a diverging lens corrects it.</li>
+<li><strong>convex lens</strong> — A long-sighted eye focuses near objects behind the retina; a converging lens corrects it.</li>
+<li><strong>1 + D/f</strong> — m = 1 + D/f when the final image is at the near point.</li>
+<li><strong>speed of light in vacuum to speed of light in the medium</strong> — μ = c/v.</li></ul><p><a href="../practice.html?topic=physics">Practise Physics →</a></p></section>
+<section class="card" id="14"><h2>Dual Nature of Radiation and Matter</h2><p class="note">10 questions in this bank</p><ul class="keypoints"><li><strong>the photon theory of light</strong> — Einstein treated light as packets of energy, photons, each of energy hν.</li>
+<li><strong>hν</strong> — Photon energy E = hν.</li>
+<li><strong>the minimum energy needed to eject an electron from a metal surface</strong> — Below the threshold energy, equal to the work function, no electrons are emitted.</li>
+<li><strong>the frequency of incident light</strong> — K_max = hν − φ, so it depends on frequency, not intensity.</li>
+<li><strong>the number of photoelectrons emitted per second</strong> — Higher intensity means more photons per second, so more electrons are emitted, each with the same maximum energy.</li>
+<li><strong>h/p</strong> — λ = h/p.</li>
+<li><strong>the maximum kinetic energy of photoelectrons</strong> — eV₀ = K_max.</li>
+<li><strong>instantaneous</strong> — Emission begins within about 10⁻⁹ s of illumination, supporting the photon picture.</li>
+<li><strong>12.27/√V Å</strong> — λ = h/√(2meV) ≈ 12.27/√V Å.</li>
+<li><strong>6.63 × 10⁻³⁴ J·s</strong> — h ≈ 6.63 × 10⁻³⁴ J·s.</li></ul><p><a href="../practice.html?topic=physics">Practise Physics →</a></p></section>
+<section class="card" id="15"><h2>Electromagnetic Waves</h2><p class="note">7 questions in this bank</p><ul class="keypoints"><li><strong>transverse</strong> — The oscillating electric and magnetic fields are perpendicular to the direction of propagation.</li>
+<li><strong>1/√(μ₀ε₀)</strong> — c = 1/√(μ₀ε₀) ≈ 3 × 10⁸ m/s.</li>
+<li><strong>Gamma rays</strong> — Gamma rays have the highest frequency and shortest wavelength in the electromagnetic spectrum.</li>
+<li><strong>Microwaves</strong> — Microwaves have short wavelengths that pass through the atmosphere and are used in radar.</li>
+<li><strong>ultraviolet radiation</strong> — Ozone absorbs harmful UV radiation.</li>
+<li><strong>heat radiation</strong> — Infrared is strongly absorbed by molecules and produces heating.</li>
+<li><strong>c</strong> — E₀/B₀ = c.</li></ul><p><a href="../practice.html?topic=physics">Practise Physics →</a></p></section>
+
+<footer data-es-lang="en"><span lang="en">Independent practice material. Not affiliated with or endorsed by the State Common Entrance Test Cell, Maharashtra. The State CET Cell is named only to identify the exam.</span></footer>
+</main>
+<script id="theme-toggle-script">(function(){
+var root=document.documentElement,b=document.getElementById('themeToggle');
+function apply(t){t=t==='dark'?'dark':'light';root.setAttribute('data-theme',t);root.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t);var label=t==='dark'?'Switch to light mode':'Switch to dark mode';b.setAttribute('aria-label',label);b.setAttribute('title',label);}
+function saved(){try{return localStorage.getItem('mpsc_hub_theme')==='dark'?'dark':'light'}catch(e){return root.getAttribute('data-theme')||'light'}}
+apply(root.getAttribute('data-theme'));
+b.addEventListener('click',function(){var t=root.getAttribute('data-theme')==='dark'?'light':'dark';apply(t);try{localStorage.setItem('mpsc_hub_theme',t)}catch(e){}});
+window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key===null)apply(e.newValue)});
+window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
+})();</script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Study Planner · MH Law CET 2027</title>
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
+<link rel="stylesheet" href="../assets/exam-site.css">
+<style>
+.theme-toggle .to-light{display:none}:root[data-theme="dark"] .theme-toggle .to-dark{display:none}:root[data-theme="dark"] .theme-toggle .to-light{display:inline}*{box-sizing:border-box}
+.wrap{max-width:860px;margin:0 auto;padding:16px}
+.box{background:var(--es-surface);border:1px solid var(--es-border);border-radius:12px;padding:18px;margin-bottom:16px;box-shadow:var(--es-shadow)}
+h1{margin:0 0 6px;font-size:1.35rem}
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:14px 0}
+label{display:block;font-size:.84rem;font-weight:700;margin-bottom:4px;color:var(--es-muted)}
+input,select{width:100%;min-height:44px;padding:8px 10px;border:1px solid var(--es-border);border-radius:9px;background:var(--es-surface);color:var(--es-text);font:inherit}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}
+.presets button{min-height:40px;padding:6px 12px;border-radius:999px;border:1px solid var(--es-border);background:var(--es-surface-2);color:var(--es-text);font-weight:600;font-size:.84rem;cursor:pointer}
+.btn{min-height:44px;padding:10px 16px;border:0;border-radius:9px;background:var(--es-accent);color:#fff;font-weight:700;cursor:pointer}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:14px 0}
+.kpi{background:var(--es-surface-2);border:1px solid var(--es-border);border-radius:10px;padding:10px 12px}
+.kpi .l{font-size:.78rem;color:var(--es-muted);font-weight:600}
+.kpi .v{font-size:1.15rem;font-weight:800;margin-top:2px}
+table{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:10px}
+th,td{border:1px solid var(--es-border);padding:8px 10px;text-align:left}
+th{background:var(--es-surface-2)}
+.rev-row{background:var(--es-accent-soft)}
+</style>
+</head>
+<body class="es" data-es-page="planner">
+<!-- es:chrome start -->
+<div class="es-top"><div class="es-bar">
+<a class="es-brand" href="index.html"><span class="es-mark" aria-hidden="true">LC</span><span class="es-brand-text"><span class="es-title">MH Law CET 2027 Prep</span><span class="es-sub" lang="mr">एमएच लॉ सीईटी २०२७ (३ वर्षे व ५ वर्षे एलएलबी)</span></span></a>
+<div class="es-actions"><a class="es-all" href="../all-exams/index.html">All Exams</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch theme" title="Switch light/dark theme"><span class="to-dark">Dark</span><span class="to-light">Light</span></button></div>
+</div></div>
+<nav class="es-tabs" aria-label="Site sections"><div class="es-tabs-in"><a href="index.html">Home</a><a href="practice.html">Practice</a><a href="model-papers.html">Model Papers</a><a href="pyq.html">Previous Papers</a><a href="notes.html">Notes</a><a href="planner.html" aria-current="page">Planner</a></div></nav>
+<nav class="es-crumb" aria-label="Breadcrumb"><a href="../all-exams/index.html">All Exams</a> <span aria-hidden="true">›</span> <a href="index.html">MH Law CET 2027</a> <span aria-hidden="true">›</span> <span>Study Planner</span></nav>
+<!-- es:chrome end -->
+<div class="sample-strip"><div class="sample-strip-in"><strong>500 sample questions</strong><span>Full bank: 903 questions</span><span lang="mr">५०० नमुना प्रश्न उपलब्ध</span></div></div>
+<main class="wrap">
+<section class="box">
+  <h1>MH Law CET 2027 Study Planner</h1>
+  <p lang="mr" style="color:var(--es-muted);margin:0 0 10px">उपलब्ध दिवसांनुसार किंवा परीक्षेच्या तारखेनुसार वैयक्तिक अभ्यास वेळापत्रक (शेवटचे १०% / किमान ३ दिवस उजळणीसाठी राखीव)</p>
+  <div class="controls">
+    <div>
+      <label for="streamSel">Exam Stream</label>
+      <select id="streamSel">
+        <option value="3yr">LLB 3-Year CET (4 Sections)</option>
+        <option value="5yr">LLB 5-Year CET (5 Sections incl. Maths)</option>
+      </select>
+    </div>
+    <div>
+      <label for="daysInput">I have N days</label>
+      <input type="number" id="daysInput" min="4" max="365" value="30" placeholder="e.g. 7, 30, 90">
+    </div>
+    <div>
+      <label for="dateInput">OR Pick Exam Date</label>
+      <input type="date" id="dateInput">
+    </div>
+  </div>
+  <div class="presets" aria-label="Quick presets">
+    <button type="button" data-days="7">7 Days Sprint</button>
+    <button type="button" data-days="30">30 Days Plan</button>
+    <button type="button" data-days="90">90 Days Plan</button>
+    <button type="button" data-date="2027-03-28" data-stream="5yr">5-Year Attempt 1 (28 Mar 2027)</button>
+    <button type="button" data-date="2027-05-04" data-stream="3yr">3-Year Exam (4 May 2027)</button>
+    <button type="button" data-date="2027-05-24" data-stream="5yr">5-Year Attempt 2 (24 May 2027)</button>
+  </div>
+  <button type="button" class="btn" id="buildBtn">Generate Study Plan</button>
+
+  <div id="planOut" style="margin-top:16px"></div>
+</section>
+</main>
+<footer class="es-foot"><div class="es-foot-in">
+<p><strong>Disclaimer:</strong> Independent, original exam-preparation resource. Not affiliated with, endorsed by, or connected to the State Common Entrance Test Cell, Government of Maharashtra (CET Cell). Exam names and conducting-body references are used solely for identification.</p>
+<p lang="mr"><strong>अस्वीकरण:</strong> हे स्वतंत्र व मूळ परीक्षा सराव व्यासपीठ आहे. याचा राज्य सामाईक प्रवेश परीक्षा कक्ष, महाराष्ट्र शासन (CET Cell) यांच्याशी कोणताही अधिकृत संबंध नाही. अधिकृत वेळापत्रक व अद्यतनांसाठी <a href="https://cetcell.mahacet.org/" target="_blank" rel="noopener">cetcell.mahacet.org</a> ला भेट द्या.</p>
+</div></footer>
+<script>(function(){var b=document.getElementById('themeToggle');if(!b)return;b.addEventListener('click',function(){var d=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',d);document.documentElement.style.colorScheme=d;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',d);try{localStorage.setItem('mpsc_hub_theme',d)}catch(e){}});})();</script>
+<script>
+(function(){
+  var STREAMS = {
+    '3yr': [
+      {id:'english', name:'English', qs:113, weight:40/120},
+      {id:'gk-ca', name:'GK & Current Affairs', qs:114, weight:32/120},
+      {id:'legal', name:'Legal Aptitude & Reasoning', qs:158, weight:24/120},
+      {id:'reasoning', name:'Logical & Analytical Reasoning', qs:90, weight:24/120}
+    ],
+    '5yr': [
+      {id:'legal', name:'Legal Aptitude & Reasoning', qs:158, weight:32/120},
+      {id:'reasoning', name:'Logical & Analytical Reasoning', qs:90, weight:32/120},
+      {id:'gk-ca', name:'GK & Current Affairs', qs:114, weight:24/120},
+      {id:'english', name:'English', qs:113, weight:24/120},
+      {id:'maths', name:'Basic Mathematics', qs:25, weight:8/120}
+    ]
+  };
+  var streamSel = document.getElementById('streamSel');
+  var daysInput = document.getElementById('daysInput');
+  var dateInput = document.getElementById('dateInput');
+  var out = document.getElementById('planOut');
+
+  function render(){
+    var totalDays = Math.max(4, Math.min(365, parseInt(daysInput.value, 10) || 30));
+    var revDays = Math.max(3, Math.ceil(totalDays * 0.10));
+    if (revDays >= totalDays) revDays = Math.max(1, totalDays - 1);
+    var studyDays = totalDays - revDays;
+    var list = STREAMS[streamSel.value];
+    var totalQs = list.reduce(function(s,x){return s+x.qs;}, 0);
+
+    // Allocate studyDays proportionally with at least 1 day where possible
+    var alloc = list.map(function(t){ return Math.max(1, Math.round(studyDays * t.weight)); });
+    var sumA = alloc.reduce(function(s,x){return s+x;}, 0);
+    while (sumA > studyDays) {
+      var maxI = 0;
+      for (var i=1;i<alloc.length;i++) if (alloc[i] > alloc[maxI]) maxI = i;
+      if (alloc[maxI] <= 1) break;
+      alloc[maxI]--; sumA--;
+    }
+    while (sumA < studyDays) { alloc[0]++; sumA++; }
+
+    var html = '<div class="kpis">' +
+      '<div class="kpi"><div class="l">Total Days</div><div class="v">' + totalDays + '</div></div>' +
+      '<div class="kpi"><div class="l">Core Study Days</div><div class="v">' + studyDays + '</div></div>' +
+      '<div class="kpi"><div class="l">Revision &amp; Mocks (≥10%, min 3)</div><div class="v">' + revDays + '</div></div>' +
+      '<div class="kpi"><div class="l">Daily MCQ Target</div><div class="v">' + Math.max(10, Math.ceil(totalQs / studyDays)) + '/day</div></div>' +
+      '</div>';
+
+    html += '<div style="overflow-x:auto"><table><thead><tr><th>Days</th><th>Focus Area</th><th>Allocated</th><th>Action</th></tr></thead><tbody>';
+    var cur = 1;
+    for (var j=0;j<list.length;j++){
+      var d = alloc[j];
+      var end = cur + d - 1;
+      var range = d === 1 ? ('Day ' + cur) : ('Day ' + cur + ' – ' + end);
+      html += '<tr><td><strong>' + range + '</strong></td><td>' + list[j].name + ' (' + list[j].qs + ' MCQs)</td><td>' + d + ' day(s) · ~' + Math.ceil(list[j].qs/d) + ' Qs/day</td><td><a href="practice.html?topic=' + list[j].id + '">Practice →</a></td></tr>';
+      cur = end + 1;
+    }
+    html += '<tr class="rev-row"><td><strong>Day ' + cur + ' – ' + totalDays + '</strong></td><td><strong>Final Revision &amp; Full 120-Q Timed Mocks</strong></td><td>' + revDays + ' day(s)</td><td><a href="model-papers.html">Take Mocks →</a></td></tr>';
+    html += '</tbody></table></div>';
+    out.innerHTML = html;
+  }
+
+  dateInput.addEventListener('change', function(){
+    if (!dateInput.value) return;
+    var target = new Date(dateInput.value + 'T00:00:00');
+    var now = new Date(); now.setHours(0,0,0,0);
+    var diff = Math.ceil((target.getTime() - now.getTime()) / 86400000);
+    if (diff >= 4) { daysInput.value = String(Math.min(365, diff)); render(); }
+  });
+  document.getElementById('buildBtn').addEventListener('click', render);
+  streamSel.addEventListener('change', render);
+  daysInput.addEventListener('change', render);
+  document.querySelectorAll('.presets button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if (btn.dataset.stream) streamSel.value = btn.dataset.stream;
+      if (btn.dataset.days) { dateInput.value = ''; daysInput.value = btn.dataset.days; render(); }
+      else if (btn.dataset.date) { dateInput.value = btn.dataset.date; dateInput.dispatchEvent(new Event('change')); }
+    });
+  });
+  render();
+})();
+</script>
+</body>
+</html>

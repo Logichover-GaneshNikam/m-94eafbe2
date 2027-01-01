@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Pharmaceutical Chemistry & Analysis Notes · GPAT &amp; NIPER JEE</title>
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
+<style>
+
+:root{--navy:#12355b;--navy2:#1d4e89;--saffron:#f28c28;--bg:#f3f5f9;--card:#fff;--line:#e2e8f0;--txt:#0f172a;--mut:#526077;
+--green:#15803d;--greenbg:#dcfce7;--red:#b91c1c;--redbg:#fee2e2;--blue:#1d4ed8;--bluebg:#dbeafe;--amber:#b45309;--amberbg:#fef3c7;
+--soft:#f8fafc;--r:14px;--sh:0 1px 3px rgba(15,23,42,.08),0 1px 2px rgba(15,23,42,.04)}
+:root[data-theme="dark"]{--navy:#cfe0ff;--navy2:#1d4e89;--bg:#0f1420;--card:#182032;--line:#2b3650;--txt:#e7ebf5;--mut:#9aa4ba;
+--green:#4ade80;--greenbg:#14331f;--red:#f87171;--redbg:#3b1717;--blue:#8aafff;--bluebg:#1c2c52;--amber:#fbbf24;--amberbg:#3a2c0c;--soft:#1d2638;--sh:none}
+:root{color-scheme:light}:root[data-theme="dark"]{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;max-width:100%;overflow-x:clip}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;background:var(--bg);color:var(--txt);font-size:16px;line-height:1.55;-webkit-text-size-adjust:100%}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+a{color:var(--blue)}
+img,table{max-width:100%}
+.wrap{max-width:820px;margin:0 auto;padding:0 14px}
+header.top{background:linear-gradient(135deg,#12355b,#1d4e89);color:#fff;padding:14px 0 14px}
+header.top h1{font-size:20px;margin:0;line-height:1.3}
+header.top .sub{font-size:13.5px;opacity:.9;margin-top:3px}
+.toprow{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.toprow .tt{flex:1;min-width:0}
+.back{display:inline-flex;align-items:center;min-height:44px;color:#fff;text-decoration:none;font-size:14px;font-weight:600;margin-bottom:2px}
+nav.tabs{display:flex;flex-wrap:wrap;gap:6px;padding:8px 0 0;margin-top:6px}
+nav.tabs::-webkit-scrollbar{display:none}
+nav.tabs a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:40px;padding:4px 12px;border-radius:999px;background:rgba(255,255,255,.14);color:#fff;text-decoration:none;font-size:13.5px;font-weight:600;white-space:nowrap}
+nav.tabs a[aria-current="page"]{background:#fff;color:#12355b}
+#themeToggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:44px;min-width:84px;padding:5px 12px;border:1px solid rgba(255,255,255,.55);border-radius:999px;background:rgba(255,255,255,.14);color:#fff;font-size:13.5px;font-weight:600;white-space:nowrap;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#themeToggle:focus-visible{outline:3px solid #fbbf24;outline-offset:2px}
+#themeToggle .to-light{display:none}
+:root[data-theme="dark"] #themeToggle .to-light{display:inline}
+:root[data-theme="dark"] #themeToggle .to-dark{display:none}
+main{padding:16px 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--sh);margin:0 0 14px}
+.card h2{font-size:18px;margin:0 0 6px}
+.card h3{font-size:16px;margin:12px 0 4px}
+.muted{color:var(--mut)}
+.small{font-size:13.5px}
+p{margin:6px 0}
+ul,ol{margin:6px 0;padding-left:20px}
+li{margin:3px 0}
+.grid{display:grid;gap:12px}
+a.tile{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;color:inherit;text-decoration:none;box-shadow:var(--sh)}
+a.tile:hover,a.tile:focus-visible{border-color:var(--blue);outline:none}
+.badge{display:inline-block;background:var(--bluebg);color:var(--blue);font-weight:600;font-size:12.5px;border-radius:999px;padding:3px 10px;margin-bottom:6px}
+.tile h2{font-size:17px;margin:0 0 4px}
+.tile p{color:var(--mut);font-size:14.5px;margin:0 0 10px}
+.go{display:inline-flex;align-items:center;min-height:44px;background:#1d4e89;color:#fff;font-weight:600;border-radius:10px;padding:8px 16px;font-size:14.5px}
+:root[data-theme="dark"] .go{background:#2b5aa8}
+table{border-collapse:collapse;width:100%;font-size:14.5px;margin:8px 0}
+th,td{border:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{background:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--line);background:var(--card);border-radius:10px;min-height:44px;padding:6px 14px;font-weight:600;font-size:14.5px;text-decoration:none;color:var(--txt)}
+.btn.primary{background:#1d4e89;border-color:#1d4e89;color:#fff}
+.btn.accent{background:var(--saffron);border-color:var(--saffron);color:#1b2333}
+.btn.danger{color:var(--red);border-color:var(--red)}
+.btn:disabled{opacity:.5;cursor:default}
+.btnrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:2px 0 6px}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:0 0 auto;border:1px solid var(--line);background:var(--card);border-radius:999px;min-height:44px;padding:6px 14px;font-size:14px;font-weight:600;white-space:nowrap}
+.chips button[aria-pressed="true"]{background:#1d4e89;border-color:#1d4e89;color:#fff}
+.sticky{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:var(--sh)}
+.sticky .wrap{padding-top:8px;padding-bottom:8px}
+.scorebar{display:flex;gap:6px;align-items:stretch;flex-wrap:wrap}
+.pill{flex:1 1 0;min-width:58px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:3px 6px;text-align:center}
+.pill b{display:block;font-size:15px;line-height:1.25}
+.pill span{font-size:11px;color:var(--mut);white-space:nowrap}
+.pill.ok b{color:var(--green)} .pill.bad b{color:var(--red)} .pill.sc b{color:var(--amber)}
+.q{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;margin:0 0 12px;box-shadow:var(--sh)}
+.q .qh{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;color:var(--mut);font-weight:600;margin-bottom:4px}
+.q .qt{font-weight:600;margin:0 0 10px;white-space:pre-line}
+.opts{display:grid;gap:8px}
+.opt{display:flex;align-items:flex-start;gap:10px;width:100%;text-align:left;border:1px solid var(--line);background:var(--soft);border-radius:10px;min-height:46px;padding:9px 10px;font-size:15px;line-height:1.4}
+.opt .k{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:var(--line);font-weight:700;font-size:13px}
+.opt.correct{background:var(--greenbg);border-color:var(--green)}
+.opt.wrong{background:var(--redbg);border-color:var(--red)}
+.opt.chosen{background:var(--bluebg);border-color:var(--blue)}
+.opt.correct .k{background:var(--green);color:var(--card)}
+.opt.wrong .k{background:var(--red);color:var(--card)}
+.opt:disabled{cursor:default;opacity:1}
+.qfoot{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.expl{margin-top:10px;background:var(--soft);border-left:4px solid var(--blue);border-radius:8px;padding:8px 10px;font-size:14.5px}
+.tag{font-size:12.5px;font-weight:700;border-radius:999px;padding:2px 9px}
+.tag.ok{background:var(--greenbg);color:var(--green)} .tag.bad{background:var(--redbg);color:var(--red)}
+details.sub{background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin:0 0 10px;box-shadow:var(--sh)}
+details.sub>summary{cursor:pointer;list-style:none;padding:14px 16px;font-weight:700;font-size:16px;min-height:48px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::after{content:"▾";color:var(--mut)}
+details.sub[open]>summary::after{content:"▴"}
+details.sub>summary small{display:block;font-weight:500;color:var(--mut);font-size:13px}
+details.sub .body{padding:0 16px 14px}
+details.sub h3{font-size:15.5px;margin:12px 0 4px;color:var(--navy)}
+.note{background:var(--amberbg);border:1px solid var(--amber);border-radius:10px;padding:10px 12px;font-size:14px;margin:8px 0}
+.ok-link{color:var(--green);font-weight:700}
+.nolink{color:var(--mut);font-weight:600}
+footer{color:var(--mut);font-size:13px;text-align:center;padding:18px 14px 28px}
+.hidden{display:none!important}
+.timer{font-variant-numeric:tabular-nums;font-weight:700}
+input[type=search]{width:100%;min-height:44px;border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--card)}
+.navgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px;margin-top:8px}
+.navgrid button{min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--card);font-size:13.5px;font-weight:600;padding:0}
+.navgrid button.ans{background:var(--bluebg);border-color:var(--blue)}
+.navgrid button.cur{outline:2px solid var(--saffron)}
+.pager{display:flex;gap:8px;justify-content:space-between;margin:10px 0}
+.pager .btn{flex:1}
+@media (min-width:640px){.grid.two{grid-template-columns:1fr 1fr}}
+@media print{#themeToggle{display:none!important}}
+
+
+.toc{list-style:none;padding:0;margin:8px 0}
+.toc li{margin:0 0 8px}
+.toc a.t{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;color:inherit;text-decoration:none;box-shadow:var(--sh)}
+.toc a.t b{display:block;font-size:16px;color:var(--navy)}
+.toc a.t span{display:block;color:var(--mut);font-size:13.5px;margin-top:2px}
+.toc .subs{margin:4px 0 0 6px;padding:0;list-style:none;font-size:14px}
+.toc .subs li{margin:2px 0}
+details.topic{background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin:0 0 12px;box-shadow:var(--sh)}
+details.topic>summary{cursor:pointer;list-style:none;padding:14px 16px;font-weight:700;font-size:17px;min-height:48px;display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--navy)}
+details.topic>summary::-webkit-details-marker{display:none}
+details.topic>summary::after{content:"▾";color:var(--mut)}
+details.topic[open]>summary::after{content:"▴"}
+details.topic>summary small{display:block;font-weight:500;color:var(--mut);font-size:13px}
+details.topic>.body{padding:0 12px 12px}
+details.part{border:1px solid var(--line);border-radius:10px;margin:8px 0;background:var(--soft)}
+details.part>summary{cursor:pointer;padding:10px 12px;font-weight:600;font-size:15.5px;min-height:44px}
+details.part>.pb{padding:0 12px 10px}
+.callout{border-radius:10px;padding:8px 12px;margin:10px 0;font-size:14.5px;border:1px solid var(--line)}
+.callout b.lbl{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.03em;margin-bottom:2px}
+.callout ul{margin:4px 0;padding-left:18px}
+.co-rev{background:var(--greenbg);border-color:var(--green)} .co-rev b.lbl{color:var(--green)}
+.co-trap{background:var(--redbg);border-color:var(--red)} .co-trap b.lbl{color:var(--red)}
+.co-mnem{background:var(--amberbg);border-color:var(--amber)} .co-mnem b.lbl{color:var(--amber)}
+.co-faq{background:var(--bluebg);border-color:var(--blue)} .co-faq b.lbl{color:var(--blue)}
+.formula{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--soft);border:1px dashed var(--line);border-radius:8px;padding:6px 10px;margin:6px 0;font-size:14.5px;overflow-x:auto}
+.practice{display:inline-flex;align-items:center;min-height:44px;background:#1d4e89;color:#fff!important;font-weight:600;border-radius:10px;padding:8px 14px;font-size:14.5px;text-decoration:none;margin:4px 0 8px}
+:root[data-theme="dark"] .practice{background:#2b5aa8}
+.tw{overflow-x:auto}
+mark{background:var(--amberbg);color:inherit;padding:0 2px;border-radius:3px}
+.searchrow{margin:8px 0}
+#searchCount{font-size:13.5px;color:var(--mut);margin:4px 0}
+.crumb{font-size:14px;margin:0 0 8px}
+h4{font-size:15px;margin:10px 0 4px}
+
+</style>
+<link rel="stylesheet" href="../../assets/exam-site.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="es" data-es-page="notes">
+<!-- es:chrome start -->
+<div class="es-top"><div class="es-bar">
+<a class="es-brand" href="../index.html"><span class="es-mark" aria-hidden="true">GP</span><span class="es-brand-text"><span class="es-title">GPAT + NIPER JEE 2027 Prep</span><span class="es-sub" lang="mr">GPAT व NIPER JEE</span></span></a>
+<div class="es-actions"><a class="es-all" href="../../all-exams/index.html">All Exams</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark">Dark</span><span class="to-light">Light</span></button></div>
+</div></div>
+<nav class="es-tabs" aria-label="Site sections"><div class="es-tabs-in"><a href="../index.html">Home</a><a href="../practice.html">Practice</a><a href="../model-papers.html">Model Papers</a><a href="../pyq.html">Previous Papers</a><a href="../notes.html" aria-current="page">Notes</a><a href="../planner.html">Planner</a></div></nav>
+<nav class="es-crumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep" aria-hidden="true">›</span><a href="../notes.html">Notes</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">GPAT Notes</span></nav>
+<!-- es:chrome end -->
+<div class="sample-strip"><div class="sample-strip-in"><strong>505 sample questions</strong><span>Full bank: 8,030 questions</span></div></div>
+<header class="top"><div class="wrap">
+<div class="toprow"><div class="tt"><h1>GPAT Notes</h1><div class="sub">Pharmaceutical Chemistry & Analysis</div></div>
+</div>
+<nav class="tabs" aria-label="GPAT pages"><a href="../index.html">Home</a><a href="../notes.html" aria-current="page">Notes</a><a href="../practice.html">Practice MCQs</a><a href="../planner.html">Study Planner</a><a href="../model-papers.html">Model Papers</a><a href="../past-papers.html">Past Papers</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumb"><a href="../notes.html">← All notes</a></p>
+<section class="card"><h2>Pharmaceutical Chemistry &amp; Analysis</h2>
+<p class="small muted">Organic chemistry &amp; mechanisms, medicinal chemistry &amp; SAR, analysis &amp; spectroscopy, inorganic &amp; physical chemistry. About 38 of the 125 GPAT questions come from this area (indicative GPAT 2026 blueprint). Tap a heading to open it.</p>
+<a class="practice" href="../practice.html?topic=pharmaceutical-chemistry-analysis">Practise 143 sample questions on this topic →</a>
+<div class="searchrow"><input type="search" id="noteSearch" placeholder="Search in these notes (e.g. aspirin, HPLC, Schedule H)" aria-label="Search notes"></div>
+<div id="searchCount" aria-live="polite"></div>
+<div class="btnrow"><button type="button" class="btn" id="expandAll">Expand all</button><button type="button" class="btn" id="collapseAll">Collapse all</button></div>
+<details class="part"><summary>Contents of this page</summary><div class="pb"><ol class="toc"><li><a href="#1-organic-chemistry-reaction-mechanisms">1. Organic Chemistry &amp; Reaction Mechanisms</a><ul class="subs"><li><a href="#1-1-classification-nomenclature-and-isomerism">1.1 Classification, nomenclature and isomerism</a></li><li><a href="#1-2-electronic-effects-and-reactive-intermediates">1.2 Electronic effects and reactive intermediates</a></li><li><a href="#1-3-alkanes-alkenes-alkynes-and-dienes">1.3 Alkanes, alkenes, alkynes and dienes</a></li><li><a href="#1-4-alkyl-halides-nucleophilic-substitution">1.4 Alkyl halides: nucleophilic substitution</a></li><li><a href="#1-5-alcohols">1.5 Alcohols</a></li><li><a href="#1-6-aldehydes-and-ketones">1.6 Aldehydes and ketones</a></li><li><a href="#1-7-carboxylic-acids-and-aliphatic-amines">1.7 Carboxylic acids and aliphatic amines</a></li><li><a href="#1-8-aromatic-chemistry-benzene-and-derivatives">1.8 Aromatic chemistry: benzene and derivatives</a></li><li><a href="#1-9-phenols-aromatic-amines-and-aromatic-acids">1.9 Phenols, aromatic amines and aromatic acids</a></li><li><a href="#1-10-fats-and-oils-analytical-constants">1.10 Fats and oils: analytical constants</a></li><li><a href="#1-11-polynuclear-hydrocarbons-and-cycloalkanes">1.11 Polynuclear hydrocarbons and cycloalkanes</a></li><li><a href="#1-12-stereochemistry">1.12 Stereochemistry</a></li><li><a href="#1-13-heterocyclic-compounds">1.13 Heterocyclic compounds</a></li><li><a href="#1-14-named-reactions-of-synthetic-importance">1.14 Named reactions of synthetic importance</a></li></ul></li><li><a href="#2-medicinal-chemistry-sar">2. Medicinal Chemistry &amp; SAR</a><ul class="subs"><li><a href="#2-1-physicochemical-properties-bioisosterism-and-drug-metabo">2.1 Physicochemical properties, bioisosterism and drug metabolism</a></li><li><a href="#2-2-adrenergic-drugs">2.2 Adrenergic drugs</a></li><li><a href="#2-3-cholinergic-drugs-and-anticholinergics">2.3 Cholinergic drugs and anticholinergics</a></li><li><a href="#2-4-sedative-hypnotics-antipsychotics-and-anticonvulsants-me">2.4 Sedative-hypnotics, antipsychotics and anticonvulsants (medicinal chemistry)</a></li><li><a href="#2-5-general-anaesthetics-opioid-analgesics-and-nsaids-medici">2.5 General anaesthetics, opioid analgesics and NSAIDs (medicinal chemistry)</a></li><li><a href="#2-6-antihistamines-antiulcer-drugs-and-anticancer-drugs">2.6 Antihistamines, antiulcer drugs and anticancer drugs</a></li><li><a href="#2-7-cardiovascular-drugs-medicinal-chemistry">2.7 Cardiovascular drugs (medicinal chemistry)</a></li><li><a href="#2-8-steroids-sex-hormones-thyroid-and-antidiabetic-drugs-med">2.8 Steroids, sex hormones, thyroid and antidiabetic drugs (medicinal chemistry)</a></li><li><a href="#2-9-local-anaesthetics-medicinal-chemistry">2.9 Local anaesthetics (medicinal chemistry)</a></li><li><a href="#2-10-antibiotics-medicinal-chemistry">2.10 Antibiotics (medicinal chemistry)</a></li><li><a href="#2-11-antimalarials-antitubercular-antiviral-antifungal-and-o">2.11 Antimalarials, antitubercular, antiviral, antifungal and other anti-infectives</a></li><li><a href="#2-12-prodrugs-qsar-drug-design-and-combinatorial-chemistry">2.12 Prodrugs, QSAR, drug design and combinatorial chemistry</a></li></ul></li><li><a href="#3-pharmaceutical-analysis-spectroscopy">3. Pharmaceutical Analysis &amp; Spectroscopy</a><ul class="subs"><li><a href="#3-1-basics-concentration-standards-errors-and-impurities">3.1 Basics: concentration, standards, errors and impurities</a></li><li><a href="#3-2-limit-tests">3.2 Limit tests</a></li><li><a href="#3-3-acid-base-and-non-aqueous-titrations">3.3 Acid–base and non-aqueous titrations</a></li><li><a href="#3-4-precipitation-complexometric-gravimetric-and-diazotisati">3.4 Precipitation, complexometric, gravimetric and diazotisation titrations</a></li><li><a href="#3-5-redox-titrations">3.5 Redox titrations</a></li><li><a href="#3-6-electrochemical-methods">3.6 Electrochemical methods</a></li><li><a href="#3-7-uv-visible-spectroscopy">3.7 UV–visible spectroscopy</a></li><li><a href="#3-8-fluorimetry-ir-flame-photometry-aas-nepheloturbidimetry">3.8 Fluorimetry, IR, flame photometry, AAS, nepheloturbidimetry</a></li><li><a href="#3-9-nmr-and-mass-spectrometry">3.9 NMR and mass spectrometry</a></li><li><a href="#3-10-chromatography-and-electrophoresis">3.10 Chromatography and electrophoresis</a></li></ul></li><li><a href="#4-inorganic-physical-chemistry">4. Inorganic &amp; Physical Chemistry</a><ul class="subs"><li><a href="#4-1-pharmacopoeias-and-impurities">4.1 Pharmacopoeias and impurities</a></li><li><a href="#4-2-acids-bases-buffers-electrolytes-and-dental-products">4.2 Acids, bases, buffers, electrolytes and dental products</a></li><li><a href="#4-3-gastrointestinal-agents-and-inorganic-antimicrobials">4.3 Gastrointestinal agents and inorganic antimicrobials</a></li><li><a href="#4-4-miscellaneous-inorganic-compounds">4.4 Miscellaneous inorganic compounds</a></li><li><a href="#4-5-radiopharmaceuticals">4.5 Radiopharmaceuticals</a></li><li><a href="#4-6-physical-chemistry-states-of-matter-thermodynamics-kinet">4.6 Physical chemistry: states of matter, thermodynamics, kinetics and conductance</a></li></ul></li></ol></div></details>
+</section>
+<details class="topic" id="1-organic-chemistry-reaction-mechanisms"><summary><span>1. Organic Chemistry &amp; Reaction Mechanisms</span></summary><div class="body">
+
+<details class="part" id="1-1-classification-nomenclature-and-isomerism"><summary>1.1 Classification, nomenclature and isomerism</summary><div class="pb">
+<ul>
+<li>Organic compounds are grouped as <b>acyclic (open chain)</b> — alkanes, alkenes, alkynes and their derivatives — and <b>cyclic</b>: alicyclic (cyclopropane, cyclohexane), aromatic (benzene, naphthalene) and heterocyclic (pyridine, furan).</li>
+<li>Functional group priority for choosing the principal suffix (highest first): carboxylic acid &gt; anhydride &gt; ester &gt; acid halide &gt; amide &gt; nitrile &gt; aldehyde &gt; ketone &gt; alcohol &gt; thiol &gt; amine. Groups such as halo, nitro and alkoxy are always cited as prefixes.</li>
+<li>The longest chain must contain the principal functional group and the maximum number of multiple bonds; numbering gives the principal group the lowest possible number.</li>
+<li><b>Structural (constitutional) isomerism</b>: chain, position, functional, metamerism (different alkyl groups on either side of –O–, –S–, –NH– or –CO–) and tautomerism (keto–enol).</li>
+<li><b>Stereoisomerism</b>: configurational (optical and geometrical) and conformational.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Common name</th><th>IUPAC name</th></tr>
+<tr><td>Acetone</td><td>Propan-2-one</td></tr>
+<tr><td>Acetaldehyde</td><td>Ethanal</td></tr>
+<tr><td>Acetic acid</td><td>Ethanoic acid</td></tr>
+<tr><td>Chloroform</td><td>Trichloromethane</td></tr>
+<tr><td>Glycerol</td><td>Propane-1,2,3-triol</td></tr>
+<tr><td>Toluene</td><td>Methylbenzene</td></tr>
+<tr><td>Aniline</td><td>Benzenamine (aminobenzene)</td></tr>
+<tr><td>Phenol</td><td>Hydroxybenzene (benzenol)</td></tr>
+</table></div>
+
+</div></details>
+<details class="part" id="1-2-electronic-effects-and-reactive-intermediates"><summary>1.2 Electronic effects and reactive intermediates</summary><div class="pb">
+<div class="tw"><table>
+<tr><th>Effect</th><th>Key point</th></tr>
+<tr><td>Inductive (I)</td><td>Permanent displacement of sigma electrons; decreases rapidly with distance. –NO<sub>2</sub>, –CN, –COOH, halogens are –I; alkyl groups are +I.</td></tr>
+<tr><td>Electromeric (E)</td><td>Temporary, complete transfer of pi electrons to one atom when a reagent attacks a multiple bond.</td></tr>
+<tr><td>Mesomeric / resonance (M or R)</td><td>Permanent shift of pi or lone-pair electrons in conjugated systems. –NO<sub>2</sub>, –CN, –CHO, –COOH are –M; –OH, –OR, –NH<sub>2</sub>, halogens are +M.</td></tr>
+<tr><td>Hyperconjugation</td><td>No-bond resonance between C–H sigma bond and an adjacent pi bond or empty p orbital; explains stability order of alkenes and of carbocations (3° &gt; 2° &gt; 1°).</td></tr>
+</table></div>
+<ul>
+<li><b>Carbocation</b>: carbon with six valence electrons, sp<sup>2</sup>, planar; stability 3° &gt; 2° &gt; 1° &gt; methyl; allyl and benzyl cations are resonance-stabilised. Rearranges by hydride or alkyl shift to a more stable cation.</li>
+<li><b>Carbanion</b>: carbon with a lone pair, usually pyramidal; stability methyl &gt; 1° &gt; 2° &gt; 3° (opposite to carbocations).</li>
+<li><b>Free radical</b>: one unpaired electron; stability 3° &gt; 2° &gt; 1°.</li>
+<li><b>Carbene</b> (:CH<sub>2</sub>): singlet (paired electrons, sp<sup>2</sup>) and triplet (two unpaired electrons). <b>Nitrene</b>: neutral nitrogen with six electrons.</li>
+<li><b>Nucleophile</b>: electron-rich, attacks electron-poor centres (OH<sup>−</sup>, CN<sup>−</sup>, NH<sub>3</sub>, H<sub>2</sub>O). <b>Electrophile</b>: electron-poor (NO<sub>2</sub><sup>+</sup>, Br<sup>+</sup>, H<sup>+</sup>, carbocations).</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-3-alkanes-alkenes-alkynes-and-dienes"><summary>1.3 Alkanes, alkenes, alkynes and dienes</summary><div class="pb">
+<ul>
+<li>Alkanes: sp<sup>3</sup> carbon, tetrahedral, bond angle 109.5°. Free-radical halogenation proceeds by initiation, propagation and termination; reactivity F<sub>2</sub> &gt; Cl<sub>2</sub> &gt; Br<sub>2</sub> &gt; I<sub>2</sub>; selectivity Br &gt; Cl (bromination favours the most substituted carbon).</li>
+<li>Alkenes: sp<sup>2</sup>, trigonal planar, 120°. Alkene stability rises with substitution (tetrasubstituted &gt; tri &gt; di &gt; mono); trans is more stable than cis.</li>
+<li><b>Electrophilic addition</b> to unsymmetrical alkenes follows <b>Markovnikov's rule</b>: the hydrogen adds to the carbon that already has more hydrogens (via the more stable carbocation). HBr in the presence of peroxide adds by a free-radical route with <b>anti-Markovnikov</b> orientation (only HBr shows this peroxide effect).</li>
+<li><b>Ozonolysis</b>: ozone followed by Zn/H<sub>2</sub>O (reductive work-up) cleaves C=C into carbonyl compounds; used to locate double bonds.</li>
+<li><b>E1</b>: two steps through a carbocation, unimolecular, favoured by 3° substrates, polar protic solvents and weak bases; rearrangements possible. <b>E2</b>: one concerted step, bimolecular, needs a strong base, anti-periplanar geometry. Both usually give the more substituted (<b>Saytzeff</b>) alkene; bulky bases (e.g. potassium tert-butoxide) favour the less substituted (<b>Hofmann</b>) alkene.</li>
+<li>Conjugated dienes are stabilised by resonance; they undergo 1,2- and 1,4-addition and the <b>Diels–Alder reaction</b> (a [4+2] cycloaddition of a conjugated diene with a dienophile such as maleic anhydride, giving a cyclohexene).</li>
+</ul>
+<div class="callout co-trap"><b class="lbl">Common traps</b>
+Markovnikov vs anti-Markovnikov: only HBr (not HCl or HI) adds against Markovnikov's rule in the presence of peroxides.
+</div>
+
+</div></details>
+<details class="part" id="1-4-alkyl-halides-nucleophilic-substitution"><summary>1.4 Alkyl halides: nucleophilic substitution</summary><div class="pb">
+<div class="tw"><table>
+<tr><th>Feature</th><th>SN1</th><th>SN2</th></tr>
+<tr><td>Steps</td><td>Two (carbocation intermediate)</td><td>One (concerted, pentacoordinate transition state)</td></tr>
+<tr><td>Kinetics</td><td>First order: rate = k[substrate]</td><td>Second order: rate = k[substrate][nucleophile]</td></tr>
+<tr><td>Substrate order</td><td>3° &gt; 2° &gt; 1° &gt; methyl</td><td>Methyl &gt; 1° &gt; 2° &gt; 3°</td></tr>
+<tr><td>Stereochemistry</td><td>Racemisation (partial inversion)</td><td>Complete inversion (Walden inversion)</td></tr>
+<tr><td>Nucleophile</td><td>Weak nucleophile / solvent is enough</td><td>Strong nucleophile needed</td></tr>
+<tr><td>Solvent</td><td>Polar protic (water, alcohols)</td><td>Polar aprotic (acetone, DMSO, DMF)</td></tr>
+<tr><td>Rearrangement</td><td>Possible</td><td>Not possible</td></tr>
+</table></div>
+<ul>
+<li>Leaving-group ability: I<sup>−</sup> &gt; Br<sup>−</sup> &gt; Cl<sup>−</sup> &gt; F<sup>−</sup>.</li>
+<li>Allylic and benzylic halides react fast by both SN1 (stabilised cation) and SN2.</li>
+<li>Uses: ethyl chloride (local anaesthetic by refrigeration), chloroform (obsolete anaesthetic, solvent), trichloroethylene and tetrachloroethylene (solvents, dry cleaning), dichloromethane (solvent), carbon tetrachloride (obsolete solvent, hepatotoxic), iodoform (antiseptic).</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-5-alcohols"><summary>1.5 Alcohols</summary><div class="pb">
+<ul>
+<li>Classification: primary, secondary, tertiary. Tests: Lucas test (ZnCl<sub>2</sub>/conc. HCl) — tertiary alcohols turn turbid immediately, secondary in about 5 minutes, primary do not react at room temperature. Victor Meyer's test distinguishes 1°, 2° and 3° alcohols by colour (red, blue, colourless).</li>
+<li>Ethanol: solvent, antiseptic, preservative. Methanol: toxic (metabolised to formaldehyde and formic acid, causes blindness); denatured spirit is ethanol made unfit to drink. Chlorobutanol: preservative in injections and eye drops. Cetostearyl alcohol: emulsifying and stiffening agent. Benzyl alcohol: preservative and local anaesthetic. Glycerol: humectant, sweetener, suppository base ingredient. Propylene glycol: solvent and humectant.</li>
+<li>Phenols give violet colour with neutral FeCl<sub>3</sub>; alcohols do not.</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-6-aldehydes-and-ketones"><summary>1.6 Aldehydes and ketones</summary><div class="pb">
+<ul>
+<li>Carbonyl carbon is electrophilic; typical reaction is <b>nucleophilic addition</b> (HCN, NaHSO<sub>3</sub>, Grignard reagents, alcohols giving hemiacetals/acetals). Aldehydes are more reactive than ketones (less steric hindrance, less +I effect).</li>
+<li>Tests for aldehydes: Tollens' reagent (silver mirror), Fehling's solution (red Cu<sub>2</sub>O; aromatic aldehydes do not respond), Schiff's reagent (pink). Both aldehydes and ketones give 2,4-dinitrophenylhydrazones (orange/yellow). Iodoform test: compounds with CH<sub>3</sub>CO– or CH<sub>3</sub>CH(OH)– give yellow iodoform (acetaldehyde, acetone, ethanol).</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Reaction</th><th>Substrate and result</th></tr>
+<tr><td>Aldol condensation</td><td>Aldehydes/ketones with α-hydrogen + dilute alkali → β-hydroxy carbonyl compound, which dehydrates to an α,β-unsaturated carbonyl compound.</td></tr>
+<tr><td>Cannizzaro reaction</td><td>Aldehydes without α-hydrogen (formaldehyde, benzaldehyde) + concentrated alkali → alcohol + salt of carboxylic acid (disproportionation).</td></tr>
+<tr><td>Benzoin condensation</td><td>Two molecules of aromatic aldehyde + cyanide ion → benzoin (α-hydroxy ketone).</td></tr>
+<tr><td>Perkin reaction</td><td>Aromatic aldehyde + acid anhydride + sodium salt of the acid → α,β-unsaturated acid (e.g. cinnamic acid).</td></tr>
+<tr><td>Claisen–Schmidt</td><td>Crossed aldol between an aromatic aldehyde and an aliphatic aldehyde/ketone with α-hydrogen → chalcone-type product.</td></tr>
+<tr><td>Clemmensen reduction</td><td>C=O → CH<sub>2</sub> with Zn(Hg)/conc. HCl (acidic conditions).</td></tr>
+<tr><td>Wolff–Kishner reduction</td><td>C=O → CH<sub>2</sub> with hydrazine + KOH in high-boiling solvent (basic conditions).</td></tr>
+</table></div>
+<ul>
+<li>Uses: formaldehyde (disinfectant, preservative of biological specimens), paraldehyde (sedative, hypnotic), acetone (solvent), chloral hydrate (sedative), hexamine (urinary antiseptic), benzaldehyde (flavour), vanillin (flavour), cinnamaldehyde (flavour from cinnamon oil).</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-7-carboxylic-acids-and-aliphatic-amines"><summary>1.7 Carboxylic acids and aliphatic amines</summary><div class="pb">
+<ul>
+<li>Acidity of carboxylic acids: electron-withdrawing groups (–NO<sub>2</sub>, –Cl) increase acidity; electron-donating groups (alkyl) decrease it. Order of acidity: carboxylic acids &gt; phenols &gt; water &gt; alcohols.</li>
+<li>Tests: effervescence of CO<sub>2</sub> with NaHCO<sub>3</sub>; esters give fruity smell with alcohol and conc. H<sub>2</sub>SO<sub>4</sub>.</li>
+<li>Uses: acetic acid (solvent), lactic acid (acidifier), tartaric acid and citric acid (effervescent mixtures, buffers), succinic acid, oxalic acid (primary standard), salicylic acid (keratolytic), benzoic acid (preservative), benzyl benzoate (scabicide), dimethyl phthalate (insect repellent), methyl salicylate (counter-irritant), acetylsalicylic acid (aspirin, analgesic).</li>
+<li><b>Basicity of amines</b>: in aqueous solution aliphatic amines are more basic than ammonia; aromatic amines are weaker bases because the lone pair is delocalised into the ring. Electron-donating groups increase basicity, electron-withdrawing groups decrease it. In aqueous solution the basicity order of methylamines is usually 2° &gt; 1° &gt; 3°.</li>
+<li>Hinsberg test (benzenesulphonyl chloride) separates 1°, 2° and 3° amines. Carbylamine test (CHCl<sub>3</sub> + KOH) is given only by primary amines (foul-smelling isocyanide).</li>
+<li>Uses: ethanolamine, ethylenediamine (aminophylline component), amphetamine (CNS stimulant).</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-8-aromatic-chemistry-benzene-and-derivatives"><summary>1.8 Aromatic chemistry: benzene and derivatives</summary><div class="pb">
+<ul>
+<li>Benzene: planar, all C–C bonds equal (139 pm), resonance energy about 150 kJ/mol. <b>Hückel's rule</b>: a planar, cyclic, fully conjugated system is aromatic if it has (4n + 2) π electrons (n = 0, 1, 2 …): benzene (6), naphthalene (10), pyrrole, furan (6, counting the heteroatom lone pair), cyclopentadienyl anion (6). 4n π electrons → antiaromatic (cyclobutadiene).</li>
+<li><b>Electrophilic aromatic substitution</b>: nitration (NO<sub>2</sub><sup>+</sup> from conc. HNO<sub>3</sub> + conc. H<sub>2</sub>SO<sub>4</sub>), sulphonation (SO<sub>3</sub>), halogenation (with Lewis acid FeCl<sub>3</sub>/AlCl<sub>3</sub>), Friedel–Crafts alkylation and acylation (AlCl<sub>3</sub>).</li>
+<li>Friedel–Crafts alkylation limitations: polyalkylation, carbocation rearrangement, and it fails on rings bearing strongly deactivating groups (e.g. nitrobenzene) or on aniline (the amino group complexes with AlCl<sub>3</sub>).</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Substituent type</th><th>Examples</th><th>Effect on ring</th><th>Orientation</th></tr>
+<tr><td>Activating, +I/+M</td><td>–OH, –NH<sub>2</sub>, –OR, –NHCOR, alkyl</td><td>Faster than benzene</td><td>ortho/para</td></tr>
+<tr><td>Deactivating, +M but –I</td><td>–F, –Cl, –Br, –I</td><td>Slower than benzene</td><td>ortho/para</td></tr>
+<tr><td>Deactivating, –M/–I</td><td>–NO<sub>2</sub>, –CN, –CHO, –COOH, –SO<sub>3</sub>H, –NR<sub>3</sub><sup>+</sup></td><td>Much slower</td><td>meta</td></tr>
+</table></div>
+<ul>
+<li>Structure and uses: DDT and BHC (lindane, gamma isomer) — insecticides; saccharin — sweetener; chloramine-T — antiseptic.</li>
+</ul>
+<div class="callout co-trap"><b class="lbl">Common traps</b>
+Halogens deactivate the ring but still direct incoming electrophiles to ortho and para positions.
+</div>
+
+</div></details>
+<details class="part" id="1-9-phenols-aromatic-amines-and-aromatic-acids"><summary>1.9 Phenols, aromatic amines and aromatic acids</summary><div class="pb">
+<ul>
+<li>Phenol is acidic (pKa about 10) because the phenoxide ion is resonance-stabilised; nitro groups, especially at ortho and para positions, increase acidity (picric acid, 2,4,6-trinitrophenol, is strongly acidic). Phenol is weaker than carboxylic acids.</li>
+<li>Tests for phenol: violet with FeCl<sub>3</sub>; white precipitate of 2,4,6-tribromophenol with bromine water; Liebermann's nitroso test (blue-green → red → blue).</li>
+<li>Uses: phenol (antiseptic, disinfectant), cresols (disinfectant, Lysol), resorcinol (keratolytic), naphthols (betanaphthol, antiseptic).</li>
+<li>Aniline is a weak base (pKb about 9.4). Aryl diazonium salts (from aniline + NaNO<sub>2</sub>/HCl at 0–5 °C) give phenol (warm water), chlorobenzene/bromobenzene (Sandmeyer, CuCl/CuBr), iodobenzene (KI), fluorobenzene (Balz–Schiemann, HBF<sub>4</sub>), benzene (H<sub>3</sub>PO<sub>2</sub>), and azo dyes by coupling with phenols or aromatic amines.</li>
+<li>Benzoic acid: acidity increased by electron-withdrawing substituents; forms esters, benzoyl chloride, benzamide.</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-10-fats-and-oils-analytical-constants"><summary>1.10 Fats and oils: analytical constants</summary><div class="pb">
+<div class="tw"><table>
+<tr><th>Constant</th><th>Definition</th><th>Significance</th></tr>
+<tr><td>Acid value</td><td>mg of KOH needed to neutralise the free fatty acids in 1 g of fat/oil</td><td>Rancidity / free fatty acid content</td></tr>
+<tr><td>Saponification value</td><td>mg of KOH needed to saponify 1 g of fat/oil</td><td>Inversely related to average molecular weight of the glycerides</td></tr>
+<tr><td>Ester value</td><td>Saponification value − acid value</td><td>KOH used for esterified acids only</td></tr>
+<tr><td>Iodine value</td><td>g of iodine absorbed by 100 g of fat/oil</td><td>Degree of unsaturation; high in drying oils</td></tr>
+<tr><td>Acetyl value</td><td>mg of KOH needed to neutralise acetic acid from 1 g of acetylated fat</td><td>Free hydroxyl groups (e.g. castor oil, rich in ricinoleic acid)</td></tr>
+<tr><td>Reichert–Meissl value</td><td>mL of 0.1 N alkali needed to neutralise the volatile, water-soluble fatty acids from 5 g of fat</td><td>High for butter; detects adulteration of butter/ghee</td></tr>
+</table></div>
+<ul>
+<li>Hydrolysis (acid or alkali), hydrogenation (hardening of oils, Ni catalyst), saponification (alkaline hydrolysis → soap + glycerol), rancidity (oxidative or hydrolytic). Drying oils (linseed) have high iodine values and form films on exposure to air.</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-11-polynuclear-hydrocarbons-and-cycloalkanes"><summary>1.11 Polynuclear hydrocarbons and cycloalkanes</summary><div class="pb">
+<ul>
+<li>Naphthalene (10 π electrons), anthracene and phenanthrene (14 π electrons) are aromatic. Electrophilic substitution in naphthalene occurs mainly at the α (1) position. Anthracene and phenanthrene are oxidised to anthraquinone and phenanthraquinone.</li>
+<li>Uses: naphthalene (moth repellent), phenanthrene nucleus in morphine and steroids, anthracene derivatives (anthralin), diphenylmethane and triphenylmethane dyes.</li>
+<li><b>Baeyer's strain theory</b>: rings are planar; deviation from 109.5° causes angle strain; cyclopentane (108°) was predicted most stable, but cyclohexane is actually strain-free. Coulson–Moffitt described bent ("banana") bonds in cyclopropane. <b>Sachse–Mohr theory</b> (strainless rings): rings larger than cyclopentane are puckered; cyclohexane exists in chair and boat forms.</li>
+<li>Cyclopropane and cyclobutane undergo ring-opening addition (hydrogenation, halogenation, HBr) because of ring strain.</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-12-stereochemistry"><summary>1.12 Stereochemistry</summary><div class="pb">
+<ul>
+<li><b>Chirality</b>: a carbon attached to four different groups is a stereogenic centre. A molecule without a plane, centre or alternating axis of symmetry is chiral. Number of stereoisomers for n different stereocentres = 2<sup>n</sup> (fewer if meso forms exist).</li>
+<li><b>Enantiomers</b>: non-superimposable mirror images; identical physical properties except direction of rotation of plane-polarised light. <b>Diastereomers</b>: stereoisomers that are not mirror images; different physical properties. <b>Meso</b> compounds have stereocentres but an internal plane of symmetry and are optically inactive (e.g. meso-tartaric acid).</li>
+<li><b>D/L</b> notation compares configuration with glyceraldehyde; <b>R/S</b> uses Cahn–Ingold–Prelog priority rules (higher atomic number = higher priority). d/l or (+)/(−) describe the observed rotation and cannot be predicted from R/S.</li>
+<li><b>Racemic mixture</b>: 1:1 mixture of enantiomers, optically inactive. Resolution methods: mechanical separation of crystals, conversion to diastereomeric salts with a chiral resolving agent, biochemical (enzymatic) resolution, chromatography on chiral stationary phases.</li>
+<li><b>Geometrical isomerism</b>: cis/trans, E/Z (priority rules), syn/anti (oximes). Configuration of cis/trans isomers can be found by dipole moment (trans-1,2-dichloroethene has zero dipole moment), melting point, or cyclisation (maleic acid forms an anhydride on heating, fumaric acid does not).</li>
+<li><b>Conformations</b>: ethane — staggered (lower energy) and eclipsed; n-butane — anti &lt; gauche &lt; eclipsed in energy; cyclohexane — chair (most stable, axial and equatorial bonds) &gt; twist boat &gt; boat &gt; half-chair.</li>
+<li><b>Atropisomerism</b>: optical isomerism due to restricted rotation about a single bond, as in ortho-substituted biphenyls.</li>
+<li><b>Stereospecific</b> reaction: different stereoisomers give different stereoisomeric products (e.g. anti addition of Br<sub>2</sub> to alkenes). <b>Stereoselective</b> reaction: one stereoisomer is formed preferentially.</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-13-heterocyclic-compounds"><summary>1.13 Heterocyclic compounds</summary><div class="pb">
+<div class="tw"><table>
+<tr><th>Compound</th><th>Ring</th><th>Key points</th></tr>
+<tr><td>Pyrrole</td><td>5-membered, N</td><td>π-excessive; lone pair on N is part of the aromatic sextet, so pyrrole is a very weak base; electrophilic substitution mainly at C-2. Porphyrin/haem unit.</td></tr>
+<tr><td>Furan</td><td>5-membered, O</td><td>Least aromatic of the three; most reactive towards electrophiles; undergoes Diels–Alder reaction.</td></tr>
+<tr><td>Thiophene</td><td>5-membered, S</td><td>Most aromatic of the three; resembles benzene.</td></tr>
+<tr><td>Pyrazole</td><td>5-membered, two adjacent N</td><td>Antipyrine, phenylbutazone</td></tr>
+<tr><td>Imidazole</td><td>5-membered, N at 1 and 3</td><td>Histidine, histamine, metronidazole, azole antifungals</td></tr>
+<tr><td>Oxazole / Thiazole</td><td>5-membered, O or S + N</td><td>Thiazole: vitamin B1, sulphathiazole, penicillins (thiazolidine)</td></tr>
+<tr><td>Pyridine</td><td>6-membered, N</td><td>π-deficient; lone pair not in the aromatic sextet, so pyridine is basic; undergoes nucleophilic substitution (Chichibabin amination) and electrophilic substitution at C-3 only under harsh conditions.</td></tr>
+<tr><td>Quinoline / Isoquinoline</td><td>Benzene fused to pyridine</td><td>Quinine, chloroquine (quinoline); papaverine (isoquinoline)</td></tr>
+<tr><td>Indole</td><td>Benzene fused to pyrrole</td><td>Tryptophan, serotonin, indomethacin</td></tr>
+<tr><td>Acridine</td><td>Three fused rings with N</td><td>Acriflavine (antiseptic)</td></tr>
+<tr><td>Pyrimidine / Purine</td><td>6-membered with two N / fused pyrimidine-imidazole</td><td>Cytosine, thymine, uracil; adenine, guanine; barbiturates (pyrimidine derivatives)</td></tr>
+</table></div>
+<p>Order of aromaticity: thiophene &gt; pyrrole &gt; furan. Order of reactivity towards electrophilic substitution: furan &gt; pyrrole &gt; thiophene &gt; benzene &gt; pyridine.</p>
+
+</div></details>
+<details class="part" id="1-14-named-reactions-of-synthetic-importance"><summary>1.14 Named reactions of synthetic importance</summary><div class="pb">
+<div class="tw"><table>
+<tr><th>Reaction</th><th>What it does</th></tr>
+<tr><td>NaBH<sub>4</sub> reduction</td><td>Reduces aldehydes and ketones to alcohols; does not reduce esters, acids or amides.</td></tr>
+<tr><td>LiAlH<sub>4</sub> reduction</td><td>Stronger; reduces aldehydes, ketones, acids, esters, amides and nitriles.</td></tr>
+<tr><td>Clemmensen reduction</td><td>Carbonyl → methylene, Zn(Hg)/HCl.</td></tr>
+<tr><td>Wolff–Kishner reduction</td><td>Carbonyl → methylene, NH<sub>2</sub>NH<sub>2</sub>/KOH.</td></tr>
+<tr><td>Birch reduction</td><td>Na/liquid NH<sub>3</sub>/alcohol; benzene → 1,4-cyclohexadiene; alkynes → trans alkenes.</td></tr>
+<tr><td>Oppenauer oxidation</td><td>Secondary alcohol → ketone using aluminium alkoxide and acetone.</td></tr>
+<tr><td>Dakin reaction</td><td>o- or p-hydroxy benzaldehyde/acetophenone + alkaline H<sub>2</sub>O<sub>2</sub> → catechol/hydroquinone.</td></tr>
+<tr><td>Beckmann rearrangement</td><td>Ketoxime → amide (caprolactam from cyclohexanone oxime).</td></tr>
+<tr><td>Schmidt rearrangement</td><td>Carboxylic acid + hydrazoic acid → amine with one carbon less.</td></tr>
+</table></div>
+
+<div class="callout co-rev"><b class="lbl">Quick revision</b>
+<ul>
+<li>SN1: 3° &gt; 2° &gt; 1°, racemisation, polar protic solvent. SN2: methyl &gt; 1° &gt; 2°, inversion, polar aprotic solvent.</li>
+<li>Aromatic = planar, cyclic, conjugated, (4n + 2) π electrons.</li>
+<li>Aldehydes without α-H → Cannizzaro; with α-H → aldol.</li>
+<li>Acid value = free fatty acids; iodine value = unsaturation; saponification value ∝ 1/molecular weight.</li>
+<li>Pyrrole lone pair is in the ring (not basic); pyridine lone pair is not (basic).</li>
+</ul>
+</div>
+<div class="callout co-faq"><b class="lbl">Frequently asked in past papers</b>
+Past GPAT papers often test SN1/SN2 comparison, Markovnikov and peroxide effect, named carbonyl reactions, Hückel's rule, directing effects, stereochemical terms (enantiomer, diastereomer, meso), fat constants and heterocycle aromaticity.
+</div>
+
+</div></details>
+</div></details>
+<details class="topic" id="2-medicinal-chemistry-sar"><summary><span>2. Medicinal Chemistry &amp; SAR</span></summary><div class="body">
+
+<details class="part" id="2-1-physicochemical-properties-bioisosterism-and-drug-metabo"><summary>2.1 Physicochemical properties, bioisosterism and drug metabolism</summary><div class="pb">
+<ul>
+<li><b>Ionisation</b>: most drugs are weak acids or bases; the unionised form usually crosses lipid membranes better. Henderson–Hasselbalch: for a weak acid pH = pKa + log([A<sup>−</sup>]/[HA]); for a weak base pH = pKa + log([B]/[BH<sup>+</sup>]).</li>
+<li><b>Partition coefficient (P)</b>: ratio of concentration in n-octanol to that in water; log P measures lipophilicity. Hansch found parabolic or linear relationships between log P and activity.</li>
+<li><b>Hydrogen bonding</b> affects solubility, boiling point and receptor binding. <b>Protein binding</b> acts as a reservoir; only free drug is active. <b>Chelation</b>: tetracyclines bind Ca<sup>2+</sup>, Mg<sup>2+</sup>, Al<sup>3+</sup>, Fe<sup>2+/3+</sup>, reducing absorption; dimercaprol, EDTA, penicillamine and deferoxamine are chelating antidotes.</li>
+<li><b>Bioisosterism</b>: replacement of an atom or group by another with similar size, shape or electronic properties to keep or improve activity. Classical isosteres (Grimm, Erlenmeyer) have the same number of valence electrons, e.g. –OH and –NH<sub>2</sub>, –CH<sub>3</sub> and –Cl. Non-classical bioisosteres do not obey these rules, e.g. –COOH replaced by tetrazole, –CO– by –SO<sub>2</sub>–.</li>
+<li>Optical and geometrical isomers can differ in activity: S-ibuprofen is the active enantiomer; cis-diethylstilbestrol is less active than the trans form.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Phase</th><th>Reactions</th><th>Notes</th></tr>
+<tr><td>Phase I (functionalisation)</td><td>Oxidation (most common, CYP450), reduction, hydrolysis</td><td>Introduces or exposes –OH, –NH<sub>2</sub>, –COOH, –SH</td></tr>
+<tr><td>Phase II (conjugation)</td><td>Glucuronidation (most common), sulphation, acetylation, methylation, glutathione conjugation, amino-acid conjugation (glycine)</td><td>Usually makes metabolites more polar and inactive</td></tr>
+</table></div>
+<ul>
+<li>Factors affecting metabolism: age, genetics (slow/fast acetylators — isoniazid, hydralazine, sulphonamides), liver disease, enzyme induction (rifampicin, phenytoin, carbamazepine, barbiturates) and inhibition (ketoconazole, erythromycin, cimetidine, grapefruit), stereochemistry.</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-2-adrenergic-drugs"><summary>2.2 Adrenergic drugs</summary><div class="pb">
+<ul>
+<li><b>Catecholamine biosynthesis</b>: tyrosine → (tyrosine hydroxylase, rate-limiting) → L-DOPA → (DOPA decarboxylase) → dopamine → (dopamine β-hydroxylase) → noradrenaline → (PNMT) → adrenaline. <b>Breakdown</b>: MAO and COMT.</li>
+<li>Receptors: α<sub>1</sub> (postsynaptic, vasoconstriction), α<sub>2</sub> (mostly presynaptic, reduces noradrenaline release), β<sub>1</sub> (heart), β<sub>2</sub> (bronchi, uterus, vessels — relaxation), β<sub>3</sub> (adipose tissue).</li>
+<li><b>SAR of sympathomimetics</b>: phenylethylamine skeleton; 3,4-dihydroxy (catechol) gives maximum α and β activity but poor oral absorption and short action (COMT); removing the 4-OH (phenylephrine) or moving it to position 5 (orciprenaline) resists COMT; a large N-substituent (isopropyl in isoprenaline, tert-butyl in salbutamol) increases β selectivity; β-OH gives the active R(−) configuration; α-methyl (ephedrine, amphetamine) resists MAO and increases oral activity and duration.</li>
+<li>Direct acting: noradrenaline, adrenaline, phenylephrine (α<sub>1</sub>), dopamine, methyldopa (prodrug, α<sub>2</sub>), clonidine (α<sub>2</sub>), dobutamine (β<sub>1</sub>), isoproterenol (β), terbutaline and salbutamol (β<sub>2</sub>), naphazoline, oxymetazoline, xylometazoline (imidazolines, nasal decongestants).</li>
+<li>Indirect acting (release noradrenaline): hydroxyamphetamine, pseudoephedrine. Mixed: ephedrine, metaraminol.</li>
+<li><b>α-blockers</b>: tolazoline, phentolamine (non-selective, reversible), phenoxybenzamine (non-selective, irreversible), prazosin (selective α<sub>1</sub>), dihydroergotamine, methysergide.</li>
+<li><b>β-blockers SAR</b>: aryloxypropanolamine type (–OCH<sub>2</sub>– between ring and side chain, as in propranolol) is more potent than arylethanolamine type; S(−) isomer is more active; branching on the N-alkyl (isopropyl or tert-butyl) is needed; para-substitution on the ring gives β<sub>1</sub> selectivity (atenolol, metoprolol).</li>
+<li>Propranolol (non-selective), atenolol, metoprolol, bisoprolol, betaxolol (β<sub>1</sub> selective), esmolol (ultra-short acting, ester, IV), labetalol and carvedilol (α and β blockers).</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-3-cholinergic-drugs-and-anticholinergics"><summary>2.3 Cholinergic drugs and anticholinergics</summary><div class="pb">
+<ul>
+<li>Acetylcholine: synthesised from choline + acetyl-CoA by choline acetyltransferase; hydrolysed by acetylcholinesterase to choline and acetate.</li>
+<li>Receptors: muscarinic M<sub>1</sub> (gastric, CNS), M<sub>2</sub> (heart), M<sub>3</sub> (smooth muscle, glands); nicotinic N<sub>M</sub> (neuromuscular junction), N<sub>N</sub> (ganglia).</li>
+<li><b>SAR of parasympathomimetics</b>: quaternary ammonium group is essential; the chain between N and the ester oxygen should be two carbons (ethylene); methyl substitution on the β-carbon (methacholine, bethanechol) gives muscarinic selectivity and resistance to cholinesterase.</li>
+<li>Direct acting: acetylcholine, carbachol, bethanechol, methacholine, pilocarpine (alkaloid, glaucoma). Reversible cholinesterase inhibitors: physostigmine, neostigmine, pyridostigmine, edrophonium (short acting, diagnosis of myasthenia gravis), tacrine, ambenonium. Irreversible organophosphates: isoflurophate, echothiophate, parathion, malathion. Reactivator: pralidoxime (2-PAM).</li>
+<li><b>Anticholinergics SAR</b>: an ester or similar group, a bulky cyclic group and a cationic nitrogen; amino-alcohol esters of tropic acid (atropine) are typical.</li>
+<li>Solanaceous alkaloids: atropine, hyoscyamine, scopolamine (hyoscine), homatropine, ipratropium (quaternary, inhaled for COPD). Synthetic: tropicamide, cyclopentolate (mydriatics), dicyclomine, glycopyrrolate, propantheline (antispasmodics); benztropine, trihexyphenidyl (procyclidine), biperiden (Parkinsonism).</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-4-sedative-hypnotics-antipsychotics-and-anticonvulsants-me"><summary>2.4 Sedative-hypnotics, antipsychotics and anticonvulsants (medicinal chemistry)</summary><div class="pb">
+<ul>
+<li><b>Benzodiazepine SAR</b>: 1,4-benzodiazepine ring; an electron-withdrawing group (Cl, NO<sub>2</sub>) at position 7 is needed for activity; a phenyl at position 5; positions 1, 2 and 3 can be modified (triazolo ring in alprazolam). Diazepam, chlordiazepoxide, oxazepam, lorazepam, alprazolam, clorazepate; zolpidem (imidazopyridine, BZ<sub>1</sub> selective).</li>
+<li><b>Barbiturate SAR</b>: 5,5-disubstituted barbituric acid; both hydrogens at C-5 must be replaced; branching, unsaturation or ring in the C-5 chains increases lipid solubility and shortens onset; sulphur at C-2 (thiobarbiturates, thiopental) gives high lipid solubility and ultra-short action; N-methylation (methohexital) also increases lipid solubility.</li>
+<li>Others: glutethimide, meprobamate, ethchlorvynol, triclofos, paraldehyde.</li>
+<li><b>Phenothiazine SAR</b>: three-carbon chain between ring N and side-chain N is optimal; electron-withdrawing group at position 2 increases potency (–Cl in chlorpromazine, –CF<sub>3</sub> in triflupromazine/trifluoperazine); side chains: aliphatic (chlorpromazine), piperidine (thioridazine), piperazine (trifluoperazine, fluphenazine — more potent, more EPS).</li>
+<li>Analogues: chlorprothixene, thiothixene (thioxanthenes), loxapine, clozapine (dibenzodiazepine, atypical); haloperidol, droperidol (butyrophenones); risperidone; molindone; sulpiride.</li>
+<li><b>Anticonvulsant SAR</b>: a phenyl or similar lipophilic group near a hydrogen-bond donor/acceptor (ureide-type) is common. Hydantoins (phenytoin — used in generalised tonic-clonic and partial seizures, not absence), succinimides (ethosuximide — absence seizures), oxazolidinediones (trimethadione — absence), carbamazepine (iminostilbene), valproic acid, phenobarbitone, clonazepam, gabapentin, primidone.</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-5-general-anaesthetics-opioid-analgesics-and-nsaids-medici"><summary>2.5 General anaesthetics, opioid analgesics and NSAIDs (medicinal chemistry)</summary><div class="pb">
+<ul>
+<li>Inhalational: halothane, methoxyflurane, enflurane, isoflurane, sevoflurane, desflurane, nitrous oxide. IV: thiopental, methohexital, ketamine (dissociative, NMDA antagonist).</li>
+<li><b>Morphine SAR</b>: phenolic –OH at C-3, alcoholic –OH at C-6, double bond at C7–C8, ether bridge, tertiary nitrogen with methyl. Methylation of 3-OH → codeine (less potent, antitussive); acetylation of both OH → heroin (more potent, crosses BBB better); replacement of N-methyl by allyl → nalorphine (antagonist); N-allyl/cyclopropylmethyl with 14-OH → naloxone, naltrexone (pure antagonists).</li>
+<li>Synthetic opioids: pethidine (meperidine), fentanyl (very potent), methadone, diphenoxylate and loperamide (antidiarrhoeals), pentazocine (agonist-antagonist), levorphanol, propoxyphene. Antagonists: naloxone, naltrexone, nalorphine, levallorphan.</li>
+<li>NSAIDs: salicylates (aspirin, sodium salicylate), fenamates (mefenamic acid), aryl/heteroaryl acetic acids (indomethacin, diclofenac, ketorolac, sulindac), arylpropionic acids (ibuprofen, naproxen, ketoprofen), oxicams (piroxicam), pyrazolones (phenylbutazone, antipyrine), para-aminophenol (paracetamol — analgesic and antipyretic, weak anti-inflammatory).</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-6-antihistamines-antiulcer-drugs-and-anticancer-drugs"><summary>2.6 Antihistamines, antiulcer drugs and anticancer drugs</summary><div class="pb">
+<ul>
+<li>Histamine receptors: H<sub>1</sub> (allergy, smooth muscle), H<sub>2</sub> (gastric acid), H<sub>3</sub> (CNS, presynaptic), H<sub>4</sub> (immune cells).</li>
+<li>H<sub>1</sub> antagonists, first generation (sedating): diphenhydramine, dimenhydrinate, doxylamine, chlorpheniramine, triprolidine, promethazine, meclizine, cyproheptadine. Second generation (non-sedating): loratadine, cetirizine, levocetirizine, astemizole, fexofenadine. Mast-cell stabiliser: cromolyn sodium.</li>
+<li>H<sub>2</sub> antagonists: cimetidine (imidazole; inhibits CYP), ranitidine (furan), famotidine, nizatidine. PPIs: omeprazole, lansoprazole, pantoprazole, rabeprazole — benzimidazole prodrugs activated in acid, irreversibly block H<sup>+</sup>/K<sup>+</sup> ATPase.</li>
+<li>Anticancer: alkylating agents (mechlorethamine, cyclophosphamide — prodrug activated in liver, melphalan, chlorambucil, busulfan, thiotepa); antimetabolites (mercaptopurine, thioguanine — purine analogues; fluorouracil, floxuridine, cytarabine — pyrimidine analogues; methotrexate — folate antagonist); antibiotics (dactinomycin, daunorubicin, doxorubicin, bleomycin); plant products (etoposide — podophyllotoxin derivative; vincristine, vinblastine — vinca alkaloids, inhibit microtubules); cisplatin, mitotane.</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-7-cardiovascular-drugs-medicinal-chemistry"><summary>2.7 Cardiovascular drugs (medicinal chemistry)</summary><div class="pb">
+<ul>
+<li>Antianginal: organic nitrates — amyl nitrite, nitroglycerin, isosorbide dinitrate, pentaerythritol tetranitrate (release NO); dipyridamole; calcium channel blockers — verapamil (phenylalkylamine), diltiazem (benzothiazepine), nifedipine, amlodipine, felodipine, nicardipine, nimodipine (1,4-dihydropyridines).</li>
+<li>Diuretics: carbonic anhydrase inhibitors (acetazolamide, sulphonamide), thiazides (chlorothiazide, hydrochlorothiazide), loop (furosemide, bumetanide — sulphonamides; ethacrynic acid — not a sulphonamide), potassium-sparing (spironolactone — aldosterone antagonist; triamterene, amiloride), osmotic (mannitol).</li>
+<li>Antihypertensives: ACE inhibitors — captopril (has –SH), enalapril (prodrug), lisinopril (not a prodrug); clonidine, methyldopa (central α<sub>2</sub> agonists); guanethidine, reserpine (adrenergic neuron blockers); sodium nitroprusside, hydralazine, minoxidil, diazoxide (vasodilators); timolol.</li>
+<li>Antiarrhythmics: class I — quinidine, procainamide, disopyramide (IA), lidocaine, mexiletine, tocainide (IB); class III — amiodarone, sotalol.</li>
+<li>Antihyperlipidaemics: statins (lovastatin — HMG-CoA reductase inhibitor, prodrug lactone), fibrates (clofibrate), bile-acid sequestrants (cholestyramine, colestipol).</li>
+<li>Coagulants: vitamin K (menadione, acetomenadione). Anticoagulants: warfarin, anisindione (vitamin K antagonists); antiplatelet: clopidogrel.</li>
+<li>Heart failure: digoxin, digitoxin (cardiac glycosides), nesiritide (BNP), bosentan (endothelin antagonist).</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-8-steroids-sex-hormones-thyroid-and-antidiabetic-drugs-med"><summary>2.8 Steroids, sex hormones, thyroid and antidiabetic drugs (medicinal chemistry)</summary><div class="pb">
+<ul>
+<li>Steroid nucleus: cyclopentanoperhydrophenanthrene (three six-membered rings + one five-membered ring). Classes by carbon number: estrane C18 (oestrogens), androstane C19 (androgens), pregnane C21 (progestogens, corticoids), cholestane C27 (cholesterol).</li>
+<li>Sex hormones: testosterone, nandrolone (anabolic), progesterone, oestradiol, oestrone, oestriol, diethylstilbestrol (non-steroidal oestrogen). Oral contraceptives: norgestrel, levonorgestrel; mifepristone (antiprogestin). Erectile dysfunction: sildenafil, tadalafil (PDE-5 inhibitors).</li>
+<li>Corticosteroids: cortisone, hydrocortisone, prednisolone; fluorination at 9α and substitution at 16 increase anti-inflammatory potency (betamethasone, dexamethasone) with less mineralocorticoid effect.</li>
+<li>Thyroid: levothyroxine (T<sub>4</sub>), liothyronine (T<sub>3</sub>). Antithyroid: propylthiouracil, methimazole (carbimazole) — thioamides inhibit thyroid peroxidase.</li>
+<li>Antidiabetics: insulin; sulphonylureas (tolbutamide, chlorpropamide — first generation; glipizide, glimepiride — second generation); biguanide (metformin); thiazolidinediones (pioglitazone, rosiglitazone — PPAR-γ agonists); meglitinides (repaglinide, nateglinide); α-glucosidase inhibitors (acarbose, voglibose).</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-9-local-anaesthetics-medicinal-chemistry"><summary>2.9 Local anaesthetics (medicinal chemistry)</summary><div class="pb">
+<ul>
+<li><b>SAR</b>: lipophilic aromatic ring — intermediate chain — hydrophilic amine. Ester link (procaine, benzocaine, tetracaine) is hydrolysed by plasma pseudocholinesterase (shorter action, PABA-related allergy); amide link (lidocaine, mepivacaine, prilocaine, bupivacaine) is metabolised in liver (longer action). Electron-donating groups on the ring increase activity.</li>
+<li>Benzoic acid esters: cocaine, hexylcaine. p-Aminobenzoic acid esters: benzocaine (no amine side chain, topical), procaine, tetracaine. Amides: lidocaine (lignocaine), mepivacaine, prilocaine, etidocaine. Others: dibucaine (cinchocaine, quinoline amide), phenacaine, diperodon.</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-10-antibiotics-medicinal-chemistry"><summary>2.10 Antibiotics (medicinal chemistry)</summary><div class="pb">
+<ul>
+<li><b>Penicillins</b>: β-lactam fused to thiazolidine ring (6-aminopenicillanic acid, 6-APA). The β-lactam ring is strained and easily opened by acid and by β-lactamases. Electron-withdrawing side chains (phenoxymethyl in penicillin V) give acid stability and oral use; bulky side chains (methicillin, oxacillin) give β-lactamase resistance; amino group (ampicillin, amoxicillin) broadens spectrum. Penicillins degrade to penicilloic acid and penicillenic acid; allergy is linked to penicilloyl proteins.</li>
+<li><b>Cephalosporins</b>: β-lactam fused to dihydrothiazine (7-aminocephalosporanic acid, 7-ACA). Generations: 1st — cephalexin, cefazolin; 2nd — cefuroxime, cefaclor; 3rd — cefotaxime, ceftriaxone, ceftazidime; 4th — cefepime; 5th — ceftaroline. β-lactamase inhibitors: clavulanic acid, sulbactam, tazobactam. Monobactam: aztreonam. Carbapenems: imipenem, meropenem.</li>
+<li><b>Aminoglycosides</b>: streptomycin, neomycin, kanamycin, gentamicin, amikacin — aminocyclitol glycosides; highly polar, not absorbed orally; ototoxic and nephrotoxic.</li>
+<li><b>Tetracyclines</b>: four fused rings; amphoteric; epimerisation at C-4 and dehydration in acid; chelate metal ions. Tetracycline, oxytetracycline, chlortetracycline, doxycycline, minocycline.</li>
+<li><b>Macrolides</b>: erythromycin (14-membered lactone, unstable in acid), clarithromycin, azithromycin (15-membered azalide, acid stable, long half-life).</li>
+<li><b>Chloramphenicol</b>: nitrobenzene derivative with dichloroacetamide side chain; causes grey baby syndrome and bone-marrow suppression. Clindamycin (lincosamide).</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-11-antimalarials-antitubercular-antiviral-antifungal-and-o"><summary>2.11 Antimalarials, antitubercular, antiviral, antifungal and other anti-infectives</summary><div class="pb">
+<ul>
+<li>Antimalarials: 4-aminoquinolines — chloroquine, amodiaquine (blood schizonticides); 8-aminoquinoline — primaquine (tissue forms, hypnozoites; risk of haemolysis in G6PD deficiency); quinine; mefloquine (quinoline methanol); proguanil (biguanide prodrug → cycloguanil); pyrimethamine; artemisinin derivatives — artesunate, artemether (endoperoxide); atovaquone.</li>
+<li><b>Chloroquine SAR</b>: 7-chloro group is essential; 4-amino side chain with diethylamino end; lengthening or shortening the side chain reduces activity.</li>
+<li>Antitubercular: isoniazid (hydrazide of isonicotinic acid; acetylated), ethionamide, ethambutol, pyrazinamide, PAS; rifampicin, rifabutin, streptomycin, cycloserine, capreomycin.</li>
+<li><b>Quinolones SAR</b>: 4-oxo-3-carboxylic acid is essential; fluorine at C-6 gives fluoroquinolones with higher potency; piperazine at C-7 broadens spectrum (ciprofloxacin, norfloxacin); cyclopropyl at N-1 (ciprofloxacin). Nalidixic acid (first, naphthyridine), ofloxacin, lomefloxacin, sparfloxacin, gatifloxacin, moxifloxacin. Urinary antiseptics: nitrofurantoin, methenamine.</li>
+<li>Antivirals: amantadine, rimantadine (influenza A); idoxuridine, acyclovir, ganciclovir (nucleoside analogues, herpes); zidovudine, didanosine, zalcitabine, lamivudine (NRTIs, HIV); nevirapine, delavirdine (NNRTIs); saquinavir, indinavir, ritonavir (protease inhibitors); ribavirin.</li>
+<li>Antifungals: polyenes — amphotericin B, nystatin, natamycin (bind ergosterol); griseofulvin; azoles — imidazoles (clotrimazole, miconazole, ketoconazole, econazole) and triazoles (fluconazole, itraconazole); allylamine — naftifine, terbinafine; tolnaftate.</li>
+<li>Antiprotozoal: metronidazole (5-nitroimidazole), tinidazole, ornidazole; diloxanide furoate, iodoquinol (luminal amoebicides); pentamidine, eflornithine.</li>
+<li>Anthelmintics: diethylcarbamazine (filaria), benzimidazoles — thiabendazole, mebendazole, albendazole (inhibit microtubules); niclosamide, praziquantel, ivermectin.</li>
+<li><b>Sulphonamides SAR</b>: p-amino group at position 4 must be free (or convertible) for activity; N<sup>1</sup> substitution with heterocycles increases potency; they are structural analogues of PABA. Sulphacetamide, sulphadiazine, sulphamethoxazole, sulphasalazine, mafenide (no p-amino group, used for burns). Trimethoprim inhibits dihydrofolate reductase; cotrimoxazole = sulphamethoxazole + trimethoprim (5:1). Sulphone: dapsone (leprosy).</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-12-prodrugs-qsar-drug-design-and-combinatorial-chemistry"><summary>2.12 Prodrugs, QSAR, drug design and combinatorial chemistry</summary><div class="pb">
+<ul>
+<li><b>Prodrug</b>: inactive or less active derivative converted in the body to the active drug. Purposes: improve absorption (enalapril), mask taste (chloramphenicol palmitate), prolong action (fluphenazine decanoate), site-specific delivery, reduce gastric irritation. Examples: levodopa → dopamine; sulfasalazine → 5-ASA; acyclovir → activated by viral thymidine kinase.</li>
+<li><b>QSAR parameters</b>: lipophilicity — log P and π (Hansch substituent constant); electronic — Hammett's σ; steric — Taft's Es; molar refractivity. Hansch analysis: linear free-energy relationship combining these parameters. Free–Wilson method uses indicator variables for substituents.</li>
+<li>Drug design approaches: random screening, molecular modification of lead, rational design based on target structure. <b>Pharmacophore</b>: the arrangement of steric and electronic features needed for activity. <b>Docking</b>: predicts how a ligand binds in a target site. CADD: structure-based and ligand-based design.</li>
+<li><b>Combinatorial chemistry</b>: makes large libraries of compounds quickly; solid-phase synthesis (Merrifield resin, peptides) and solution-phase synthesis; split-and-mix method.</li>
+</ul>
+
+<div class="callout co-rev"><b class="lbl">Quick revision</b>
+<ul>
+<li>Catecholamines: tyrosine → DOPA → dopamine → NA → adrenaline; broken down by MAO and COMT.</li>
+<li>β-blocker with para substitution → β<sub>1</sub> selective; esmolol is ultra-short acting.</li>
+<li>Barbiturate: both C-5 H replaced; thiopental has S at C-2.</li>
+<li>Morphine: 3-OH methylation → codeine; N-allyl → antagonist.</li>
+<li>Penicillin = β-lactam + thiazolidine; cephalosporin = β-lactam + dihydrothiazine.</li>
+<li>Sulphonamide: free p-amino group essential; analogue of PABA.</li>
+<li>QSAR: π (lipophilic), σ (Hammett, electronic), Es (Taft, steric).</li>
+</ul>
+</div>
+<div class="callout co-trap"><b class="lbl">Common traps</b>
+<ul>
+<li>D/L and R/S describe configuration; (+) and (−) describe rotation — they do not correspond directly.</li>
+<li>Primaquine acts on liver forms; chloroquine does not kill hypnozoites of P. vivax.</li>
+<li>Ethacrynic acid is a loop diuretic but not a sulphonamide.</li>
+</ul>
+</div>
+
+</div></details>
+</div></details>
+<details class="topic" id="3-pharmaceutical-analysis-spectroscopy"><summary><span>3. Pharmaceutical Analysis &amp; Spectroscopy</span></summary><div class="body">
+
+<details class="part" id="3-1-basics-concentration-standards-errors-and-impurities"><summary>3.1 Basics: concentration, standards, errors and impurities</summary><div class="pb">
+<ul>
+<li>Techniques of analysis: titrimetric (volumetric), gravimetric, electrochemical, spectroscopic, chromatographic, thermal and biological/microbiological.</li>
+<li><b>Concentration expressions</b>: molarity (mol/L), normality (gram-equivalents/L), molality (mol/kg solvent), % w/v, % w/w, % v/v, ppm, ppb. Normality = molarity × n-factor.</li>
+<li><b>Primary standard</b>: pure, stable, non-hygroscopic, high molecular weight, soluble; used to prepare a solution of exactly known concentration directly, e.g. oxalic acid, potassium hydrogen phthalate, anhydrous sodium carbonate, potassium dichromate, potassium bromate. <b>Secondary standard</b>: standardised against a primary standard, e.g. NaOH, HCl, KMnO<sub>4</sub>, sodium thiosulphate.</li>
+<li>Standardisation: NaOH against oxalic acid or potassium hydrogen phthalate; HCl against anhydrous sodium carbonate; sodium thiosulphate against potassium dichromate or potassium iodate (iodometrically); KMnO<sub>4</sub> against oxalic acid in warm acid.</li>
+<li><b>Errors</b>: determinate (systematic) errors — instrumental, method, personal, reagent — have a definite cause and can be corrected; indeterminate (random) errors cannot be assigned a cause. <b>Accuracy</b>: closeness to the true value. <b>Precision</b>: closeness of repeated results to each other (repeatability, reproducibility). Minimising errors: calibration, blank determinations, running standards, replicate analysis.</li>
+<li>Sources of impurities: raw materials, manufacturing process and intermediates, solvents, containers, decomposition on storage, atmospheric contamination, adulteration.</li>
+</ul>
+
+</div></details>
+<details class="part" id="3-2-limit-tests"><summary>3.2 Limit tests</summary><div class="pb">
+<div class="tw"><table>
+<tr><th>Limit test</th><th>Principle</th><th>Reagents / observation</th></tr>
+<tr><td>Chloride</td><td>Chloride + silver nitrate → silver chloride</td><td>Dilute nitric acid, AgNO<sub>3</sub>; opalescence compared with standard</td></tr>
+<tr><td>Sulphate</td><td>Sulphate + barium chloride → barium sulphate</td><td>Dilute HCl, BaCl<sub>2</sub>, potassium sulphate (seeds crystals); turbidity compared</td></tr>
+<tr><td>Iron</td><td>Iron + thioglycollic acid in ammoniacal citrate buffer → purple ferrous thioglycollate</td><td>Citric acid keeps iron in solution; thioglycollic acid reduces Fe<sup>3+</sup> to Fe<sup>2+</sup></td></tr>
+<tr><td>Heavy metals</td><td>Metal + hydrogen sulphide → coloured sulphide</td><td>Compared with standard lead solution</td></tr>
+<tr><td>Lead</td><td>Lead + diphenylthiocarbazone (dithizone) → lead dithizonate (violet/red) extracted in chloroform/CCl<sub>4</sub></td><td>Alkaline medium with ammonium citrate, potassium cyanide, hydroxylamine</td></tr>
+<tr><td>Arsenic (Gutzeit)</td><td>Arsenic reduced to arsine gas, which stains mercuric chloride paper yellow</td><td>Zinc + HCl generate hydrogen; stannous chloride; lead acetate removes H<sub>2</sub>S</td></tr>
+</table></div>
+<p>Modified limit tests for chloride and sulphate are used for samples such as potassium permanganate, where the colour of the sample interferes; the sample is first decolourised.</p>
+
+</div></details>
+<details class="part" id="3-3-acid-base-and-non-aqueous-titrations"><summary>3.3 Acid–base and non-aqueous titrations</summary><div class="pb">
+<ul>
+<li><b>Ostwald's theory</b>: indicators are weak acids or bases whose ionised and unionised forms have different colours. <b>Quinonoid theory</b>: colour change is due to a structural change between benzenoid and quinonoid forms.</li>
+<li>Indicators: methyl orange (pH 3.1–4.4, red → yellow), methyl red (4.2–6.3), phenolphthalein (8.3–10.0, colourless → pink), phenol red.</li>
+<li>Strong acid vs strong base: sharp jump around pH 7; any indicator works. Weak acid vs strong base: equivalence point above 7, phenolphthalein used. Strong acid vs weak base: equivalence point below 7, methyl orange/methyl red used. Weak acid vs weak base: no sharp end point.</li>
+<li><b>Non-aqueous titration</b>: used for very weak acids and bases that cannot be titrated in water. Solvents: aprotic (benzene, chloroform — no proton transfer), protophilic (basic, e.g. pyridine, DMF, n-butylamine — enhance acidity of weak acids), protogenic (acidic, e.g. glacial acetic acid — enhance basicity of weak bases), amphiprotic (alcohols, water).</li>
+<li>Weak bases (e.g. ephedrine HCl, amines) are titrated in glacial acetic acid with 0.1 N perchloric acid; halide salts need mercuric acetate to remove halide interference. Salts of weak acids behave as bases in glacial acetic acid (sodium benzoate is titrated with perchloric acid); weak acids such as phenols and sulphonamides are titrated in basic solvents with sodium methoxide or tetrabutylammonium hydroxide.</li>
+</ul>
+
+</div></details>
+<details class="part" id="3-4-precipitation-complexometric-gravimetric-and-diazotisati"><summary>3.4 Precipitation, complexometric, gravimetric and diazotisation titrations</summary><div class="pb">
+<div class="tw"><table>
+<tr><th>Method</th><th>Type</th><th>Indicator / end point</th><th>Medium</th></tr>
+<tr><td>Mohr</td><td>Direct, AgNO<sub>3</sub></td><td>Potassium chromate → brick-red silver chromate</td><td>Neutral to slightly alkaline (pH 6.5–9)</td></tr>
+<tr><td>Volhard</td><td>Back titration: excess AgNO<sub>3</sub>, unused Ag<sup>+</sup> titrated with thiocyanate</td><td>Ferric ammonium sulphate → red ferric thiocyanate</td><td>Acidic (nitric acid)</td></tr>
+<tr><td>Modified Volhard</td><td>Direct with thiocyanate after adding nitrobenzene</td><td>Ferric alum</td><td>Acidic; nitrobenzene coats AgCl to prevent reaction with thiocyanate</td></tr>
+<tr><td>Fajans</td><td>Direct, adsorption indicator</td><td>Fluorescein, eosin, dichlorofluorescein — colour change on precipitate surface</td><td>Depends on indicator</td></tr>
+</table></div>
+<ul>
+<li><b>Complexometric titration</b>: EDTA (disodium salt) forms 1:1 complexes with metal ions irrespective of valency. Types: direct, back, replacement, alkalimetric. Metal ion indicators: mordant black II (eriochrome black T), murexide, xylenol orange, calcon. Masking agents (KCN, triethanolamine, fluoride) prevent interfering ions from reacting; demasking releases them. Used for magnesium sulphate, calcium gluconate, zinc salts.</li>
+<li><b>Gravimetry</b>: precipitation → digestion → filtration → washing → drying/ignition → weighing. Errors: <b>co-precipitation</b> (impurity carried down during precipitation) and <b>post-precipitation</b> (impurity deposits on the precipitate after it forms). Example: barium sulphate.</li>
+<li><b>Diazotisation (nitrite) titration</b>: primary aromatic amines react with sodium nitrite in acid at low temperature to form diazonium salts; end point detected with starch-iodide paper (blue) or potentiometrically. Used for sulphonamides, dapsone, benzocaine, procaine.</li>
+</ul>
+
+</div></details>
+<details class="part" id="3-5-redox-titrations"><summary>3.5 Redox titrations</summary><div class="pb">
+<div class="tw"><table>
+<tr><th>Type</th><th>Titrant</th><th>Principle / indicator</th><th>Examples</th></tr>
+<tr><td>Permanganometry</td><td>KMnO<sub>4</sub></td><td>Self-indicator (pink); acidic medium with dilute H<sub>2</sub>SO<sub>4</sub></td><td>Ferrous salts, H<sub>2</sub>O<sub>2</sub>, oxalic acid</td></tr>
+<tr><td>Cerimetry</td><td>Ceric ammonium sulphate</td><td>Ce<sup>4+</sup> → Ce<sup>3+</sup>; ferroin indicator</td><td>Ferrous sulphate, paracetamol (after hydrolysis)</td></tr>
+<tr><td>Dichrometry</td><td>K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub></td><td>Primary standard; diphenylamine / N-phenylanthranilic acid</td><td>Ferrous salts</td></tr>
+<tr><td>Iodimetry</td><td>Iodine solution (direct)</td><td>Starch (blue); iodine oxidises the analyte</td><td>Ascorbic acid, analgin</td></tr>
+<tr><td>Iodometry</td><td>Liberated iodine titrated with sodium thiosulphate (indirect)</td><td>Starch added near end point</td><td>Copper sulphate, available chlorine in chlorinated lime</td></tr>
+<tr><td>Bromatometry</td><td>KBrO<sub>3</sub> + KBr in acid → Br<sub>2</sub></td><td>Methyl orange/methyl red decolourised by excess bromine</td><td>Isoniazid, phenol, sulphonamides</td></tr>
+<tr><td>Iodate titration</td><td>KIO<sub>3</sub></td><td>Andrews' conditions in strong HCl</td><td>Iodides, ascorbic acid</td></tr>
+</table></div>
+<div class="callout co-trap"><b class="lbl">Common traps</b>
+Iodimetry = direct titration with iodine. Iodometry = indirect; iodine liberated by the analyte is titrated with thiosulphate.
+</div>
+
+</div></details>
+<details class="part" id="3-6-electrochemical-methods"><summary>3.6 Electrochemical methods</summary><div class="pb">
+<ul>
+<li><b>Conductometry</b>: measures conductance of a solution; conductivity cell with platinised platinum electrodes. Conductometric titrations follow change in conductance: acid–base, precipitation. Units: conductance Ω<sup>−1</sup> or siemens (S); specific conductance κ; equivalent conductance Λ.</li>
+<li><b>Potentiometry</b>: measures EMF of a cell at zero current. Reference electrodes: standard hydrogen electrode (E° = 0), saturated calomel electrode (Hg/Hg<sub>2</sub>Cl<sub>2</sub>/KCl), silver–silver chloride electrode. Indicator electrodes: metal electrodes, glass electrode (pH), ion-selective electrodes. End point: point of maximum ΔE/ΔV or from first/second derivative curves. Nernst equation relates potential to concentration.</li>
+<li><b>Polarography</b>: current–voltage curve at a dropping mercury electrode (DME). <b>Ilkovic equation</b>: i<sub>d</sub> = 607 n D<sup>1/2</sup> m<sup>2/3</sup> t<sup>1/6</sup> C — diffusion current proportional to concentration. Half-wave potential E<sub>1/2</sub> identifies the species. Supporting electrolyte removes migration current; dissolved oxygen is removed by nitrogen. Rotating platinum electrode is used for anodic reactions.</li>
+</ul>
+
+</div></details>
+<details class="part" id="3-7-uv-visible-spectroscopy"><summary>3.7 UV–visible spectroscopy</summary><div class="pb">
+<ul>
+<li>Range: UV 200–400 nm, visible 400–800 nm. Electronic transitions: σ→σ* (below 150 nm), n→σ*, π→π*, n→π* (longest wavelength, low intensity).</li>
+<li><b>Chromophore</b>: group responsible for absorption (C=C, C=O, NO<sub>2</sub>). <b>Auxochrome</b>: saturated group with lone pair that shifts absorption and increases intensity (–OH, –NH<sub>2</sub>, –OR, –SH).</li>
+<li>Shifts: <b>bathochromic</b> (red shift, longer λ), <b>hypsochromic</b> (blue shift, shorter λ), <b>hyperchromic</b> (higher intensity), <b>hypochromic</b> (lower intensity).</li>
+<li><b>Beer–Lambert law</b>: A = εcl = log(I<sub>0</sub>/I); absorbance proportional to concentration and path length. Deviations: chemical (association, dissociation), instrumental (stray light, polychromatic radiation), high concentration.</li>
+<li>Instrumentation: sources — hydrogen/deuterium lamp (UV), tungsten lamp (visible); wavelength selectors — filters, prisms, gratings; cells — quartz (UV), glass (visible), usually 1 cm; detectors — photovoltaic cell, phototube, photomultiplier tube, photodiode.</li>
+<li>Applications: assay of single and multi-component mixtures (simultaneous equations, absorbance ratio), spectrophotometric titrations, dissolution testing.</li>
+</ul>
+
+</div></details>
+<details class="part" id="3-8-fluorimetry-ir-flame-photometry-aas-nepheloturbidimetry"><summary>3.8 Fluorimetry, IR, flame photometry, AAS, nepheloturbidimetry</summary><div class="pb">
+<ul>
+<li><b>Fluorescence</b>: emission of light when a molecule returns from excited singlet state to ground state; phosphorescence involves a triplet state (longer lived). Loss of energy without emission: internal conversion, intersystem crossing, vibrational relaxation.</li>
+<li>Fluorescence increases with rigidity and conjugation; <b>quenching</b> reduces it (collisional, by heavy atoms, oxygen, halides). Instrumentation: source (xenon arc, mercury vapour lamp), two monochromators at right angles, detector (PMT). More sensitive than UV.</li>
+<li><b>IR spectroscopy</b>: 4000–400 cm<sup>−1</sup> (mid IR). Vibrations: stretching (symmetric, asymmetric) and bending (scissoring, rocking, wagging, twisting). A molecule with n atoms has 3n − 6 fundamental modes (3n − 5 if linear). Regions: functional group region 4000–1500 cm<sup>−1</sup>; fingerprint region 1500–400 cm<sup>−1</sup>.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Group</th><th>Approximate IR absorption (cm<sup>−1</sup>)</th></tr>
+<tr><td>O–H (free alcohol)</td><td>3600–3650 (sharp); hydrogen-bonded 3200–3550 (broad)</td></tr>
+<tr><td>O–H (carboxylic acid)</td><td>2500–3300 (very broad)</td></tr>
+<tr><td>N–H (amine)</td><td>3300–3500</td></tr>
+<tr><td>C–H (alkane)</td><td>2850–2960</td></tr>
+<tr><td>C≡N</td><td>2210–2260</td></tr>
+<tr><td>C≡C</td><td>2100–2260</td></tr>
+<tr><td>C=O (aldehyde, ketone, acid, ester)</td><td>1690–1760</td></tr>
+<tr><td>C=O (amide)</td><td>1630–1690</td></tr>
+<tr><td>C=C</td><td>1620–1680</td></tr>
+<tr><td>N–O (nitro)</td><td>1500–1570 and 1300–1370</td></tr>
+</table></div>
+<ul>
+<li>IR sampling: Nujol mull, KBr pellet, thin film, solution. IR sources: Nernst glower, globar; detectors: thermocouple, bolometer, thermistor, Golay cell, pyroelectric (DTGS).</li>
+<li><b>Flame photometry</b>: measures emission of alkali and alkaline earth metals in a flame — Na (589 nm, yellow), K (766 nm, violet), Li, Ca. Interferences: spectral, ionisation, chemical.</li>
+<li><b>Atomic absorption spectroscopy (AAS)</b>: measures absorption of radiation by ground-state atoms; source is a hollow cathode lamp of the same element; flame or graphite furnace atomiser. Interferences: spectral, chemical, ionisation, matrix.</li>
+<li><b>Nephelometry</b>: measures light scattered by a suspension (detector at an angle, usually 90°). <b>Turbidimetry</b>: measures decrease in transmitted light (detector in line). Used for suspensions, microbial growth, sulphate as BaSO<sub>4</sub>.</li>
+</ul>
+
+</div></details>
+<details class="part" id="3-9-nmr-and-mass-spectrometry"><summary>3.9 NMR and mass spectrometry</summary><div class="pb">
+<ul>
+<li><b>NMR</b>: nuclei with spin (¹H, ¹³C, ¹⁹F, ³¹P) absorb radiofrequency radiation in a magnetic field. Chemical shift δ in ppm relative to TMS (δ = 0). Shielded protons appear upfield (low δ); deshielded protons (near electronegative atoms, aromatic rings) downfield.</li>
+<li>Approximate ¹H chemical shifts: alkyl CH<sub>3</sub> 0.9, CH<sub>2</sub> 1.3, allylic 1.7, CH<sub>3</sub>CO 2.1, CH<sub>3</sub>–O/N 3–4, vinylic 4.5–6.5, aromatic 6.5–8, aldehyde 9–10, carboxylic acid 10–12.</li>
+<li>Number of signals = number of types of non-equivalent protons; integration gives the ratio of protons; splitting follows the n + 1 rule (n = number of neighbouring protons): singlet, doublet, triplet, quartet.</li>
+<li><b>Mass spectrometry</b>: sample is ionised (electron impact, chemical ionisation, ESI, MALDI), ions separated by mass-to-charge ratio (m/z) in magnetic sector, quadrupole or time-of-flight analysers. Molecular ion peak M<sup>+</sup> gives molecular weight; base peak is the most intense (100%). Nitrogen rule: odd molecular weight suggests an odd number of nitrogen atoms. Isotope peaks: M+2 for Cl (3:1) and Br (1:1).</li>
+</ul>
+
+</div></details>
+<details class="part" id="3-10-chromatography-and-electrophoresis"><summary>3.10 Chromatography and electrophoresis</summary><div class="pb">
+<div class="tw"><table>
+<tr><th>Technique</th><th>Principle</th><th>Key points</th></tr>
+<tr><td>Adsorption column</td><td>Separation by differing adsorption on solid stationary phase (silica, alumina)</td><td>Elution with solvents of increasing polarity</td></tr>
+<tr><td>Partition column</td><td>Partition between liquid stationary phase on support and mobile phase</td><td></td></tr>
+<tr><td>TLC</td><td>Adsorption/partition on thin layer</td><td>R<sub>f</sub> = distance moved by solute / distance moved by solvent front (0 to 1)</td></tr>
+<tr><td>Paper</td><td>Partition with water held in cellulose as stationary phase</td><td>Ascending, descending, radial, two-dimensional development</td></tr>
+<tr><td>HPLC</td><td>High-pressure liquid chromatography with small particles</td><td>Pump, injector, column (usually reversed phase C18), detector (UV, PDA, fluorescence, RI, MS). Normal phase: polar stationary, non-polar mobile; reversed phase: non-polar stationary, polar mobile.</td></tr>
+<tr><td>GC</td><td>Partition/adsorption with gas mobile phase (N<sub>2</sub>, He, H<sub>2</sub>)</td><td>For volatile, thermally stable compounds; derivatisation for non-volatile ones; temperature programming; detectors: FID, TCD, ECD, NPD</td></tr>
+<tr><td>Ion exchange</td><td>Reversible exchange of ions with resin</td><td>Cation exchangers (–SO<sub>3</sub>H, –COOH), anion exchangers (–NR<sub>3</sub><sup>+</sup>); water softening, deionisation, amino acid analysis</td></tr>
+<tr><td>Size exclusion (gel)</td><td>Separation by molecular size</td><td>Large molecules elute first (excluded from pores); desalting, molecular weight estimation; Sephadex</td></tr>
+<tr><td>Affinity</td><td>Specific biological interaction (enzyme–substrate, antigen–antibody)</td><td>Purification of proteins, enzymes, antibodies</td></tr>
+<tr><td>HPTLC</td><td>High-performance TLC</td><td>Smaller particles, automated, quantitative</td></tr>
+</table></div>
+<ul>
+<li>Chromatographic parameters: retention time t<sub>R</sub>, capacity factor k′, resolution R<sub>s</sub> (should be ≥ 1.5 for baseline separation), theoretical plates N (efficiency), tailing factor, asymmetry.</li>
+<li><b>Electrophoresis</b>: movement of charged particles in an electric field. Mobility depends on charge, size, shape, voltage, pH and ionic strength of buffer, and viscosity. Types: paper, gel (agarose for DNA, polyacrylamide/SDS-PAGE for proteins), capillary electrophoresis. SDS-PAGE separates proteins by molecular weight.</li>
+</ul>
+
+<div class="callout co-rev"><b class="lbl">Quick revision</b>
+<ul>
+<li>Limit test for arsenic: Gutzeit, arsine stains HgCl<sub>2</sub> paper; lead: dithizone; iron: thioglycollic acid.</li>
+<li>Mohr — chromate, neutral; Volhard — ferric alum, acidic, back titration; Fajans — adsorption indicator.</li>
+<li>A = εcl; bathochromic = red shift.</li>
+<li>C=O stretch near 1700 cm<sup>−1</sup>; broad O–H of acids 2500–3300 cm<sup>−1</sup>.</li>
+<li>Size exclusion: large molecules come out first. Reversed-phase HPLC: C18.</li>
+</ul>
+</div>
+<div class="callout co-faq"><b class="lbl">Frequently asked in past papers</b>
+Past GPAT papers have asked conductance symbols and units, methods for colligative properties, limit-test reagents, indicator choice, Beer–Lambert law, IR frequencies, detectors and chromatographic principles.
+</div>
+
+</div></details>
+</div></details>
+<details class="topic" id="4-inorganic-physical-chemistry"><summary><span>4. Inorganic &amp; Physical Chemistry</span></summary><div class="body">
+
+<details class="part" id="4-1-pharmacopoeias-and-impurities"><summary>4.1 Pharmacopoeias and impurities</summary><div class="pb">
+<ul>
+<li>Pharmacopoeia: official book of standards for drugs. Indian Pharmacopoeia (published by the Indian Pharmacopoeia Commission, Ghaziabad), British Pharmacopoeia, United States Pharmacopeia, European Pharmacopoeia. History: London Pharmacopoeia 1618; first IP published 1955.</li>
+<li>Sources of impurities: raw materials, manufacturing method, intermediates, reagents and solvents, atmospheric contamination, storage and decomposition, cross-contamination, adulteration.</li>
+</ul>
+
+</div></details>
+<details class="part" id="4-2-acids-bases-buffers-electrolytes-and-dental-products"><summary>4.2 Acids, bases, buffers, electrolytes and dental products</summary><div class="pb">
+<ul>
+<li>Buffer: resists change in pH on adding small amounts of acid or base. Acidic buffer: weak acid + its salt (acetate buffer). Basic buffer: weak base + its salt (ammonia buffer).</li>
+<div class="formula">Weak acid buffer: pH = pKa + log([salt]/[acid]) &nbsp; | &nbsp; Weak base buffer: pOH = pKb + log([salt]/[base])</div>
+<li>Buffer capacity (van Slyke) β = amount of strong acid or base needed to change pH of 1 litre of buffer by one unit; maximum when pH = pKa (ratio salt:acid = 1).</li>
+<li>Pharmaceutical buffers: acetate, phosphate, borate, citrate. Boric acid–borate buffer is used in eye drops. Blood buffers: bicarbonate, phosphate, haemoglobin, plasma proteins.</li>
+<li>Isotonicity: 0.9% w/v NaCl is isotonic with blood and tears. Adjustment methods: freezing-point depression (0.52 °C for blood/tears), sodium chloride equivalent, White–Vincent method, Sprowls method. Hypotonic solutions are made isotonic by adding NaCl, dextrose or boric acid.</li>
+<li>Electrolytes: Na<sup>+</sup> (main extracellular cation), K<sup>+</sup> (main intracellular cation), Ca<sup>2+</sup> (bones, clotting, muscle), Cl<sup>−</sup>, HCO<sub>3</sub><sup>−</sup>, phosphate. Replacement: sodium chloride, potassium chloride, calcium gluconate, oral rehydration salts (ORS — glucose + electrolytes; glucose aids sodium and water absorption).</li>
+<li>Acid–base balance: normal blood pH 7.35–7.45; acidosis and alkalosis (respiratory or metabolic).</li>
+<li>Dental products: dentifrices (tooth powders and pastes) contain abrasives (calcium carbonate, calcium phosphate), detergents, fluoride. Fluoride (sodium fluoride, sodium monofluorophosphate) forms fluorapatite, which resists acid. Desensitising agents: strontium chloride, potassium nitrate. Zinc oxide–eugenol cement is used as a dental filling.</li>
+</ul>
+
+</div></details>
+<details class="part" id="4-3-gastrointestinal-agents-and-inorganic-antimicrobials"><summary>4.3 Gastrointestinal agents and inorganic antimicrobials</summary><div class="pb">
+<div class="tw"><table>
+<tr><th>Class</th><th>Compounds</th><th>Key points</th></tr>
+<tr><td>Acidifiers</td><td>Ammonium chloride, dilute HCl</td><td>NH<sub>4</sub>Cl also used as expectorant and urinary acidifier</td></tr>
+<tr><td>Antacids</td><td>Sodium bicarbonate, aluminium hydroxide gel, magnesium hydroxide, calcium carbonate, magnesium trisilicate</td><td>Ideal antacid: non-absorbable, does not cause systemic alkalosis, no rebound acidity, no constipation or diarrhoea. Al salts constipate, Mg salts cause diarrhoea — often combined.</td></tr>
+<tr><td>Saline cathartics</td><td>Magnesium sulphate, sodium phosphate, magnesium hydroxide</td><td>Retain water in the intestine by osmosis</td></tr>
+<tr><td>Adsorbents</td><td>Kaolin, bentonite, activated charcoal</td><td>Adsorb toxins</td></tr>
+<tr><td>Antimicrobials</td><td>Potassium permanganate, boric acid, hydrogen peroxide, chlorinated lime, iodine preparations</td><td>H<sub>2</sub>O<sub>2</sub> strength expressed as volume (10 volume = about 3% w/v); iodine in Lugol's solution and povidone-iodine; chlorinated lime releases chlorine</td></tr>
+</table></div>
+
+</div></details>
+<details class="part" id="4-4-miscellaneous-inorganic-compounds"><summary>4.4 Miscellaneous inorganic compounds</summary><div class="pb">
+<ul>
+<li>Expectorants: potassium iodide, ammonium chloride.</li>
+<li>Emetics: copper sulphate, zinc sulphate; tartar emetic (antimony potassium tartrate) is obsolete.</li>
+<li>Haematinics: ferrous sulphate, ferrous gluconate, ferrous fumarate, ferric ammonium citrate. Iron absorption is improved by vitamin C.</li>
+<li>Antidotes: sodium thiosulphate (cyanide poisoning, with sodium nitrite), sodium nitrite (cyanide), activated charcoal (universal adsorbent), dimercaprol (arsenic, mercury, gold), EDTA (lead), penicillamine (copper, Wilson's disease), deferoxamine (iron), Prussian blue (thallium).</li>
+<li>Astringents: zinc sulphate, potash alum, zinc oxide, calamine.</li>
+<li>Topical agents: zinc oxide, calamine (protective); silver nitrate (caustic); borax.</li>
+</ul>
+
+</div></details>
+<details class="part" id="4-5-radiopharmaceuticals"><summary>4.5 Radiopharmaceuticals</summary><div class="pb">
+<div class="tw"><table>
+<tr><th>Radiation</th><th>Nature</th><th>Charge</th><th>Penetrating power</th><th>Stopped by</th></tr>
+<tr><td>Alpha (α)</td><td>Helium nucleus (2p + 2n)</td><td>+2</td><td>Low</td><td>Paper, skin</td></tr>
+<tr><td>Beta (β)</td><td>Electron or positron</td><td>−1 or +1</td><td>Medium</td><td>Aluminium sheet</td></tr>
+<tr><td>Gamma (γ)</td><td>Electromagnetic radiation</td><td>0</td><td>High</td><td>Lead, thick concrete</td></tr>
+</table></div>
+<ul>
+<li>Units: becquerel (Bq) = 1 disintegration per second; curie (Ci) = 3.7 × 10<sup>10</sup> Bq. Measurement: Geiger–Müller counter, scintillation counter, ionisation chamber.</li>
+<li>Half-life t<sub>1/2</sub> = 0.693/λ. Radioactive decay is first order.</li>
+<li>Sodium iodide I-131: diagnosis and treatment of thyroid disorders; stored in lead containers. Technetium-99m: most used diagnostic isotope (γ emitter, half-life about 6 h). Cobalt-60: radiotherapy, sterilisation. Phosphorus-32, iodine-125 also used.</li>
+<li>Precautions: shielding, distance, short exposure time, monitoring badges, proper waste disposal.</li>
+</ul>
+
+</div></details>
+<details class="part" id="4-6-physical-chemistry-states-of-matter-thermodynamics-kinet"><summary>4.6 Physical chemistry: states of matter, thermodynamics, kinetics and conductance</summary><div class="pb">
+<ul>
+<li>States of matter: solid (crystalline — definite shape, sharp melting point; amorphous — no definite melting point, e.g. glass), liquid, gas, plasma. Liquid crystals: smectic, nematic, cholesteric. Polymorphism: same substance in different crystal forms (e.g. chloramphenicol palmitate forms A and B; cocoa butter).</li>
+<li>Eutectic mixture: mixture that melts at a lower temperature than either component (menthol + camphor, thymol + salol). Critical point: temperature and pressure above which liquid and gas cannot be distinguished. Supercritical fluids (CO<sub>2</sub>) are used in extraction.</li>
+<li><b>Thermodynamics</b>: first law ΔU = q + w (conservation of energy). Isothermal: constant temperature; adiabatic: no heat exchange (q = 0); isobaric: constant pressure; isochoric: constant volume. Second law: entropy of the universe increases in spontaneous processes. Gibbs free energy ΔG = ΔH − TΔS; ΔG &lt; 0 spontaneous, ΔG = 0 equilibrium.</li>
+<li><b>Chemical kinetics</b>: zero order — rate independent of concentration, t<sub>1/2</sub> = C<sub>0</sub>/2k, unit of k mol L<sup>−1</sup> s<sup>1</sup>; first order — rate ∝ concentration, t<sub>1/2</sub> = 0.693/k, unit of k s<sup>−1</sup>; second order — t<sub>1/2</sub> = 1/(kC<sub>0</sub>), unit L mol<sup>−1</sup> s<sup>−1</sup>. Pseudo-first order: a second-order reaction that behaves first order because one reactant is in large excess (e.g. hydrolysis of esters in water). Arrhenius equation: k = A e<sup>−Ea/RT</sup>.</li>
+<li><b>Colligative properties</b> depend on the number of solute particles: lowering of vapour pressure (Raoult's law), elevation of boiling point (ebullioscopy; Cottrell's method), depression of freezing point (cryoscopy; Beckmann's method), osmotic pressure (osmometry). van't Hoff factor i accounts for dissociation/association.</li>
+<li><b>Conductance</b>: specific conductance κ, equivalent conductance Λ, molar conductance. Kohlrausch's law: at infinite dilution, molar conductivity is the sum of ionic contributions. Conductometric titration curves are V-shaped for strong acid–strong base.</li>
+<li><b>Phase rule</b>: F = C − P + 2. For water at the triple point, F = 0.</li>
+<li><b>Distribution law</b>: at equilibrium, the ratio of concentrations of a solute in two immiscible solvents is constant (K = C<sub>1</sub>/C<sub>2</sub>) if the solute has the same molecular form in both. Applications: extraction, preservative action, partitioning of drugs.</li>
+</ul>
+
+<div class="callout co-rev"><b class="lbl">Quick revision</b>
+<ul>
+<li>Buffer capacity is maximum at pH = pKa.</li>
+<li>0.9% NaCl isotonic; freezing point of blood/tears −0.52 °C.</li>
+<li>α stopped by paper, β by aluminium, γ by lead.</li>
+<li>First-order half-life is independent of concentration: t<sub>1/2</sub> = 0.693/k.</li>
+<li>Cottrell's method → boiling-point elevation; Beckmann's method → freezing-point depression.</li>
+</ul>
+</div>
+<div class="callout co-faq"><b class="lbl">Frequently asked in past papers</b>
+Inorganic and physical chemistry topics (limit tests, buffers, radiopharmaceuticals, thermodynamics, kinetics, conductance, colligative properties) have carried a large share of the chemistry questions in past GPAT papers.
+</div>
+
+</div></details>
+</div></details>
+<p class="crumb"><a href="../notes.html">← All notes</a> · <a class="practice" href="../practice.html?topic=pharmaceutical-chemistry-analysis">Practise this topic →</a></p>
+</main>
+<footer>Independent practice material. Not affiliated with or endorsed by NBEMS, NIPER, NTA, PCI, AICTE or the Government of India. GPAT and NIPER JEE are named only to identify the exams. Always check the latest official information bulletin.<br lang="mr">ही स्वतंत्र सराव सामग्री आहे. NBEMS, NIPER, NTA, PCI, AICTE किंवा भारत सरकारशी संबंधित अथवा त्यांच्याकडून मान्यताप्राप्त नाही.</footer>
+<script>(function(){
+var topics=[].slice.call(document.querySelectorAll('details.topic'));
+var parts=[].slice.call(document.querySelectorAll('details.part'));
+document.getElementById('expandAll').onclick=function(){topics.concat(parts).forEach(function(x){x.open=true})};
+document.getElementById('collapseAll').onclick=function(){topics.concat(parts).forEach(function(x){x.open=false})};
+var box=document.getElementById('noteSearch'),cnt=document.getElementById('searchCount');
+function txt(el){return (el.textContent||'').toLowerCase()}
+function run(){
+ var q=box.value.trim().toLowerCase();
+ if(!q){topics.forEach(function(t){t.classList.remove('hidden');t.open=false});parts.forEach(function(p){p.classList.remove('hidden');p.open=false});cnt.textContent='';return}
+ var hits=0;
+ topics.forEach(function(t){
+  var tt=txt(t.querySelector('summary'));
+  var ps=[].slice.call(t.querySelectorAll('details.part'));
+  var tm=tt.indexOf(q)>=0, any=tm;
+  ps.forEach(function(p){
+   var pm=txt(p).indexOf(q)>=0;
+   var m=tm||pm;
+   p.classList.toggle('hidden',!m);p.open=m;if(pm&&!tm){hits++}
+   if(m)any=true;
+  });
+  if(tm)hits++;
+  if(!ps.length&&txt(t).indexOf(q)>=0)any=true;
+  t.classList.toggle('hidden',!any);t.open=any;
+ });
+ cnt.textContent=hits?hits+' matching section'+(hits>1?'s':''):'No matching section';
+}
+box.addEventListener('input',run);
+function openHash(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var p=el;while(p){if(p.tagName==='DETAILS')p.open=true;p=p.parentElement}el.scrollIntoView()}
+window.addEventListener('hashchange',openHash);openHash();
+})();</script>
+<script id="theme-toggle-script">(function(){
+var root=document.documentElement,b=document.getElementById('themeToggle');
+function apply(t){
+ t=t==='dark'?'dark':'light';
+ root.setAttribute('data-theme',t);root.style.colorScheme=t;
+ var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t);
+ var label=t==='dark'?'Switch to light mode':'Switch to dark mode';
+ b.setAttribute('aria-label',label);b.setAttribute('title',label);
+}
+function saved(){try{return localStorage.getItem('mpsc_hub_theme')==='dark'?'dark':'light'}catch(e){return root.getAttribute('data-theme')||'light'}}
+apply(root.getAttribute('data-theme'));
+b.addEventListener('click',function(){
+ var t=root.getAttribute('data-theme')==='dark'?'light':'dark';
+ apply(t);try{localStorage.setItem('mpsc_hub_theme',t)}catch(e){}
+});
+window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key===null)apply(e.newValue)});
+window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
+})();</script>
+</body>
+</html>

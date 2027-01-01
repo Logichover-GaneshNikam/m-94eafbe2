@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>अंकगणित · नोट्स · पोलीस भरती</title>
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--tx:#1b2333;--mut:#5b6478;--bd:#dde2ec;--pri:#1f4fd1;--pri2:#e8eeff;--ok:#157a3a;--okbg:#e6f6ec;--bad:#b42318;--badbg:#fdecea;--chip:#eef1f7;--sh:0 1px 3px rgba(20,30,60,.08);color-scheme:light}
+:root[data-theme="dark"]{--bg:#0f1420;--card:#182032;--tx:#e7ebf5;--mut:#b0bad0;--bd:#3b4863;--pri:#8aafff;--pri2:#22304f;--ok:#6ee7a0;--okbg:#123524;--bad:#ff9b9b;--badbg:#431e25;--chip:#222c42;--sh:none;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;overflow-x:hidden}
+body{background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;line-height:1.55;-webkit-text-size-adjust:100%}
+a{color:var(--pri);overflow-wrap:anywhere}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+.wrap{max-width:760px;margin:0 auto;padding:14px 14px 36px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
+.back{display:inline-flex;align-items:center;min-height:44px;padding:4px 12px;border-radius:10px;background:var(--pri2);color:var(--pri);text-decoration:none;font-weight:600;font-size:.92rem}
+#themeToggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:44px;min-width:84px;padding:5px 12px;border:1px solid #c8d0df;border-radius:999px;background:#fff;color:#1b2333;font-size:14px;font-weight:600;line-height:1.2;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+#themeToggle:focus-visible{outline:3px solid #1f4fd1;outline-offset:2px}
+#themeToggle .to-light{display:none}
+:root[data-theme="dark"] #themeToggle .to-light{display:inline}
+:root[data-theme="dark"] #themeToggle .to-dark{display:none}
+:root[data-theme="dark"] #themeToggle{background:#222c42;color:#e7ebf5;border-color:#53617e}
+h1{font-size:1.4rem;line-height:1.3;margin:6px 0 4px}
+h2{font-size:1.15rem;margin:0 0 4px}
+.sub{color:var(--mut);margin:0 0 14px;font-size:.96rem}
+.card,.panel{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px;box-shadow:var(--sh);margin:0 0 14px}
+.cards{display:grid;gap:14px}
+a.card{display:block;color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+a.card:hover,a.card:focus-visible{border-color:var(--pri);outline:none}
+.badge{display:inline-block;background:var(--pri2);color:var(--pri);font-weight:600;font-size:.8rem;border-radius:999px;padding:3px 10px;margin-bottom:8px}
+.mr{color:var(--mut);font-size:.95rem;margin:0 0 8px}
+ul{margin:0 0 12px;padding-left:20px}
+li{margin:3px 0}
+.open{display:inline-flex;align-items:center;background:var(--pri);color:#fff;font-weight:600;border-radius:10px;padding:10px 16px;min-height:44px}
+:root[data-theme="dark"] .open{color:#0f1420}
+table{border-collapse:collapse;width:100%;font-size:.94rem}
+th,td{border-bottom:1px solid var(--bd);padding:9px 6px;text-align:left;vertical-align:top}
+th{color:var(--mut);font-weight:600;font-size:.85rem}
+.note-sm{font-size:.88rem;color:var(--mut)}
+footer{color:var(--mut);font-size:.86rem;margin-top:22px;text-align:center}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 8px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.chip{flex:none;border:1px solid var(--bd);background:var(--card);border-radius:999px;padding:8px 14px;min-height:44px;font-weight:600;font-size:.92rem;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--pri);border-color:var(--pri);color:#fff}
+:root[data-theme="dark"] .chip[aria-pressed=true]{color:#0f1420}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border:1px solid var(--bd);border-radius:10px;background:var(--card);padding:6px 14px;font-weight:600}
+.btn.pri{background:var(--pri);border-color:var(--pri);color:#fff}
+:root[data-theme="dark"] .btn.pri{color:#0f1420}
+.btn:disabled{opacity:.45;cursor:default}
+.sticky{position:sticky;top:0;z-index:20;background:var(--bg);padding:6px 0;border-bottom:1px solid var(--bd);margin:0 0 10px}
+.scorebar{display:flex;flex-wrap:wrap;gap:6px 14px;font-weight:600;font-size:.95rem;padding:4px 0}
+.q{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;margin:0 0 12px}
+.q .meta{font-size:.8rem;color:var(--mut);font-weight:600;margin-bottom:4px}
+.qt{font-weight:600;margin:0}
+.qt .en,.opt .en,.expl .en{display:block;color:var(--mut);font-weight:400;font-size:.93rem}
+.opts{display:grid;gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;min-height:44px;border:1px solid var(--bd);border-radius:10px;background:var(--chip);padding:9px 10px}
+.opt .k{flex:none;width:28px;height:28px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:var(--card);border:1px solid var(--bd);font-weight:700;font-size:.85rem}
+.opt.sel{border-color:var(--pri);box-shadow:inset 0 0 0 1px var(--pri)}
+.opt.correct{background:var(--okbg);border-color:var(--ok)}
+.opt.wrong{background:var(--badbg);border-color:var(--bad)}
+.opt:disabled{cursor:default}
+.qact{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.expl{margin-top:10px;border-left:4px solid var(--pri);background:var(--pri2);border-radius:8px;padding:8px 10px;font-size:.94rem}
+.tag{font-weight:700}
+.hidden{display:none!important}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+select{min-height:44px;border:1px solid var(--bd);border-radius:10px;background:var(--card);padding:6px 10px;max-width:100%}
+.timer{display:inline-flex;align-items:center;gap:8px;font-variant-numeric:tabular-nums}
+.timer .t{font-weight:700;font-size:1.1rem;min-width:64px}
+.result{border:2px solid var(--pri)}
+.big{font-size:1.6rem;font-weight:800;margin:4px 0}
+details{border:1px solid var(--bd);border-radius:12px;background:var(--card);margin:0 0 10px;padding:4px 12px}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700}
+details h3{font-size:1rem;margin:12px 0 4px;color:var(--pri)}
+details p{margin:4px 0 8px}
+.yr{font-weight:700}
+.na{color:var(--mut)}
+.pill{display:inline-block;border-radius:999px;padding:1px 8px;font-size:.78rem;font-weight:700;background:var(--pri2);color:var(--pri)}
+@media print{#themeToggle{display:none!important}}
+
+
+/* notes additions */
+.searchbox{display:flex;gap:8px;align-items:center;margin:0 0 12px}
+.searchbox input{flex:1;min-height:44px;border:1px solid var(--bd);border-radius:10px;background:var(--card);padding:8px 12px;width:100%}
+.toc{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:12px 14px;margin:0 0 14px}
+.toc h2{font-size:1.02rem;margin:0 0 6px}
+.toc ol{margin:0;padding-left:22px}
+.toc li{margin:4px 0}
+.toc a{text-decoration:none;font-weight:600}
+.toc .en{color:var(--mut);font-weight:400;font-size:.9rem}
+.topic{border:1px solid var(--bd);border-radius:16px;background:var(--card);margin:0 0 12px;padding:2px 12px 4px;box-shadow:var(--sh)}
+.topic>summary{font-size:1.05rem;gap:8px}
+.topic>summary .cnt{margin-left:auto;font-weight:600;font-size:.8rem;color:var(--mut)}
+details.sub{border-radius:12px;background:var(--bg);margin:8px 0}
+details.sub>summary{font-weight:600}
+.topic h3,.sub h4{font-size:1rem;margin:12px 0 4px;color:var(--pri)}
+.sub h4{font-size:.98rem}
+.en{color:var(--mut)}
+p.en,li .en{font-size:.92rem}
+.tw{overflow-x:auto;margin:6px 0 10px;-webkit-overflow-scrolling:touch}
+table{min-width:0}
+td .en{display:block;font-size:.86rem}
+.callout{margin:10px 0;border-radius:10px;border:1px solid var(--bd);border-left:4px solid var(--mut);background:var(--chip);padding:8px 10px}
+.callout .ct{font-weight:700;font-size:.93rem;margin-bottom:3px}
+.callout p,.callout ul{margin:3px 0}
+.co-key{border-left-color:#d4a800}
+.co-trap{border-left-color:#c62828}
+.co-mnem{border-left-color:#6a3fb0}
+.co-pyq{border-left-color:var(--pri)}
+.co-ex{border-left-color:var(--ok)}
+.prac{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:10px;background:var(--pri);color:#fff;text-decoration:none;font-weight:600;margin:6px 0 10px}
+:root[data-theme="dark"] .prac{color:#0f1420}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.tools button{min-height:40px;border:1px solid var(--bd);border-radius:10px;background:var(--card);padding:4px 12px;font-weight:600;font-size:.9rem}
+.nores{color:var(--mut);padding:8px 2px}
+.formula{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.92rem}
+.plist{display:grid;gap:10px}
+a.pcard{display:block;background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:14px 16px;text-decoration:none;color:inherit;box-shadow:var(--sh)}
+a.pcard b{display:block;font-size:1.08rem}
+a.pcard .en{display:block}
+a.pcard .go{float:right;color:var(--pri);font-weight:700}
+@media print{#themeToggle,.tools,.searchbox{display:none!important}}
+</style>
+<link rel="stylesheet" href="../../assets/exam-site.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="es" data-es-page="notes">
+<!-- es:chrome start -->
+<div class="es-top"><div class="es-bar">
+<a class="es-brand" href="../index.html"><span class="es-mark" aria-hidden="true">PB</span><span class="es-brand-text"><span class="es-title">Maharashtra Police Bharti 2027 Prep</span><span class="es-sub" lang="mr">महाराष्ट्र पोलीस भरती</span></span></a>
+<div class="es-actions"><a class="es-all" href="../../all-exams/index.html">All Exams</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark">Dark</span><span class="to-light">Light</span></button></div>
+</div></div>
+<nav class="es-tabs" aria-label="Site sections"><div class="es-tabs-in"><a href="../index.html">Home</a><a href="../practice.html">Practice</a><a href="../model-papers.html">Model Papers</a><a href="../pyq.html">Previous Papers</a><a href="../notes.html" aria-current="page">Notes</a><a href="../planner.html">Planner</a></div></nav>
+<nav class="es-crumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep" aria-hidden="true">›</span><a href="../notes.html">Notes</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">अंकगणित</span></nav>
+<!-- es:chrome end -->
+<div class="sample-strip"><div class="sample-strip-in"><strong>500 sample questions</strong><span>Full bank: 4,016 questions</span><span lang="mr">५०० नमुना प्रश्न उपलब्ध</span></div></div>
+<main class="wrap">
+<div class="topbar"><a class="back" href="../notes.html">← नोट्स · Notes</a></div>
+<h1>अंकगणित</h1>
+<p class="sub">Arithmetic · उपघटकाच्या शीर्षकावर टॅप करा · Tap a subtopic to open it</p>
+<div class="searchbox"><input type="search" id="nq" placeholder="शोधा · Search this topic" aria-label="Search notes" autocomplete="off"></div>
+<div class="tools"><button type="button" id="expandAll">सर्व उघडा · Expand all</button><button type="button" id="collapseAll">सर्व बंद करा · Collapse all</button><a class="prac" style="margin:0" href="../practice.html?topic=arithmetic">सराव · Practice</a></div>
+<nav class="toc" aria-label="Subtopics"><h2>उपघटक · Subtopics</h2><ol><li><a href="#number">१. संख्या पद्धती, लसावि/मसावि व सरळरूप · Number System, LCM/HCF &amp; Simplification</a></li><li><a href="#percent">२. टक्केवारी, नफा-तोटा व व्याज · Percentage, Profit-Loss &amp; Interest</a></li><li><a href="#ratio">३. गुणोत्तर, सरासरी, वय व भागीदारी · Ratio, Average, Ages &amp; Partnership</a></li><li><a href="#timework">४. काम-वेळ व वेग-अंतर-वेळ · Time-Work &amp; Time-Speed-Distance</a></li><li><a href="#mensuration">५. क्षेत्रफळ, घनफळ व मूलभूत भूमिती · Mensuration &amp; Basic Geometry</a></li></ol></nav>
+<p class="nores" id="nores" hidden>काही सापडले नाही · No matching heading</p>
+<details class="topic" open><summary>अंकगणित · Arithmetic</summary>
+<details class="sub" data-find="१. संख्या पद्धती, लसावि/मसावि व सरळरूप · Number System, LCM/HCF &amp; Simplification" id="number" open><summary>१. संख्या पद्धती, लसावि/मसावि व सरळरूप · Number System, LCM/HCF &amp; Simplification</summary>
+
+<h4>संख्यांचे प्रकार · Types of numbers</h4>
+<ul>
+<li>नैसर्गिक संख्या: १, २, ३, ... · पूर्ण संख्या: ०, १, २, ३, ... · पूर्णांक: ..., −२, −१, ०, १, २, ...<br><span class="en">Natural numbers start at 1; whole numbers include 0; integers include negatives.</span></li>
+<li>मूळ संख्या (prime): फक्त १ व त्याच संख्येने भाग जाणारी संख्या – २, ३, ५, ७, ११, १३, ... <b>२ ही एकमेव सम मूळ संख्या</b>. १ ही मूळ संख्या नाही.<br><span class="en">Prime numbers have exactly two factors. 2 is the only even prime; 1 is not prime.</span></li>
+<li>सह-मूळ संख्या (co-prime): ज्यांचा मसावि १ आहे अशा दोन संख्या – उदा. ८ व १५.<br><span class="en">Co-prime numbers have HCF 1, e.g. 8 and 15.</span></li>
+<li>परिमेय संख्या: p/q रूपातील (q ≠ ०); अपरिमेय: √२, π.<br><span class="en">Rational numbers are p/q (q ≠ 0); √2 and π are irrational.</span></li>
+</ul>
+
+<h4>विभाज्यतेच्या कसोट्या · Divisibility rules</h4>
+<div class="tw"><table>
+<tr><th>भागणारी संख्या · Divisor</th><th>कसोटी · Rule</th></tr>
+<tr><td>२</td><td>एकक स्थानचा अंक सम (०, २, ४, ६, ८)</td></tr>
+<tr><td>३</td><td>अंकांची बेरीज ३ ने भाग जाते</td></tr>
+<tr><td>४</td><td>शेवटचे दोन अंक ४ ने भाग जातात</td></tr>
+<tr><td>५</td><td>शेवटचा अंक ० किंवा ५</td></tr>
+<tr><td>६</td><td>२ आणि ३ दोन्हींनी भाग जाते</td></tr>
+<tr><td>८</td><td>शेवटचे तीन अंक ८ ने भाग जातात</td></tr>
+<tr><td>९</td><td>अंकांची बेरीज ९ ने भाग जाते</td></tr>
+<tr><td>१०</td><td>शेवटचा अंक ०</td></tr>
+<tr><td>११</td><td>एकाआड एक अंकांच्या बेरजांतील फरक ० किंवा ११ चा पटीत</td></tr>
+</table></div>
+<div class="callout co-ex"><div class="ct">✍ सोडवलेले उदाहरण · Worked example</div><p>७३५ या संख्येला ३ ने भाग जातो का? ७ + ३ + ५ = १५, १५ ÷ ३ = ५ → होय. ९ ने? १५ ला ९ ने भाग जात नाही → नाही.<br><span class="en">735: digit sum 15, divisible by 3 but not by 9.</span></p></div>
+
+<h4>लसावि व मसावि · LCM and HCF</h4>
+<ul>
+<li>मसावि (HCF): दिलेल्या संख्यांना पूर्ण भागणारी सर्वांत मोठी संख्या. लसावि (LCM): दिलेल्या संख्यांनी पूर्ण भाग जाणारी सर्वांत लहान संख्या.<br><span class="en">HCF: greatest number that divides each given number. LCM: smallest number divisible by each given number.</span></li>
+<li>दोन संख्यांसाठी: <b>लसावि × मसावि = दोन संख्यांचा गुणाकार</b>.<br><span class="en">For two numbers: LCM × HCF = product of the two numbers.</span></li>
+<li>अपूर्णांकांचा लसावि = अंशांचा लसावि / छेदांचा मसावि; अपूर्णांकांचा मसावि = अंशांचा मसावि / छेदांचा लसावि.<br><span class="en">LCM of fractions = LCM of numerators / HCF of denominators; HCF of fractions = HCF of numerators / LCM of denominators.</span></li>
+<li>एका संख्येला a, b, c ने भागल्यास प्रत्येक वेळी r बाकी उरते → ती संख्या (a, b, c चा लसावि) × k + r.<br><span class="en">A number leaving remainder r when divided by a, b, c is (LCM of a, b, c) × k + r.</span></li>
+</ul>
+<div class="callout co-ex"><div class="ct">✍ सोडवलेले उदाहरण · Worked example</div><p>१२ व १८ चा मसावि ६, लसावि ३६. तपासणी: ३६ × ६ = २१६ = १२ × १८.<br>दोन घंटा अनुक्रमे १२ व १८ मिनिटांनी वाजतात; एकत्र वाजल्यावर पुन्हा एकत्र कधी वाजतील? लसावि ३६ मिनिटांनी.<br><span class="en">HCF 6, LCM 36 for 12 and 18. Two bells ringing every 12 and 18 minutes ring together again after 36 minutes.</span></p></div>
+
+<h4>अपूर्णांक व दशांश · Fractions and decimals</h4>
+<ul>
+<li>अपूर्णांकांची तुलना: छेद समान करून अंशांची तुलना करा, किंवा तिरकस गुणाकार करा.<br><span class="en">Compare fractions by making denominators equal or by cross-multiplication.</span></li>
+<li>बेरीज/वजाबाकी: छेदांचा लसावि घ्या. गुणाकार: अंश × अंश / छेद × छेद. भागाकार: दुसऱ्या अपूर्णांकाचा व्यस्त घेऊन गुणा.<br><span class="en">Add/subtract with LCM of denominators; multiply straight; divide by multiplying by the reciprocal.</span></li>
+<li>आवर्ती दशांश अपूर्णांकात: 0.333... = १/३; 0.666... = २/३; 0.142857... = १/७.<br><span class="en">Recurring decimals: 0.333… = 1/3; 0.666… = 2/3.</span></li>
+</ul>
+
+<h4>क्रियांचा क्रम व सरळरूप · Order of operations</h4>
+<p>BODMAS: कंस (Brackets) → च्या/घात (Of/Orders) → भागाकार (Division) → गुणाकार (Multiplication) → बेरीज (Addition) → वजाबाकी (Subtraction). भागाकार व गुणाकार डावीकडून उजवीकडे; बेरीज व वजाबाकी डावीकडून उजवीकडे.<br><span class="en">BODMAS: Brackets → Of/Orders → Division → Multiplication → Addition → Subtraction; do ÷ and × left to right, then + and − left to right.</span></p>
+<div class="callout co-ex"><div class="ct">✍ सोडवलेले उदाहरण · Worked example</div><p>१२ ÷ ३ × २ + ५ = ४ × २ + ५ = ८ + ५ = १३.<br><span class="en">Divide first (left to right), then multiply, then add: 13.</span></p></div>
+
+<h4>वर्ग, घन व वर्गमूळ · Squares, cubes and roots</h4>
+<div class="tw"><table>
+<tr><th>संख्या</th><th>वर्ग</th><th>घन</th><th>संख्या</th><th>वर्ग</th><th>घन</th></tr>
+<tr><td>१</td><td>१</td><td>१</td><td>११</td><td>१२१</td><td>१३३१</td></tr>
+<tr><td>२</td><td>४</td><td>८</td><td>१२</td><td>१४४</td><td>१७२८</td></tr>
+<tr><td>३</td><td>९</td><td>२७</td><td>१३</td><td>१६९</td><td>२१९७</td></tr>
+<tr><td>४</td><td>१६</td><td>६४</td><td>१४</td><td>१९६</td><td>२७४४</td></tr>
+<tr><td>५</td><td>२५</td><td>१२५</td><td>१५</td><td>२२५</td><td>३३७५</td></tr>
+<tr><td>६</td><td>३६</td><td>२१६</td><td>१६</td><td>२५६</td><td>४०९६</td></tr>
+<tr><td>७</td><td>४९</td><td>३४३</td><td>१७</td><td>२८९</td><td>४९१३</td></tr>
+<tr><td>८</td><td>६४</td><td>५१२</td><td>१८</td><td>३२४</td><td>५८३२</td></tr>
+<tr><td>९</td><td>८१</td><td>७२९</td><td>१९</td><td>३६१</td><td>६८५९</td></tr>
+<tr><td>१०</td><td>१००</td><td>१०००</td><td>२०</td><td>४००</td><td>८०००</td></tr>
+</table></div>
+<ul>
+<li>पहिल्या n नैसर्गिक संख्यांची बेरीज = n(n + १)/२; त्यांच्या वर्गाची बेरीज = n(n + १)(२n + १)/६; घनांची बेरीज = [n(n + १)/२]².<br><span class="en">Sum of first n naturals = n(n+1)/2; sum of squares = n(n+1)(2n+1)/6; sum of cubes = [n(n+1)/2]².</span></li>
+<li>वर्ग संख्येचा एकक अंक २, ३, ७ किंवा ८ असू शकत नाही.<br><span class="en">A perfect square never ends in 2, 3, 7 or 8.</span></li>
+<li>(a + b)² = a² + २ab + b²; (a − b)² = a² − २ab + b²; a² − b² = (a + b)(a − b).<br><span class="en">Standard identities.</span></li>
+</ul>
+
+<div class="callout co-pyq"><div class="ct">📌 वारंवार विचारले जाणारे · Frequently asked</div><ul>
+<li>लसावि/मसावि व त्यांचा संबंध; घंटा/दिवे एकत्र होण्याचा काळ.</li>
+<li>BODMAS सरळरूप.</li>
+<li>विभाज्यतेच्या कसोट्या; अपूर्णांकांची तुलना.</li>
+</ul></div>
+<p><a class="prac" href="../practice.html?topic=arithmetic">या विषयाचा सराव करा · Practise Arithmetic</a></p>
+</details>
+<details class="sub" data-find="२. टक्केवारी, नफा-तोटा व व्याज · Percentage, Profit-Loss &amp; Interest" id="percent"><summary>२. टक्केवारी, नफा-तोटा व व्याज · Percentage, Profit-Loss &amp; Interest</summary>
+
+<h4>टक्केवारी · Percentage</h4>
+<ul>
+<li>x% = x/१००. अपूर्णांक → टक्के: अपूर्णांक × १००. टक्के → अपूर्णांक: टक्के ÷ १००.<br><span class="en">x% = x/100. Fraction to percent: multiply by 100.</span></li>
+<li>सोयीस्कर रूपे: १/२ = ५०%, १/३ = ३३⅓%, १/४ = २५%, १/५ = २०%, १/६ = १६⅔%, १/८ = १२.५%, १/१० = १०%, ३/८ = ३७.५%, ५/८ = ६२.५%.<br><span class="en">Useful conversions: 1/2 = 50%, 1/3 = 33⅓%, 1/4 = 25%, 1/5 = 20%, 1/8 = 12.5%.</span></li>
+<li>टक्केवारी वाढ/घट = (बदल ÷ मूळ किंमत) × १००.<br><span class="en">Percentage change = (change ÷ original value) × 100.</span></li>
+<li>एका संख्येत a% वाढ व नंतर b% घट झाल्यास निव्वळ बदल = a − b − (ab/१००)%.<br><span class="en">Successive change of +a% and −b%: net change = a − b − ab/100 %.</span></li>
+<li>वस्तूची किंमत r% वाढल्यास खर्च तोच ठेवण्यासाठी वापर r/(१०० + r) × १००% ने कमी करावा.<br><span class="en">If price rises r%, reduce consumption by r/(100+r) × 100% to keep spending the same.</span></li>
+</ul>
+<div class="callout co-ex"><div class="ct">✍ सोडवलेले उदाहरण · Worked example</div><p>एका संख्येच्या ३५% = ७०, तर ती संख्या = ७० × १००/३५ = २००.<br>पगार २०% वाढला व नंतर २०% कमी झाला → निव्वळ बदल = २० − २० − ४००/१०० = −४%, म्हणजे ४% घट.<br><span class="en">35% of a number is 70 → number = 200. +20% then −20% gives a net 4% decrease.</span></p></div>
+
+<h4>नफा-तोटा · Profit and loss</h4>
+<ul>
+<li>नफा = विक्री किंमत − खरेदी किंमत; तोटा = खरेदी किंमत − विक्री किंमत.<br><span class="en">Profit = SP − CP; Loss = CP − SP.</span></li>
+<li>नफा % = (नफा / खरेदी किंमत) × १००; तोटा % = (तोटा / खरेदी किंमत) × १००. <b>टक्केवारी नेहमी खरेदी किमतीवर</b>.<br><span class="en">Profit/loss % is always calculated on the cost price.</span></li>
+<li>विक्री किंमत = खरेदी किंमत × (१०० + नफा%)/१००; तोटा असल्यास (१०० − तोटा%)/१००.<br><span class="en">SP = CP × (100 ± profit/loss %)/100.</span></li>
+<li>सूट (discount) = छापील किंमत − विक्री किंमत; सूट % = (सूट / छापील किंमत) × १००. <b>सूट छापील किमतीवर</b>.<br><span class="en">Discount is always calculated on the marked price.</span></li>
+<li>एकाच किमतीला दोन वस्तू विकल्या, एकावर x% नफा व दुसऱ्यावर x% तोटा → नेहमी तोटा = (x/१०)² %.<br><span class="en">Two items sold at the same price, one at x% profit and one at x% loss → always a loss of (x/10)² %.</span></li>
+</ul>
+<div class="callout co-ex"><div class="ct">✍ सोडवलेले उदाहरण · Worked example</div><p>खरेदी किंमत ₹५००, विक्री किंमत ₹५७५ → नफा ₹७५ → नफा % = ७५/५०० × १०० = १५%.<br>छापील किंमत ₹८००, १०% सूट → विक्री किंमत = ८०० × ९०/१०० = ₹७२०.<br><span class="en">CP ₹500, SP ₹575 → profit 15%. Marked ₹800 with 10% discount → SP ₹720.</span></p></div>
+
+<h4>सरळव्याज · Simple interest</h4>
+<ul>
+<li><b>सरळव्याज = (मुद्दल × दर × काळ) / १००</b> = PRT/100. मुद्दल = P, दर = R (% वार्षिक), काळ = T (वर्षे).<br><span class="en">SI = PRT/100.</span></li>
+<li>रास = मुद्दल + व्याज.<br><span class="en">Amount = Principal + Interest.</span></li>
+<li>मुद्दल = (सरळव्याज × १००)/(दर × काळ).<br><span class="en">P = SI × 100 / (R × T).</span></li>
+</ul>
+<div class="callout co-ex"><div class="ct">✍ सोडवलेले उदाहरण · Worked example</div><p>₹५,००० वर ८% दराने ३ वर्षांचे सरळव्याज = ५००० × ८ × ३ / १०० = ₹१,२००. रास = ₹६,२००.<br><span class="en">SI on ₹5,000 at 8% for 3 years = ₹1,200; amount ₹6,200.</span></p></div>
+
+<h4>चक्रवाढ व्याज · Compound interest</h4>
+<ul>
+<li>रास = P (१ + R/१००)ⁿ; चक्रवाढ व्याज = रास − P.<br><span class="en">Amount = P(1 + R/100)ⁿ; CI = Amount − P.</span></li>
+<li>२ वर्षांसाठी चक्रवाढ व सरळव्याजातील फरक = P (R/१००)².<br><span class="en">For 2 years, CI − SI = P(R/100)².</span></li>
+<li>सहामाही चक्रवाढ: दर निम्मा, काळ दुप्पट; तिमाही: दर १/४, काळ ४ पट.<br><span class="en">Half-yearly: half the rate, double the periods; quarterly: quarter rate, four times the periods.</span></li>
+</ul>
+<div class="callout co-ex"><div class="ct">✍ सोडवलेले उदाहरण · Worked example</div><p>₹१०,००० वर १०% दराने २ वर्षांचे चक्रवाढ व्याज: रास = १०००० × १.१ × १.१ = ₹१२,१०० → व्याज ₹२,१००. सरळव्याज ₹२,०००; फरक ₹१०० = १०००० × (०.१)².<br><span class="en">₹10,000 at 10% for 2 years: CI ₹2,100, SI ₹2,000, difference ₹100.</span></p></div>
+
+<div class="callout co-trap"><div class="ct">⚠ सामान्य चुका · Common traps</div><ul>
+<li>नफा % खरेदी किमतीवर, सूट % छापील किमतीवर काढतात.</li>
+<li>काळ महिन्यांत दिला असल्यास वर्षांत रूपांतर करा (६ महिने = १/२ वर्ष).</li>
+<li>+x% व −x% यांचा निव्वळ परिणाम शून्य नसतो.</li>
+</ul></div>
+<div class="callout co-pyq"><div class="ct">📌 वारंवार विचारले जाणारे · Frequently asked</div><ul>
+<li>टक्केवारीतील वाढ/घट, लोकसंख्या/पगार.</li>
+<li>नफा-तोटा %, सूट.</li>
+<li>सरळव्याज व चक्रवाढ व्याज, त्यांतील फरक.</li>
+</ul></div>
+<p><a class="prac" href="../practice.html?topic=arithmetic">या विषयाचा सराव करा · Practise Arithmetic</a></p>
+</details>
+<details class="sub" data-find="३. गुणोत्तर, सरासरी, वय व भागीदारी · Ratio, Average, Ages &amp; Partnership" id="ratio"><summary>३. गुणोत्तर, सरासरी, वय व भागीदारी · Ratio, Average, Ages &amp; Partnership</summary>
+
+<h4>गुणोत्तर व प्रमाण · Ratio and proportion</h4>
+<ul>
+<li>a : b = a/b. दोन्ही पदे एकाच संख्येने गुणले/भागले तरी गुणोत्तर बदलत नाही.<br><span class="en">a : b = a/b; multiplying or dividing both terms by the same number does not change the ratio.</span></li>
+<li>a : b आणि b : c दिल्यास a : b : c काढण्यासाठी b समान करा (b चा लसावि).<br><span class="en">To combine a : b and b : c, make the common term b equal (use LCM of b).</span></li>
+<li>प्रमाण: a : b = c : d असल्यास a × d = b × c (मध्यपदांचा गुणाकार = अंत्यपदांचा गुणाकार).<br><span class="en">If a : b = c : d then a × d = b × c.</span></li>
+<li>दोन संख्यांचे गुणोत्तर a : b व बेरीज S असल्यास संख्या = S × a/(a + b) व S × b/(a + b).<br><span class="en">If ratio is a : b and sum is S, the numbers are S·a/(a+b) and S·b/(a+b).</span></li>
+<li>मिश्रण: दोन गटांचे प्रमाण – मिश्रणाचा नियम (alligation).<br><span class="en">Mixing problems can be solved by the rule of alligation.</span></li>
+</ul>
+<div class="callout co-ex"><div class="ct">✍ सोडवलेले उदाहरण · Worked example</div><p>A : B = २ : ३, B : C = ४ : ५. B समान करण्यासाठी पहिले ४ ने व दुसरे ३ ने गुणा: A : B = ८ : १२, B : C = १२ : १५ → A : B : C = ८ : १२ : १५.<br>₹६०० चे ३ : ५ प्रमाणात वाटप: ३ + ५ = ८ भाग; ६०० × ३/८ = ₹२२५ व ६०० × ५/८ = ₹३७५.<br><span class="en">A:B = 2:3, B:C = 4:5 → A:B:C = 8:12:15. ₹600 in 3:5 → ₹225 and ₹375.</span></p></div>
+
+<h4>सरासरी · Average</h4>
+<ul>
+<li><b>सरासरी = सर्व पदांची बेरीज / पदांची संख्या</b>; बेरीज = सरासरी × संख्या.<br><span class="en">Average = sum / number of terms; sum = average × number.</span></li>
+<li>पहिल्या n नैसर्गिक संख्यांची सरासरी = (n + १)/२; पहिल्या n सम संख्यांची सरासरी = n + १; पहिल्या n विषम संख्यांची सरासरी = n.<br><span class="en">Average of first n naturals = (n+1)/2; first n even = n+1; first n odd = n.</span></li>
+<li>सरासरी x असलेल्या n पदांत नवीन पद जोडल्यावर सरासरी y ने वाढल्यास नवीन पद = x + (n + १)y.<br><span class="en">If adding a new term raises the average of n terms by y, the new term = x + (n+1)y.</span></li>
+<li>एका पदाऐवजी दुसरे पद आल्यास: बदल = (सरासरीतील बदल) × संख्या.<br><span class="en">When one term is replaced, the change in total = change in average × number of terms.</span></li>
+</ul>
+<div class="callout co-ex"><div class="ct">✍ सोडवलेले उदाहरण · Worked example</div><p>५ विद्यार्थ्यांची सरासरी उंची १५० सेमी. सहावा विद्यार्थी आल्यावर सरासरी १५२ सेमी झाली → सहाव्याची उंची = १५० + ६ × २ = १६२ सेमी.<br><span class="en">Average of 5 students 150 cm; with a 6th it becomes 152 cm → 6th student is 162 cm.</span></p></div>
+
+<h4>वय · Ages</h4>
+<ul>
+<li>दोन व्यक्तींच्या वयांतील फरक नेहमी स्थिर असतो.<br><span class="en">The difference between two people’s ages always stays the same.</span></li>
+<li>n वर्षांनंतर प्रत्येकाचे वय n ने वाढते; n वर्षांपूर्वी n ने कमी होते.<br><span class="en">After n years each age increases by n; n years ago each was n less.</span></li>
+<li>गुणोत्तर दिले असल्यास वय = गुणोत्तर × k माना व समीकरण मांडा.<br><span class="en">If a ratio is given, take ages as ratio × k and form an equation.</span></li>
+</ul>
+<div class="callout co-ex"><div class="ct">✍ सोडवलेले उदाहरण · Worked example</div><p>वडिलांचे वय मुलाच्या वयाच्या ४ पट आहे. ५ वर्षांनंतर ते ३ पट होईल. मुलाचे वय x, वडिलांचे ४x. ४x + ५ = ३(x + ५) → x = १०. मुलगा १० वर्षे, वडील ४० वर्षे.<br><span class="en">Father is 4 times son’s age; in 5 years he will be 3 times → son 10, father 40.</span></p></div>
+
+<h4>भागीदारी · Partnership</h4>
+<ul>
+<li>नफ्याचे वाटप = भांडवल × काळ यांच्या प्रमाणात.<br><span class="en">Profit is shared in proportion to capital × time.</span></li>
+<li>सर्वांचा काळ समान असल्यास फक्त भांडवलाच्या प्रमाणात.<br><span class="en">If time is the same for all, share in proportion to capital only.</span></li>
+</ul>
+<div class="callout co-ex"><div class="ct">✍ सोडवलेले उदाहरण · Worked example</div><p>A ने ₹५,००० – १२ महिने, B ने ₹६,००० – ८ महिने गुंतवले. प्रमाण = ५००० × १२ : ६००० × ८ = ६०००० : ४८००० = ५ : ४. नफा ₹९,००० → A = ₹५,०००, B = ₹४,०००.<br><span class="en">Ratio 5 : 4; profit ₹9,000 → A ₹5,000, B ₹4,000.</span></p></div>
+
+<div class="callout co-pyq"><div class="ct">📌 वारंवार विचारले जाणारे · Frequently asked</div><ul>
+<li>गुणोत्तर जोडणे, रकमेचे वाटप.</li>
+<li>सरासरी व नवीन पद.</li>
+<li>वयविषयक समीकरणे; भागीदारीतील नफा वाटप.</li>
+</ul></div>
+<p><a class="prac" href="../practice.html?topic=arithmetic">या विषयाचा सराव करा · Practise Arithmetic</a></p>
+</details>
+<details class="sub" data-find="४. काम-वेळ व वेग-अंतर-वेळ · Time-Work &amp; Time-Speed-Distance" id="timework"><summary>४. काम-वेळ व वेग-अंतर-वेळ · Time-Work &amp; Time-Speed-Distance</summary>
+
+<h4>काम आणि वेळ · Time and work</h4>
+<ul>
+<li>A एक काम n दिवसांत करतो → A चे एका दिवसाचे काम = १/n.<br><span class="en">If A does a job in n days, A’s one-day work = 1/n.</span></li>
+<li>A ला a दिवस, B ला b दिवस → एकत्र एका दिवसाचे काम = १/a + १/b = (a + b)/ab; एकत्र लागणारे दिवस = ab/(a + b).<br><span class="en">Together: ab/(a+b) days.</span></li>
+<li>A + B + C एकत्र: १/a + १/b + १/c.<br><span class="en">Three workers: add all three one-day works.</span></li>
+<li>कार्यक्षमता व वेळ यांचा व्यस्त संबंध: कार्यक्षमता दुप्पट → वेळ निम्मी.<br><span class="en">Efficiency and time are inversely related.</span></li>
+<li>माणसे × दिवस × तास / काम = स्थिर (काम समान असल्यास M₁D₁H₁ = M₂D₂H₂).<br><span class="en">If work is the same, M₁D₁H₁ = M₂D₂H₂.</span></li>
+<li>सोपे करण्यासाठी एकूण काम = दिवसांचा लसावि माना.<br><span class="en">Shortcut: take total work as the LCM of the days.</span></li>
+</ul>
+<div class="callout co-ex"><div class="ct">✍ सोडवलेले उदाहरण · Worked example</div><p>A काम १० दिवसांत, B १५ दिवसांत करतो. एकूण काम = ३० एकके (१० व १५ चा लसावि). A = ३/दिवस, B = २/दिवस, एकत्र ५/दिवस → ३०/५ = ६ दिवस.<br>१२ माणसे काम ८ दिवसांत करतात; ६ माणसांना किती दिवस? १२ × ८ = ६ × D → D = १६ दिवस.<br><span class="en">A 10 days, B 15 days → together 6 days. 12 men in 8 days → 6 men in 16 days.</span></p></div>
+
+<h4>नळ आणि टाकी · Pipes and cisterns</h4>
+<ul>
+<li>भरणारा नळ – धन काम; रिकामा करणारा नळ – ऋण काम.<br><span class="en">Inlet pipe — positive work; outlet pipe — negative work.</span></li>
+<li>भरण्यास a तास, रिकामे करण्यास b तास (b > a) → दोन्ही उघडे असताना भरण्यास = ab/(b − a) तास.<br><span class="en">Inlet a hours, outlet b hours (b > a) → both open: ab/(b − a) hours.</span></li>
+</ul>
+<div class="callout co-ex"><div class="ct">✍ सोडवलेले उदाहरण · Worked example</div><p>नळ A टाकी ६ तासांत भरतो, नळ B ३ तासांत रिकामी करतो. दोन्ही उघडे: १/६ − १/३ = −१/६ → टाकी भरलेली असेल तर ६ तासांत रिकामी होईल.<br><span class="en">Inlet 6 h, outlet 3 h: net −1/6 per hour, so a full tank empties in 6 hours.</span></p></div>
+
+<h4>वेग, अंतर आणि वेळ · Speed, distance and time</h4>
+<ul>
+<li><b>वेग = अंतर / वेळ</b>; अंतर = वेग × वेळ; वेळ = अंतर / वेग.<br><span class="en">Speed = Distance / Time.</span></li>
+<li>किमी/तास → मी/से: × ५/१८; मी/से → किमी/तास: × १८/५.<br><span class="en">km/h to m/s: × 5/18; m/s to km/h: × 18/5.</span></li>
+<li>सरासरी वेग = एकूण अंतर / एकूण वेळ. समान अंतर दोन वेगांनी (x व y) गेल्यास सरासरी वेग = २xy/(x + y).<br><span class="en">Average speed = total distance / total time; for equal distances at x and y: 2xy/(x + y).</span></li>
+</ul>
+<div class="callout co-ex"><div class="ct">✍ सोडवलेले उदाहरण · Worked example</div><p>७२ किमी/तास = ७२ × ५/१८ = २० मी/से.<br>एका गाडीने १२० किमी अंतर ३ तासांत कापले → वेग = ४० किमी/तास.<br>समान अंतर ४० व ६० किमी/तास वेगाने → सरासरी वेग = २ × ४० × ६० / १०० = ४८ किमी/तास.<br><span class="en">72 km/h = 20 m/s. 120 km in 3 h → 40 km/h. Equal distances at 40 and 60 km/h → average 48 km/h.</span></p></div>
+
+<h4>रेल्वे, होडी व सापेक्ष वेग · Trains, boats and relative speed</h4>
+<ul>
+<li>रेल्वे खांब/उभी व्यक्ती ओलांडते → अंतर = रेल्वेची लांबी; प्लॅटफॉर्म/पूल ओलांडते → अंतर = रेल्वेची लांबी + प्लॅटफॉर्मची लांबी.<br><span class="en">Crossing a pole/person: distance = train length; crossing a platform/bridge: train length + platform length.</span></li>
+<li>दोन रेल्वे विरुद्ध दिशेने → सापेक्ष वेग = वेगांची बेरीज; एकाच दिशेने → वेगांतील फरक.<br><span class="en">Opposite directions: add speeds; same direction: subtract speeds.</span></li>
+<li>होडी: प्रवाहाच्या दिशेने वेग = b + s; प्रवाहाविरुद्ध = b − s (b = स्थिर पाण्यातील होडीचा वेग, s = प्रवाहाचा वेग). b = (प्रवाहाच्या दिशेने + विरुद्ध)/२; s = (प्रवाहाच्या दिशेने − विरुद्ध)/२.<br><span class="en">Downstream = b + s; upstream = b − s; b = (down + up)/2; s = (down − up)/2.</span></li>
+</ul>
+<div class="callout co-ex"><div class="ct">✍ सोडवलेले उदाहरण · Worked example</div><p>१५० मी लांबीची रेल्वे ५४ किमी/तास (१५ मी/से) वेगाने धावते → खांब ओलांडण्यास १५०/१५ = १० सेकंद; २५० मी प्लॅटफॉर्म ओलांडण्यास (१५० + २५०)/१५ = २६.६७ सेकंद.<br>होडीचा वेग १० किमी/तास, प्रवाहाचा २ किमी/तास → प्रवाहाच्या दिशेने १२, विरुद्ध ८ किमी/तास.<br><span class="en">150 m train at 15 m/s crosses a pole in 10 s and a 250 m platform in about 26.7 s.</span></p></div>
+
+<div class="callout co-trap"><div class="ct">⚠ सामान्य चुका · Common traps</div><ul>
+<li>दोन वेगांची सरासरी (x + y)/२ नसते, जर अंतर समान असेल.</li>
+<li>रेल्वे प्लॅटफॉर्म ओलांडताना प्लॅटफॉर्मची लांबी विसरू नका.</li>
+<li>एकके समान करा: किमी/तास व मी/से मिसळू नका.</li>
+</ul></div>
+<p><a class="prac" href="../practice.html?topic=arithmetic">या विषयाचा सराव करा · Practise Arithmetic</a></p>
+</details>
+<details class="sub" data-find="५. क्षेत्रफळ, घनफळ व मूलभूत भूमिती · Mensuration &amp; Basic Geometry" id="mensuration"><summary>५. क्षेत्रफळ, घनफळ व मूलभूत भूमिती · Mensuration &amp; Basic Geometry</summary>
+
+<h4>द्विमितीय आकार · Plane figures</h4>
+<div class="tw"><table>
+<tr><th>आकार · Figure</th><th>क्षेत्रफळ · Area</th><th>परिमिती · Perimeter</th></tr>
+<tr><td>चौरस · Square (बाजू a)</td><td>a²</td><td>४a</td></tr>
+<tr><td>आयत · Rectangle (l × b)</td><td>l × b</td><td>२(l + b)</td></tr>
+<tr><td>त्रिकोण · Triangle</td><td>½ × पाया × उंची</td><td>तीन बाजूंची बेरीज</td></tr>
+<tr><td>समभुज त्रिकोण · Equilateral (बाजू a)</td><td>(√३/४) a²</td><td>३a</td></tr>
+<tr><td>वर्तुळ · Circle (त्रिज्या r)</td><td>πr²</td><td>२πr (परिघ)</td></tr>
+<tr><td>समांतरभुज चौकोन · Parallelogram</td><td>पाया × उंची</td><td>२(l + b)</td></tr>
+<tr><td>समभुज चौकोन · Rhombus</td><td>½ × d₁ × d₂</td><td>४ × बाजू</td></tr>
+<tr><td>समलंब चौकोन · Trapezium</td><td>½ × (समांतर बाजूंची बेरीज) × उंची</td><td>सर्व बाजूंची बेरीज</td></tr>
+</table></div>
+<p>π = २२/७ किंवा ३.१४; चौरसाचा कर्ण = a√२; आयताचा कर्ण = √(l² + b²).<br><span class="en">π = 22/7 or 3.14; diagonal of a square = a√2; of a rectangle = √(l² + b²).</span></p>
+
+<h4>त्रिमितीय आकार · Solid figures</h4>
+<div class="tw"><table>
+<tr><th>आकार · Solid</th><th>घनफळ · Volume</th><th>पृष्ठफळ · Surface area</th></tr>
+<tr><td>घन · Cube (बाजू a)</td><td>a³</td><td>एकूण ६a²; वक्र ४a²</td></tr>
+<tr><td>इष्टिकाचिती · Cuboid (l, b, h)</td><td>l × b × h</td><td>२(lb + bh + hl)</td></tr>
+<tr><td>वृत्तचिती · Cylinder (r, h)</td><td>πr²h</td><td>वक्र २πrh; एकूण २πr(r + h)</td></tr>
+<tr><td>शंकू · Cone (r, h, तिरकस उंची l)</td><td>⅓ πr²h</td><td>वक्र πrl; एकूण πr(l + r)</td></tr>
+<tr><td>गोल · Sphere (r)</td><td>⁴⁄₃ πr³</td><td>४πr²</td></tr>
+<tr><td>अर्धगोल · Hemisphere (r)</td><td>⅔ πr³</td><td>वक्र २πr²; एकूण ३πr²</td></tr>
+</table></div>
+<p>शंकूची तिरकस उंची l = √(r² + h²).<br><span class="en">Slant height of a cone l = √(r² + h²).</span></p>
+<div class="callout co-ex"><div class="ct">✍ सोडवलेले उदाहरण · Worked example</div><p>बाजू ७ सेमी असलेल्या चौरसाचे क्षेत्रफळ = ४९ चौ. सेमी; परिमिती = २८ सेमी.<br>त्रिज्या ७ सेमी असलेल्या वर्तुळाचे क्षेत्रफळ = २२/७ × ७ × ७ = १५४ चौ. सेमी; परिघ = ४४ सेमी.<br>बाजू ५ सेमी असलेल्या घनाचे घनफळ = १२५ घ. सेमी; एकूण पृष्ठफळ = ६ × २५ = १५० चौ. सेमी.<br><span class="en">Square side 7 → area 49, perimeter 28. Circle r = 7 → area 154, circumference 44. Cube side 5 → volume 125, surface 150.</span></p></div>
+<ul>
+<li>लांबी व रुंदी प्रत्येकी x% वाढल्यास क्षेत्रफळ (२x + x²/१००)% ने वाढते.<br><span class="en">If length and breadth each increase x%, area increases by (2x + x²/100)%.</span></li>
+<li>त्रिज्या दुप्पट → वर्तुळाचे क्षेत्रफळ ४ पट; बाजू दुप्पट → घनाचे घनफळ ८ पट.<br><span class="en">Double the radius → 4 times the circle’s area; double the side → 8 times the cube’s volume.</span></li>
+</ul>
+
+<h4>मूलभूत भूमिती · Basic geometry</h4>
+<ul>
+<li>त्रिकोणाच्या तीन कोनांची बेरीज = १८०°; चौकोनाच्या चार कोनांची बेरीज = ३६०°.<br><span class="en">Angles of a triangle sum to 180°; of a quadrilateral 360°.</span></li>
+<li>n बाजूंच्या बहुभुजाकृतीच्या आतील कोनांची बेरीज = (n − २) × १८०°; बाहेरील कोनांची बेरीज = ३६०°.<br><span class="en">Interior angles of an n-sided polygon sum to (n − 2) × 180°; exterior angles sum to 360°.</span></li>
+<li>पायथागोरस प्रमेय: काटकोन त्रिकोणात कर्ण² = पाया² + उंची². त्रिकूट: ३-४-५, ५-१२-१३, ८-१५-१७, ७-२४-२५.<br><span class="en">Pythagoras: hypotenuse² = base² + height². Triples: 3-4-5, 5-12-13, 8-15-17, 7-24-25.</span></li>
+<li>कोनांचे प्रकार: लघुकोन (< ९०°), काटकोन (९०°), विशालकोन (९०°–१८०°), सरळकोन (१८०°). पूरक कोन – बेरीज १८०°; कोटीकोन – बेरीज ९०°.<br><span class="en">Acute < 90°, right = 90°, obtuse 90°–180°, straight = 180°. Supplementary sum 180°; complementary sum 90°.</span></li>
+<li>त्रिकोणाचे प्रकार: समभुज (तीन बाजू समान, प्रत्येक कोन ६०°), समद्विभुज (दोन बाजू समान), विषमभुज.<br><span class="en">Equilateral (all sides equal, each angle 60°), isosceles (two sides equal), scalene.</span></li>
+<li>वर्तुळ: व्यास = २ × त्रिज्या; जीवा; स्पर्शिका त्रिज्येला स्पर्शबिंदूत लंब असते; अर्धवर्तुळातील कोन ९०°.<br><span class="en">Diameter = 2 × radius; a tangent is perpendicular to the radius at the point of contact; angle in a semicircle is 90°.</span></li>
+</ul>
+
+<div class="callout co-pyq"><div class="ct">📌 वारंवार विचारले जाणारे · Frequently asked</div><ul>
+<li>चौरस, आयत, वर्तुळ यांचे क्षेत्रफळ व परिमिती.</li>
+<li>घन, वृत्तचिती यांचे घनफळ.</li>
+<li>त्रिकोणाचे कोन, पायथागोरस.</li>
+</ul></div>
+<p><a class="prac" href="../practice.html?topic=arithmetic">या विषयाचा सराव करा · Practise Arithmetic</a></p>
+</details>
+</details>
+<footer>महाराष्ट्र पोलीस भरती · लेखी परीक्षा सराव · Written exam practice<br><span class="disc-en" lang="en">Independent practice material. Not affiliated with or endorsed by Maharashtra Police or the Government of Maharashtra. Maharashtra Police is named only to identify the exam.</span><br><span class="disc-mr" lang="mr">हे स्वतंत्र सराव साहित्य आहे. महाराष्ट्र पोलीस किंवा महाराष्ट्र शासनाशी याचा कोणताही संबंध किंवा मान्यता नाही.</span></footer>
+</main>
+<script id="theme-toggle-script">(function(){
+var root=document.documentElement,b=document.getElementById('themeToggle');
+function apply(t){
+ t=t==='dark'?'dark':'light';
+ root.setAttribute('data-theme',t);root.style.colorScheme=t;
+ var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t);
+ var label=t==='dark'?'Switch to light mode':'Switch to dark mode';
+ b.setAttribute('aria-label',label);b.setAttribute('title',label);
+}
+function saved(){try{return localStorage.getItem('mpsc_hub_theme')==='dark'?'dark':'light'}catch(e){return root.getAttribute('data-theme')||'light'}}
+apply(root.getAttribute('data-theme'));
+b.addEventListener('click',function(){
+ var t=root.getAttribute('data-theme')==='dark'?'light':'dark';
+ apply(t);try{localStorage.setItem('mpsc_hub_theme',t)}catch(e){}
+});
+window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key===null)apply(e.newValue)});
+window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
+})();</script>
+
+<script id="notes-search">(function(){
+var q=document.getElementById('nq'),nores=document.getElementById('nores');
+var items=[].slice.call(document.querySelectorAll('[data-find]'));
+function norm(s){return (s||'').toLowerCase().replace(/\s+/g,' ').trim()}
+items.forEach(function(el){el._t=norm(el.getAttribute('data-find')+' '+[].slice.call(el.querySelectorAll('summary,h2,h3,h4')).map(function(h){return h.textContent}).join(' ')+(el.tagName==='LI'?el.textContent:''))});
+function run(){
+ var v=norm(q.value), shown=0;
+ items.forEach(function(el){
+  var ok=!v||el._t.indexOf(v)>=0;
+  el.classList.toggle('hidden',!ok);
+  if(ok){shown++; if(v&&el.tagName==='DETAILS')el.open=true;}
+ });
+ // hide parent topic if all its subs hidden and topic itself doesn't match
+ [].slice.call(document.querySelectorAll('details.topic')).forEach(function(t){
+  var subs=[].slice.call(t.querySelectorAll('details.sub'));
+  var any=subs.some(function(s){return !s.classList.contains('hidden')});
+  if(v&&any)t.open=true;
+ });
+ if(nores)nores.hidden=shown>0;
+}
+if(q){q.addEventListener('input',run);}
+var ea=document.getElementById('expandAll'),ca=document.getElementById('collapseAll');
+if(ea)ea.addEventListener('click',function(){document.querySelectorAll('details').forEach(function(d){d.open=true})});
+if(ca)ca.addEventListener('click',function(){document.querySelectorAll('details').forEach(function(d){d.open=false})});
+function openHash(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var d=el;while(d){if(d.tagName==='DETAILS')d.open=true;d=d.parentElement}el.scrollIntoView();}
+window.addEventListener('hashchange',openHash);openHash();
+})();</script>
+</body>
+</html>

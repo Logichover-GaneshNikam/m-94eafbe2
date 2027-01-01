@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Study Planner · MHT-CET 2027 (PCM &amp; PCB)</title>
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
+<link rel="stylesheet" href="../assets/exam-site.css">
+<style>.statsgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:12px 0}.statbox{background:var(--es-surface-2);border:1px solid var(--es-border);border-radius:12px;padding:12px}.statbox .num{font-size:1.25rem;font-weight:700;color:var(--es-accent)}.statbox .lbl{font-size:.82rem;color:var(--es-muted)}.presets{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.presets button{border:1px solid var(--es-border);background:var(--es-surface);border-radius:8px;padding:6px 10px;font-size:.84rem;min-height:38px;cursor:pointer}</style>
+<link rel="icon" href="data:,">
+</head>
+<body class="es" data-es-page="planner">
+<!-- es:chrome start -->
+<div class="es-top"><div class="es-bar">
+<a class="es-brand" href="index.html"><span class="es-mark" aria-hidden="true">MC</span><span class="es-brand-text"><span class="es-title">MHT-CET 2027 Prep</span><span class="es-sub" lang="mr">एमएचटी-सीईटी २०२७ सराव (PCM + PCB)</span></span></a>
+<div class="es-actions"><a class="es-all" href="../all-exams/index.html">All Exams</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark">Dark</span><span class="to-light">Light</span></button></div>
+</div></div>
+<nav class="es-tabs" aria-label="Site sections"><div class="es-tabs-in"><a href="index.html">Home</a><a href="practice.html">Practice</a><a href="model-papers.html">Model Papers</a><a href="pyq.html">Previous Papers</a><a href="notes.html">Notes</a><a href="planner.html" aria-current="page">Planner</a></div></nav>
+<nav class="es-crumb" aria-label="Breadcrumb"><a href="./index.html">Home</a> › <span>Study Planner</span></nav>
+<!-- es:chrome end -->
+<div class="sample-strip"><div class="sample-strip-in"><strong>500 sample questions</strong><span>Full bank: 1,628 questions</span><span lang="mr">५०० नमुना प्रश्न उपलब्ध</span></div></div>
+<main class="wrap">
+<header>
+<h1>MHT-CET 2027 Study Planner</h1>
+<p class="sub">Divide the entire question bank across any number of days, keeping the last 10% (min 3 days) for revision &amp; model papers.<br><span lang="mr">उपलब्ध दिवसांनुसार विषयनिहाय दैनंदिन सराव नियोजन</span></p>
+</header>
+
+<section class="card">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px">
+  <div>
+    <label for="gSel" style="display:block;font-size:.82rem;color:var(--es-muted);margin-bottom:4px">Exam Group · गट</label>
+    <select id="gSel" style="width:100%;min-height:44px;padding:8px;border:1px solid var(--es-border);border-radius:10px;background:var(--es-surface)">
+      <option value="pcm">PCM (Physics + Chemistry + Maths)</option>
+      <option value="pcb">PCB (Physics + Chemistry + Biology)</option>
+      <option value="both">Both PCM + PCB (All 4 subjects)</option>
+    </select>
+  </div>
+  <div>
+    <label for="mSel" style="display:block;font-size:.82rem;color:var(--es-muted);margin-bottom:4px">Plan by · नियोजन प्रकार</label>
+    <select id="mSel" style="width:100%;min-height:44px;padding:8px;border:1px solid var(--es-border);border-radius:10px;background:var(--es-surface)">
+      <option value="days">I have N days</option>
+      <option value="date">Pick exam date</option>
+    </select>
+  </div>
+  <div id="daysBox">
+    <label for="nDays" style="display:block;font-size:.82rem;color:var(--es-muted);margin-bottom:4px">Number of days · एकूण दिवस</label>
+    <input id="nDays" type="number" min="4" max="365" value="60" style="width:100%;min-height:44px;padding:8px;border:1px solid var(--es-border);border-radius:10px;background:var(--es-surface)">
+  </div>
+  <div id="dateBox" hidden>
+    <label for="eDate" style="display:block;font-size:.82rem;color:var(--es-muted);margin-bottom:4px">Target Exam Date</label>
+    <input id="eDate" type="date" value="2027-04-16" style="width:100%;min-height:44px;padding:8px;border:1px solid var(--es-border);border-radius:10px;background:var(--es-surface)">
+  </div>
+</div>
+<div class="presets">
+  <button type="button" data-days="7">7 days</button>
+  <button type="button" data-days="30">30 days</button>
+  <button type="button" data-days="60">60 days</button>
+  <button type="button" data-days="90">90 days</button>
+  <button type="button" data-date="2027-04-08" data-grp="pcb">PCB Attempt 1 (8 Apr 2027)</button>
+  <button type="button" data-date="2027-04-16" data-grp="pcm">PCM Attempt 1 (16 Apr 2027)</button>
+  <button type="button" data-date="2027-05-06" data-grp="pcb">PCB Attempt 2 (6 May 2027)</button>
+  <button type="button" data-date="2027-05-10" data-grp="pcm">PCM Attempt 2 (10 May 2027)</button>
+</div>
+</section>
+
+<div class="statsgrid" id="statsGrid"></div>
+
+<section class="card">
+<h2>Daily Subject Targets · विषयनिहाय दैनंदिन लक्ष्य</h2>
+<div class="tablewrap"><table id="planTbl"></table></div>
+</section>
+
+<footer>
+<p>Independent study resource for MHT-CET 2027 (PCM &amp; PCB). Not affiliated with, endorsed by, or connected to the State Common Entrance Test Cell, Government of Maharashtra, or SCERT Maharashtra. Names are used solely to identify the examination.</p>
+<p lang="mr">हे एमएचटी-सीईटी २०२७ साठी स्वतंत्र सराव संसाधन आहे. याचा महाराष्ट्र राज्य सामाईक प्रवेश परीक्षा कक्ष (CET Cell) किंवा महाराष्ट्र शासनाशी कोणताही अधिकृत संबंध नाही.</p>
+</footer>
+</main>
+<script>(function(){var b=document.getElementById('themeToggle');if(!b)return;function set(t){document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t);try{localStorage.setItem('mpsc_hub_theme',t)}catch(e){}b.setAttribute('aria-label',t==='dark'?'Switch to light mode':'Switch to dark mode');}b.addEventListener('click',function(){set(document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark');});})();</script>
+<script>
+(function(){
+var PLAN_KEY = 'mht_planner_v1', PRAC_KEY = 'mht_practice_talathi_v1';
+var MAN = null;
+var CFG = {group:'pcm', mode:'days', days:60, date:'2027-04-16'};
+try{ var sv=JSON.parse(localStorage.getItem(PLAN_KEY)||'null'); if(sv) Object.assign(CFG, sv); }catch(e){}
+function save(){ try{ localStorage.setItem(PLAN_KEY, JSON.stringify(CFG)); }catch(e){} }
+var $ = function(id){ return document.getElementById(id); };
+
+function pracDoneByPrefix(slug){
+  var pref = {physics:'mht-phy-', chemistry:'mht-che-', mathematics:'mht-mat-', biology:'mht-bio-'}[slug];
+  try{
+    var p = JSON.parse(localStorage.getItem(PRAC_KEY)||'{}');
+    var ans = (p && p.ans) || {};
+    return Object.keys(ans).filter(function(k){ return k.indexOf(pref)===0; }).length;
+  }catch(e){ return 0; }
+}
+
+function getDays(){
+  if(CFG.mode==='date' && CFG.date){
+    var now = new Date();
+    var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    var parts = CFG.date.split('-');
+    var target = new Date(+parts[0], +parts[1]-1, +parts[2]);
+    return Math.max(4, Math.ceil((target - today)/86400000));
+  }
+  return Math.max(4, Math.min(365, parseInt(CFG.days, 10) || 60));
+}
+
+function render(){
+  if(!MAN) return;
+  $('gSel').value = CFG.group;
+  $('mSel').value = CFG.mode;
+  $('nDays').value = CFG.days;
+  $('eDate').value = CFG.date;
+  $('daysBox').hidden = (CFG.mode !== 'days');
+  $('dateBox').hidden = (CFG.mode !== 'date');
+
+  var calDays = getDays();
+  var revDays = Math.max(3, Math.ceil(calDays * 0.10));
+  if(revDays >= calDays) revDays = Math.max(1, calDays - 1);
+  var pracDays = Math.max(1, calDays - revDays);
+
+  var allowed = CFG.group==='pcm' ? ['physics','chemistry','mathematics'] : (CFG.group==='pcb' ? ['physics','chemistry','biology'] : ['physics','chemistry','mathematics','biology']);
+  var topics = MAN.topics.filter(function(t){ return allowed.indexOf(t.slug) >= 0; });
+  var totQ=0, totDone=0, totRem=0;
+  var rows = topics.map(function(t){
+    var d = Math.min(t.count, pracDoneByPrefix(t.slug));
+    var r = Math.max(0, t.count - d);
+    totQ += t.count; totDone += d; totRem += r;
+    return {t:t, done:d, rem:r, perDay:Math.ceil(r/pracDays)};
+  });
+
+  $('statsGrid').innerHTML =
+    '<div class="statbox"><div class="num">'+calDays+' days</div><div class="lbl">Total window · एकूण दिवस</div></div>'+
+    '<div class="statbox"><div class="num">'+pracDays+' + '+revDays+'</div><div class="lbl">Practice + Revision days (last 10%, min 3)</div></div>'+
+    '<div class="statbox"><div class="num">'+Math.ceil(totRem/pracDays)+' Qs / day</div><div class="lbl">Combined daily target · दैनंदिन लक्ष्य</div></div>'+
+    '<div class="statbox"><div class="num">'+totDone.toLocaleString()+' / '+totQ.toLocaleString()+'</div><div class="lbl">Completed so far</div></div>';
+
+  var th = '<thead><tr><th>Subject</th><th>Total Qs</th><th>Done</th><th>Remaining</th><th>Daily Target</th><th>Action</th></tr></thead><tbody>';
+  rows.forEach(function(r){
+    th += '<tr><td><strong>'+r.t.nameEn+'</strong><br><span class="note" lang="mr">'+r.t.nameMr+'</span></td><td>'+r.t.count+'</td><td>'+r.done+'</td><td>'+r.rem+'</td><td><b>'+r.perDay+' / day</b></td><td><a href="./practice.html?topic='+r.t.slug+'">Practise →</a></td></tr>';
+  });
+  $('planTbl').innerHTML = th + '</tbody>';
+}
+
+$('gSel').onchange = function(){ CFG.group=this.value; save(); render(); };
+$('mSel').onchange = function(){ CFG.mode=this.value; save(); render(); };
+$('nDays').oninput = function(){ CFG.days=parseInt(this.value,10)||60; save(); render(); };
+$('eDate').onchange = function(){ CFG.date=this.value; save(); render(); };
+document.querySelectorAll('.presets button').forEach(function(b){
+  b.onclick = function(){
+    if(b.dataset.days){ CFG.mode='days'; CFG.days=parseInt(b.dataset.days,10); }
+    if(b.dataset.date){ CFG.mode='date'; CFG.date=b.dataset.date; }
+    if(b.dataset.grp){ CFG.group=b.dataset.grp; }
+    save(); render();
+  };
+});
+
+fetch('./data/manifest.json').then(function(r){ return r.json(); }).then(function(m){ MAN=m; render(); });
+})();
+</script>
+</body>
+</html>

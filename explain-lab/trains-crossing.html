@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="mr" data-theme="light">
+<head>
+<link rel="icon" href="data:,">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Explain Lab – Train Crossing (Sample)</title>
+<script>
+(function(){try{var t=localStorage.getItem('mpsc_hub_theme');document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'light');}catch(e){}})();
+</script>
+<style>
+:root{
+ --bg:#f5f7fb;--surface:#fff;--surface2:#eef2f8;--text:#1a2233;--muted:#56607a;--border:#d9dfeb;
+ --header:#14264a;--accent:#1d4ed8;--accent-soft:#e7edfd;--on-accent:#fff;
+ --ok:#157347;--ok-bg:#eaf6ef;--bad:#b42318;--bad-bg:#fdf0ee;--warn:#8a5a00;--warn-bg:#fff8e6;
+ --a:#1d4ed8;--b:#0f766e;--scene:#f8faff;--rail:#8792a8;--mark:#fff3bf;
+ color-scheme:light;
+}
+:root[data-theme="dark"]{
+ --bg:#0e1320;--surface:#171f31;--surface2:#1e2840;--text:#e8ecf5;--muted:#a3adc4;--border:#2c3854;
+ --header:#0b1530;--accent:#8fb0ff;--accent-soft:#22304f;--on-accent:#0e1320;
+ --ok:#5fd39a;--ok-bg:#15352d;--bad:#ff8a80;--bad-bg:#3d2329;--warn:#f2c14e;--warn-bg:#342d1d;
+ --a:#6f9bff;--b:#45c2b0;--scene:#111a2c;--rail:#6c7892;--mark:#5a4a12;
+ color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:auto}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "Noto Sans","Noto Sans Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+[lang=mr]{font-family:"Noto Sans Devanagari","Noto Sans",system-ui,sans-serif;line-height:1.75;letter-spacing:0}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button:disabled{opacity:.5;cursor:default}
+h1,h2,h3,p{margin:0}
+h1{font-size:22px;line-height:1.35}
+h2{font-size:18px;line-height:1.4}
+h3{font-size:16px;line-height:1.45}
+header{background:var(--header);color:#fff}
+.bar{max-width:1040px;margin:auto;padding:8px 16px;min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-weight:700;display:flex;align-items:center;gap:10px}
+.logo{width:30px;height:30px;display:grid;place-items:center}
+.theme{min-height:44px;padding:6px 12px;border:1px solid #71809f;border-radius:8px;background:transparent;color:#fff;font-size:14px;font-weight:600}
+main{max-width:1040px;margin:0 auto;padding:14px 12px 32px}
+.top{display:flex;flex-direction:column;gap:12px;margin-bottom:14px}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;padding:4px;background:var(--surface2);border:1px solid var(--border);border-radius:10px}
+.seg button{min-height:44px;padding:5px 6px;border:0;border-radius:7px;background:transparent;font-size:14px;line-height:1.3;font-weight:600;color:var(--muted)}
+.seg button[aria-pressed=true]{background:var(--accent);color:var(--on-accent)}
+.layout{display:grid;gap:14px}
+.col{display:flex;flex-direction:column;gap:14px;min-width:0}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px;min-width:0}
+.stack{display:flex;flex-direction:column;gap:12px}
+.en{display:block}
+.mr{display:block}
+.both .mr{font-size:.95em;color:inherit;font-weight:inherit}
+.card h2 .both{font-size:inherit}
+.inline .en,.inline .mr{display:inline}
+.inline.both .en::before{content:" / "}
+.muted{color:var(--muted)}
+.small{font-size:13px;line-height:1.5}
+.row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.question{font-size:16px;font-weight:500}
+.variants{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:8px}
+.variants button,.btn{min-height:44px;border:1px solid var(--border);border-radius:8px;background:var(--surface);padding:7px 10px;font-size:14px;font-weight:600;line-height:1.35}
+.variants button{padding:6px 4px}
+.variants button[aria-pressed=true]{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.btn.full{width:100%}
+.scene{background:var(--scene);border:1px solid var(--border);border-radius:10px;overflow:hidden}
+svg{display:block;width:100%;height:auto}
+svg text{font-family:"Noto Sans","Noto Sans Devanagari",system-ui,sans-serif}
+.timer{font-size:22px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.2;white-space:nowrap}
+.phase{font-size:14px;font-weight:600}
+.playback{display:grid;grid-template-columns:1.3fr 1fr;gap:8px}
+.timeline{position:relative;margin-top:2px}
+input[type=range]{width:100%;height:40px;margin:0;accent-color:var(--accent);cursor:pointer;touch-action:pan-y;display:block}
+.trackbar{position:relative;height:44px}
+.trackbar input{position:absolute;inset:0;z-index:2;opacity:0;height:44px;cursor:pointer}
+.trackbase{position:absolute;left:10px;right:10px;top:16px;height:8px;background:var(--surface2);border:1px solid var(--border);border-radius:8px;overflow:hidden}
+.trackzone{position:absolute;top:0;bottom:0;background:var(--accent-soft)}
+.trackfill{position:absolute;height:100%;left:0;background:var(--accent);opacity:.75}
+.tick{position:absolute;top:10px;width:3px;height:20px;transform:translateX(-50%);border-radius:2px;z-index:1}
+.trackbar:focus-within{outline:3px solid var(--accent);outline-offset:1px;border-radius:6px}
+.markers{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.marker{border:1px solid var(--border);border-radius:8px;background:var(--surface);padding:7px 10px;text-align:left;min-height:48px;font-size:13px;line-height:1.45}
+.marker .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.marker.active{background:var(--surface2);border-width:2px;padding:6px 9px}
+.marker strong{font-variant-numeric:tabular-nums;white-space:nowrap}
+.options{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.options button{min-height:48px;font-size:16px}
+.options button.correct{border:2px solid var(--ok);background:var(--ok-bg);color:var(--ok)}
+.options button.wrong{border:2px solid var(--bad);background:var(--bad-bg);color:var(--bad)}
+.typed{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+input[type=text],input[type=number]{min-height:44px;border:1px solid var(--border);border-radius:8px;background:var(--surface);padding:7px 10px;width:100%;min-width:0;font-size:16px}
+input[aria-invalid=true]{border-color:var(--bad)}
+.feedback{padding:10px 12px;border-radius:8px;background:var(--surface2)}
+.feedback.correct{background:var(--ok-bg);color:var(--ok)}
+.feedback.wrong{background:var(--bad-bg);color:var(--bad)}
+.answer{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;background:var(--accent-soft);border-radius:8px}
+.answer output{font-size:22px;font-weight:750;color:var(--accent);font-variant-numeric:tabular-nums;text-align:right}
+.steps{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.steps li{border:1px solid var(--border);border-radius:8px;padding:10px 12px}
+.steps li.current{border-color:var(--accent);background:var(--accent-soft)}
+.stephead{width:100%;border:0;background:transparent;padding:0;min-height:44px;text-align:left;font-weight:650;display:flex;gap:10px;align-items:flex-start}
+.num{flex:0 0 26px;height:26px;border-radius:50%;display:inline-grid;place-items:center;background:var(--surface2);color:var(--text);font-size:13px;font-weight:700;margin-top:2px}
+.current .num{background:var(--accent);color:var(--on-accent)}
+.formula{font-family:"Noto Sans","Noto Sans Devanagari",system-ui,sans-serif;font-weight:600;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;margin:4px 0;padding:6px 8px;background:var(--surface);border-radius:6px}
+.mistake{border-left:4px solid var(--warn);background:var(--warn-bg)}
+.mistake ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:10px}
+.field{padding-top:4px}
+.fieldtop{display:grid;grid-template-columns:minmax(0,1fr) 112px;gap:10px;align-items:center}
+.field label{font-weight:600;font-size:15px;line-height:1.4}
+.unit{position:relative}
+.unit input{padding-right:8px;text-align:center;font-variant-numeric:tabular-nums}
+.conversion{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.fields{display:grid;gap:12px}
+.group{border-top:3px solid var(--a);padding:10px 0 0}
+.group.second{border-top-color:var(--b)}
+.error{color:var(--bad);font-size:14px}
+.note{font-size:13px;color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(min-width:820px){
+ main{padding:20px 24px 40px}
+ .top{display:grid;grid-template-columns:1fr 360px;align-items:center}
+ .layout{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:start}
+ .left{position:sticky;top:16px}
+ .card{padding:18px}
+ h1{font-size:26px}
+ .fields{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+.btn .inline .mr,.seg .inline .mr,.marker .inline .mr,.btn .inline .en,.seg .inline .en,.marker .inline .en{display:block}
+.btn .inline .en::before,.seg .inline .en::before,.marker .inline .en::before{content:none}
+.btn .both,.seg .both,.marker .both{line-height:1.25}
+.marker{display:flex;align-items:flex-start;gap:7px}
+.marker .dot{flex:0 0 9px;margin:6px 0 0}
+.cursor{position:absolute;top:12px;width:16px;height:16px;border:3px solid var(--accent);background:var(--surface);border-radius:50%;transform:translateX(-50%);z-index:1;pointer-events:none}
+</style>
+</head>
+<body>
+<header><div class="bar">
+ <div class="brand"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="7" y="3" width="18" height="23" rx="5" fill="#fff"/><path d="M10 7h12v8H10z" fill="#14264a"/><circle cx="12" cy="21" r="2" fill="#14264a"/><circle cx="20" cy="21" r="2" fill="#14264a"/><path d="m11 27-3 4m13-4 3 4" stroke="#fff" stroke-width="2"/></svg><span id="brand"></span></div>
+ <button class="theme" id="theme" type="button"></button>
+</div></header>
+<main>
+ <p style="margin:0 0 10px"><a href="../all-exams/index.html" style="color:var(--accent);font-size:14px">← All Exams · सर्व परीक्षा</a></p>
+ <div class="top">
+   <h1 id="title"></h1>
+   <div class="seg" role="group" aria-label="Language / भाषा" id="langs">
+     <button type="button" data-lang="both" aria-pressed="true">मराठी + EN</button>
+     <button type="button" data-lang="mr" aria-pressed="false" lang="mr">मराठी</button>
+     <button type="button" data-lang="en" aria-pressed="false" lang="en">English</button>
+   </div>
+ </div>
+ <div class="layout">
+ <div class="col left">
+   <section class="card stack" aria-labelledby="question" style="padding-bottom:12px">
+     <p class="question" id="question"></p>
+     <div>
+       <div class="row"><span class="small muted" id="variantLabel"></span><button type="button" class="btn" id="base" hidden style="min-height:44px"></button></div>
+       <div class="variants" id="variants" role="group" aria-labelledby="variantLabel">
+         <button type="button" data-variant="pole" aria-pressed="false"></button>
+         <button type="button" data-variant="platform" aria-pressed="false"></button>
+         <button type="button" data-variant="same" aria-pressed="false"></button>
+       </div>
+     </div>
+   </section>
+
+   <section class="card stack" id="simCard" aria-label="Animation">
+     <div class="row">
+       <div class="phase" id="phase"></div>
+       <div class="timer" id="timer"></div>
+     </div>
+     <div class="scene"><svg id="scene" viewBox="0 0 360 282" role="img" aria-labelledby="sceneTitle"><title id="sceneTitle">Train crossing animation</title><g id="drawing"></g></svg></div>
+     <div>
+       <div class="trackbar">
+         <div class="trackbase"><div class="trackzone" id="trackzone"></div><div class="trackfill" id="trackfill"></div></div>
+         <span class="tick" id="tickStart" style="background:var(--ok)"></span>
+         <span class="tick" id="tickEnd" style="background:var(--bad)"></span>
+         <span class="cursor" id="cursor"></span><input id="scrub" type="range" min="0" max="1000" step="1" value="0">
+       </div>
+       <div class="markers">
+         <button type="button" class="marker" id="markStart"><span class="dot" style="background:var(--ok)"></span><span id="markStartText"></span></button>
+         <button type="button" class="marker" id="markEnd"><span class="dot" style="background:var(--bad)"></span><span id="markEndText"></span></button>
+       </div>
+     </div>
+     <div class="playback">
+       <button type="button" class="btn primary" id="play"></button>
+       <button type="button" class="btn" id="replay"></button>
+     </div>
+     <div class="row note"><span id="rate"></span><button type="button" id="speedMode" class="btn" hidden></button><span id="focusNote"></span></div>
+     <div class="answer" id="answer"><span id="answerLabel"></span><output id="answerValue" aria-live="polite"></output></div>
+   </section>
+
+ </div>
+
+ <div class="col right">
+   <section class="card stack" id="predict">
+     <h2 id="predictTitle"></h2>
+     <p id="predictPrompt"></p>
+     <div class="options" id="options"></div>
+     <div class="typed"><input type="text" inputmode="decimal" autocomplete="off" id="guess"><button type="button" class="btn primary" id="check"></button></div>
+     <p class="error" id="guessError" role="status" hidden></p>
+     <div class="feedback" id="feedback" role="status" aria-live="polite" hidden></div>
+     <button type="button" class="btn" id="skip"></button>
+   </section>
+   <section class="card stack" id="solution" hidden>
+     <div class="row"><h2 id="solutionTitle"></h2><span class="small muted" id="stepCount"></span></div>
+     <ol class="steps" id="steps"></ol>
+     <button type="button" class="btn primary full" id="next"></button>
+   </section>
+   <aside class="card stack mistake" id="mistakes" hidden>
+     <h2 id="mistakeTitle"></h2>
+     <ul id="mistakeList"></ul>
+   </aside>
+   <section class="card stack" id="controls"></section>
+   <button type="button" class="btn primary full" id="another" style="min-height:50px"></button>
+ </div>
+ </div>
+</main>
+
+<script>
+(function(){
+"use strict";
+const $=id=>document.getElementById(id);
+const defaults={l1:200,l2:150,s1:54,s2:36,dir:"opp",mode:"trains"};
+let P={...defaults}, C, lang="both", revealed=false, step=0, focus=0;
+let prediction=null, options=[], cam, time=0, playing=false, last=0, raf=0;
+let bounds={start:0,end:1}, rate=1;
+const reduced=window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const f=n=>{
+ if(!Number.isFinite(n))return "—";
+ const r=Math.round((n+Number.EPSILON)*100)/100;
+ return String(Object.is(r,0)?0:r);
+};
+const eq=n=>Math.abs(n-Math.round(n*100)/100)>1e-8?"≈":"=";
+function tr(m,e,inline=false){
+ if(lang==="mr")return '<span lang="mr">'+esc(m)+'</span>';
+ if(lang==="en")return '<span lang="en">'+esc(e)+'</span>';
+ return '<span class="both'+(inline?' inline':'')+'"><span class="mr" lang="mr">'+esc(m)+'</span><span class="en" lang="en" style="color:inherit">'+esc(e)+'</span></span>';
+}
+// English is the second line; keep it at full contrast.
+function plain(m,e){return lang==="mr"?m:lang==="en"?e:m+" / "+e;}
+function short(m,e){return lang==="mr"?m:e;}
+const unitS=()=>lang==="mr"?"से":"s";
+const unitM=()=>lang==="mr"?"मी":"m";
+const km=()=>lang==="mr"?"किमी/तास":"km/h";
+const ms=()=>lang==="mr"?"मी/से":"m/s";
+const set=(id,m,e,inline=false)=>{$(id).innerHTML=tr(m,e,inline);};
+
+function calculate(){
+ const stationary=P.mode==="pole"||P.mode==="platform";
+ const v1=P.s1*5/18, v2=stationary?0:P.s2*5/18;
+ const L2=P.mode==="pole"?0:P.l2;
+ const D=P.l1+L2;
+ const rel=stationary?v1:P.dir==="opp"?v1+v2:Math.abs(v1-v2);
+ const T=rel>1e-10?D/rel:Infinity;
+ C={stationary,v1,v2,L2,D,rel,T};
+}
+function positions(t){
+ const {v1,v2,stationary}=C;
+ let a,b=0;
+ if(stationary){a=-P.l1+v1*t;}
+ else if(P.dir==="opp"){a=-P.l1+v1*t;b=-v2*t;}
+ else if(v1>v2){a=-P.l1+v1*t;b=v2*t;}
+ else if(v2>v1){b=-P.l2+v2*t;a=v1*t;}
+ else {a=-P.l1-Math.max(20,P.l1*.2)+v1*t;b=v2*t;}
+ return {a,b};
+}
+function extent(t){
+ const {a,b}=positions(t);
+ return [Math.min(a,b),Math.max(a+P.l1,b+C.L2)];
+}
+function geometry(){
+ const finite=Number.isFinite(C.T);
+ bounds=finite?{start:-.18*C.T,end:1.1*C.T}:{start:0,end:10};
+ rate=finite&&C.T>16?Math.ceil(C.T/12):1;
+ let tracking=!C.stationary&&P.dir==="same";
+ let cv=0,c0=0;
+ const e0=extent(bounds.start),e1=extent(bounds.end);
+ if(tracking){
+   const m0=(e0[0]+e0[1])/2,m1=(e1[0]+e1[1])/2;
+   cv=(m1-m0)/(bounds.end-bounds.start);
+   c0=m0-cv*bounds.start;
+ }
+ const relative=[bounds.start,bounds.end].map(t=>{
+   const e=extent(t),c=c0+cv*t;
+   return [e[0]-c,e[1]-c];
+ });
+ // Fixed scenery must remain visible in stationary-object variants.
+ if(C.stationary){
+   relative[0][0]=Math.min(relative[0][0],0);
+   relative[0][1]=Math.max(relative[0][1],C.L2);
+ }
+ const lo=Math.min(...relative.map(r=>r[0])),hi=Math.max(...relative.map(r=>r[1]));
+ const scale=(360-28)/Math.max(1,hi-lo);
+ cam={cv,c0,lo,scale,tracking};
+}
+function X(x,t=time){return 14+(x-(cam.c0+cam.cv*t)-cam.lo)*cam.scale;}
+
+function train(x,w,y,color,left,distance){
+ const n=Math.max(1,Math.min(6,Math.round(w/57)));
+ const gap=n>1?Math.min(2,w/(n*8)):0;
+ const cw=(w-gap*(n-1))/n;
+ let s='<g transform="'+(left?'translate('+f2(x+w)+' 0) scale(-1 1)':'translate('+f2(x)+' 0)')+'">';
+ for(let i=0;i<n;i++){
+   const p=i*(cw+gap),front=i===n-1;
+   if(front){
+     const nose=Math.min(15,cw*.45);
+     s+='<path d="M'+f2(p)+' '+(y+3)+' H'+f2(p+cw-nose)+' Q'+f2(p+cw)+' '+(y+5)+' '+f2(p+cw)+' '+(y+21)+' V'+(y+32)+' H'+f2(p)+' Z" fill="'+color+'"/>';
+   }else{
+     s+='<rect x="'+f2(p)+'" y="'+(y+2)+'" width="'+f2(cw)+'" height="30" rx="3" fill="'+color+'"/>';
+   }
+   if(cw>12){
+     const wins=Math.max(1,Math.floor((cw-5)/15));
+     const inset=4,avail=cw-8-(front?Math.min(7,cw*.2):0);
+     const ww=avail/wins;
+     for(let j=0;j<wins;j++){
+       s+='<rect x="'+f2(p+inset+j*ww)+'" y="'+(y+8)+'" width="'+f2(Math.max(1,ww-3))+'" height="12" rx="1.5" fill="#f4f7ff" opacity=".94"/>';
+     }
+     s+='<path d="M'+f2(p+1)+' '+(y+25)+'h'+f2(Math.max(0,cw-2))+'" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>';
+   }
+   const wr=Math.max(1.5,Math.min(4.5,cw/5));
+   const wheels=cw>22?[p+Math.max(wr+1,cw*.22),p+cw-Math.max(wr+1,cw*.22)]:[p+cw/2];
+   for(const wx of wheels){
+     const angle=(distance*cam.scale/Math.max(wr,1))*180/Math.PI;
+     s+='<g transform="translate('+f2(wx)+' '+(y+33)+')"><circle r="'+f2(wr)+'" fill="#263047" stroke="#cbd3e1" stroke-width="1"/><path d="M0 '+f2(-wr+1)+'V'+f2(wr-1)+'" stroke="#cbd3e1" stroke-width="1" transform="rotate('+f2((left?-angle:angle)%360)+')"/></g>';
+   }
+ }
+ return s+'</g>';
+}
+function f2(n){return Number(n.toFixed(2));}
+function bracket(x1,x2,y,color,active){
+ if(x2<x1)[x1,x2]=[x2,x1];
+ return '<path d="M'+f2(x1)+' '+(y-4)+'V'+(y+4)+' M'+f2(x1)+' '+y+'H'+f2(x2)+' M'+f2(x2)+' '+(y-4)+'V'+(y+4)+'" fill="none" stroke="'+color+'" stroke-width="'+(active?3:1.5)+'" '+(active?'':'opacity=".65"')+'/>';
+}
+function arrow(x1,x2,y,color,width=2){
+ if(Math.abs(x2-x1)<2)return '';
+ const d=x2>x1?1:-1;
+ return '<path d="M'+f2(x1)+' '+y+'H'+f2(x2)+' M'+f2(x2-d*6)+' '+(y-4)+'L'+f2(x2)+' '+y+'L'+f2(x2-d*6)+' '+(y+4)+'" fill="none" stroke="'+color+'" stroke-width="'+width+'" stroke-linecap="round" stroke-linejoin="round"/>';
+}
+function txt(x,y,content,color="var(--text)",anchor="start",weight=600,size=13){
+ return '<text x="'+f2(x)+'" y="'+f2(y)+'" fill="'+color+'" text-anchor="'+(anchor==="center"?"middle":anchor)+'" font-size="'+size+'" font-weight="'+weight+'">'+esc(content)+'</text>';
+}
+function finishPoint(){
+ if(C.stationary)return C.L2;
+ const p=positions(C.T);
+ if(P.dir==="opp"||C.v1>C.v2)return p.a;
+ return p.b;
+}
+function labelName(which){
+ if(which===1)return short("रेल्वे A","Train A");
+ if(P.mode==="pole")return short("खांब","Pole");
+ if(P.mode==="platform")return short("फलाट","Platform");
+ return short("रेल्वे B","Train B");
+}
+function draw(){
+ const p=positions(time), a=X(p.a),b=X(p.b);
+ const aw=P.l1*cam.scale,bw=C.L2*cam.scale;
+ let s='<defs><clipPath id="clip"><rect width="360" height="282"/></clipPath></defs><g clip-path="url(#clip)">';
+ // Distant scenery and ground marks move only when the camera follows the trains.
+ s+='<path d="M0 226 Q60 211 115 222 T235 218 T360 221 V282 H0Z" fill="var(--surface2)" opacity=".65"/>';
+
+ const finite=Number.isFinite(C.T);
+ const eps=finite?Math.max(1e-7,C.T*.015):0;
+ function phase(){
+   if(!finite)return "none";
+   if(Math.abs(time)<eps*.12)return "start";
+   if(Math.abs(time-C.T)<eps*.12)return "end";
+   if(time<0)return "before";
+   if(time<C.T)return "during";
+   return "after";
+ }
+ // Draw overlap between the two objects.
+ if(C.L2>0){
+   const ol=Math.max(a,b),orr=Math.min(a+aw,b+bw);
+   if(orr>ol){
+     s+='<rect x="'+f2(ol)+'" y="48" width="'+f2(orr-ol)+'" height="153" fill="var(--accent)" opacity="'+(focus===4?.20:.09)+'"/>';
+     s+='<path d="M'+f2(ol)+' 120H'+f2(orr)+'" stroke="var(--accent)" stroke-width="'+(focus===4?7:5)+'" stroke-linecap="round"/>';
+   }
+ }
+ if(finite&&focus===4){
+   const marks=[[0,"var(--ok)"],[finishPoint(),"var(--bad)"]];
+   for(const [wx,col] of marks){
+     const xx=X(wx);
+     if(xx>=10&&xx<=350)s+='<path d="M'+f2(xx)+' 43V205" stroke="'+col+'" stroke-width="1.7" stroke-dasharray="4 4"/>';
+   }
+ }else if(finite&&(phase()==="start"||phase()==="end")){
+   const xx=X(phase()==="start"?0:finishPoint());
+   s+='<path d="M'+f2(xx)+' 43V205" stroke="'+(phase()==="start"?"var(--ok)":"var(--bad)")+'" stroke-width="2" stroke-dasharray="4 4"/>';
+ }
+ // Rails
+ for(const y of [91,198]){
+   if(y===198&&C.stationary)continue;
+   let sleepers='';
+   // Sleepers are fixed to the ground.
+   const spacing=18;
+   const offset=((X(0)%spacing)+spacing)%spacing;
+   for(let x=offset-spacing;x<360+spacing;x+=spacing)sleepers+='M'+f2(x)+' '+(y+1)+'v5';
+   s+='<path d="'+sleepers+'" stroke="var(--rail)" stroke-opacity=".55" stroke-width="3"/>';
+   s+='<path d="M0 '+y+'H360" stroke="var(--rail)" stroke-width="2"/>';
+ }
+ s+=train(a,aw,52,"var(--a)",false,C.v1*(time-bounds.start));
+ if(P.mode==="pole"){
+   s+='<path d="M'+f2(b)+' 112V198" stroke="var(--b)" stroke-width="5"/><rect x="'+f2(b-9)+'" y="111" width="18" height="23" rx="3" fill="var(--b)"/><circle cx="'+f2(b)+'" cy="122" r="3.5" fill="#fff"/><path d="M'+f2(b-17)+' 198h34" stroke="var(--rail)" stroke-width="3"/><path d="M'+f2(b)+' 46V112" stroke="var(--b)" stroke-width="1.5" stroke-dasharray="3 3"/>';
+ }else if(P.mode==="platform"){
+   s+='<rect x="'+f2(b)+'" y="162" width="'+f2(bw)+'" height="36" rx="3" fill="var(--b)"/><path d="M'+f2(b)+' 169h'+f2(bw)+'" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>';
+   if(bw>35){
+     s+='<path d="M'+f2(b+8)+' 162v-19h'+f2(bw-16)+'v19 M'+f2(b+(bw/2))+' 143v19" fill="none" stroke="var(--b)" stroke-width="2.5"/>';
+   }
+ }else{
+   s+=train(b,bw,159,"var(--b)",P.dir==="opp",C.v2*(time-bounds.start));
+ }
+ s+=bracket(a,a+aw,42,"var(--a)",focus===3);
+ if(P.mode!=="pole")s+=bracket(b,b+bw,210,"var(--b)",focus===3);
+
+ // Fixed, readable information rows.
+ function info(which,y){
+   const color=which===1?"var(--a)":"var(--b)";
+   let out='';
+   const length=which===1?P.l1:C.L2;
+   const speed=which===1?P.s1:P.s2;
+   const vel=which===1?C.v1:C.v2;
+   const stationary=which===2&&C.stationary;
+   const left=which===2&&!stationary&&P.dir==="opp";
+   if(focus===1||focus===3){
+     out+='<rect x="6" y="'+(y-17)+'" width="348" height="25" rx="5" fill="var(--accent-soft)"/>';
+   }
+   const ltext=labelName(which)+" · "+f(length)+" "+unitM();
+   out+=txt(12,y,ltext,color,"start",700,13);
+   if(!stationary){
+     const speedText=focus===1?(f(speed)+" "+km()+" → "+f(vel)+" "+ms()):(f(vel)+" "+ms());
+     // Avoid crowding: in conversion step show conversion only on the right if it fits.
+     if(focus===1){
+       out=out.replace(/<text[\s\S]*<\/text>$/,"");
+       out+=txt(12,y,(which===1?"A":"B")+": "+f(speed)+" × 5/18 "+eq(vel)+" "+f(vel)+" "+ms(),color,"start",700,13);
+     }else{
+       out+=txt(348,y,speedText,color,"end",700,13);
+     }
+   }else{
+     out+=txt(348,y,short("स्थिर","Stationary"),color,"end",600,13);
+   }
+   return out;
+ }
+ s+=info(1,20)+info(2,137);
+
+ // Direction indicators beside the rails are placed in the middle band.
+ // Use small arrows near each train, constrained to the scene.
+ function direction(center,y,vel,color,left){
+   if(vel<=0)return '';
+   const half=focus===2?22:13;
+   const cx=Math.max(28,Math.min(332,center));
+   return left?arrow(cx+half,cx-half,y,color,focus===2?3:1.8):arrow(cx-half,cx+half,y,color,focus===2?3:1.8);
+ }
+ s+=direction(a+aw/2,108,C.v1,"var(--a)",false);
+ if(!C.stationary)s+=direction(b+bw/2,146,C.v2,"var(--b)",P.dir==="opp");
+
+ // Bottom panel follows the selected explanation step.
+ s+='<path d="M0 226H360" stroke="var(--border)"/>';
+ let caption="",detail="";
+ if(focus===1){
+   caption=short("एकक रूपांतरण: किमी/तास → मी/से","Unit conversion: km/h → m/s");
+   detail=short("५/१८ ने गुणा, कारण १ किमी = १००० मी","1 km = 1000 m; 1 hour = 3600 s");
+ }else if(focus===2){
+   caption=(C.stationary?short("रेल्वेचा वेग","Train speed"):short("सापेक्ष वेग","Relative speed"))+" "+eq(C.rel)+" "+f(C.rel)+" "+ms();
+ }else if(focus===3){
+   caption=short("एकूण अंतर","Total distance")+" = "+f(P.l1)+(P.mode==="pole"?"":" + "+f(C.L2))+" = "+f(C.D)+" "+unitM();
+ }else if(focus===4){
+   caption=short("वेळ = अंतर ÷ सापेक्ष वेग","Time = distance ÷ relative speed");
+   detail=finite?(f(C.D)+" ÷ "+f(C.rel)+" "+eq(C.T)+" "+f(C.T)+" "+unitS()):short("ओलांडणे पूर्ण होणार नाही","Crossing will not be completed");
+ }else{
+   caption=short("रंगवलेला पट्टा = एकमेकांसमोर आलेला भाग","Shaded band = overlapping part");
+   if(P.mode==="pole")caption=short("संपूर्ण रेल्वे खांबापलीकडे जावी लागते","The whole train must pass the pole");
+ }
+ if(focus===2){
+   const cx=180;
+   if(C.stationary){
+     s+=arrow(125,235,270,"var(--a)",3);
+   }else if(P.dir==="opp"){
+     s+=arrow(70,153,270,"var(--a)",3)+arrow(290,207,270,"var(--b)",3);
+   }else{
+     s+=arrow(80,280,266,"var(--a)",C.v1>=C.v2?3:2);
+   }
+   // Relative-speed panel: draw a clean proportional vector bar.
+   s=s.slice(0,s.lastIndexOf('<path d="M0 226H360"'));
+   s+='<path d="M0 226H360" stroke="var(--border)"/>';
+   s+=txt(cx,246,caption,"var(--text)","center",700,14);
+   if(!C.stationary&&P.dir==="opp"){
+     const sum=C.v1+C.v2;
+     const w1=sum?280*C.v1/sum:0;
+     s+='<rect x="40" y="258" width="'+f2(w1)+'" height="12" fill="var(--a)"/>';
+     s+='<rect x="'+f2(40+w1)+'" y="258" width="'+f2(sum?280-w1:0)+'" height="12" fill="var(--b)"/>';
+   }else{
+     const max=Math.max(C.v1,C.v2,1);
+     s+=arrow(40,40+Math.max(3,280*(C.rel/max)),266,"var(--a)",3);
+   }
+ }else if(focus===3){
+   s+=txt(180,246,caption,"var(--text)","center",700,14);
+   const w1=280*P.l1/C.D;
+   s+='<rect x="40" y="258" width="'+f2(w1)+'" height="12" fill="var(--a)"/>';
+   if(C.L2>0)s+='<rect x="'+f2(40+w1)+'" y="258" width="'+f2(280-w1)+'" height="12" fill="var(--b)"/>';
+ }else{
+   s+=txt(180,246,caption,"var(--text)","center",600,13);
+   if(detail)s+=txt(180,269,detail,"var(--muted)","center",600,13);
+   else if(!focus){
+     s+=txt(180,269,short("पट्टीवरून वेळ बदलून पाहा","Drag the timeline to examine any moment"),"var(--muted)","center",400,13);
+   }
+ }
+ s+='</g>';
+ $("drawing").innerHTML=s;
+ updateTimeline();
+}
+function updateTimeline(){
+ const finite=Number.isFinite(C.T);
+ const frac=t=>(t-bounds.start)/(bounds.end-bounds.start);
+ const pct=t=>100*Math.max(0,Math.min(1,frac(t)));
+ $("scrub").value=String(Math.round(pct(time)*10));
+ $("trackfill").style.width=pct(time)+"%";
+ $("cursor").style.left="calc(10px + (100% - 20px) * "+(pct(time)/100)+")";
+ $("tickStart").hidden=!finite;$("tickEnd").hidden=!finite;$("trackzone").hidden=!finite;
+ if(finite){
+   $("tickStart").style.left="calc(10px + (100% - 20px) * "+frac(0)+")";
+   $("tickEnd").style.left="calc(10px + (100% - 20px) * "+frac(C.T)+")";
+   $("trackzone").style.left=pct(0)+"%";
+   $("trackzone").style.width=(pct(C.T)-pct(0))+"%";
+ }
+ const tol=finite?Math.max(1e-8,C.T*1e-6):0;
+ const atStart=finite&&Math.abs(time)<=tol;
+ const atEnd=finite&&Math.abs(time-C.T)<=tol;
+ $("markStart").classList.toggle("active",atStart);
+ $("markEnd").classList.toggle("active",atEnd);
+ $("markStart").disabled=!finite;$("markEnd").disabled=!finite;
+ $("markStartText").innerHTML=tr("सुरुवात"+(finite?" · 0 से":""),"Starts"+(finite?" · 0 s":""),true);
+ $("markEndText").innerHTML=tr("पूर्ण"+(finite?" · "+(revealed?f(C.T):"?")+" से":""),"Ends"+(finite?" · "+(revealed?f(C.T):"?")+" s":""),true);
+
+ let ph;
+ if(!finite)ph=tr("समान वेगाने किंवा स्थिर असल्याने पूर्ण ओलांडणार नाहीत","No completed crossing in this situation");
+ else if(atStart)ph=tr("ओलांडण्यास सुरुवात","Crossing starts");
+ else if(atEnd)ph=tr("ओलांडणे पूर्ण","Crossing ends");
+ else if(time<0)ph=tr("जवळ येत आहे","Approaching");
+ else if(time<C.T)ph=tr("ओलांडत आहे","Crossing");
+ else ph=tr("ओलांडणे पूर्ण","Crossing complete");
+ if($("phase").innerHTML!==ph)$("phase").innerHTML=ph;
+ const elapsed=Math.max(0,finite?Math.min(time,C.T):0);
+ $("timer").textContent=revealed&&finite?(elapsed.toFixed(1)+" "+unitS()):"— "+unitS();
+ $("timer").setAttribute("aria-label",revealed?plain("ओलांडायला लागणारा वेळ","Crossing time"):plain("उत्तर दिल्यानंतर वेळ दिसेल","Time is shown after your prediction"));
+ $("play").innerHTML=playing?tr("थांबवा","Pause",true):(time>=bounds.end?tr("पुन्हा चालवा","Play again",true):tr("चालवा","Play",true));
+}
+let pauseUntil=0;
+function tick(now){
+ raf=0;
+ if(!playing)return;
+ if(now<pauseUntil){last=now;raf=requestAnimationFrame(tick);return;}
+ const dt=last?Math.min(.1,Math.max(0,(now-last)/1000)):0;
+ last=now;
+ const previous=time;
+ time=Math.min(bounds.end,time+dt*rate);
+ if(Number.isFinite(C.T)){
+   if(previous<0&&time>=0){time=0;pauseUntil=now+350;}
+   else if(previous<C.T&&time>=C.T){time=C.T;pauseUntil=now+550;}
+ }
+ if(time>=bounds.end){playing=false;last=0;}
+ draw();
+ if(playing)raf=requestAnimationFrame(tick);
+}
+function pause(){
+ playing=false;last=0;
+ if(raf)cancelAnimationFrame(raf);
+ raf=0;
+}
+function play(restart=false){
+ pause();
+ if(restart||time>=bounds.end)time=bounds.start;
+ pauseUntil=0;
+ playing=true;
+ raf=requestAnimationFrame(tick);
+ draw();
+}
+function stopDraw(){pause();draw();}
+
+// Build four distinct prediction choices, including likely mistakes.
+const round2=n=>Math.round(n*100)/100;
+function makeOptions(){
+ if(!Number.isFinite(C.T)){options=[];return;}
+ const correct=round2(C.T);
+ const candidates=[];
+ if(C.stationary){
+   if(P.mode==="platform")candidates.push(C.L2/C.rel);
+   candidates.push(C.D/(P.s1),C.T*2,C.T/2);
+ }else{
+   candidates.push(P.l1/C.rel);
+   const other=P.dir==="opp"?Math.abs(C.v1-C.v2):C.v1+C.v2;
+   if(other>0)candidates.push(C.D/other);
+   candidates.push(C.L2/C.rel,C.T/2,C.T*2);
+ }
+ for(let k=1;k<20;k++)candidates.push(C.T+k*2,Math.max(.5,C.T-k));
+ const chosen=[correct];
+ for(const v of candidates){
+   const r=round2(v);
+   if(Number.isFinite(r)&&r>0&&!chosen.some(x=>Math.abs(x-r)<.011))chosen.push(r);
+   if(chosen.length===4)break;
+ }
+ for(let i=chosen.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[chosen[i],chosen[j]]=[chosen[j],chosen[i]];}
+ options=chosen;
+}
+function close(a,b){return Math.abs(a-b)<=Math.max(.0051,Math.abs(b)*1e-9);}
+function question(){
+ const {l1,l2,s1,s2}=P;
+ if(P.mode==="pole")return [
+ f(l1)+" मीटर लांबीची रेल्वे "+f(s1)+" किमी/तास वेगाने जात आहे. तिला एक खांब पूर्णपणे ओलांडायला किती वेळ लागेल?",
+ "A train "+f(l1)+" m long runs at "+f(s1)+" km/h. How long does it take to pass a pole completely?"];
+ if(P.mode==="platform")return [
+ f(l1)+" मीटर लांबीची रेल्वे "+f(s1)+" किमी/तास वेगाने जात आहे. तिला "+f(l2)+" मीटर लांबीचा फलाट पूर्णपणे ओलांडायला किती वेळ लागेल?",
+ "A train "+f(l1)+" m long runs at "+f(s1)+" km/h. How long does it take to pass a platform "+f(l2)+" m long completely?"];
+ if(P.dir==="same"){
+ if(!Number.isFinite(C.T))return [
+ "दोन्ही रेल्वे एकाच दिशेने "+f(s1)+" किमी/तास वेगाने धावत आहेत. वेग बदला आणि एकमेकांना ओलांडण्यासाठी लागणारा वेळ शोधा.",
+ "Both trains run in the same direction at "+f(s1)+" km/h. Change a speed to find out how long one takes to overtake the other."];
+ return [
+ f(l1)+" मीटर आणि "+f(l2)+" मीटर लांबीच्या दोन रेल्वे एकाच दिशेने अनुक्रमे "+f(s1)+" आणि "+f(s2)+" किमी/तास वेगाने धावत आहेत. वेगवान रेल्वेला दुसरी रेल्वे पूर्णपणे ओलांडायला किती वेळ लागेल?",
+ "Two trains, "+f(l1)+" m and "+f(l2)+" m long, run in the same direction at "+f(s1)+" km/h and "+f(s2)+" km/h respectively. How long does the faster train take to overtake the slower one completely?"];
+ }
+ return [
+ f(l1)+" मीटर आणि "+f(l2)+" मीटर लांबीच्या दोन रेल्वे विरुद्ध दिशेने अनुक्रमे "+f(s1)+" आणि "+f(s2)+" किमी/तास वेगाने धावत आहेत. त्यांना एकमेकांना पूर्णपणे ओलांडायला किती वेळ लागेल?",
+ "Two trains, "+f(l1)+" m and "+f(l2)+" m long, run in opposite directions at "+f(s1)+" km/h and "+f(s2)+" km/h. How long do they take to cross each other completely?"];
+}
+function getSteps(){
+ const st=C.stationary;
+ const s1=f(P.s1),s2=f(P.s2),v1=f(C.v1),v2=f(C.v2);
+ const conv=[
+ "A: "+s1+" × 5/18 "+eq(C.v1)+" "+v1+" m/s"
+ ];
+ if(!st)conv.push("B: "+s2+" × 5/18 "+eq(C.v2)+" "+v2+" m/s");
+ let relative,relativeText;
+ if(st){
+   relative=v1+" − 0 = "+v2rel();
+   relativeText=tr("खांब किंवा फलाट स्थिर असल्याने त्याचा वेग 0 आहे. त्यामुळे सापेक्ष वेग हा रेल्वेचाच वेग असतो.","The pole or platform is stationary, so its speed is 0. The relative speed is therefore the train's own speed.");
+ }else if(P.dir==="opp"){
+   relative=v1+" + "+v2+" "+eq(C.rel)+" "+f(C.rel)+" m/s";
+   relativeText=tr("विरुद्ध दिशेने धावणाऱ्या रेल्वे एकमेकांकडे येत असतात, म्हणून त्यांचे वेग मिळवा.","The trains move toward each other, so add their speeds.");
+ }else{
+   relative=f(Math.max(C.v1,C.v2))+" − "+f(Math.min(C.v1,C.v2))+" "+eq(C.rel)+" "+f(C.rel)+" m/s";
+   relativeText=tr("एकाच दिशेने धावताना वेगवान रेल्वे फक्त दोन वेगांच्या फरकाने पुढे जाते, म्हणून वजाबाकी करा.","In the same direction, the faster train gains only the difference between the two speeds, so subtract them.");
+ }
+ function v2rel(){return f(C.rel)+" m/s";}
+ return [
+ {title:tr("किमी/तासचे मी/से मध्ये रूपांतर करा","Convert km/h to m/s"),text:tr("1 किमी/तास = 1000/3600 मी/से = 5/18 मी/से. त्यामुळे 5/18 ने गुणा.","1 km/h = 1000/3600 m/s = 5/18 m/s. Multiply by 5/18."),formulas:conv},
+ {title:tr("सापेक्ष वेग शोधा","Find the relative speed"),text:relativeText,formulas:[relative]},
+ {title:tr("एकूण अंतर शोधा","Find the total distance"),text:P.mode==="pole"?tr("खांबाची लांबी जवळजवळ शून्य मानतो. रेल्वेने स्वतःच्या लांबीइतके अंतर कापले की ती खांब ओलांडते.","Treat the pole as a point. The train travels its own length to pass it completely."):tr("एकमेकांना पूर्णपणे ओलांडण्यासाठी दोन्हीच्या लांबीची बेरीज इतके सापेक्ष अंतर पार करावे लागते.","From the first meeting to complete separation, the relative distance covered is the sum of both lengths."),formulas:[P.mode==="pole"?f(P.l1)+" + 0 = "+f(C.D)+" m":f(P.l1)+" + "+f(P.l2)+" = "+f(C.D)+" m"]},
+ {title:tr("वेळ काढा","Find the time"),text:Number.isFinite(C.T)?tr("प्रत्येक सेकंदाला सापेक्ष वेगाइतके मीटर अंतर पूर्ण होते. एकूण अंतराला सापेक्ष वेगाने भागा.","Each second covers as many metres as the relative speed. Divide the total distance by the relative speed."):tr("सापेक्ष वेग शून्य असल्याने शून्याने भागाकार करता येत नाही.","The relative speed is zero, and division by zero is not possible."),formulas:Number.isFinite(C.T)?[f(C.D)+" ÷ "+f(C.rel)+" "+eq(C.T)+" "+f(C.T)+" s"]:[]}
+ ];
+}
+function impossible(){
+ if(C.stationary)return tr("रेल्वेचा वेग शून्य आहे. रेल्वे स्थिर असल्याने ती पुढे जाऊन ओलांडणार नाही.","The train is stationary, so it will not pass this object.");
+ if(C.v1===0&&C.v2===0)return tr("दोन्ही रेल्वे स्थिर आहेत. त्या एकमेकींना ओलांडणार नाहीत.","Both trains are stationary, so neither will cross the other.");
+ return tr("एकाच दिशेने आणि समान वेगाने धावणाऱ्या रेल्वेमधील अंतर तसेच राहते. एक रेल्वे दुसरीला ओलांडणार नाही.","The trains move in the same direction at equal speeds. The gap between them stays the same, so neither overtakes the other.");
+}
+function renderTheme(){
+ const dark=document.documentElement.getAttribute("data-theme")==="dark";
+ $("theme").textContent=dark?short("लाइट","Light"):short("डार्क","Dark");
+ $("theme").setAttribute("aria-label",dark?plain("लाइट मोड चालू करा","Switch to light mode"):plain("डार्क मोड चालू करा","Switch to dark mode"));
+}
+function buildControls(){
+ $("controls").innerHTML='<h2 id="controlsTitle"></h2><div class="seg" id="directions"><button type="button" data-dir="opp"></button><button type="button" data-dir="same"></button></div><div class="fields"><div class="group fields" id="groupA"></div><div class="group second fields" id="groupB"></div></div><p class="error" id="inputError" role="status" hidden></p>';
+ const defs={l1:[10,600,5],s1:[0,180,1],l2:[10,600,5],s2:[0,180,1]};
+ for(const k of Object.keys(defs)){
+   const d=defs[k];
+   const el=document.createElement("div");
+   el.className="field";el.id="field-"+k;
+   el.innerHTML='<div class="fieldtop"><label for="n-'+k+'" id="label-'+k+'"></label><div class="unit"><input type="number" id="n-'+k+'" inputmode="decimal" min="'+(k[0]==="l"?1:0)+'" max="'+(k[0]==="l"?2000:500)+'" step="any"></div></div><input type="range" id="r-'+k+'" min="'+d[0]+'" max="'+d[1]+'" step="'+d[2]+'"><div class="conversion" id="conv-'+k+'"></div>';
+   $(k.endsWith("1")?"groupA":"groupB").appendChild(el);
+   $("r-"+k).addEventListener("input",e=>change(k,Number(e.target.value),false));
+   $("n-"+k).addEventListener("input",e=>{
+     const raw=e.target.value;
+     const n=Number(raw);
+     const min=k[0]==="l"?1:0,max=k[0]==="l"?2000:500;
+     if(raw.trim()===""||!Number.isFinite(n)||n<min||n>max){
+       e.target.setAttribute("aria-invalid","true");
+       inputError=k;
+       renderError();
+       return;
+     }
+     e.target.removeAttribute("aria-invalid");
+     inputError=null;renderError();
+     change(k,n,true);
+   });
+   $("n-"+k).addEventListener("blur",()=>{
+     $("n-"+k).value=String(P[k]);
+     $("n-"+k).removeAttribute("aria-invalid");
+     if(inputError===k){inputError=null;renderError();}
+   });
+ }
+}
+let inputError=null;
+function renderError(){
+ const el=$("inputError");
+ el.hidden=!inputError;
+ if(inputError)el.innerHTML=inputError[0]==="l"?tr("लांबी 1 ते 2000 मीटर दरम्यान लिहा.","Enter a length from 1 to 2000 m."):tr("वेग 0 ते 500 किमी/तास दरम्यान लिहा.","Enter a speed from 0 to 500 km/h.");
+}
+function syncControls(skipKey){
+ for(const k of ["l1","l2","s1","s2"]){
+   const r=$("r-"+k),n=$("n-"+k);
+   const base=k[0]==="l"?[10,600]:[0,180];
+   r.min=String(Math.min(base[0],P[k]));
+   r.max=String(Math.max(base[1],P[k]));
+   // Keep odd numeric values exact while dragging is still snapped naturally.
+   r.step="any";
+   if(document.activeElement!==r)r.value=String(P[k]);
+   else r.value=String(P[k]);
+   if(k!==skipKey){n.value=String(P[k]);n.removeAttribute("aria-invalid");}
+ }
+}
+function change(k,value,numeric){
+ const r=$("r-"+k);
+ if(!numeric&&k[0]==="l"){
+   // Use five-metre increments without losing the slider endpoints.
+   value=Math.max(Number(r.min),Math.min(Number(r.max),Math.round(value/5)*5));
+ }else if(!numeric)value=Math.round(value);
+ P[k]=value;
+ if(!numeric){inputError=null;renderError();}
+ syncControls(numeric?k:null);
+ resetQuestion(true);
+}
+function resetQuestion(keepReveal=false){
+ calculate();geometry();
+ if(!keepReveal){revealed=false;step=0;focus=0;}
+ prediction=null;
+ $("guess").value="";
+ $("guessError").hidden=true;
+ if(keepReveal&&!Number.isFinite(C.T)){revealed=false;step=0;focus=0;}
+ makeOptions();
+ render();
+ if(reduced){pause();time=bounds.start;draw();}
+ else play(true);
+}
+function renderControls(){
+ set("controlsTitle","मूल्ये बदला","Change the values");
+ const dir=$("directions");
+ dir.hidden=C.stationary;
+ for(const b of dir.querySelectorAll("button")){
+   const d=b.dataset.dir;
+   b.innerHTML=d==="opp"?tr("विरुद्ध दिशा","Opposite directions",true):tr("एकच दिशा","Same direction",true);
+   b.setAttribute("aria-pressed",String(P.dir===d));
+ }
+ $("groupB").hidden=P.mode==="pole";
+ $("field-s2").hidden=C.stationary;
+ const labels={
+ l1:["रेल्वे A ची लांबी (मी)","Train A length (m)"],
+ s1:["रेल्वे A चा वेग (किमी/तास)","Train A speed (km/h)"],
+ l2:P.mode==="platform"?["फलाटाची लांबी (मी)","Platform length (m)"]:["रेल्वे B ची लांबी (मी)","Train B length (m)"],
+ s2:["रेल्वे B चा वेग (किमी/तास)","Train B speed (km/h)"]
+ };
+ for(const k of Object.keys(labels)){
+   $( "label-"+k ).innerHTML=tr(labels[k][0],labels[k][1]);
+   $("r-"+k).setAttribute("aria-label",plain(labels[k][0],labels[k][1]));
+   if(k[0]==="s")$("conv-"+k).textContent=f(P[k])+" "+km()+" = "+f(P[k]*5/18)+" "+ms();
+   else $("conv-"+k).hidden=true;
+ }
+ renderError();
+}
+function renderPrediction(){
+ const finite=Number.isFinite(C.T);
+ set("predictTitle","आधी अंदाज करा","Predict first");
+ $("options").hidden=!finite;
+ $("guess").parentElement.hidden=!finite||revealed;
+ if(!finite){
+   $("predictPrompt").innerHTML=impossible();
+   $("options").innerHTML="";
+   $("feedback").hidden=true;
+   $("skip").hidden=revealed;
+   set("skip","स्पष्टीकरण पाहा","See the explanation");
+   return;
+ }
+ if(revealed&&!prediction){
+   $("predictPrompt").innerHTML=tr("नवीन मूल्यांनुसार उत्तर आणि टप्पे आपोआप बदलतात.","The answer and steps update automatically when you change the values.");
+ }else{
+   $("predictPrompt").innerHTML=tr("पूर्णपणे ओलांडायला किती वेळ लागेल? पर्याय निवडा किंवा सेकंदांत उत्तर लिहा.","How long will the complete crossing take? Choose an option or type your answer in seconds.");
+ }
+ // Hide choices after changing values if there was no prediction for the new values.
+ $("options").hidden=revealed&&!prediction;
+ $("options").innerHTML=options.map((o,i)=>{
+   let cls="btn";
+   if(prediction){
+     if(close(o,C.T))cls+=" correct";
+     else if(!prediction.correct&&prediction.value!==null&&close(o,prediction.value))cls+=" wrong";
+   }
+   return '<button type="button" class="'+cls+'" data-option="'+i+'" '+(revealed?'disabled style="opacity:1"':'')+'>'+f(o)+" "+unitS()+'</button>';
+ }).join("");
+ $("guess").placeholder=plain("सेकंद","Seconds");
+ $("guess").setAttribute("aria-label",plain("तुमचे उत्तर सेकंदांत","Your answer in seconds"));
+ set("check","तपासा","Check",true);
+ const fb=$("feedback");
+ fb.hidden=!prediction;
+ if(prediction){
+   fb.className="feedback "+(prediction.correct?"correct":"wrong");
+   if(prediction.correct)fb.innerHTML=tr("बरोबर! उत्तर "+f(C.T)+" सेकंद आहे.","Correct! The answer is "+f(C.T)+" seconds.");
+   else{
+     let m="चूक उत्तर. तुमचे उत्तर "+f(prediction.value)+" सेकंद होते.",e="Not quite. Your answer was "+f(prediction.value)+" seconds.";
+     if(!C.stationary&&close(prediction.value,P.l1/C.rel)){
+       m+=" तुम्ही फक्त रेल्वे A ची लांबी घेतली असावी.";e+=" It looks like you used only the length of train A.";
+     }else if(!C.stationary){
+       const other=P.dir==="opp"?Math.abs(C.v1-C.v2):C.v1+C.v2;
+       if(other>0&&close(prediction.value,C.D/other)){
+         m+=" सापेक्ष वेगासाठी चुकीची बेरीज किंवा वजाबाकी केली असावी.";e+=" It looks like you added or subtracted the speeds incorrectly.";
+       }
+     }
+     fb.innerHTML=tr(m,e);
+   }
+ }
+ $("skip").hidden=revealed;
+ set("skip","उत्तर कळत नाही, स्पष्टीकरण पाहा","Unsure? Show the explanation");
+}
+function renderSolution(){
+ $("solution").hidden=!revealed;
+ $("mistakes").hidden=!revealed;
+ if(!revealed)return;
+ set("solutionTitle","टप्प्याटप्प्याने समजून घ्या","Understand it step by step");
+ $("stepCount").textContent=step+" / 4";
+ const all=getSteps();
+ $("steps").innerHTML=all.slice(0,step).map((s,i)=>'<li class="'+(focus===i+1?"current":"")+'" data-step="'+(i+1)+'"><button type="button" class="stephead" data-focus="'+(i+1)+'"><span class="num">'+(i+1)+'</span><span>'+s.title+'</span></button>'+s.text+'<div style="height:6px"></div>'+s.formulas.map(x=>'<div class="formula">'+esc(lang==="mr"?x.replaceAll("m/s","मी/से").replace(/ m$/," मी").replace(/ s$/," से"):x)+'</div>').join("")+(i<step-1?"":"")+'</li>').join("");
+ $("next").hidden=step>=4;
+ if(step===0)set("next","पहिला टप्पा पाहा","Show step 1",true);
+ else set("next","पुढचा टप्पा","Next step",true);
+
+ set("mistakeTitle","नेहमी होणाऱ्या चुका","Common mistakes");
+ const list=[];
+ if(P.mode==="pole"){
+   list.push(tr("खांब ओलांडताना रेल्वेची संपूर्ण लांबी घ्या.","When passing a pole, use the entire length of the train."));
+ }else{
+   let m="दोनही लांबी मिळवायला विसरणे. पूर्णपणे ओलांडण्यासाठी दोन्ही लांबींचा विचार करावा लागतो.";
+   let e="Forgetting to add both lengths. A complete crossing requires both lengths to be included.";
+   if(Number.isFinite(C.T))e=" Forgetting to add both lengths. Using only train A gives "+f(P.l1)+" ÷ "+f(C.rel)+" "+eq(P.l1/C.rel)+" "+f(P.l1/C.rel)+" s, which is too short. Use "+f(P.l1)+" + "+f(P.l2)+" = "+f(C.D)+" m.";
+   if(Number.isFinite(C.T))m="दोन्ही लांबी मिळवायला विसरणे. फक्त रेल्वे A घेतली तर "+f(P.l1)+" ÷ "+f(C.rel)+" "+eq(P.l1/C.rel)+" "+f(P.l1/C.rel)+" सेकंद येतात, जे कमी आहेत. "+f(P.l1)+" + "+f(P.l2)+" = "+f(C.D)+" मीटर वापरा.";
+   e=e.trim();
+   list.push(tr(m,e));
+ }
+ if(C.stationary){
+   list.push(tr("वेगांचे एकक न बदलणे. उत्तर सेकंदांत हवे असल्यास आधी किमी/तासचे मी/से करा.","Forgetting to convert units. To get seconds, first convert km/h to m/s."));
+ }else{
+   const diff=Math.abs(C.v1-C.v2);
+   if(P.dir==="opp"){
+     let m="विरुद्ध दिशेने जाणाऱ्या रेल्वेचे वेग वजा करणे. "+f(C.v1)+" आणि "+f(C.v2)+" मी/से असल्यास "+f(diff)+" नव्हे, तर "+f(C.rel)+" मी/से घ्या.";
+     let e="Subtracting the speeds when the trains move in opposite directions. For "+f(C.v1)+" m/s and "+f(C.v2)+" m/s, use "+f(C.rel)+" m/s, not "+f(diff)+" m/s.";
+     if(diff>0&&Number.isFinite(C.T)){
+       m+=" वजाबाकी केल्यास चुकीचे उत्तर "+f(C.D/diff)+" सेकंद येते.";
+       e+=" Subtracting gives the incorrect time "+f(C.D/diff)+" s.";
+     }
+     list.push(tr(m,e));
+   }else{
+     list.push(tr("विरुद्ध दिशेने जाणाऱ्या रेल्वेचे वेग वजा करू नका. येथे रेल्वे एकाच दिशेने जात असल्यानेच वेग वजा केले आहेत. विरुद्ध दिशेत वेग मिळवले असते.","Do not subtract the speeds of trains moving in opposite directions. Here the trains move in the same direction, which is why we subtract. For opposite directions, add the speeds."));
+   }
+ }
+ $("mistakeList").innerHTML=list.map(x=>"<li>"+x+"</li>").join("");
+}
+function render(){
+ document.documentElement.lang=lang==="en"?"en":"mr";
+ $("brand").textContent="Explain Lab";
+ $("title").innerHTML=tr("रेल्वे ओलांडण्याची वेळ","Time taken by trains to cross");
+ renderTheme();
+ document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lang===lang)));
+ const q=question();$("question").innerHTML=tr(q[0],q[1]);
+ set("variantLabel","इतर प्रकार","Variants",true);
+ const vs={
+ pole:["खांब","Pole"],
+ platform:["फलाट","Platform"],
+ same:["एकच दिशा","Same direction"]
+ };
+ document.querySelectorAll("[data-variant]").forEach(b=>{
+   const v=b.dataset.variant;
+   b.innerHTML=tr(vs[v][0],vs[v][1]);
+   const active=v==="same"?(P.mode==="trains"&&P.dir==="same"):P.mode===v;
+   b.setAttribute("aria-pressed",String(active));
+ });
+ $("base").hidden=P.mode==="trains"&&P.dir==="opp";
+ set("base","मूळ उदाहरण","Original example",true);
+ set("replay","पुन्हा दाखवा","Replay",true);
+ $("scrub").setAttribute("aria-label",plain("ॲनिमेशनची वेळ पट्टी","Animation timeline"));
+ $("rate").textContent=rate===1?plain("प्रत्यक्ष वेळ: 1×","Actual time: 1×"):plain("वेगवान प्रदर्शन: ","Playback: ")+rate+"×";
+ $("focusNote").textContent=focus?plain("टप्पा "+focus+" ठळक","Highlighting step "+focus):(cam.tracking?plain("दृश्य रेल्वेच्या मागोमाग सरकते","View follows the trains"):"");
+ set("answerLabel","ओलांडायला लागणारा वेळ","Crossing time");
+ $("answerValue").textContent=!Number.isFinite(C.T)?short("पूर्ण होणार नाही","Not completed"):(revealed?f(C.T)+" "+unitS():"?");
+ $("sceneTitle").textContent=plain("रेल्वे ओलांडण्याचे ॲनिमेशन","Train crossing animation");
+ set("another","आणखी एक उदाहरण सोडवा","Try another",true);
+ renderControls();renderPrediction();renderSolution();draw();
+}
+function submit(value){
+ if(revealed||!Number.isFinite(C.T))return;
+ prediction={value,correct:close(value,C.T)};
+ revealed=true;step=0;focus=0;
+ render();
+}
+function checkTyped(){
+ let raw=$("guess").value.trim().replace(/[०-९]/g,d=>String("०१२३४५६७८९".indexOf(d)));
+ if(!/^(?:\d+(?:\.\d*)?|\.\d+)$/.test(raw)){
+   $("guessError").hidden=false;
+   set("guessError","सेकंदांत संख्या लिहा, उदाहरणार्थ 10.","Enter a number of seconds, for example 10.");
+   return;
+ }
+ $("guessError").hidden=true;
+ submit(Number(raw));
+}
+function load(next){
+ P={...defaults,...next};
+ inputError=null;
+ syncControls();
+ resetQuestion(false);
+}
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+function randomize(){
+ const mode=P.mode,dir=P.mode==="trains"?P.dir:"opp";
+ let next;
+ for(let tries=0;tries<100;tries++){
+   const speeds=[5,10,15,20,25,30,35];
+   let v1=pick(speeds),v2=pick(speeds);
+   if(mode==="trains"&&dir==="same"&&v1===v2)continue;
+   const rel=mode!=="trains"?v1:dir==="opp"?v1+v2:Math.abs(v1-v2);
+   const t=pick(mode==="trains"&&dir==="same"?[10,12,15,16,18,20,24,25,30]:[6,8,10,12,14,15,16,18,20]);
+   const D=rel*t;
+   let l1=D,l2=P.l2;
+   if(mode!=="pole"){
+     l1=Math.round(D*(.35+Math.random()*.3)/10)*10;
+     l2=D-l1;
+   }
+   if(l1<20||l1>600||(mode!=="pole"&&(l2<20||l2>600)))continue;
+   next={l1,l2,s1:v1*18/5,s2:v2*18/5,dir,mode};
+   if(next.l1!==P.l1||next.l2!==P.l2||next.s1!==P.s1||next.s2!==P.s2)break;
+   next=null;
+ }
+ if(!next)next={...defaults};
+ load(next);
+ $("simCard").scrollIntoView({behavior:reduced?"auto":"smooth",block:"start"});
+}
+function readURL(){
+ const q=new URLSearchParams(location.search);
+ const p={...defaults};
+ for(const k of ["l1","l2","s1","s2"]){
+   if(!q.has(k))continue;
+   const raw=q.get(k).trim();
+   if(raw==="")continue;
+   const n=Number(raw),min=k[0]==="l"?1:0,max=k[0]==="l"?2000:500;
+   if(Number.isFinite(n)&&n>=min&&n<=max)p[k]=n;
+ }
+ const d=(q.get("dir")||"").toLowerCase();
+ if(["same","same-direction","samedirection"].includes(d))p.dir="same";
+ else if(["opp","opposite"].includes(d))p.dir="opp";
+ const mode=q.get("mode");
+ if(["pole","platform","trains"].includes(mode))p.mode=mode;
+ const l=q.get("lang");
+ if(["mr","en","both"].includes(l))lang=l;
+ return p;
+}
+
+buildControls();
+$("langs").addEventListener("click",e=>{const b=e.target.closest("[data-lang]");if(b){lang=b.dataset.lang;render();}});
+$("theme").addEventListener("click",()=>{
+ const next=document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark";
+ document.documentElement.setAttribute("data-theme",next);
+ try{localStorage.setItem("mpsc_hub_theme",next);}catch(e){}
+ renderTheme();
+});
+window.addEventListener("storage",e=>{
+ if(e.key==="mpsc_hub_theme"){document.documentElement.setAttribute("data-theme",e.newValue==="dark"?"dark":"light");renderTheme();}
+});
+$("play").addEventListener("click",()=>{if(playing)stopDraw();else play();});
+$("replay").addEventListener("click",()=>play(true));
+$("scrub").addEventListener("input",e=>{pause();time=bounds.start+(bounds.end-bounds.start)*Number(e.target.value)/1000;draw();});
+$("markStart").addEventListener("click",()=>{if(Number.isFinite(C.T)){pause();time=0;draw();}});
+$("markEnd").addEventListener("click",()=>{if(Number.isFinite(C.T)){pause();time=C.T;draw();}});
+$("directions").addEventListener("click",e=>{
+ const b=e.target.closest("[data-dir]");if(!b)return;
+ if(P.dir!==b.dataset.dir){P.dir=b.dataset.dir;resetQuestion(true);}
+});
+$("variants").addEventListener("click",e=>{
+ const b=e.target.closest("[data-variant]");if(!b)return;
+ const v=b.dataset.variant;
+ if(v==="pole")load({mode:"pole",l1:200,l2:150,s1:72,s2:36,dir:"opp"});
+ if(v==="platform")load({mode:"platform",l1:200,l2:300,s1:90,s2:36,dir:"opp"});
+ if(v==="same")load({mode:"trains",l1:120,l2:80,s1:90,s2:54,dir:"same"});
+});
+$("base").addEventListener("click",()=>load(defaults));
+$("options").addEventListener("click",e=>{const b=e.target.closest("[data-option]");if(b)submit(options[Number(b.dataset.option)]);});
+$("check").addEventListener("click",checkTyped);
+$("guess").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();checkTyped();}});
+$("skip").addEventListener("click",()=>{revealed=true;step=0;focus=0;render();});
+$("next").addEventListener("click",()=>{if(revealed&&step<4){step++;focus=step;render();}});
+$("steps").addEventListener("click",e=>{const b=e.target.closest("[data-focus]");if(b){focus=Number(b.dataset.focus);render();}});
+$("another").addEventListener("click",randomize);
+window.addEventListener("popstate",()=>load(readURL()));
+load(readURL());
+})();
+</script>
+</body>
+</html>

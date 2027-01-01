@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>Exam Prep Hub · All Exams · सर्व परीक्षा</title>
+<meta name="description" content="One place for practice questions, model papers, previous-year papers, notes and planners for 13 Maharashtra and national exams.">
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
+<link rel="stylesheet" href="../assets/exam-site.css">
+<style>
+#themeToggle .to-light{display:none}
+:root[data-theme="dark"] #themeToggle .to-light{display:inline}
+:root[data-theme="dark"] #themeToggle .to-dark{display:none}
+/* portal has 5 tabs: on phones lay them out as 6 columns so row 1 holds 3 tabs and row 2 holds 2 wider tabs */
+@media (max-width:719px){body[data-es-page="portal"] .es-tabs-in{grid-template-columns:repeat(6,minmax(0,1fr))}body[data-es-page="portal"] .es-tabs a{grid-column:span 2;justify-content:center;padding:0 6px}body[data-es-page="portal"] .es-tabs a:nth-child(n+4){grid-column:span 3}}
+/* Portal-only styles. Tokens come from assets/exam-site.css (body[data-es-page]). */
+body[data-es-page="portal"] .es-bar,body[data-es-page="portal"] .es-tabs-in{max-width:1120px}
+body[data-es-page="portal"] main.wrap{max-width:1120px;padding:0 16px 32px}
+body[data-es-page="portal"] footer.pt-footer{max-width:1120px}
+.pt-hero{margin:16px -16px 0;padding:22px 16px 20px;background:var(--es-surface);border-bottom:1px solid var(--es-border)}
+.pt-hero h1{font-size:22px;line-height:1.3;margin:0 0 4px}
+.pt-hero .pt-h1-mr{margin:0 0 8px;color:var(--es-muted);font-size:15px}
+.pt-hero .pt-lead{margin:0;max-width:72ch;color:var(--es-text)}
+.pt-hero .pt-lead-mr{margin:4px 0 0;max-width:72ch;color:var(--es-muted);font-size:14.5px}
+.pt-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:16px 0 0;padding:0;list-style:none}
+.pt-stats li{background:var(--es-surface-2);border:1px solid var(--es-border);border-radius:10px;padding:10px 12px;min-width:0}
+.pt-stats b{display:block;font-size:20px;line-height:1.25;font-variant-numeric:tabular-nums;color:var(--es-text)}
+.pt-stats span{display:block;font-size:13px;color:var(--es-muted);line-height:1.45}
+.pt-tools{display:grid;gap:8px;margin:16px 0 0}
+.pt-tool{display:flex;gap:12px;align-items:flex-start;background:var(--es-surface);border:1px solid var(--es-border);border-radius:var(--es-radius);padding:12px 14px;color:inherit;text-decoration:none;box-shadow:var(--es-shadow)}
+.pt-tool:hover{border-color:var(--es-accent)}
+.pt-tool .pt-ico{flex:0 0 auto;width:36px;height:36px;border-radius:8px;background:var(--es-accent-soft);color:var(--es-accent);display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:13px}
+.pt-tool strong{display:block;font-size:15px}
+.pt-tool small{display:block;color:var(--es-muted);font-size:13px;line-height:1.5}
+.pt-controls{margin:24px 0 12px}
+.pt-controls h2{font-size:18px;margin:0 0 10px}
+.pt-search{position:relative}
+.pt-search label{display:block;font-size:13.5px;font-weight:600;margin:0 0 6px}
+.pt-search input{width:100%;min-height:46px;padding:10px 44px 10px 12px;border:1px solid var(--es-border);border-radius:10px;background:var(--es-surface);color:var(--es-text);font:inherit;font-size:16px}
+.pt-search input::placeholder{color:var(--es-muted)}
+.pt-clear{position:absolute;right:4px;bottom:3px;width:40px;height:40px;border:0;background:transparent;color:var(--es-muted);font-size:20px;cursor:pointer;border-radius:8px}
+.pt-clear[hidden]{display:none}
+.pt-chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;padding:0;list-style:none}
+.pt-chips button{min-height:40px;padding:6px 12px;border:1px solid var(--es-border);border-radius:999px;background:var(--es-surface);color:var(--es-text);font:inherit;font-size:13.5px;font-weight:600;cursor:pointer;line-height:1.3}
+.pt-chips button[aria-pressed="true"]{background:var(--es-header);border-color:var(--es-header);color:#fff}
+.pt-chips button .n{font-weight:500;opacity:.8;margin-left:4px;font-variant-numeric:tabular-nums}
+.pt-result{margin:10px 0 0;font-size:13.5px;color:var(--es-muted)}
+.pt-cat{margin:22px 0 0}
+.pt-cat[hidden]{display:none}
+.pt-cat-h{display:flex;align-items:baseline;justify-content:space-between;gap:8px;border-bottom:2px solid var(--es-border);padding-bottom:6px;margin:0 0 12px}
+.pt-cat-h h3{font-size:16.5px;margin:0}
+.pt-cat-h h3 small{display:block;font-weight:500;color:var(--es-muted);font-size:13.5px}
+.pt-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.pt-card{display:flex;flex-direction:column;background:var(--es-surface);border:1px solid var(--es-border);border-top:3px solid var(--es-header);border-radius:var(--es-radius);padding:14px 14px 12px;box-shadow:var(--es-shadow);min-width:0}
+.pt-card[hidden]{display:none}
+.pt-card h4{font-size:16.5px;line-height:1.35;margin:0}
+.pt-card h4 a{color:var(--es-text);text-decoration:none}
+.pt-card h4 a:hover{color:var(--es-accent);text-decoration:underline}
+.pt-card .pt-mr{margin:2px 0 0;color:var(--es-muted);font-size:14px}
+.pt-badges{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0;padding:0;list-style:none}
+.pt-badges li{font-size:12.5px;font-weight:600;line-height:1.4;padding:2px 8px;border-radius:999px;background:var(--es-surface-2);color:var(--es-muted);border:1px solid var(--es-border)}
+.pt-badges li.lang{background:var(--es-accent-soft);color:var(--es-accent);border-color:transparent}
+.pt-badges li.pyq{background:transparent;color:var(--es-ok);border-color:var(--es-ok)}
+.pt-kv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0 0}
+.pt-kv div{background:var(--es-surface-2);border-radius:8px;padding:6px 10px;min-width:0}
+.pt-kv dt,.pt-kv .k{display:block;font-size:12.5px;color:var(--es-muted);line-height:1.4}
+.pt-kv .v{display:block;font-size:16px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.35}
+.pt-date{margin:10px 0 0;font-size:13.5px;line-height:1.5;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.pt-status{display:inline-block;font-size:12.5px;font-weight:700;padding:1px 8px;border-radius:6px;border:1px solid currentColor}
+.pt-status.scheduled{color:var(--es-accent)}
+.pt-status.result{color:var(--es-ok)}
+.pt-status.other{color:var(--es-muted)}
+.pt-date .d{color:var(--es-text)}
+.pt-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:12px 0 0;margin-top:auto;padding-top:12px}
+.pt-actions a{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:6px 4px;border-radius:8px;border:1px solid var(--es-accent);font-size:13.5px;font-weight:600;text-decoration:none;color:var(--es-accent);background:var(--es-surface);line-height:1.25}
+.pt-actions a.primary{background:var(--es-accent);color:#fff}
+:root[data-theme="dark"] .pt-actions a.primary{color:#0b1530}
+.pt-actions a:hover{text-decoration:underline}
+.pt-empty{margin:16px 0;padding:16px;border:1px dashed var(--es-border);border-radius:10px;color:var(--es-muted);text-align:center}
+.pt-empty[hidden]{display:none}
+.pt-section{margin:32px 0 0;background:var(--es-surface);border:1px solid var(--es-border);border-radius:var(--es-radius);padding:16px}
+.pt-section h2{font-size:18px;margin:0 0 8px}
+.pt-section p{margin:0 0 10px;max-width:75ch}
+.pt-section ul{margin:0 0 12px;padding-left:20px;max-width:75ch}
+.pt-section li{margin:4px 0}
+.pt-tablewrap{overflow-x:auto;max-width:100%}
+.pt-table{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 8px}
+.pt-table th,.pt-table td{border-bottom:1px solid var(--es-border);padding:7px 8px;text-align:left;vertical-align:top}
+.pt-table th{background:var(--es-surface-2);color:var(--es-muted);font-weight:600}
+.pt-table td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pt-note{font-size:13.5px;color:var(--es-muted)}
+@media (min-width:640px){
+  .pt-stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .pt-tools{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pt-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pt-hero h1{font-size:26px}
+}
+@media (min-width:1000px){
+  .pt-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+
+.pt-h1-mr{color:var(--es-muted);font-size:16px;display:block;font-weight:500}
+.pt-hero h1 .pt-h1-mr{margin:2px 0 6px;line-height:1.5}
+.pt-hero{background:transparent;padding-top:24px;border-bottom:1px solid var(--es-border)}
+.pt-stats{gap:0;border-top:1px solid var(--es-border);background:transparent}
+.pt-stats li{background:transparent;border:0;border-radius:0;padding:12px 12px 0 0}
+.pt-stats small{font-size:12px}
+.pt-tools{gap:0 24px;margin-top:0}
+.pt-tool{justify-content:space-between;align-items:center;background:transparent;border:0;border-bottom:1px solid var(--es-border);border-radius:0;box-shadow:none;padding:12px 0}
+.pt-tool:hover strong{text-decoration:underline}
+.pt-arrow{color:var(--es-accent);font-size:18px}
+.pt-chips button{border-radius:5px}
+.pt-grid{gap:0}
+.pt-card{border:0;border-bottom:1px solid var(--es-border);border-radius:0;box-shadow:none;background:transparent;padding:16px 0}
+.pt-card .pt-pattern{font-size:14px;margin:6px 0 2px;color:var(--es-text)}
+.pt-card .pt-meta{font-size:13.5px;margin:3px 0 0;color:var(--es-muted)}
+.pt-details{margin-top:8px}
+.pt-counts{font-size:14.5px;font-variant-numeric:tabular-nums;color:var(--es-text)}
+.pt-date{margin:6px 0 0}
+.pt-status{border:0;padding:0}
+.pt-section{border:0;border-top:2px solid var(--es-border);border-radius:0;background:transparent;padding:16px 0}
+@media(min-width:640px){
+ .pt-hero h1 .pt-h1-mr{display:inline;margin-left:10px}
+ .pt-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media(min-width:900px){
+ .pt-grid{grid-template-columns:minmax(0,1fr)}
+ .pt-card{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) 300px;gap:24px;align-items:center;padding:18px 0}
+ .pt-details{margin-top:0}
+ .pt-actions{padding-top:0;margin:0;grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+</style>
+</head>
+<body class="es" data-es-page="portal">
+<!-- es:chrome start -->
+<div class="es-top"><div class="es-bar">
+<a class="es-brand" href="index.html"><span class="es-mark" aria-hidden="true">EP</span><span class="es-brand-text"><span class="es-title">Exam Prep Hub</span><span class="es-sub" lang="mr">परीक्षा सराव केंद्र · Marathi and English practice</span></span></a>
+<div class="es-actions"><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark">Dark</span><span class="to-light">Light</span></button></div>
+</div></div>
+<nav class="es-tabs" aria-label="Portal sections"><div class="es-tabs-in"><a href="index.html" aria-current="page">All Exams</a><a href="#exams">Exam List</a><a href="../exams.html">Exam Finder</a><a href="../explain-lab/trains-crossing.html">Explain Lab</a><a href="#how">About the Questions</a></div></nav>
+<!-- es:chrome end -->
+
+<main class="wrap">
+<section class="pt-hero" aria-labelledby="ptTitle">
+<h1 id="ptTitle">Choose an exam <span class="pt-h1-mr" lang="mr">परीक्षा निवडा</span></h1>
+<p class="pt-lead">Each of 12 exams has 500 practice questions here (GPAT has 505), plus one model paper. The Talathi section contains all 5,300 of its questions. Official previous papers are available wherever the examining body has published them.</p>
+<p class="pt-lead-mr" lang="mr">१२ पैकी प्रत्येक परीक्षेसाठी ५०० नमुना प्रश्न (GPAT साठी ५०५) आणि एक नमुना प्रश्नपत्रिका उपलब्ध आहे. तलाठी विभागात सर्व ५,३०० प्रश्न आहेत.</p>
+<ul class="pt-stats" aria-label="Questions and papers available">
+<li><b id="statQ">11,305</b><span>Questions available here<br>Full banks: <span id="statFull">49,971</span></span></li>
+<li><b id="statE">13</b><span>Exams · <span lang="mr">परीक्षा</span></span></li>
+<li><b id="statM">22</b><span>Model papers · <span lang="mr">नमुना प्रश्नपत्रिका</span><br><small>Including 10 Talathi papers</small></span></li>
+<li><b id="statP">15</b><span>Official previous papers<br><span lang="mr">अधिकृत मागील प्रश्नपत्रिका</span></span></li>
+</ul>
+</section>
+
+<div class="pt-tools">
+<a class="pt-tool" href="../exams.html"><span><strong>Exam Finder · <span lang="mr">परीक्षा शोध</span></strong><small>Application dates, exam dates and results</small></span><span class="pt-arrow" aria-hidden="true">→</span></a>
+<a class="pt-tool" href="../explain-lab/trains-crossing.html"><span><strong>Explain Lab: trains crossing · <span lang="mr">रेल्वेची उदाहरणे</span></strong><small>Change the length and speed of trains to see how long they take to cross</small></span><span class="pt-arrow" aria-hidden="true">→</span></a>
+</div>
+
+<section class="pt-controls" id="exams" aria-labelledby="listTitle">
+<h2 id="listTitle">Exams by category · <span lang="mr">वर्गवारीनुसार परीक्षा</span></h2>
+<div class="pt-search">
+<label for="ptSearch">Search exams in English or Marathi · <span lang="mr">परीक्षा शोधा</span></label>
+<input type="search" id="ptSearch" placeholder="Search: Talathi, तलाठी, CET, Law" autocomplete="off" enterkeyhint="search">
+<button type="button" class="pt-clear" id="ptClear" aria-label="Clear search" hidden>&times;</button>
+</div>
+<ul class="pt-chips" id="ptChips" aria-label="Filter by category"></ul>
+<p class="pt-result" id="ptResult" role="status" aria-live="polite"></p>
+</section>
+
+<div id="ptList"></div>
+<p class="pt-empty" id="ptEmpty" hidden>No exam matches your search. Try another word or choose “All”.<br><span lang="mr">तुमच्या शोधाशी जुळणारी परीक्षा नाही.</span></p>
+
+<section class="pt-section" id="how" aria-labelledby="howTitle">
+<h2 id="howTitle">About the questions · <span lang="mr">प्रश्नांबद्दल</span></h2>
+<p>The practice questions follow each exam's syllabus. They are original questions, not copies from textbooks or previous papers. Official previous-year papers are listed separately on each exam's Previous Papers page, with the source given there.</p>
+<p>We compared the full question banks with one recent official paper for each of the six exams below. That paper had not been used while preparing the bank. The percentages below apply to the full banks, not to the sample questions published here.</p>
+<div class="pt-tablewrap">
+<table class="pt-table">
+<caption class="pt-note" style="text-align:left;margin-bottom:4px">Full question banks compared with official papers</caption>
+<thead><tr><th scope="col">Exam</th><th scope="col">Official paper</th><th scope="col" class="num">Questions</th><th scope="col" class="num">Same or related concept</th></tr></thead>
+<tbody>
+<tr><td>Drug Inspector &amp; Pharmacist</td><td>MPSC Drug Inspector Screening Test 2026</td><td class="num">66</td><td class="num">92%</td></tr>
+<tr><td>AIBE</td><td>AIBE XXI (2026)</td><td class="num">95</td><td class="num">86%</td></tr>
+<tr><td>MPSC Group-C / Talathi</td><td>MPSC Group-C Combined Prelims 2025</td><td class="num">100</td><td class="num">81%</td></tr>
+<tr><td>MPSC Group-B</td><td>MPSC Group-B Combined Prelims 2026</td><td class="num">75</td><td class="num">80%</td></tr>
+<tr><td>Maharashtra Police Bharti</td><td>Raigad Police Bharti (exam 15 Mar 2026)</td><td class="num">98</td><td class="num">79%</td></tr>
+<tr><td>GPAT + NIPER JEE</td><td>GPAT 2022 (NTA)</td><td class="num">117</td><td class="num">74%</td></tr>
+</tbody>
+</table>
+</div>
+<p class="pt-note">Of 553 official questions checked, only 0–3% of each paper asked exactly the same fact. We then added 85 questions on topics the banks had missed (none for Talathi). We could not run this check for MAHA TET, whose papers are scanned images, or for ZP &amp; Saral Seva, MHT-CET, MBA CET, Nursing &amp; GNM CET, B.Ed CET and Law CET, which do not publish their papers.</p>
+</section>
+
+<footer class="pt-footer"><span lang="en">Independent practice material. Not affiliated with or endorsed by MPSC, the State CET Cell, MSCE Pune, the Bar Council of India, NBEMS or the Government of Maharashtra. These names are used only to identify the exams. Always confirm dates and rules on the official website.</span><br><span lang="mr">हे स्वतंत्र सराव साहित्य आहे. MPSC, राज्य सामाईक प्रवेश परीक्षा कक्ष, महाराष्ट्र राज्य परीक्षा परिषद, बार कौन्सिल ऑफ इंडिया किंवा महाराष्ट्र शासनाशी याचा कोणताही संबंध किंवा मान्यता नाही. तारखा व नियम अधिकृत संकेतस्थळावर तपासा.</span></footer>
+</main>
+
+<script id="portal-data" type="application/json">
+{"categories":[{"id":"mpsc","en":"MPSC & State Govt","mr":"एमपीएससी व राज्य शासन"},{"id":"teaching","en":"Teaching","mr":"शिक्षक पात्रता"},{"id":"entrance","en":"Entrance CETs","mr":"प्रवेश परीक्षा"},{"id":"law","en":"Law","mr":"विधी"},{"id":"pharma","en":"Pharma","mr":"औषधनिर्माण"}],"exams":[{"id":"talathi","cat":"mpsc","en":"MPSC Group-C / Talathi","mr":"एमपीएससी गट-क / तलाठी","lang":"Marathi + English","bili":true,"home":"../index.html","practice":"../question-bank.html","model":"../model-papers.html","pyq":"../talathi-pyq/index.html","count":5300,"papers":10,"pyqBadge":"Previous papers 2018–2025","pyqPapers":7,"finder":"mpsc-group-c","alias":"talathi group c group-c mpsc combined prelims तलाठी गट-क गटक महसूल","full":5300,"fullPapers":10,"existing":true,"pattern":"100 questions · 60 minutes · −¼ for a wrong answer"},{"id":"group-b","cat":"mpsc","en":"MPSC Group-B (PSI / STI / ASO)","mr":"एमपीएससी गट-ब (PSI / STI / ASO)","lang":"Marathi + English","bili":true,"home":"../group-b/index.html","practice":"../group-b/practice.html","model":"../group-b/model-papers.html","pyq":"../group-b/pyq.html","papers":1,"pyqBadge":"Previous papers 2020–2026","pyqPapers":5,"finder":"mpsc-group-b","alias":"group b group-b psi sti aso गट-ब गटब","count":500,"full":7015,"fullPapers":3,"existing":false,"pattern":"100 questions · 60 minutes · −¼ for a wrong answer"},{"id":"police","cat":"mpsc","en":"Maharashtra Police Bharti","mr":"महाराष्ट्र पोलीस भरती","lang":"Marathi + English","bili":true,"home":"../police-bharti/index.html","practice":"../police-bharti/practice.html","model":"../police-bharti/model-papers.html","pyq":"../police-bharti/pyq.html","papers":1,"pyqBadge":"Previous papers 2026 (official PDFs)","pyqPapers":0,"finder":"maha-police","alias":"police constable पोलीस शिपाई भरती","count":500,"full":4016,"fullPapers":3,"existing":false,"pattern":"100 questions · 90 minutes · no negative marking"},{"id":"zp","cat":"mpsc","en":"ZP Bharti & Saral Seva","mr":"जिल्हा परिषद भरती व सरळसेवा","lang":"Marathi + English","bili":true,"home":"../zp-saral-seva/index.html","practice":"../zp-saral-seva/practice.html","model":"../zp-saral-seva/model-papers.html","pyq":"../zp-saral-seva/pyq.html","papers":1,"pyqBadge":"","pyqPapers":0,"finder":"maha-zp","alias":"zp zilla parishad saral seva gramsevak जिल्हा परिषद सरळसेवा ग्रामसेवक","count":500,"full":5000,"fullPapers":3,"existing":false,"pattern":"100 questions · 120 minutes · 200 marks"},{"id":"maha-tet","cat":"teaching","en":"MAHA TET","mr":"महाराष्ट्र शिक्षक पात्रता परीक्षा","lang":"Marathi + English","bili":true,"home":"../maha-tet/index.html","practice":"../maha-tet/practice.html","model":"../maha-tet/model-papers.html","pyq":"../maha-tet/pyq.html","papers":1,"pyqBadge":"Previous papers 2013–2025 (official PDFs)","pyqPapers":0,"finder":"maha-tet","alias":"maha tet mahatet teacher eligibility शिक्षक पात्रता टेट","count":500,"full":2596,"fullPapers":10,"existing":false,"pattern":"150 questions · 150 minutes · no negative marking"},{"id":"bed","cat":"teaching","en":"MAH B.Ed CET","mr":"एमएएच बी.एड सीईटी","lang":"Marathi + English","bili":true,"home":"../bed-cet/index.html","practice":"../bed-cet/practice.html","model":"../bed-cet/model-papers.html","pyq":"../bed-cet/pyq.html","papers":1,"pyqBadge":"","pyqPapers":0,"finder":null,"alias":"b.ed bed b ed cet बी.एड बीएड","count":500,"full":2151,"fullPapers":8,"existing":false,"pattern":"100 questions · 90 minutes · no negative marking","fallbackDate":{"label":"Tentative","date":"8–10 Jun 2027"}},{"id":"mht-cet","cat":"entrance","en":"MHT-CET (PCM / PCB)","mr":"एमएचटी-सीईटी","lang":"Marathi + English","bili":true,"home":"../mht-cet/index.html","practice":"../mht-cet/practice.html","model":"../mht-cet/model-papers.html","pyq":"../mht-cet/pyq.html","papers":1,"pyqBadge":"","pyqPapers":0,"finder":null,"alias":"mht cet mhtcet engineering pharmacy entrance सीईटी","count":500,"full":1628,"fullPapers":10,"existing":false,"pattern":"PCM 150 questions; PCB 200 questions · 180 minutes","fallbackDate":{"label":"Tentative","date":"PCB 8–13 Apr 2027; PCM 16–26 Apr 2027"}},{"id":"mba","cat":"entrance","en":"MAH MBA / MMS CET","mr":"","lang":"English","bili":false,"home":"../mba-cet/index.html","practice":"../mba-cet/practice.html","model":"../mba-cet/model-papers.html","pyq":"../mba-cet/pyq.html","papers":1,"pyqBadge":"","pyqPapers":0,"finder":null,"alias":"mba mms cet एमबीए व्यवस्थापन","count":500,"full":4003,"fullPapers":8,"existing":false,"pattern":"150 questions · 120 minutes · five options","fallbackDate":{"label":"Tentative","date":"First attempt 28–30 Jan 2027"}},{"id":"nursing","cat":"entrance","en":"Nursing & GNM CET","mr":"","lang":"English","bili":false,"home":"../nursing-cet/index.html","practice":"../nursing-cet/practice.html","model":"../nursing-cet/model-papers.html","pyq":"../nursing-cet/pyq.html","papers":1,"pyqBadge":"","pyqPapers":0,"finder":null,"alias":"nursing gnm b.sc नर्सिंग जीएनएम","count":500,"full":1093,"fullPapers":6,"existing":false,"pattern":"100 questions · 90 minutes · no negative marking","fallbackDate":{"label":"Tentative","date":"B.Sc Nursing 18–19 May 2027; GNM 21–22 May 2027"}},{"id":"law-cet","cat":"entrance","en":"MH Law CET (3-Year & 5-Year LLB)","mr":"एमएच लॉ सीईटी (३ व ५ वर्षे एलएलबी)","lang":"Marathi + English","bili":true,"home":"../law-cet/index.html","practice":"../law-cet/practice.html","model":"../law-cet/model-papers.html","pyq":"../law-cet/pyq.html","papers":1,"pyqBadge":"","pyqPapers":0,"finder":null,"alias":"law cet llb लॉ विधी एलएलबी","count":500,"full":903,"fullPapers":10,"existing":false,"pattern":"120 questions · 120 minutes · no negative marking","fallbackDate":{"label":"Tentative","date":"5-year LLB 28–29 Mar 2027; 3-year LLB 4–5 May 2027"}},{"id":"aibe","cat":"law","en":"AIBE (All India Bar Examination)","mr":"अखिल भारतीय बार परीक्षा","lang":"Marathi + English","bili":true,"home":"../aibe/index.html","practice":"../aibe/practice.html","model":"../aibe/model-papers.html","pyq":"../aibe/pyq.html","papers":1,"pyqBadge":"Previous papers 2026","pyqPapers":1,"finder":null,"alias":"aibe bar council advocate वकिली बार","count":500,"full":1226,"fullPapers":6,"existing":false,"pattern":"100 questions · 210 minutes · no negative marking","fallbackDate":{"label":"Not announced","date":"Previous exam held 29 Nov 2026"}},{"id":"gpat","cat":"pharma","en":"GPAT + NIPER JEE","mr":"","lang":"English","bili":false,"home":"../gpat/index.html","practice":"../gpat/practice.html","model":"../gpat/model-papers.html","pyq":"../gpat/pyq.html","papers":1,"pyqBadge":"Previous papers 2022","pyqPapers":1,"finder":"gpat","alias":"gpat niper pharmacy जीपॅट औषधनिर्माण","count":505,"full":8030,"fullPapers":3,"existing":false,"pattern":"125 questions · 180 minutes · +4 / −1 marking"},{"id":"drug-inspector","cat":"pharma","en":"Drug Inspector & Pharmacist","mr":"औषध निरीक्षक व औषध निर्माण अधिकारी","lang":"Marathi + English","bili":true,"home":"../drug-inspector-pharmacist/index.html","practice":"../drug-inspector-pharmacist/practice.html","model":"../drug-inspector-pharmacist/model-papers.html","pyq":"../drug-inspector-pharmacist/pyq.html","papers":1,"pyqBadge":"Previous papers 2026","pyqPapers":1,"finder":"mpsc-drug-inspector","alias":"drug inspector pharmacist औषध निरीक्षक औषधनिर्माण अधिकारी फार्मासिस्ट","count":500,"full":7010,"fullPapers":3,"existing":false,"pattern":"Drug Inspector: 100 questions · 60 minutes · 200 marks"}]}
+</script>
+
+<script>
+(function(){
+  var DATA = JSON.parse(document.getElementById('portal-data').textContent);
+  var exams = DATA.exams, cats = DATA.categories;
+  var fmt = function(n){ return typeof n === 'number' ? n.toLocaleString('en-IN') : '—'; };
+  var esc = function(s){ return String(s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); };
+  var STATUS = {live:['Forms open','scheduled'], upcoming:['Upcoming','scheduled'], scheduled:['Exam scheduled','scheduled'], result:['Result declared','result'], previous_ref:['Next cycle not announced','other']};
+
+  function finderInfo(e, finder){
+    if(!e.finder || !finder) return null;
+    var f = finder[e.finder];
+    if(!f) return null;
+    var st = STATUS[f.status] || [f.status || '', 'other'];
+    var d = f.examDate || '';
+    if(!d || /^see official site$/i.test(d)) d = 'Date not announced';
+    return {label: st[0], cls: st[1], date: d};
+  }
+
+  function countHtml(e){
+    return e.existing ? '<strong>' + fmt(e.count) + ' questions</strong> · Full bank: ' + fmt(e.full) : '<strong>Sample: ' + fmt(e.count) + '</strong> · Full bank: ' + fmt(e.full);
+  }
+
+  function render(finder){
+    var list = document.getElementById('ptList');
+    var html = '';
+    cats.forEach(function(c){
+      var items = exams.filter(function(e){ return e.cat === c.id; });
+      html += '<section class="pt-cat" data-cat="' + c.id + '" aria-labelledby="cat-' + c.id + '"><div class="pt-cat-h"><h3 id="cat-' + c.id + '">' + esc(c.en) + '<small lang="mr">' + esc(c.mr) + '</small></h3></div><div class="pt-grid">';
+      items.forEach(function(e){
+        var fi = finderInfo(e, finder);
+        var dateHtml;
+        if(fi) dateHtml = '<span class="pt-status ' + fi.cls + '">' + esc(fi.label) + '</span><span class="d">' + esc(fi.date) + '</span>';
+        else if(e.fallbackDate) dateHtml = '<span class="pt-status other">' + esc(e.fallbackDate.label) + '</span><span class="d">' + esc(e.fallbackDate.date) + '</span>';
+        else if(finder) dateHtml = '<span class="pt-status other">Date not announced</span>';
+        else dateHtml = '<span class="pt-status other">See Exam Finder</span>';
+        html += '<article class="pt-card" data-id="' + e.id + '" data-cat="' + c.id + '">'
+          + '<div class="pt-info"><h4><a href="' + e.home + '">' + esc(e.en) + '</a></h4>'
+          + (e.bili && e.mr ? '<p class="pt-mr" lang="mr">' + esc(e.mr) + '</p>' : '')
+          + '<p class="pt-pattern">' + esc(e.pattern) + '</p>'
+          + '<p class="pt-meta">' + esc(e.lang) + (e.pyqBadge ? ' · ' + esc(e.pyqBadge) : '') + '</p></div>'
+          + '<div class="pt-details"><div data-count="' + e.id + '" class="pt-counts">' + countHtml(e) + '</div>'
+          + '<p class="pt-meta">' + (e.existing ? e.papers + ' model papers' : '1 sample model paper · ' + e.fullPapers + ' in full version') + '</p>'
+          + '<p class="pt-date"><span class="k" style="color:var(--es-muted)">Exam date:</span> ' + dateHtml + '</p></div>'
+          + '<div class="pt-actions"><a class="primary" href="' + e.practice + '">Practice</a><a href="' + e.model + '">Model Papers</a><a href="' + e.pyq + '">Previous Papers</a></div>'
+          + '</article>';
+      });
+      html += '</div></section>';
+    });
+    list.innerHTML = html;
+  }
+
+  function totals(){
+    var q = 0, full = 0, m = 0, p = 0;
+    exams.forEach(function(e){ q += e.count; full += e.full; m += e.papers; p += e.pyqPapers; });
+    document.getElementById('statQ').textContent = fmt(q);
+    document.getElementById('statFull').textContent = fmt(full);
+    document.getElementById('statE').textContent = String(exams.length);
+    document.getElementById('statM').textContent = fmt(m);
+    document.getElementById('statP').textContent = fmt(p);
+    exams.forEach(function(e){ var el = document.querySelector('[data-count="' + e.id + '"]'); if(el) el.innerHTML = countHtml(e); });
+  }
+  function loadCounts(){ totals(); return Promise.resolve(); }
+
+  function loadFinder(){
+    return fetch('../exams.html', {cache:'no-cache'}).then(function(r){ if(!r.ok) throw new Error('exams ' + r.status); return r.text(); }).then(function(t){
+      var m = t.match(/<script id="exam-data"[^>]*>([\s\S]*?)<\/script>/);
+      if(!m) throw new Error('no exam-data');
+      var d = JSON.parse(m[1]), map = {};
+      (d.exams || []).forEach(function(x){ map[x.id] = x; });
+      return map;
+    }).catch(function(){ return null; });
+  }
+
+  /* search + filters */
+  var state = {q:'', cat:'all'};
+  function norm(s){ return String(s || '').toLowerCase().normalize('NFC').replace(/[.\-\/]/g, ' ').replace(/\s+/g, ' ').trim(); }
+  function matches(e){
+    if(state.cat !== 'all' && e.cat !== state.cat) return false;
+    var q = norm(state.q);
+    if(!q) return true;
+    var hay = norm([e.en, e.mr, e.alias, e.lang, (cats.filter(function(c){return c.id===e.cat;})[0]||{}).en, (cats.filter(function(c){return c.id===e.cat;})[0]||{}).mr].join(' '));
+    return q.split(' ').every(function(w){ return hay.indexOf(w) > -1; });
+  }
+  function apply(){
+    var shown = 0;
+    exams.forEach(function(e){ var card = document.querySelector('.pt-card[data-id="' + e.id + '"]'); var ok = matches(e); if(card) card.hidden = !ok; if(ok) shown++; });
+    cats.forEach(function(c){ var sec = document.querySelector('.pt-cat[data-cat="' + c.id + '"]'); if(sec) sec.hidden = !sec.querySelector('.pt-card:not([hidden])'); });
+    document.getElementById('ptEmpty').hidden = shown !== 0;
+    document.getElementById('ptResult').textContent = 'Showing ' + shown + ' of ' + exams.length + ' exams';
+    document.getElementById('ptClear').hidden = !state.q;
+    [].forEach.call(document.querySelectorAll('#ptChips button'), function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-cat') === state.cat ? 'true' : 'false'); });
+  }
+  function chips(){
+    var box = document.getElementById('ptChips');
+    var all = [{id:'all', en:'All', mr:'सर्व'}].concat(cats);
+    box.innerHTML = all.map(function(c){
+      var n = c.id === 'all' ? exams.length : exams.filter(function(e){ return e.cat === c.id; }).length;
+      return '<li><button type="button" data-cat="' + c.id + '" aria-pressed="' + (c.id === 'all') + '">' + esc(c.en) + ' · <span lang="mr">' + esc(c.mr) + '</span><span class="n">' + n + '</span></button></li>';
+    }).join('');
+    box.addEventListener('click', function(ev){ var b = ev.target.closest('button[data-cat]'); if(!b) return; state.cat = b.getAttribute('data-cat'); apply(); });
+  }
+
+  render(undefined);
+  totals();
+  chips();
+  var input = document.getElementById('ptSearch');
+  input.addEventListener('input', function(){ state.q = input.value; apply(); });
+  document.getElementById('ptClear').addEventListener('click', function(){ input.value = ''; state.q = ''; apply(); input.focus(); });
+  apply();
+  Promise.all([loadFinder(), loadCounts()]).then(function(res){
+    var finder = res[0];
+    var q = state.q, c = state.cat;
+    render(finder);
+    totals();
+    state.q = q; state.cat = c;
+    apply();
+  });
+})();
+</script>
+<script id="theme-toggle-script">(function(){
+var root=document.documentElement,b=document.getElementById('themeToggle');
+function apply(t){
+ t=t==='dark'?'dark':'light';
+ root.setAttribute('data-theme',t);root.style.colorScheme=t;
+ var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t);
+ var label=t==='dark'?'Switch to light mode':'Switch to dark mode';
+ b.setAttribute('aria-label',label);b.setAttribute('title',label);
+}
+function saved(){try{return localStorage.getItem('mpsc_hub_theme')==='dark'?'dark':'light'}catch(e){return root.getAttribute('data-theme')||'light'}}
+apply(root.getAttribute('data-theme'));
+b.addEventListener('click',function(){
+ var t=root.getAttribute('data-theme')==='dark'?'light':'dark';
+ apply(t);try{localStorage.setItem('mpsc_hub_theme',t)}catch(e){}
+});
+window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key===null)apply(e.newValue)});
+window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
+})();</script>
+</body>
+</html>

@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Microbiology, Biotechnology & Pharmacognosy · Notes · Drug Inspector & Pharmacist</title>
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--tx:#1b2333;--mut:#5b6478;--bd:#dde2ec;--pri:#1f4fd1;--pri2:#e8eeff;--ok:#157a3a;--okbg:#e6f6ec;--bad:#b42318;--badbg:#fdecea;--warn:#8a5a00;--warnbg:#fff4dc;--chip:#eef1f7;--sh:0 1px 3px rgba(20,30,60,.08);color-scheme:light}
+:root[data-theme="dark"]{--bg:#0f1420;--card:#182032;--tx:#e7ebf5;--mut:#b0bad0;--bd:#3b4863;--pri:#8aafff;--pri2:#22304f;--ok:#6ee7a0;--okbg:#123524;--bad:#ff9b9b;--badbg:#431e25;--warn:#ffd27a;--warnbg:#3a2e12;--chip:#222c42;--sh:none;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;overflow-x:hidden}
+body{background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;line-height:1.6;-webkit-text-size-adjust:100%}
+a{color:var(--pri);overflow-wrap:anywhere}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+.wrap{max-width:780px;margin:0 auto;padding:12px 12px 40px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
+.back{display:inline-flex;align-items:center;min-height:44px;padding:4px 12px;border-radius:10px;background:var(--pri2);color:var(--pri);text-decoration:none;font-weight:600;font-size:.92rem}
+#themeToggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:44px;min-width:84px;padding:5px 12px;border:1px solid #c8d0df;border-radius:999px;background:#fff;color:#1b2333;font-size:14px;font-weight:600;line-height:1.2;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+#themeToggle:focus-visible{outline:3px solid #1f4fd1;outline-offset:2px}
+#themeToggle .to-light{display:none}
+:root[data-theme="dark"] #themeToggle .to-light{display:inline}
+:root[data-theme="dark"] #themeToggle .to-dark{display:none}
+:root[data-theme="dark"] #themeToggle{background:#222c42;color:#e7ebf5;border-color:#53617e}
+h1{font-size:1.35rem;line-height:1.3;margin:6px 0 2px}
+.sub{color:var(--mut);margin:0 0 12px;font-size:.95rem}
+.mr{color:var(--mut)}
+.panel{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px 14px;box-shadow:var(--sh);margin:0 0 12px}
+.searchbox{position:sticky;top:0;z-index:10;background:var(--bg);padding:6px 0 8px}
+.searchbox input{width:100%;min-height:46px;border:1px solid var(--bd);border-radius:12px;background:var(--card);padding:8px 12px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;border:1px solid var(--bd);border-radius:10px;background:var(--card);padding:4px 12px;font-weight:600;font-size:.9rem}
+.tlist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.tlist a{display:block;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px 14px;color:inherit;text-decoration:none;box-shadow:var(--sh)}
+.tlist a:hover,.tlist a:focus-visible{border-color:var(--pri);outline:none}
+.tlist .t{font-weight:700;font-size:1.02rem}
+.tlist .m{color:var(--mut);font-size:.92rem}
+.tlist .s{color:var(--mut);font-size:.84rem;margin-top:2px}
+.hits{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:6px}
+.hits a{display:block;background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:8px 12px;text-decoration:none;color:inherit}
+.hits .m{display:block;color:var(--mut);font-size:.82rem}
+details.topic{border:1px solid var(--bd);border-radius:14px;background:var(--card);margin:0 0 10px;padding:0 12px;box-shadow:var(--sh)}
+details.topic>summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-weight:700;font-size:1.02rem;padding:6px 0}
+details.sub{border:1px solid var(--bd);border-radius:10px;background:var(--bg);margin:0 0 8px;padding:0 10px}
+details.sub>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+h3{font-size:1rem;margin:14px 0 4px;color:var(--pri)}
+h4{font-size:.96rem;margin:10px 0 4px}
+p{margin:4px 0 8px}
+ul,ol{margin:0 0 10px;padding-left:20px}
+li{margin:3px 0}
+.tw{overflow-x:auto;margin:6px 0 10px;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{border:1px solid var(--bd);padding:6px 7px;text-align:left;vertical-align:top}
+th{background:var(--chip);font-weight:600}
+mark{background:#fff1a8;color:#1b2333;padding:0 2px;border-radius:3px}
+:root[data-theme="dark"] mark{background:#6b5a12;color:#fff}
+.callout{border-left:4px solid var(--pri);background:var(--pri2);border-radius:8px;padding:8px 10px;margin:8px 0 10px;font-size:.94rem}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p:last-child,.callout ul:last-child{margin-bottom:0}
+.co-trap{border-left-color:var(--bad);background:var(--badbg)}
+.co-mnem{border-left-color:var(--warn);background:var(--warnbg)}
+.co-key{border-left-color:var(--ok);background:var(--okbg)}
+.prac{display:inline-flex;align-items:center;min-height:44px;background:var(--pri);color:#fff;font-weight:600;border-radius:10px;padding:8px 14px;text-decoration:none;margin:4px 0 10px}
+:root[data-theme="dark"] .prac{color:#0f1420}
+.nav{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:12px}
+.nav a{display:inline-flex;align-items:center;min-height:44px;padding:6px 12px;border:1px solid var(--bd);border-radius:10px;background:var(--card);text-decoration:none;font-weight:600}
+.note-sm{font-size:.86rem;color:var(--mut)}
+.hidden{display:none!important}
+footer{color:var(--mut);font-size:.84rem;margin-top:22px;text-align:center}
+@media print{#themeToggle,.searchbox,.tools{display:none!important}}
+</style>
+<link rel="stylesheet" href="../../assets/exam-site.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="es" data-es-page="notes">
+<!-- es:chrome start -->
+<div class="es-top"><div class="es-bar">
+<a class="es-brand" href="../index.html"><span class="es-mark" aria-hidden="true">DI</span><span class="es-brand-text"><span class="es-title">Drug Inspector &amp; Pharmacist 2027 Prep</span><span class="es-sub" lang="mr">औषध निरीक्षक व औषध निर्माण अधिकारी</span></span></a>
+<div class="es-actions"><a class="es-all" href="../../all-exams/index.html">All Exams</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark">Dark</span><span class="to-light">Light</span></button></div>
+</div></div>
+<nav class="es-tabs" aria-label="Site sections"><div class="es-tabs-in"><a href="../index.html">Home</a><a href="../practice.html">Practice</a><a href="../model-papers.html">Model Papers</a><a href="../pyq.html">Previous Papers</a><a href="../notes.html" aria-current="page">Notes</a><a href="../planner.html">Planner</a></div></nav>
+<nav class="es-crumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep" aria-hidden="true">›</span><a href="../notes.html">Notes</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">Microbiology, Biotechnology &amp; Pharmacognosy</span></nav>
+<!-- es:chrome end -->
+<div class="sample-strip"><div class="sample-strip-in"><strong>500 sample questions</strong><span>Full bank: 7,010 questions</span><span lang="mr">५०० नमुना प्रश्न उपलब्ध</span></div></div>
+<main class="wrap">
+<div class="topbar"><a class="back" href="../notes.html">← नोट्स · Notes</a></div>
+<h1>Microbiology, Biotechnology &amp; Pharmacognosy</h1>
+<p class="sub" lang="mr">सूक्ष्मजीवशास्त्र, जैवतंत्रज्ञान व औषधी वनस्पतीशास्त्र · पूर्ण अभ्यास नोट्स · Full study notes</p>
+<a class="prac" href="../practice.html?topic=microbiology-pharmacognosy">या विषयाचे प्रश्न सोडवा · Practise this topic →</a>
+<div class="searchbox"><input type="search" id="q" placeholder="शोधा · Search headings (e.g. Schedule X, tablet)" aria-label="Search headings"><div id="status" class="note-sm" aria-live="polite"></div></div>
+<div class="tools"><button type="button" class="btn" id="openAll">सर्व उघडा · Open all</button><button type="button" class="btn" id="closeAll">सर्व बंद करा · Close all</button></div>
+<details class="topic" open>
+<summary id="1-sterilisation-disinfection-pyrogens-and-microbial-testing">1. Sterilisation, disinfection, pyrogens and microbial testing</summary>
+
+<details class="sub" open>
+<summary id="1-1-sterilisation-principles-and-methods">1.1 Sterilisation — principles and methods</summary>
+<ul>
+<li><b>Sterilisation:</b> a process that removes or kills <b>all</b> microorganisms, including spores, on or in an item.</li>
+<li><b>Disinfection:</b> kills most pathogenic microorganisms on inanimate objects but not necessarily all spores. <b>Antiseptic:</b> applied to living tissue. <b>Sanitisation:</b> reduces microbial load to a safe level.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Method</th><th>Conditions</th><th>Uses</th></tr>
+<tr><td>Moist heat — autoclave</td><td><b>121°C, 15 psi, 15 minutes</b>; also 115°C for 30 min; 126°C for 10 min; 134°C for about 3 min</td><td>Culture media, dressings, rubber, aqueous preparations, surgical instruments</td></tr>
+<tr><td>Tyndallisation</td><td>Heating at 80–100°C for 30–60 min on 3 successive days</td><td>Media with gelatin or sugar</td></tr>
+<tr><td>Pasteurisation</td><td>Holder: 63°C for 30 min; flash: 72°C for 15–20 seconds</td><td>Milk</td></tr>
+<tr><td>Dry heat — hot air oven</td><td><b>160°C for 2 hours</b> (also 170°C for 1 hour, 180°C for 30 min)</td><td>Glassware, powders, oils, metal instruments</td></tr>
+<tr><td>Incineration / flaming</td><td>Burning</td><td>Waste, inoculating loops</td></tr>
+<tr><td>Filtration</td><td>Membrane filters 0.22 µm</td><td>Heat-sensitive solutions, sera, antibiotics</td></tr>
+<tr><td>Radiation — ionising</td><td>Gamma rays (cobalt-60), electron beam</td><td>Disposable syringes, catheters, sutures</td></tr>
+<tr><td>Radiation — non-ionising</td><td>UV light (about 254 nm)</td><td>Surfaces, air in aseptic areas (poor penetration)</td></tr>
+<tr><td>Gas</td><td>Ethylene oxide</td><td>Heat-sensitive plastics, equipment</td></tr>
+</table></div>
+<ul>
+<li>Moist heat kills by coagulation and denaturation of proteins; dry heat by oxidation.</li>
+<li>Sterilisation indicators: chemical indicators (autoclave tape), <b>biological indicators</b> — spores of <i>Geobacillus stearothermophilus</i> for autoclave, <i>Bacillus atrophaeus</i> for dry heat and ethylene oxide, <i>Bacillus pumilus</i> for radiation.</li>
+<li><b>D-value:</b> time to reduce microbial population by 90% (one log). <b>Z-value:</b> temperature change needed to change D-value tenfold. <b>F0:</b> equivalent time in minutes at 121.1°C. <b>SAL</b> (sterility assurance level): probability of a non-sterile unit, usually 10⁻⁶.</li>
+</ul>
+<div class="callout"><div class="ct">📝 Frequently asked</div><p>The 2026 paper asked the holding time in an autoclave at 134°C and 30 psi (about <b>3 minutes</b>), and the definition of sterilisation (all microorganisms removed or killed).</p></div>
+</details>
+
+<details class="sub">
+<summary id="1-2-disinfectants-and-antiseptics">1.2 Disinfectants and antiseptics</summary>
+<div class="tw"><table>
+<tr><th>Group</th><th>Examples</th></tr>
+<tr><td>Phenols</td><td>Phenol, cresol, chloroxylenol, hexachlorophene</td></tr>
+<tr><td>Alcohols</td><td>Ethanol (70%), isopropanol</td></tr>
+<tr><td>Aldehydes</td><td>Formaldehyde, glutaraldehyde</td></tr>
+<tr><td>Halogens</td><td>Chlorine, hypochlorites, iodine, povidone-iodine</td></tr>
+<tr><td>Oxidising agents</td><td>Hydrogen peroxide, potassium permanganate</td></tr>
+<tr><td>Heavy metals</td><td>Silver nitrate, mercuric salts</td></tr>
+<tr><td>Surface active agents</td><td>Cetrimide, benzalkonium chloride, chlorhexidine</td></tr>
+<tr><td>Dyes</td><td>Crystal violet, acriflavine</td></tr>
+<tr><td>Gases</td><td>Ethylene oxide, formaldehyde gas</td></tr>
+</table></div>
+<ul>
+<li>Phenol coefficient (Rideal–Walker test) compares a disinfectant with phenol.</li>
+<li>Standards for disinfectant fluids: Schedule O.</li>
+<li>Aseptic technique: working in sterile conditions to prevent contamination; laminar airflow, sterile gloves, flaming.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="1-3-pyrogens-and-pyrogen-testing">1.3 Pyrogens and pyrogen testing</summary>
+<ul>
+<li><b>Pyrogens</b> are fever-producing substances, mainly <b>bacterial endotoxins</b> (lipopolysaccharides from Gram-negative bacteria). They are heat-stable and not destroyed by autoclaving.</li>
+<li><b>Rabbit pyrogen test:</b> sample injected into the marginal ear vein of healthy rabbits; rise in rectal temperature measured.</li>
+<li><b>LAL test (Limulus amoebocyte lysate) / bacterial endotoxin test:</b> lysate from blood cells of the horseshoe crab <i>Limulus polyphemus</i> clots or forms a gel in the presence of endotoxin. More sensitive and faster than the rabbit test; detects only bacterial endotoxins.</li>
+<li>Pyrogens are removed by adsorption, distillation (for water), ultrafiltration, dry heat (250°C for 30 min for glassware).</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="1-4-sterility-testing-and-microbial-limit-tests">1.4 Sterility testing and microbial limit tests</summary>
+<ul>
+<li><b>Sterility test (IP):</b> methods — membrane filtration and direct inoculation.</li>
+<li>Media: <b>Fluid thioglycollate medium</b> (mainly for anaerobic bacteria, also detects aerobes; incubated at 30–35°C) and <b>soybean-casein digest medium</b> (for fungi and aerobic bacteria; incubated at 20–25°C). Incubation for <b>not less than 14 days</b>.</li>
+<li><b>Microbial limit tests</b> for non-sterile products: total aerobic microbial count (TAMC), total yeast and mould count (TYMC), and tests for specified microorganisms (<i>E. coli</i>, <i>Salmonella</i>, <i>Pseudomonas aeruginosa</i>, <i>Staphylococcus aureus</i>, bile-tolerant Gram-negative bacteria, <i>Candida albicans</i>).</li>
+<li>Preservative efficacy test (challenge test).</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="1-5-culture-media-staining-and-microbial-techniques">1.5 Culture media, staining and microbial techniques</summary>
+<ul>
+<li>Media types: simple (nutrient agar), enriched (blood agar, chocolate agar), selective (MacConkey agar), differential, enrichment (selenite broth), transport, anaerobic.</li>
+<li><b>MacConkey agar:</b> selective and differential medium for Gram-negative enteric bacteria; lactose fermenters (e.g. <i>E. coli</i>) form pink colonies.</li>
+<li>Staining: Gram stain (Gram-positive purple, Gram-negative pink), acid-fast (Ziehl–Neelsen) for mycobacteria, Albert stain for <i>C. diphtheriae</i>.</li>
+<li>Biochemical tests: catalase, coagulase, oxidase, indole, urease, sugar fermentation, IMViC.</li>
+<li>Serological techniques: agglutination (Widal for typhoid), precipitation, ELISA, immunofluorescence, complement fixation.</li>
+<li>Virological techniques: culture in embryonated eggs, cell culture, animal inoculation, PCR.</li>
+<li>BOD incubator: maintains constant temperature for microbial cultures and BOD tests.</li>
+</ul>
+<div class="callout"><div class="ct">📝 Frequently asked</div><p>The 2026 paper asked for which organism MacConkey's medium is selective and differential — enteric Gram-negative bacteria such as <b>Escherichia coli</b>.</p></div>
+</details>
+
+<details class="sub">
+<summary id="1-6-microbiological-assays-pathogenic-organisms-and-drug-res">1.6 Microbiological assays, pathogenic organisms and drug resistance</summary>
+<ul>
+<li><b>Microbiological assay of antibiotics:</b> cylinder-plate (diffusion) and turbidimetric methods. Test organisms e.g. <i>Staphylococcus aureus</i>, <i>Bacillus subtilis</i>, <i>Micrococcus luteus</i>.</li>
+<li><b>Vitamin assays:</b> vitamin B12 assayed with <b><i>Lactobacillus leichmannii</i></b>; riboflavin and niacin with <i>Lactobacillus</i> species; calcium pantothenate.</li>
+<li>Common pathogens: <i>Staphylococcus aureus</i>, <i>Streptococcus pyogenes</i>, <i>Streptococcus pneumoniae</i> (pneumonia, meningitis), <i>Mycobacterium tuberculosis</i>, <i>Salmonella typhi</i>, <i>Vibrio cholerae</i>, <i>Clostridium tetani</i>, <i>Corynebacterium diphtheriae</i>, <i>E. coli</i>.</li>
+<li>Viruses: influenza, hepatitis, HIV, dengue, rabies, Ebola (family <b>Filoviridae</b>).</li>
+<li>Fungi: <i>Candida</i>, <i>Aspergillus</i>, dermatophytes. WHO has listed drug-resistant fungi of concern, including <i>Candida</i> species and <i>Cryptococcus neoformans</i>.</li>
+<li>Products made by microorganisms: antibiotics, vitamins (riboflavin by <i>Ashbya</i>, vitamin B12 by <i>Propionibacterium</i>), amino acids (glutamic acid by <i>Corynebacterium</i>), citric acid (<i>Aspergillus niger</i>), enzymes.</li>
+<li>Drug resistance: intrinsic or acquired; transferred by plasmids, transformation, transduction, conjugation. MRSA, MDR-TB, ESBL producers.</li>
+</ul>
+</details>
+</details>
+
+<details class="topic">
+<summary id="2-vaccines-sera-immunology-products-and-biotechnology">2. Vaccines, sera, immunology products and biotechnology</summary>
+
+<details class="sub">
+<summary id="2-1-vaccines">2.1 Vaccines</summary>
+<div class="tw"><table>
+<tr><th>Type</th><th>Examples</th></tr>
+<tr><td>Live attenuated</td><td>BCG, oral polio (OPV), measles, MMR, yellow fever, rotavirus</td></tr>
+<tr><td>Killed (inactivated)</td><td>Injectable polio (IPV), rabies, hepatitis A, whole-cell pertussis</td></tr>
+<tr><td>Toxoids</td><td>Diphtheria, tetanus</td></tr>
+<tr><td>Subunit / polysaccharide</td><td>Hepatitis B (recombinant HBsAg), pneumococcal, meningococcal, Hib</td></tr>
+<tr><td>Conjugate</td><td>Hib conjugate, pneumococcal conjugate</td></tr>
+<tr><td>mRNA / viral vector</td><td>Some COVID-19 vaccines</td></tr>
+</table></div>
+<ul>
+<li>Common vaccines: BCG (tuberculosis), OPV/IPV (poliomyelitis), DPT (diphtheria, pertussis, tetanus), pentavalent (DPT + hepatitis B + Hib), MMR (measles, mumps, rubella), hepatitis B, TT.</li>
+<li>Most vaccines stored at 2–8°C; OPV can be frozen at central stores.</li>
+<li>Standards for biological products: Schedule F(I) of the Drugs Rules.</li>
+<li>Adjuvants (e.g. aluminium salts) increase immune response.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="2-2-sera-antitoxins-and-immunological-products">2.2 Sera, antitoxins and immunological products</summary>
+<ul>
+<li><b>Antisera (antitoxins)</b> give passive immunity: tetanus antitoxin, diphtheria antitoxin, anti-snake venom, anti-rabies serum, anti-D immunoglobulin.</li>
+<li>Immunoglobulins: human normal immunoglobulin, specific immunoglobulins.</li>
+<li><b>Monoclonal antibodies</b> are produced by <b>hybridoma technology</b> (Köhler and Milstein): fusing antibody-producing B cells with myeloma cells. Examples: rituximab, trastuzumab, infliximab.</li>
+<li>Diagnostic antigens: tuberculin, Schick test toxin.</li>
+</ul>
+<div class="callout"><div class="ct">📝 Frequently asked</div><p>The 2026 paper asked which product is made on a large scale by hybridoma technology — <b>monoclonal antibodies</b>.</p></div>
+</details>
+
+<details class="sub">
+<summary id="2-3-recombinant-dna-technology-and-applications">2.3 Recombinant DNA technology and applications</summary>
+<ul>
+<li>Steps: isolate gene of interest → cut with <b>restriction enzymes</b> → insert into vector (plasmid) using <b>DNA ligase</b> → introduce into host (transformation) → select and express → purify product.</li>
+<li>Vectors: plasmids, bacteriophages, cosmids, BACs, YACs.</li>
+<li>Products: recombinant human insulin (first recombinant drug approved), growth hormone, erythropoietin, interferons, hepatitis B vaccine, clotting factors, tissue plasminogen activator.</li>
+<li>PCR (polymerase chain reaction) amplifies DNA; used in diagnosis.</li>
+<li>Gene therapy, transgenic animals and plants, CRISPR gene editing.</li>
+</ul>
+</details>
+</details>
+
+<details class="topic">
+<summary id="3-pharmacognosy-crude-drugs-alkaloids-glycosides-and-herbal-">3. Pharmacognosy — crude drugs, alkaloids, glycosides and herbal standards</summary>
+
+<details class="sub">
+<summary id="3-1-crude-drugs-and-classification">3.1 Crude drugs and classification</summary>
+<ul>
+<li><b>Pharmacognosy</b> is the study of drugs from natural sources (plants, animals, minerals).</li>
+<li>Classification: alphabetical, morphological (leaves, roots, bark, seeds), taxonomical, pharmacological, chemical (based on main constituents), chemotaxonomical.</li>
+<li><b>Organised drugs:</b> have cellular structure (leaves, roots, bark). <b>Unorganised drugs:</b> no cellular structure (gums, resins, latex, dried juices).</li>
+<li>Evaluation: organoleptic, microscopic, physical (moisture, ash values, extractive values), chemical, biological.</li>
+<li>Adulteration: substitution with inferior material, exhausted drugs, synthetic adulterants.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="3-2-alkaloids">3.2 Alkaloids</summary>
+<ul>
+<li>Alkaloids are nitrogen-containing basic compounds, mostly from plants, with strong physiological activity. Usually bitter; precipitated by alkaloidal reagents.</li>
+<li>Tests: <b>Dragendorff's</b> (potassium bismuth iodide — orange/red), <b>Mayer's</b> (potassium mercuric iodide — cream), <b>Wagner's</b> (iodine in potassium iodide — reddish brown), <b>Hager's</b> (picric acid — yellow).</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Drug</th><th>Biological source</th><th>Main alkaloids</th><th>Use</th></tr>
+<tr><td>Opium</td><td><i>Papaver somniferum</i></td><td>Morphine, codeine, papaverine</td><td>Analgesic, antitussive</td></tr>
+<tr><td>Cinchona</td><td><i>Cinchona officinalis</i></td><td>Quinine, quinidine</td><td>Antimalarial, antiarrhythmic</td></tr>
+<tr><td>Rauwolfia</td><td><i>Rauwolfia serpentina</i></td><td>Reserpine</td><td>Antihypertensive</td></tr>
+<tr><td>Belladonna</td><td><i>Atropa belladonna</i></td><td>Atropine, hyoscyamine</td><td>Anticholinergic</td></tr>
+<tr><td>Nux vomica</td><td><i>Strychnos nux-vomica</i></td><td>Strychnine, brucine</td><td>Bitter, stimulant (toxic)</td></tr>
+<tr><td>Ergot</td><td><i>Claviceps purpurea</i> (fungus)</td><td>Ergometrine, ergotamine</td><td>Uterine stimulant, migraine</td></tr>
+<tr><td>Vinca</td><td><i>Catharanthus roseus</i></td><td>Vincristine, vinblastine</td><td>Anticancer</td></tr>
+<tr><td>Ashwagandha</td><td><i>Withania somnifera</i></td><td>Withanine; withanolides</td><td>Adaptogen</td></tr>
+<tr><td>Ipecac</td><td><i>Cephaelis ipecacuanha</i></td><td>Emetine</td><td>Emetic, amoebicide</td></tr>
+<tr><td>Vasaka</td><td><i>Adhatoda vasica</i></td><td>Vasicine</td><td>Expectorant</td></tr>
+</table></div>
+</details>
+
+<details class="sub">
+<summary id="3-3-glycosides">3.3 Glycosides</summary>
+<ul>
+<li>Glycosides = sugar (glycone) + non-sugar (aglycone/genin) linked by a glycosidic bond.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Type</th><th>Drug</th><th>Source</th><th>Test / use</th></tr>
+<tr><td>Cardiac (steroidal)</td><td>Digitalis</td><td><i>Digitalis purpurea</i></td><td>Digitoxin, digoxin; Keller–Kiliani test (deoxy sugars), Legal test, Baljet test</td></tr>
+<tr><td>Anthraquinone</td><td>Senna, cascara, aloe, rhubarb</td><td><i>Cassia angustifolia</i></td><td>Laxative; <b>Borntrager's test</b></td></tr>
+<tr><td>Saponin</td><td>Glycyrrhiza, dioscorea</td><td><i>Glycyrrhiza glabra</i></td><td>Foam test, haemolysis test</td></tr>
+<tr><td>Cyanogenetic</td><td>Bitter almond</td><td><i>Prunus amygdalus</i></td><td>Sodium picrate test</td></tr>
+<tr><td>Isothiocyanate</td><td>Black mustard</td><td><i>Brassica nigra</i></td><td>Counter-irritant</td></tr>
+<tr><td>Flavonoid</td><td>Silymarin, rutin</td><td><i>Silybum marianum</i></td><td>Hepatoprotective; Shinoda test</td></tr>
+<tr><td>Bitter</td><td>Gentian, chirata</td><td><i>Gentiana lutea</i></td><td>Bitters</td></tr>
+</table></div>
+</details>
+
+<details class="sub">
+<summary id="3-4-other-phytoconstituents-and-important-drugs">3.4 Other phytoconstituents and important drugs</summary>
+<ul>
+<li><b>Tannins:</b> polyphenols that precipitate proteins; used as astringents (catechu, myrobalan/haritaki — <i>Terminalia chebula</i>). Tests: ferric chloride, gelatin.</li>
+<li><b>Volatile oils (essential oils):</b> clove (eugenol), peppermint (menthol), tulsi, eucalyptus, cinnamon.</li>
+<li><b>Resins:</b> asafoetida, benzoin, cannabis, ginger (oleoresin).</li>
+<li><b>Gums and mucilages:</b> acacia, tragacanth, guar gum, ispaghula.</li>
+<li><b>Lipids:</b> castor oil, chaulmoogra oil, cocoa butter, beeswax, lanolin.</li>
+<li>Other drugs: turmeric (curcumin), neem, amla, brahmi (<i>Bacopa monnieri</i>), shankhpushpi, ginkgo, ginseng, liquorice.</li>
+<li>Fibres: cotton, jute; surgical dressings.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="3-5-herbal-drug-technology-and-indian-systems-of-medicine">3.5 Herbal drug technology and Indian systems of medicine</summary>
+<ul>
+<li>Herbs are used as pharmaceutical raw materials for extracts, phytopharmaceuticals and herbal formulations.</li>
+<li>Herbal formulations: syrups, mixtures, tablets, capsules, churnas, asavas and arishtas (fermented preparations in Ayurveda).</li>
+<li>Hygroscopic herbal extracts are often mixed with adsorbents such as colloidal silica to improve handling.</li>
+<li><b>Indian systems of medicine:</b> Ayurveda, Siddha, Unani, and Homoeopathy; regulated as AYUSH. ASU drugs are covered by Chapter IVA of the Drugs and Cosmetics Act; GMP in Schedule T.</li>
+<li><b>Phytopharmaceutical drug</b> (Rule 2(eb)): purified and standardised fraction with at least four defined bioactive or phytochemical compounds from a medicinal plant extract.</li>
+<li>Novel herbal dosage forms: <b>phytosomes</b> (phospholipid complexes), liposomes, nanoparticles.</li>
+<li>Herbal cosmetics: lipsticks, creams, shampoos with plant ingredients (e.g. shikonin from <i>Lithospermum</i> roots as a colour).</li>
+<li>Standardisation of herbal drugs: WHO guidelines; marker compounds; HPTLC fingerprinting.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="3-6-nutraceuticals-cosmetics-and-health-supplements">3.6 Nutraceuticals, cosmetics and health supplements</summary>
+<ul>
+<li><b>Nutraceutical</b> (Food Safety and Standards Act, 2006, Section 22): foods, extracts or combinations of ingredients such as vitamins, minerals, amino acids, enzymes, botanicals and substances of plant or animal origin with nutritional or physiological benefits, used to maintain health. Ayurvedic, Siddha and Unani drugs and narcotic or psychotropic substances are excluded.</li>
+<li>FSSAI regulates health supplements, nutraceuticals, foods for special dietary use and functional foods in India.</li>
+<li>Cosmetic science: formulation of creams, lotions, shampoos, lipsticks, powders; standards now under the Cosmetics Rules, 2020 (earlier Schedule S).</li>
+<li>Cosmetics ingredients: emollients, humectants, surfactants, preservatives, colours, perfumes.</li>
+</ul>
+<div class="callout"><div class="ct">📝 Frequently asked</div><p>The 2026 paper asked what "nutraceutical" includes under Section 22 of the Food Safety and Standards Act, and matched terms such as health supplement with their descriptions.</p></div>
+</details>
+
+<details class="sub">
+<summary id="3-7-national-health-programmes-and-pharma-gk">3.7 National health programmes and pharma GK</summary>
+<ul>
+<li>National Health Mission (NHM) includes National Rural Health Mission and National Urban Health Mission.</li>
+<li>National Tuberculosis Elimination Programme; National AIDS Control Programme; Universal Immunisation Programme; National Vector Borne Disease Control Programme; Ayushman Bharat (health and wellness centres and PM-JAY health insurance); Pradhan Mantri Bhartiya Janaushadhi Pariyojana (affordable generic medicines).</li>
+<li>In Maharashtra, the integrated scheme Mahatma Jyotirao Phule Jan Arogya Yojana works with PM-JAY.</li>
+<li>Drug control: CDSCO at the centre headed by the Drugs Controller General (India); Food and Drugs Administration in Maharashtra.</li>
+</ul>
+<div class="callout"><div class="ct">📝 Frequently asked</div><p>The 2026 paper asked about pooled procurement of essential medicines by States, features of Ayushman Bharat PM-JAY, and WHO's list of drug-resistant fungi.</p></div>
+</details>
+</details>
+
+<div class="nav"><a href="./pharmaceutical-chemistry.html">← Pharmaceutical Chemistry, Analysis &amp; Pharmacopoeia</a><a href="./non-technical.html">Non-Technical: Marathi, English, GK &amp; Reasoning →</a></div>
+<footer>औषध निरीक्षक व औषध निर्माण अधिकारी · Drug Inspector &amp; Pharmacist practice<br><span class="disc-en" lang="en">Independent practice material. Not affiliated with or endorsed by MPSC or the Government of Maharashtra. MPSC is named only to identify the exam.</span><br><span class="disc-mr" lang="mr">हे स्वतंत्र सराव साहित्य आहे. MPSC किंवा महाराष्ट्र शासनाशी याचा कोणताही संबंध किंवा मान्यता नाही.</span></footer>
+</main>
+<script id="theme-toggle-script">(function(){
+var root=document.documentElement,b=document.getElementById('themeToggle');
+function apply(t){
+ t=t==='dark'?'dark':'light';
+ root.setAttribute('data-theme',t);root.style.colorScheme=t;
+ var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t);
+ var label=t==='dark'?'Switch to light mode':'Switch to dark mode';
+ b.setAttribute('aria-label',label);b.setAttribute('title',label);
+}
+function saved(){try{return localStorage.getItem('mpsc_hub_theme')==='dark'?'dark':'light'}catch(e){return root.getAttribute('data-theme')||'light'}}
+apply(root.getAttribute('data-theme'));
+b.addEventListener('click',function(){
+ var t=root.getAttribute('data-theme')==='dark'?'light':'dark';
+ apply(t);try{localStorage.setItem('mpsc_hub_theme',t)}catch(e){}
+});
+window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key===null)apply(e.newValue)});
+window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
+})();</script>
+<script>(function(){
+var q=document.getElementById('q'),ds=[].slice.call(document.querySelectorAll('details')),st=document.getElementById('status');
+function norm(s){return (s||'').toLowerCase().replace(/\s+/g,' ').trim()}
+function run(){
+ var t=norm(q.value),n=0;
+ ds.forEach(function(d){d.classList.remove('hidden')});
+ if(!t){ds.forEach(function(d){d.open=d.dataset.was==='1'});if(st)st.textContent='';return}
+ ds.forEach(function(d){
+  var s=d.querySelector(':scope>summary');var hit=norm(s.textContent).indexOf(t)>=0;
+  var inner=[].slice.call(d.querySelectorAll('summary,h3,h4')).some(function(h){return norm(h.textContent).indexOf(t)>=0});
+  if(hit||inner){d.open=true;n++;if(d.classList.contains('sub')&&!hit){/* keep */}}
+  else d.classList.add('hidden');
+ });
+ if(st)st.textContent=n?n+' section(s) match · जुळणारे भाग: '+n:'No heading matches · जुळणारे शीर्षक नाही';
+}
+ds.forEach(function(d){d.dataset.was=d.open?'1':'0'});
+q.addEventListener('input',run);
+document.getElementById('openAll').addEventListener('click',function(){ds.forEach(function(d){d.open=true})});
+document.getElementById('closeAll').addEventListener('click',function(){ds.forEach(function(d){d.open=false})});
+function fromHash(){var h=decodeURIComponent(location.hash.slice(1));if(!h)return;var el=document.getElementById(h);if(!el)return;var p=el;while(p){if(p.tagName==='DETAILS')p.open=true;p=p.parentElement}setTimeout(function(){el.scrollIntoView({block:'start'})},50)}
+window.addEventListener('hashchange',fromHash);fromHash();
+var p=new URLSearchParams(location.search).get('q');if(p){q.value=p;run()}
+})();</script>
+</body>
+</html>

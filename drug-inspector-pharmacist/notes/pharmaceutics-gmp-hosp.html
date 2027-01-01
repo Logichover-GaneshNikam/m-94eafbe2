@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Pharmaceutics, GMP, QC & Hospital Pharmacy · Notes · Drug Inspector & Pharmacist</title>
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--tx:#1b2333;--mut:#5b6478;--bd:#dde2ec;--pri:#1f4fd1;--pri2:#e8eeff;--ok:#157a3a;--okbg:#e6f6ec;--bad:#b42318;--badbg:#fdecea;--warn:#8a5a00;--warnbg:#fff4dc;--chip:#eef1f7;--sh:0 1px 3px rgba(20,30,60,.08);color-scheme:light}
+:root[data-theme="dark"]{--bg:#0f1420;--card:#182032;--tx:#e7ebf5;--mut:#b0bad0;--bd:#3b4863;--pri:#8aafff;--pri2:#22304f;--ok:#6ee7a0;--okbg:#123524;--bad:#ff9b9b;--badbg:#431e25;--warn:#ffd27a;--warnbg:#3a2e12;--chip:#222c42;--sh:none;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;overflow-x:hidden}
+body{background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;line-height:1.6;-webkit-text-size-adjust:100%}
+a{color:var(--pri);overflow-wrap:anywhere}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+.wrap{max-width:780px;margin:0 auto;padding:12px 12px 40px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
+.back{display:inline-flex;align-items:center;min-height:44px;padding:4px 12px;border-radius:10px;background:var(--pri2);color:var(--pri);text-decoration:none;font-weight:600;font-size:.92rem}
+#themeToggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:44px;min-width:84px;padding:5px 12px;border:1px solid #c8d0df;border-radius:999px;background:#fff;color:#1b2333;font-size:14px;font-weight:600;line-height:1.2;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+#themeToggle:focus-visible{outline:3px solid #1f4fd1;outline-offset:2px}
+#themeToggle .to-light{display:none}
+:root[data-theme="dark"] #themeToggle .to-light{display:inline}
+:root[data-theme="dark"] #themeToggle .to-dark{display:none}
+:root[data-theme="dark"] #themeToggle{background:#222c42;color:#e7ebf5;border-color:#53617e}
+h1{font-size:1.35rem;line-height:1.3;margin:6px 0 2px}
+.sub{color:var(--mut);margin:0 0 12px;font-size:.95rem}
+.mr{color:var(--mut)}
+.panel{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px 14px;box-shadow:var(--sh);margin:0 0 12px}
+.searchbox{position:sticky;top:0;z-index:10;background:var(--bg);padding:6px 0 8px}
+.searchbox input{width:100%;min-height:46px;border:1px solid var(--bd);border-radius:12px;background:var(--card);padding:8px 12px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;border:1px solid var(--bd);border-radius:10px;background:var(--card);padding:4px 12px;font-weight:600;font-size:.9rem}
+.tlist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.tlist a{display:block;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px 14px;color:inherit;text-decoration:none;box-shadow:var(--sh)}
+.tlist a:hover,.tlist a:focus-visible{border-color:var(--pri);outline:none}
+.tlist .t{font-weight:700;font-size:1.02rem}
+.tlist .m{color:var(--mut);font-size:.92rem}
+.tlist .s{color:var(--mut);font-size:.84rem;margin-top:2px}
+.hits{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:6px}
+.hits a{display:block;background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:8px 12px;text-decoration:none;color:inherit}
+.hits .m{display:block;color:var(--mut);font-size:.82rem}
+details.topic{border:1px solid var(--bd);border-radius:14px;background:var(--card);margin:0 0 10px;padding:0 12px;box-shadow:var(--sh)}
+details.topic>summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-weight:700;font-size:1.02rem;padding:6px 0}
+details.sub{border:1px solid var(--bd);border-radius:10px;background:var(--bg);margin:0 0 8px;padding:0 10px}
+details.sub>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+h3{font-size:1rem;margin:14px 0 4px;color:var(--pri)}
+h4{font-size:.96rem;margin:10px 0 4px}
+p{margin:4px 0 8px}
+ul,ol{margin:0 0 10px;padding-left:20px}
+li{margin:3px 0}
+.tw{overflow-x:auto;margin:6px 0 10px;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{border:1px solid var(--bd);padding:6px 7px;text-align:left;vertical-align:top}
+th{background:var(--chip);font-weight:600}
+mark{background:#fff1a8;color:#1b2333;padding:0 2px;border-radius:3px}
+:root[data-theme="dark"] mark{background:#6b5a12;color:#fff}
+.callout{border-left:4px solid var(--pri);background:var(--pri2);border-radius:8px;padding:8px 10px;margin:8px 0 10px;font-size:.94rem}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p:last-child,.callout ul:last-child{margin-bottom:0}
+.co-trap{border-left-color:var(--bad);background:var(--badbg)}
+.co-mnem{border-left-color:var(--warn);background:var(--warnbg)}
+.co-key{border-left-color:var(--ok);background:var(--okbg)}
+.prac{display:inline-flex;align-items:center;min-height:44px;background:var(--pri);color:#fff;font-weight:600;border-radius:10px;padding:8px 14px;text-decoration:none;margin:4px 0 10px}
+:root[data-theme="dark"] .prac{color:#0f1420}
+.nav{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:12px}
+.nav a{display:inline-flex;align-items:center;min-height:44px;padding:6px 12px;border:1px solid var(--bd);border-radius:10px;background:var(--card);text-decoration:none;font-weight:600}
+.note-sm{font-size:.86rem;color:var(--mut)}
+.hidden{display:none!important}
+footer{color:var(--mut);font-size:.84rem;margin-top:22px;text-align:center}
+@media print{#themeToggle,.searchbox,.tools{display:none!important}}
+</style>
+<link rel="stylesheet" href="../../assets/exam-site.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="es" data-es-page="notes">
+<!-- es:chrome start -->
+<div class="es-top"><div class="es-bar">
+<a class="es-brand" href="../index.html"><span class="es-mark" aria-hidden="true">DI</span><span class="es-brand-text"><span class="es-title">Drug Inspector &amp; Pharmacist 2027 Prep</span><span class="es-sub" lang="mr">औषध निरीक्षक व औषध निर्माण अधिकारी</span></span></a>
+<div class="es-actions"><a class="es-all" href="../../all-exams/index.html">All Exams</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark">Dark</span><span class="to-light">Light</span></button></div>
+</div></div>
+<nav class="es-tabs" aria-label="Site sections"><div class="es-tabs-in"><a href="../index.html">Home</a><a href="../practice.html">Practice</a><a href="../model-papers.html">Model Papers</a><a href="../pyq.html">Previous Papers</a><a href="../notes.html" aria-current="page">Notes</a><a href="../planner.html">Planner</a></div></nav>
+<nav class="es-crumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep" aria-hidden="true">›</span><a href="../notes.html">Notes</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">Pharmaceutics, GMP, QC &amp; Hospital Pharmacy</span></nav>
+<!-- es:chrome end -->
+<div class="sample-strip"><div class="sample-strip-in"><strong>500 sample questions</strong><span>Full bank: 7,010 questions</span><span lang="mr">५०० नमुना प्रश्न उपलब्ध</span></div></div>
+<main class="wrap">
+<div class="topbar"><a class="back" href="../notes.html">← नोट्स · Notes</a></div>
+<h1>Pharmaceutics, GMP, QC &amp; Hospital Pharmacy</h1>
+<p class="sub" lang="mr">औषधनिर्माण, GMP, QC व रुग्णालय फार्मसी · पूर्ण अभ्यास नोट्स · Full study notes</p>
+<a class="prac" href="../practice.html?topic=pharmaceutics-gmp-hosp">या विषयाचे प्रश्न सोडवा · Practise this topic →</a>
+<div class="searchbox"><input type="search" id="q" placeholder="शोधा · Search headings (e.g. Schedule X, tablet)" aria-label="Search headings"><div id="status" class="note-sm" aria-live="polite"></div></div>
+<div class="tools"><button type="button" class="btn" id="openAll">सर्व उघडा · Open all</button><button type="button" class="btn" id="closeAll">सर्व बंद करा · Close all</button></div>
+<details class="topic" open>
+<summary id="1-preformulation-dosage-forms-and-routes">1. Preformulation, dosage forms and routes</summary>
+
+<details class="sub" open>
+<summary id="1-1-preformulation-studies">1.1 Preformulation studies</summary>
+<ul>
+<li>Preformulation is the study of the <b>physical and chemical properties</b> of a new drug substance before it is formulated, so that a stable, safe and effective dosage form can be designed.</li>
+<li>Properties studied: organoleptic properties, purity, particle size and shape, crystal form and polymorphism, solubility and dissolution, pKa and ionisation, partition coefficient (log P), hygroscopicity, flow properties, compressibility, stability (hydrolysis, oxidation, photolysis), and compatibility with excipients.</li>
+<li><b>Polymorphism:</b> the same substance crystallising in different crystal forms. Polymorphs can differ in solubility, melting point and stability; the most stable form is usually the least soluble. Amorphous forms are usually more soluble than crystalline forms.</li>
+<li><b>pKa:</b> weak acids are more soluble at pH above their pKa (ionised form); weak bases are more soluble at pH below their pKa.</li>
+<li><b>BCS classification</b> (Biopharmaceutics Classification System): Class I high solubility, high permeability; Class II low solubility, high permeability; Class III high solubility, low permeability; Class IV low solubility, low permeability.</li>
+<li><b>Particle size</b> is reduced by milling; surface area can be measured by the <b>BET nitrogen adsorption</b> method. Flow is measured by angle of repose (lower angle = better flow) and Carr's index.</li>
+</ul>
+<div class="callout"><div class="ct">📝 Frequently asked</div><p>The 2026 Drug Inspector paper asked what preformulation studies of a newly synthesised drug focus on — the <b>physicochemical properties</b> of the new drug. It also asked what the BET nitrogen adsorption method measures — <b>surface area of a powder</b>.</p></div>
+</details>
+
+<details class="sub">
+<summary id="1-2-routes-of-administration">1.2 Routes of administration</summary>
+<div class="tw"><table>
+<tr><th>Route</th><th>Notes</th></tr>
+<tr><td>Oral</td><td>Most common, convenient, economical; affected by gastric pH, enzymes and first-pass metabolism; not for unconscious or vomiting patients.</td></tr>
+<tr><td>Sublingual / buccal</td><td>Absorbed through oral mucosa directly into systemic circulation, largely avoiding first-pass metabolism (e.g. nitroglycerin sublingual).</td></tr>
+<tr><td>Intravenous (IV)</td><td>100% bioavailability, rapid onset; must be sterile, clear and free of pyrogens; oily solutions and suspensions are not given IV.</td></tr>
+<tr><td>Intramuscular (IM)</td><td>Aqueous or oily solutions or suspensions; depot effect possible.</td></tr>
+<tr><td>Subcutaneous (SC)</td><td>Small volumes; e.g. insulin, heparin.</td></tr>
+<tr><td>Intradermal</td><td>Very small volume into the dermis; BCG vaccine, sensitivity tests.</td></tr>
+<tr><td>Intrathecal</td><td>Into the subarachnoid space; must be preservative-free.</td></tr>
+<tr><td>Rectal</td><td>Suppositories; partly avoids first-pass metabolism; useful in vomiting.</td></tr>
+<tr><td>Inhalation</td><td>Rapid action in lungs; aerosols, dry powder inhalers, nebulisers.</td></tr>
+<tr><td>Transdermal</td><td>Patches for systemic effect over long periods.</td></tr>
+<tr><td>Topical</td><td>Local effect on skin, eye, ear, nose.</td></tr>
+</table></div>
+</details>
+
+<details class="sub">
+<summary id="1-3-tablets">1.3 Tablets</summary>
+<ul>
+<li><b>Excipients:</b> diluents (lactose, starch, microcrystalline cellulose, mannitol); binders (starch paste, povidone PVP, gelatin, acacia); disintegrants (starch, sodium starch glycolate, croscarmellose sodium, crospovidone — the last three are superdisintegrants); lubricants (magnesium stearate, stearic acid); glidants (talc, colloidal silicon dioxide); antiadherents; colours, flavours, sweeteners.</li>
+<li><b>Granulation:</b> wet granulation (binder solution), dry granulation (slugging or roller compaction, for moisture- and heat-sensitive drugs), direct compression (no granulation; needs good flow and compressibility).</li>
+<li><b>Tablet defects:</b> <b>capping</b> — partial or complete separation of the top or bottom crown; <b>lamination</b> — separation of the tablet into two or more layers; <b>chipping</b> — pieces break off edges; <b>cracking</b> — cracks on the surface; <b>picking and sticking</b> — material sticks to punch faces; <b>mottling</b> — uneven colour.</li>
+<li><b>Evaluation:</b> weight variation, hardness (Monsanto, Pfizer, Strong-Cobb testers), friability (Roche friabilator, usually not more than 1%), disintegration, dissolution, content uniformity, thickness.</li>
+<li><b>Coatings:</b> sugar coating, film coating (HPMC, ethyl cellulose), enteric coating (cellulose acetate phthalate, HPMC phthalate, methacrylic acid copolymers — resist stomach acid and dissolve in intestine), compression coating.</li>
+<li>Types: chewable, effervescent (citric/tartaric acid + sodium bicarbonate), dispersible, sublingual, buccal, multilayer, sustained-release, orally disintegrating.</li>
+</ul>
+<div class="callout co-trap"><div class="ct">⚠ Trap</div><p><b>Capping</b> is separation of the crown; <b>lamination</b> is separation into two or more distinct layers. The 2026 paper asked for the term for separation of a tablet into two or more distinct layers — <b>lamination</b>.</p></div>
+</details>
+
+<details class="sub">
+<summary id="1-4-capsules">1.4 Capsules</summary>
+<ul>
+<li><b>Hard gelatin capsules:</b> two pieces (body and cap); filled with powders, granules or pellets; sizes 000, 00, 0, 1, 2, 3, 4, 5 (000 largest, 5 smallest).</li>
+<li><b>Soft gelatin capsules:</b> one piece, sealed; filled with liquids, suspensions or pastes; contain plasticizers such as glycerin or sorbitol.</li>
+<li>Gelatin is obtained by partial hydrolysis of collagen. Empty gelatin capsules are "components of a drug" under the Drugs and Cosmetics Act.</li>
+<li>HPMC (vegetarian) capsules are used as an alternative to gelatin.</li>
+<li>Evaluation: weight variation, content uniformity, disintegration, dissolution, moisture.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="1-5-liquid-dosage-forms-solutions-suspensions-emulsions">1.5 Liquid dosage forms — solutions, suspensions, emulsions</summary>
+<p><b>Solutions:</b> syrups (concentrated sugar solutions; about 66.7% w/w sucrose in simple syrup IP — high sugar concentration resists microbial growth because little free water is available), elixirs (sweetened hydroalcoholic), linctus (viscous syrupy preparation for cough), mouthwashes, gargles, aromatic waters.</p>
+<p><b>Suspensions:</b> insoluble solid dispersed in a liquid.</p>
+<ul>
+<li><b>Stokes' law</b> gives sedimentation velocity: v = d²(ρs − ρl)g / 18η. Settling is slower with smaller particles and higher viscosity of the medium.</li>
+<li><b>Flocculated suspension:</b> particles form loose aggregates (flocs); settles quickly but the sediment is loose and <b>easily redispersed</b>.</li>
+<li><b>Deflocculated suspension:</b> particles settle slowly but form a compact sediment (<b>caking</b>) that is hard to redisperse.</li>
+<li>Suspending agents: acacia, tragacanth, sodium CMC, methylcellulose, bentonite, carbomer. Wetting agents: surfactants.</li>
+</ul>
+<p><b>Emulsions:</b> one liquid dispersed as droplets in another immiscible liquid, stabilised by an emulsifying agent.</p>
+<ul>
+<li>Types: o/w, w/o, multiple (w/o/w, o/w/o), microemulsions.</li>
+<li><b>HLB (Hydrophilic–Lipophilic Balance):</b> low HLB (about 3–6) favours w/o emulsions; high HLB (about 8–18) favours o/w emulsions.</li>
+<li>Emulsifying agents: acacia, gelatin, lecithin, soaps, Tweens (polysorbates), Spans (sorbitan esters). <b>Tween 80 = polyoxyethylene (20) sorbitan monooleate</b>; Tween 60 = monostearate; Tween 20 = monolaurate.</li>
+<li>Instability: <b>creaming</b> (reversible rising or settling of droplets), <b>flocculation</b>, <b>coalescence/cracking</b> (irreversible separation), <b>phase inversion</b>.</li>
+<li>Identification tests: dilution test, dye test (Sudan III colours oil), conductivity test (o/w conducts).</li>
+<li>Microemulsion droplet size is typically in the nanometre range (about 10–100 nm).</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="1-6-semisolids-suppositories-and-other-forms">1.6 Semisolids, suppositories and other forms</summary>
+<ul>
+<li><b>Ointments:</b> greasy bases — hydrocarbon (petrolatum, paraffin), absorption (wool fat, hydrophilic petrolatum), water-removable (o/w emulsion bases), water-soluble (PEG).</li>
+<li><b>Creams:</b> emulsions (o/w or w/o), less greasy. <b>Pastes:</b> high proportion of powder, stiff. <b>Gels:</b> semisolid with gelling agent (carbomer, HPMC).</li>
+<li><b>Suppositories:</b> bases — cocoa butter (theobroma oil, melts at body temperature), glycerinated gelatin, polyethylene glycol. Release is fastest when the drug and base have opposite affinities, e.g. a water-soluble drug in an oily base.</li>
+<li><b>Powders:</b> dusting powders, effervescent powders, insufflations. <b>Granules.</b></li>
+<li><b>Ophthalmic preparations:</b> must be sterile; isotonic (equivalent to about 0.9% NaCl); pH near tear pH (about 7.4) where possible; preserved for multidose containers. Standards are in Schedule FF.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="1-7-pharmaceutical-additives-vehicles-and-waters">1.7 Pharmaceutical additives, vehicles and waters</summary>
+<div class="tw"><table>
+<tr><th>Additive</th><th>Purpose</th><th>Examples</th></tr>
+<tr><td>Preservatives</td><td>Prevent microbial growth</td><td>Parabens (methyl, propyl parahydroxybenzoate), benzoic acid, sodium benzoate, chlorocresol, phenylmercuric nitrate, benzalkonium chloride</td></tr>
+<tr><td>Antioxidants</td><td>Prevent oxidation</td><td>Sodium metabisulphite, ascorbic acid, BHA, BHT, tocopherol</td></tr>
+<tr><td>Chelating agents</td><td>Bind metal ions that catalyse oxidation</td><td>EDTA, citric acid</td></tr>
+<tr><td>Buffers</td><td>Maintain pH</td><td>Phosphate, citrate, acetate buffers</td></tr>
+<tr><td>Sweeteners</td><td>Taste</td><td>Sucrose, sorbitol, saccharin, aspartame</td></tr>
+<tr><td>Suspending agents</td><td>Slow settling</td><td>CMC, tragacanth, bentonite</td></tr>
+<tr><td>Emulsifying agents</td><td>Stabilise emulsions</td><td>Acacia, Tweens, Spans</td></tr>
+</table></div>
+<p><b>Types of water:</b> potable (drinking) water; purified water (by distillation, ion exchange or reverse osmosis); <b>water for injection (WFI)</b> — purified water free of pyrogens; sterile water for injection; bacteriostatic water for injection (contains preservative, for multiple-dose use).</p>
+<p><b>Vehicles:</b> aqueous (water, syrup), hydroalcoholic, oily (arachis, sesame, cottonseed oil for injections).</p>
+</details>
+
+<details class="sub">
+<summary id="1-8-storage-conditions">1.8 Storage conditions</summary>
+<div class="tw"><table>
+<tr><th>Term</th><th>Meaning (typical pharmacopoeial usage)</th></tr>
+<tr><td>Store in a cold place / refrigerator</td><td>2°C to 8°C</td></tr>
+<tr><td>Store in a cool place</td><td>8°C to 25°C</td></tr>
+<tr><td>Room temperature</td><td>The temperature in the working area; controlled room temperature often 20°C to 25°C</td></tr>
+<tr><td>Store in a freezer</td><td>−25°C to −10°C (deep freeze colder)</td></tr>
+<tr><td>Protect from light</td><td>Use light-resistant containers (amber glass)</td></tr>
+</table></div>
+<p>Cold chain for most vaccines: 2°C to 8°C. Some vaccines (e.g. oral polio) are kept frozen at central stores. The 2026 paper asked the temperature range generally specified for refrigerated pharmaceutical raw materials — <b>2°C to 8°C</b>.</p>
+</details>
+</details>
+
+<details class="topic">
+<summary id="2-sterile-products-parenteral-manufacture-and-novel-drug-del">2. Sterile products, parenteral manufacture and novel drug delivery</summary>
+
+<details class="sub">
+<summary id="2-1-parenteral-products">2.1 Parenteral products</summary>
+<ul>
+<li>Parenterals are sterile preparations given by injection or infusion. They must be <b>sterile, pyrogen-free, free from particles</b>, and usually isotonic.</li>
+<li>Types: solutions, suspensions, emulsions, dry powders for reconstitution; small volume parenterals (SVP, up to 100 mL) and <b>large volume parenterals (LVP, more than 100 mL</b>, e.g. IV fluids).</li>
+<li>Vehicles: water for injection; non-aqueous vehicles such as fixed oils.</li>
+<li>Containers: glass ampoules, vials, bottles; plastic bags for LVP. Glass types: Type I (borosilicate, most resistant), Type II (treated soda-lime), Type III (soda-lime), NP (non-parenteral).</li>
+<li>Closures: rubber stoppers tested for compatibility.</li>
+<li>Tests: sterility, pyrogen/bacterial endotoxin, clarity (particulate matter), leakage, content, pH.</li>
+<li>Production is done in clean rooms with HEPA-filtered air; aseptic filling is used when the product cannot be terminally sterilised.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="2-2-clean-rooms-hepa-filters-and-grades">2.2 Clean rooms, HEPA filters and grades</summary>
+<ul>
+<li><b>HEPA (High Efficiency Particulate Air) filter:</b> removes at least <b>99.97%</b> of particles of <b>0.3 µm</b> diameter. Integrity is tested by the <b>DOP (dioctyl phthalate) test</b> or PAO aerosol test.</li>
+<li>Laminar airflow benches give unidirectional filtered air; horizontal or vertical flow.</li>
+<li>Revised Schedule M classifies clean areas for sterile products into <b>Grades A, B, C and D</b>:
+<ul>
+<li><b>Grade A:</b> local zone for high-risk operations such as filling and aseptic connections;</li>
+<li><b>Grade B:</b> background environment for the Grade A zone in aseptic preparation and filling;</li>
+<li><b>Grades C and D:</b> clean areas for less critical stages.</li>
+</ul></li>
+<li>Older classifications used Class 100, 10,000 and 100,000 (US Federal Standard 209E), based on particles per cubic foot.</li>
+</ul>
+<div class="callout"><div class="ct">📝 Frequently asked</div><p>The 2026 paper asked the efficiency of an intact HEPA filter for 0.3 µm particles (<b>99.97%</b>) and which system the DOP test validates (<b>HEPA filters</b>).</p></div>
+</details>
+
+<details class="sub">
+<summary id="2-3-novel-drug-delivery-systems-ndds">2.3 Novel drug delivery systems (NDDS)</summary>
+<div class="tw"><table>
+<tr><th>System</th><th>Key point</th></tr>
+<tr><td>Sustained / controlled release</td><td>Releases drug slowly over a longer time; reduces dosing frequency. Mechanisms: dissolution-controlled, diffusion-controlled (reservoir or matrix), erosion-controlled, osmotic pumps (OROS).</td></tr>
+<tr><td>Microencapsulation</td><td>Tiny particles or droplets coated with a polymer; used for sustained release, taste masking, stability.</td></tr>
+<tr><td>Gastroretentive</td><td>Stays in the stomach longer: floating (effervescent or non-effervescent), swelling, mucoadhesive systems.</td></tr>
+<tr><td>Mucoadhesive / buccal</td><td>Adheres to mucosa; polymers such as carbomer, chitosan, HPMC.</td></tr>
+<tr><td>Transdermal</td><td>Patch delivers drug through skin; avoids first-pass metabolism. Types: reservoir, matrix, drug-in-adhesive.</td></tr>
+<tr><td>Ocular inserts</td><td><b>Ocusert (pilocarpine)</b> releases drug slowly in the eye; the rate-controlling membrane is <b>ethylene-vinyl acetate (EVA)</b> copolymer.</td></tr>
+<tr><td>Implantable</td><td>Placed under the skin for long-term release (e.g. contraceptive implants).</td></tr>
+<tr><td>Intrauterine</td><td>IUDs releasing copper or hormones.</td></tr>
+<tr><td>Nasopulmonary</td><td>Nasal sprays, metered-dose inhalers, dry powder inhalers, nebulisers.</td></tr>
+<tr><td>Targeted</td><td>Liposomes, niosomes, nanoparticles, monoclonal antibody conjugates deliver drug to a specific site.</td></tr>
+<tr><td>Liposomes</td><td>Vesicles of phospholipid bilayers; carry hydrophilic drugs in the aqueous core and lipophilic drugs in the bilayer.</td></tr>
+<tr><td>Niosomes</td><td>Vesicles made of non-ionic surfactants.</td></tr>
+<tr><td>Phytosomes</td><td>Complex of herbal extract with phospholipids to improve absorption.</td></tr>
+</table></div>
+<div class="callout"><div class="ct">📝 Frequently asked</div><p>The 2026 paper asked the rate-controlling membrane used in the pilocarpine Ocusert — <b>ethylene vinyl acetate</b>.</p></div>
+</details>
+
+<details class="sub">
+<summary id="2-4-industrial-pharmacy-scale-up-and-technology-transfer">2.4 Industrial pharmacy — scale-up and technology transfer</summary>
+<ul>
+<li><b>Pilot plant:</b> intermediate scale between laboratory and production, used to study scale-up problems. For oral solid dosage forms, a pilot batch is generally about <b>10%</b> of the production batch (the 2026 paper asked this).</li>
+<li>Scale-up issues: mixing efficiency, drying time, granulation endpoint, compression speed, heat transfer.</li>
+<li><b>Technology transfer:</b> transfer of product and process knowledge from development to manufacturing, or between sites; includes documents, validation and comparability.</li>
+<li>Regulatory authorities: CDSCO (central), State licensing authorities, and foreign regulators such as US FDA, EMA.</li>
+<li>US FDA: IND application is covered by <b>21 CFR Part 312</b>; NDA by 21 CFR Part 314; cGMP by 21 CFR Parts 210 and 211.</li>
+</ul>
+</details>
+</details>
+
+<details class="topic">
+<summary id="3-gmp-schedule-m-validation-stability-and-quality-assurance">3. GMP (Schedule M), validation, stability and quality assurance</summary>
+
+<details class="sub">
+<summary id="3-1-schedule-m-revised-gmp-2023">3.1 Schedule M — revised GMP (2023)</summary>
+<ul>
+<li>Schedule M: "Good Manufacturing Practices and Requirements of Premises, Plant and Equipment for Pharmaceutical Products" (Rules 71, 74, 76, 78).</li>
+<li>The revised Schedule M was notified by <b>G.S.R. 922(E) dated 28 December 2023</b>. It aligns Indian GMP with international (WHO) GMP and adds a <b>Pharmaceutical Quality System</b>, <b>Quality Risk Management</b>, product quality review, computerised systems, and specific parts for different product types.</li>
+<li>Implementation: large manufacturers (turnover above ₹250 crore) within six months of publication; small and medium manufacturers (turnover up to ₹250 crore) within twelve months, later extended by further orders.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Part</th><th>Subject</th></tr>
+<tr><td>I</td><td>GMP for pharmaceutical products: main principles (PQS, QRM, sanitation, qualification and validation, complaints, recalls, change control, self-inspection, personnel, premises, equipment, materials, documentation, production, QC, computerised systems)</td></tr>
+<tr><td>II</td><td>Sterile products, parenteral preparations (SVP and LVP) and sterile ophthalmic preparations</td></tr>
+<tr><td>III</td><td>Products containing hazardous substances such as sex hormones, steroids or cytotoxic substances</td></tr>
+<tr><td>IV</td><td>Biological products</td></tr>
+<tr><td>V</td><td>Radiopharmaceutical products</td></tr>
+<tr><td>VI</td><td>Phytopharmaceuticals</td></tr>
+<tr><td>VII</td><td>Investigational pharmaceutical products for clinical trials</td></tr>
+<tr><td>VIII</td><td>Oral solid dosage forms (tablets and capsules)</td></tr>
+<tr><td>IX</td><td>Oral liquids (syrups, elixirs, emulsions, suspensions)</td></tr>
+<tr><td>X</td><td>Topical products / external preparations</td></tr>
+<tr><td>XI</td><td>Metered-dose inhalers</td></tr>
+<tr><td>XII</td><td>Active pharmaceutical ingredients</td></tr>
+<tr><td>XIII</td><td>Requirements of plant and equipment</td></tr>
+</table></div>
+<ul>
+<li>Beta-lactam antibiotics (penicillins, cephalosporins) and sex hormones/cytotoxic drugs are made in <b>separate facilities</b> to avoid cross-contamination.</li>
+<li><b>WHO-GMP certificate</b> (Certificate of Pharmaceutical Product scheme) is issued in India by the State Licensing Authority, often with CDSCO.</li>
+<li>Schedule T: GMP for Ayurvedic, Siddha and Unani medicines. Schedule L-I: Good Laboratory Practices.</li>
+</ul>
+<div class="callout"><div class="ct">📝 Frequently asked</div><p>The 2026 paper asked about new provisions of the latest overhaul of Schedule M, such as requirements for biological products, quality risk management and product quality review.</p></div>
+</details>
+
+<details class="sub">
+<summary id="3-2-gmp-terms-and-documentation">3.2 GMP terms and documentation</summary>
+<div class="tw"><table>
+<tr><th>Term</th><th>Meaning</th></tr>
+<tr><td>Batch</td><td>A defined quantity of material processed in one process or series of processes so that it is expected to be homogeneous</td></tr>
+<tr><td>Batch number / lot number</td><td>Distinctive combination of numbers and/or letters that identifies a batch</td></tr>
+<tr><td>Quarantine</td><td>Status of materials or products held apart, physically or by system, until a decision on release or rejection</td></tr>
+<tr><td>SOP</td><td>Standard Operating Procedure: authorised written procedure for an operation</td></tr>
+<tr><td>Master Formula Record (MFR)</td><td>Approved formula, specifications and manufacturing instructions for a product</td></tr>
+<tr><td>Batch Manufacturing Record (BMR)</td><td>Record of the actual manufacture of one batch</td></tr>
+<tr><td>Batch Packaging Record</td><td>Record of packaging of one batch</td></tr>
+<tr><td>In-process control</td><td>Checks made during production to monitor and adjust the process</td></tr>
+<tr><td>Cross-contamination</td><td>Contamination of one material or product with another</td></tr>
+<tr><td>Clean area</td><td>Area with defined control of particulate and microbial contamination</td></tr>
+<tr><td>Deviation</td><td>Departure from an approved instruction or established standard</td></tr>
+<tr><td>CAPA</td><td>Corrective and Preventive Action</td></tr>
+<tr><td>Change control</td><td>Formal system to evaluate and approve changes</td></tr>
+<tr><td>Recall</td><td>Removal of a product from the market because of quality defects or adverse reactions</td></tr>
+</table></div>
+<p>Schedule U lists the particulars to be shown in manufacturing records and records of raw materials.</p>
+</details>
+
+<details class="sub">
+<summary id="3-3-validation-qualification-and-calibration">3.3 Validation, qualification and calibration</summary>
+<ul>
+<li><b>Validation:</b> documented evidence that a process, procedure or method consistently gives the expected result.</li>
+<li><b>Qualification:</b> <b>DQ</b> design qualification → <b>IQ</b> installation qualification → <b>OQ</b> operational qualification → <b>PQ</b> performance qualification.</li>
+<li><b>Process validation types:</b> prospective (before routine production), concurrent (during routine production), retrospective (from past data), revalidation.</li>
+<li><b>Analytical method validation parameters:</b> accuracy, precision (repeatability, intermediate precision), specificity, linearity, range, limit of detection (LOD), limit of quantitation (LOQ), robustness.</li>
+<li><b>Calibration:</b> comparing an instrument's readings with a reference standard and adjusting if needed.</li>
+<li>Cleaning validation shows that cleaning removes residues to acceptable limits.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="3-4-stability-testing-and-ich-guidelines">3.4 Stability testing and ICH guidelines</summary>
+<ul>
+<li><b>ICH</b> = International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use. Guidelines: <b>Q</b> quality, <b>S</b> safety, <b>E</b> efficacy, <b>M</b> multidisciplinary.</li>
+<li><b>Q1A(R2)</b> stability testing of new drug substances and products; <b>Q2(R1)</b> validation of analytical procedures; <b>Q3</b> impurities; <b>Q8</b> pharmaceutical development (Quality by Design); <b>Q9</b> quality risk management; <b>Q10</b> pharmaceutical quality system; <b>E6</b> Good Clinical Practice.</li>
+<li>Stability conditions (climatic zone IV, hot and humid, includes India): long-term <b>30°C ± 2°C / 75% RH ± 5%</b>; accelerated <b>40°C ± 2°C / 75% RH ± 5%</b> for 6 months. Older general conditions: long-term 25°C/60% RH.</li>
+<li>Shelf life is the time during which the product remains within specification under stated storage conditions. Schedule P gives life periods of certain drugs.</li>
+<li>Photostability testing: Q1B.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="3-5-quality-assurance-tqm-and-qbd">3.5 Quality assurance, TQM and QbD</summary>
+<ul>
+<li><b>Quality assurance (QA)</b> covers all organised arrangements to ensure products are of the quality required for their intended use. <b>Quality control (QC)</b> is the part of GMP concerned with sampling, specifications, testing and release.</li>
+<li><b>Total Quality Management (TQM):</b> organisation-wide approach to continuous improvement.</li>
+<li>Quality experts: W. Edwards Deming (PDCA cycle, 14 points), Joseph Juran (quality trilogy), Philip Crosby ("zero defects"), <b>Kaoru Ishikawa</b> (cause-and-effect / fishbone diagram, quality circles).</li>
+<li>Seven QC tools: check sheet, histogram, Pareto chart, cause-and-effect diagram, control chart, scatter diagram, flowchart.</li>
+<li><b>Quality by Design (QbD):</b> quality is built into the product by design; includes Quality Target Product Profile (QTPP), critical quality attributes (CQA), critical process parameters (CPP) and design space.</li>
+<li>Six Sigma: data-driven method to reduce defects.</li>
+</ul>
+<div class="callout"><div class="ct">📝 Frequently asked</div><p>The 2026 paper asked who introduced the cause-and-effect diagram used in TQM — <b>Kaoru Ishikawa</b>.</p></div>
+</details>
+</details>
+
+<details class="topic">
+<summary id="4-biopharmaceutics-and-pharmacokinetics">4. Biopharmaceutics and pharmacokinetics</summary>
+
+<details class="sub">
+<summary id="4-1-absorption-and-bioavailability">4.1 Absorption and bioavailability</summary>
+<ul>
+<li><b>Biopharmaceutics</b> studies how the physicochemical properties of a drug and its dosage form affect absorption and bioavailability.</li>
+<li><b>Bioavailability:</b> the fraction (rate and extent) of the administered dose that reaches systemic circulation unchanged. IV bioavailability is <b>100%</b> (F = 1).</li>
+<li>Absolute bioavailability = (AUC oral / AUC IV) × (Dose IV / Dose oral). Relative bioavailability compares a test product with a reference product.</li>
+<li><b>Bioequivalence:</b> two products with the same active ingredient show comparable bioavailability (rate and extent) under similar conditions. Compared by Cmax, Tmax and AUC; the 90% confidence interval of the ratio should usually lie within 80–125%.</li>
+<li><b>pH partition hypothesis:</b> only the unionised form of a drug crosses lipid membranes easily. Weak acids are mostly unionised in the acidic stomach; weak bases are mostly unionised in the intestine.</li>
+<li>Henderson–Hasselbalch: for a weak acid, pH = pKa + log([ionised]/[unionised]); for a weak base, pH = pKa + log([unionised]/[ionised]).</li>
+<li><b>First-pass metabolism:</b> drug absorbed from the gut passes through the liver via the portal vein and may be metabolised before reaching systemic circulation. Avoided by IV, and largely by sublingual, buccal, rectal (partly) and transdermal routes.</li>
+<li><b>Noyes–Whitney equation:</b> dissolution rate dC/dt = kA(Cs − C). Smaller particle size increases surface area A and so dissolution.</li>
+<li>Factors affecting absorption: solubility, particle size, polymorphism, gastric emptying, food, GI motility, blood flow, dosage form.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="4-2-distribution-metabolism-and-excretion">4.2 Distribution, metabolism and excretion</summary>
+<ul>
+<li><b>Volume of distribution (Vd)</b> = Dose / plasma concentration. Large Vd means extensive tissue distribution.</li>
+<li>Plasma protein binding: albumin binds acidic drugs; α1-acid glycoprotein binds basic drugs. Only free drug is active.</li>
+<li>Blood–brain barrier limits entry of polar drugs.</li>
+<li><b>Metabolism (biotransformation):</b> mainly in the liver. <b>Phase I</b> reactions: oxidation, reduction, hydrolysis (cytochrome P450 enzymes). <b>Phase II</b> reactions: conjugation (glucuronidation, sulfation, acetylation, methylation, glutathione, glycine).</li>
+<li>Enzyme inducers: rifampicin, phenobarbital, carbamazepine, phenytoin. Enzyme inhibitors: ketoconazole, erythromycin, cimetidine, grapefruit juice.</li>
+<li><b>Excretion:</b> mainly by kidneys (glomerular filtration, tubular secretion, reabsorption); also bile, lungs, milk, saliva.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="4-3-pharmacokinetic-parameters-and-formulae">4.3 Pharmacokinetic parameters and formulae</summary>
+<div class="tw"><table>
+<tr><th>Parameter</th><th>Formula / meaning</th></tr>
+<tr><td>Elimination rate constant (k)</td><td>Fraction of drug eliminated per unit time; slope of ln C vs time = −k (first order)</td></tr>
+<tr><td>Half-life (t½)</td><td><b>t½ = 0.693 / k</b>; time for plasma concentration to fall by half</td></tr>
+<tr><td>Clearance (CL)</td><td><b>CL = k × Vd</b>; volume of plasma cleared of drug per unit time; also CL = Dose (IV) / AUC</td></tr>
+<tr><td>AUC</td><td>Area under the plasma concentration–time curve; measure of extent of absorption</td></tr>
+<tr><td>Cmax, Tmax</td><td>Peak plasma concentration and time to reach it; Tmax reflects rate of absorption</td></tr>
+<tr><td>Loading dose</td><td>LD = (Vd × target Cp) / F</td></tr>
+<tr><td>Maintenance dose</td><td>MD = (CL × target Css × dosing interval) / F</td></tr>
+<tr><td>Steady state</td><td>Reached after about 4–5 half-lives with repeated dosing</td></tr>
+</table></div>
+<ul>
+<li><b>First-order kinetics:</b> a constant <i>fraction</i> of drug is eliminated per unit time. <b>Zero-order kinetics:</b> a constant <i>amount</i> is eliminated per unit time (e.g. alcohol, high-dose phenytoin, high-dose aspirin).</li>
+<li>One-compartment model: body as a single uniform compartment. Two-compartment model: central (blood, highly perfused organs) and peripheral compartments.</li>
+<li>Renal clearance = (urine concentration × urine flow rate) / plasma concentration.</li>
+</ul>
+</details>
+</details>
+
+<details class="topic">
+<summary id="5-hospital-clinical-community-and-dispensing-pharmacy">5. Hospital, clinical, community and dispensing pharmacy</summary>
+
+<details class="sub">
+<summary id="5-1-hospital-pharmacy-and-organisation">5.1 Hospital pharmacy and organisation</summary>
+<ul>
+<li>A hospital pharmacy procures, stores, compounds and dispenses medicines for inpatients and outpatients, and provides drug information.</li>
+<li><b>Pharmacy and Therapeutics Committee (PTC):</b> advises on drug policy, prepares and updates the <b>hospital formulary</b>, and promotes rational use of drugs.</li>
+<li><b>Hospital formulary:</b> list of medicines approved for use in the hospital, with information on each.</li>
+<li>Drug distribution systems:
+<ul>
+<li><b>Individual prescription order system</b>;</li>
+<li><b>Ward stock / floor stock system</b> — medicines stored on the ward;</li>
+<li><b>Unit-dose system</b> — each dose packed, labelled and ready to administer; reduces errors and waste;</li>
+<li>combined systems.</li>
+</ul></li>
+<li><b>Envelope system:</b> in hospital pharmacy, used for charging non-floor-stock medicines to patients (the 2026 paper asked this).</li>
+<li>Central sterile supply department (CSSD) sterilises and supplies sterile materials.</li>
+<li>Telephonic orders for controlled drugs: the doctor must countersign within a set time (asked in the 2026 paper).</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="5-2-community-pharmacy-and-pharmacy-management">5.2 Community pharmacy and pharmacy management</summary>
+<ul>
+<li>Community pharmacy: retail pharmacy serving the public; dispensing, counselling, health screening, sale of OTC medicines.</li>
+<li>Schedule N lists minimum equipment for running a pharmacy; the front of a pharmacy bears the inscription "Pharmacy".</li>
+<li>Inventory control: ABC analysis (A = high value, few items; C = low value, many items), VED analysis (Vital, Essential, Desirable), EOQ (economic order quantity), FIFO/FEFO (first expiry, first out).</li>
+<li>Purchase records and sale records maintained as required by the Drugs Rules.</li>
+<li>Cold chain maintenance for vaccines and insulin.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="5-3-dispensing-pharmacy-prescriptions-and-incompatibilities">5.3 Dispensing pharmacy — prescriptions and incompatibilities</summary>
+<ul>
+<li><b>Prescription parts:</b> date; patient name, age, sex, address; superscription <b>Rx</b> ("take thou"); inscription (names and quantities of ingredients); subscription (directions to the pharmacist); signatura (directions to the patient); prescriber's signature and registration number.</li>
+<li>Latin abbreviations: od (once daily), bd/bid (twice daily), tds/tid (thrice daily), qid (four times daily), hs (at bedtime), pc (after meals), ac (before meals), sos (if needed), stat (immediately), prn (when required).</li>
+<li><b>Incompatibilities:</b> physical (immiscibility, insolubility, liquefaction of powders), chemical (precipitation, oxidation, hydrolysis), therapeutic (antagonism, synergism).</li>
+<li>Posology: dose calculation for children — Young's rule: adult dose × age/(age + 12); Clark's rule: adult dose × weight (lb)/150; Fried's rule for infants: adult dose × age in months/150.</li>
+<li>Percentage solutions: % w/v = grams per 100 mL.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="5-4-clinical-pharmacy-rational-use-and-essential-medicines">5.4 Clinical pharmacy, rational use and essential medicines</summary>
+<ul>
+<li><b>Clinical pharmacy</b> focuses on patient care: medication review, counselling, monitoring therapy, detecting drug interactions and ADRs.</li>
+<li><b>Patient counselling</b> explains how, when and for how long to take a medicine, storage, missed doses and important side effects.</li>
+<li><b>Essential medicines</b> (WHO): medicines that satisfy the priority health-care needs of the population. India publishes the <b>National List of Essential Medicines (NLEM)</b>.</li>
+<li><b>Rational use of medicines:</b> patients receive medicines appropriate to their clinical needs, in doses that meet their own requirements, for an adequate period of time, and at the lowest cost to them and their community (WHO).</li>
+<li><b>Pooled procurement</b> of essential medicines: Tamil Nadu Medical Services Corporation model is a well-known example; Kerala and Delhi also run pooled procurement.</li>
+<li><b>Irrational fixed-dose combinations:</b> the Central Government has prohibited many FDCs under Section 26A of the Drugs and Cosmetics Act. The 2026 paper asked about FDCs banned as irrational.</li>
+</ul>
+</details>
+
+<details class="sub">
+<summary id="5-5-medical-devices-and-surgical-materials">5.5 Medical devices and surgical materials</summary>
+<ul>
+<li>Medical devices include instruments, implants, diagnostic devices and software intended for medical purposes. Regulated under the Medical Devices Rules, 2017 (Classes A–D).</li>
+<li><b>Sutures:</b> absorbable (catgut, polyglycolic acid, polyglactin) and non-absorbable (silk, nylon, polypropylene, stainless steel). Sterilised surgical ligatures and sutures are Schedule C products.</li>
+<li>Surgical dressings: standards in Schedule F(II). Condoms: Schedule R.</li>
+</ul>
+</details>
+</details>
+
+<div class="nav"><a href="./jurisprudence-drug-laws.html">← Jurisprudence &amp; Drug Laws</a><a href="./pharmacology-toxicology.html">Pharmacology, Physiology &amp; Toxicology →</a></div>
+<footer>औषध निरीक्षक व औषध निर्माण अधिकारी · Drug Inspector &amp; Pharmacist practice<br><span class="disc-en" lang="en">Independent practice material. Not affiliated with or endorsed by MPSC or the Government of Maharashtra. MPSC is named only to identify the exam.</span><br><span class="disc-mr" lang="mr">हे स्वतंत्र सराव साहित्य आहे. MPSC किंवा महाराष्ट्र शासनाशी याचा कोणताही संबंध किंवा मान्यता नाही.</span></footer>
+</main>
+<script id="theme-toggle-script">(function(){
+var root=document.documentElement,b=document.getElementById('themeToggle');
+function apply(t){
+ t=t==='dark'?'dark':'light';
+ root.setAttribute('data-theme',t);root.style.colorScheme=t;
+ var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t);
+ var label=t==='dark'?'Switch to light mode':'Switch to dark mode';
+ b.setAttribute('aria-label',label);b.setAttribute('title',label);
+}
+function saved(){try{return localStorage.getItem('mpsc_hub_theme')==='dark'?'dark':'light'}catch(e){return root.getAttribute('data-theme')||'light'}}
+apply(root.getAttribute('data-theme'));
+b.addEventListener('click',function(){
+ var t=root.getAttribute('data-theme')==='dark'?'light':'dark';
+ apply(t);try{localStorage.setItem('mpsc_hub_theme',t)}catch(e){}
+});
+window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key===null)apply(e.newValue)});
+window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
+})();</script>
+<script>(function(){
+var q=document.getElementById('q'),ds=[].slice.call(document.querySelectorAll('details')),st=document.getElementById('status');
+function norm(s){return (s||'').toLowerCase().replace(/\s+/g,' ').trim()}
+function run(){
+ var t=norm(q.value),n=0;
+ ds.forEach(function(d){d.classList.remove('hidden')});
+ if(!t){ds.forEach(function(d){d.open=d.dataset.was==='1'});if(st)st.textContent='';return}
+ ds.forEach(function(d){
+  var s=d.querySelector(':scope>summary');var hit=norm(s.textContent).indexOf(t)>=0;
+  var inner=[].slice.call(d.querySelectorAll('summary,h3,h4')).some(function(h){return norm(h.textContent).indexOf(t)>=0});
+  if(hit||inner){d.open=true;n++;if(d.classList.contains('sub')&&!hit){/* keep */}}
+  else d.classList.add('hidden');
+ });
+ if(st)st.textContent=n?n+' section(s) match · जुळणारे भाग: '+n:'No heading matches · जुळणारे शीर्षक नाही';
+}
+ds.forEach(function(d){d.dataset.was=d.open?'1':'0'});
+q.addEventListener('input',run);
+document.getElementById('openAll').addEventListener('click',function(){ds.forEach(function(d){d.open=true})});
+document.getElementById('closeAll').addEventListener('click',function(){ds.forEach(function(d){d.open=false})});
+function fromHash(){var h=decodeURIComponent(location.hash.slice(1));if(!h)return;var el=document.getElementById(h);if(!el)return;var p=el;while(p){if(p.tagName==='DETAILS')p.open=true;p=p.parentElement}setTimeout(function(){el.scrollIntoView({block:'start'})},50)}
+window.addEventListener('hashchange',fromHash);fromHash();
+var p=new URLSearchParams(location.search).get('q');if(p){q.value=p;run()}
+})();</script>
+</body>
+</html>

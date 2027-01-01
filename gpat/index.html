@@ -62,17 +62,29 @@ th{color:var(--mut);font-weight:600}
 .note{font-size:.9rem;color:var(--mut)}
 h3{font-size:1.02rem;margin:12px 0 4px}
 </style>
+<link rel="stylesheet" href="../assets/exam-site.css">
+<link rel="icon" href="data:,">
 </head>
-<body>
+<body class="es" data-es-page="home">
+<!-- es:chrome start -->
+<div class="es-top"><div class="es-bar">
+<a class="es-brand" href="index.html"><span class="es-mark" aria-hidden="true">GP</span><span class="es-brand-text"><span class="es-title">GPAT + NIPER JEE 2027 Prep</span><span class="es-sub" lang="mr">GPAT व NIPER JEE</span></span></a>
+<div class="es-actions"><a class="es-all" href="../all-exams/index.html">All Exams</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark">Dark</span><span class="to-light">Light</span></button></div>
+</div></div>
+<nav class="es-tabs" aria-label="Site sections"><div class="es-tabs-in"><a href="index.html" aria-current="page">Home</a><a href="practice.html">Practice</a><a href="model-papers.html">Model Papers</a><a href="pyq.html">Previous Papers</a><a href="notes.html">Notes</a><a href="planner.html">Planner</a></div></nav>
+<nav class="es-crumb" aria-label="Breadcrumb"><a href="../all-exams/index.html">← All Exams</a></nav>
+<!-- es:chrome end -->
+<div class="sample-strip"><div class="sample-strip-in"><strong>505 sample questions</strong><span>Full bank: 8,030 questions</span></div></div>
 <main class="wrap">
 <header>
-<div class="theme-topbar"><a class="back" href="../index.html">← All Exams</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark"><span aria-hidden="true">🌙</span> Dark</span><span class="to-light"><span aria-hidden="true">☀️</span> Light</span></button></div>
+<div class="theme-topbar"><a class="back" href="../all-exams/index.html">← All Exams</a></div>
 <h1>GPAT &amp; NIPER JEE</h1>
 <p class="sub">Notes · Practice MCQs · Model papers · Past papers · <span lang="mr">नोट्स, सराव प्रश्न, नमुना प्रश्नपत्रिका</span></p>
 </header>
-<section class="card">
+<section class="card es-glance">
+<span class="es-glance-label">Exam at a glance · परीक्षा एका दृष्टिक्षेपात</span>
 <h2>GPAT at a glance</h2>
-<p class="small muted">Source: GPAT 2026 Information Bulletin, NBEMS. GPAT 2027 details were not listed when checked on 29 Dec 2026 — check the latest official information bulletin.</p>
+<p class="small muted">Source: GPAT 2026 Information Bulletin, NBEMS. GPAT 2027 details were not listed when checked on 29 Dec 2026, check the latest official information bulletin.</p>
 <table>
 <tr><th>Conducted by</th><td>National Board of Examinations in Medical Sciences (NBEMS)</td></tr>
 <tr><th>Mode</th><td>Computer-based test (CBT), English only</td></tr>
@@ -100,7 +112,7 @@ h3{font-size:1.02rem;margin:12px 0 4px}
 <h2>NIPER JEE (Master's) add-on</h2>
 <p class="small muted">Source: NIPER JEE 2026 Information Brochure (Master's Programmes).</p>
 <ul>
-<li>200 MCQs in 150 minutes: Section A — 80 questions (General English, Aptitude, Reasoning, General Knowledge, etc.); Section B — 120 questions mainly from the B.Pharm syllabus.</li>
+<li>200 MCQs in 150 minutes: Section A, 80 questions (General English, Aptitude, Reasoning, General Knowledge, etc.); Section B, 120 questions mainly from the B.Pharm syllabus.</li>
 <li>+0.5 for each correct answer, −0.125 for each wrong answer, 0 for unattempted. Maximum 100 marks.</li>
 </ul>
 <p>Pharmacy practice on this site also helps for Section B. <a href="notes.html">See the aptitude note →</a></p>
@@ -115,17 +127,24 @@ h3{font-size:1.02rem;margin:12px 0 4px}
 <span class="open">Open Notes →</span>
 </a>
 <a class="card" href="./practice.html">
-<span class="badge">505 original MCQs</span>
+<span class="badge">505 sample questions</span>
 <h2>Practice MCQs</h2>
 <p class="mr" lang="mr">सराव प्रश्न</p>
-<ul><li>Subject-wise sets with show/hide answer, explanations and live score</li><li>Study Mode or Practice Mode</li></ul>
+<ul><li>Topic- and subtopic-wise sets (loaded per topic for phones)</li><li>Explanations and live +4/−1 score</li></ul>
 <span class="open">Open Question Bank →</span>
 </a>
+<a class="card" href="./planner.html">
+<span class="badge">Day-by-day split</span>
+<h2>Study Planner</h2>
+<p class="mr" lang="mr">अभ्यास नियोजक</p>
+<ul><li>Enter the days you have (e.g. 30, 60, 90) or an exam date</li><li>Split all 505 sample questions with final revision days</li></ul>
+<span class="open">Open Planner →</span>
+</a>
 <a class="card" href="./model-papers.html">
-<span class="badge">3 papers · 375 MCQs</span>
+<span class="badge">1 sample paper · 125 questions</span>
 <h2>Model Papers</h2>
 <p class="mr" lang="mr">नमुना प्रश्नपत्रिका</p>
-<ul><li>Full-length 125-question papers in the GPAT blueprint</li><li>Timer and +4/−1 scoring</li></ul>
+<ul><li>One 125-question sample paper in the GPAT pattern</li><li>Timer and +4/−1 scoring</li></ul>
 <span class="open">Open Model Papers →</span>
 </a>
 <a class="card" href="./past-papers.html">
@@ -136,6 +155,15 @@ h3{font-size:1.02rem;margin:12px 0 4px}
 <span class="open">View Past Papers →</span>
 </a>
 </div>
+<section class="card es-trust">
+<h2>How these questions are made · <span lang="mr">प्रश्न कसे तयार केले आहेत</span></h2>
+<ul>
+<li>All practice questions are original, written for this syllabus. They are not copied from books, coaching sites or apps.</li>
+<li>Topics follow the official syllabus, and topic weight follows how often each area appeared in previous official papers.</li>
+<li>Answers and explanations are reviewed, and repeated or weak questions are removed instead of padding the count.</li>
+<li>Previous-year papers are linked only from official sources.</li>
+</ul>
+</section>
 <footer>Independent practice material. Not affiliated with or endorsed by NBEMS, NIPER, NTA, PCI, AICTE or the Government of India. GPAT and NIPER JEE are named only to identify the exams. Always check the latest official information bulletin.</footer>
 </main>
 <script id="theme-toggle-script">(function(){

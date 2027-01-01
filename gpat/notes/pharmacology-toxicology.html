@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Pharmacology & Toxicology Notes · GPAT &amp; NIPER JEE</title>
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
+<style>
+
+:root{--navy:#12355b;--navy2:#1d4e89;--saffron:#f28c28;--bg:#f3f5f9;--card:#fff;--line:#e2e8f0;--txt:#0f172a;--mut:#526077;
+--green:#15803d;--greenbg:#dcfce7;--red:#b91c1c;--redbg:#fee2e2;--blue:#1d4ed8;--bluebg:#dbeafe;--amber:#b45309;--amberbg:#fef3c7;
+--soft:#f8fafc;--r:14px;--sh:0 1px 3px rgba(15,23,42,.08),0 1px 2px rgba(15,23,42,.04)}
+:root[data-theme="dark"]{--navy:#cfe0ff;--navy2:#1d4e89;--bg:#0f1420;--card:#182032;--line:#2b3650;--txt:#e7ebf5;--mut:#9aa4ba;
+--green:#4ade80;--greenbg:#14331f;--red:#f87171;--redbg:#3b1717;--blue:#8aafff;--bluebg:#1c2c52;--amber:#fbbf24;--amberbg:#3a2c0c;--soft:#1d2638;--sh:none}
+:root{color-scheme:light}:root[data-theme="dark"]{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;max-width:100%;overflow-x:clip}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;background:var(--bg);color:var(--txt);font-size:16px;line-height:1.55;-webkit-text-size-adjust:100%}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+a{color:var(--blue)}
+img,table{max-width:100%}
+.wrap{max-width:820px;margin:0 auto;padding:0 14px}
+header.top{background:linear-gradient(135deg,#12355b,#1d4e89);color:#fff;padding:14px 0 14px}
+header.top h1{font-size:20px;margin:0;line-height:1.3}
+header.top .sub{font-size:13.5px;opacity:.9;margin-top:3px}
+.toprow{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.toprow .tt{flex:1;min-width:0}
+.back{display:inline-flex;align-items:center;min-height:44px;color:#fff;text-decoration:none;font-size:14px;font-weight:600;margin-bottom:2px}
+nav.tabs{display:flex;flex-wrap:wrap;gap:6px;padding:8px 0 0;margin-top:6px}
+nav.tabs::-webkit-scrollbar{display:none}
+nav.tabs a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:40px;padding:4px 12px;border-radius:999px;background:rgba(255,255,255,.14);color:#fff;text-decoration:none;font-size:13.5px;font-weight:600;white-space:nowrap}
+nav.tabs a[aria-current="page"]{background:#fff;color:#12355b}
+#themeToggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:44px;min-width:84px;padding:5px 12px;border:1px solid rgba(255,255,255,.55);border-radius:999px;background:rgba(255,255,255,.14);color:#fff;font-size:13.5px;font-weight:600;white-space:nowrap;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#themeToggle:focus-visible{outline:3px solid #fbbf24;outline-offset:2px}
+#themeToggle .to-light{display:none}
+:root[data-theme="dark"] #themeToggle .to-light{display:inline}
+:root[data-theme="dark"] #themeToggle .to-dark{display:none}
+main{padding:16px 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--sh);margin:0 0 14px}
+.card h2{font-size:18px;margin:0 0 6px}
+.card h3{font-size:16px;margin:12px 0 4px}
+.muted{color:var(--mut)}
+.small{font-size:13.5px}
+p{margin:6px 0}
+ul,ol{margin:6px 0;padding-left:20px}
+li{margin:3px 0}
+.grid{display:grid;gap:12px}
+a.tile{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;color:inherit;text-decoration:none;box-shadow:var(--sh)}
+a.tile:hover,a.tile:focus-visible{border-color:var(--blue);outline:none}
+.badge{display:inline-block;background:var(--bluebg);color:var(--blue);font-weight:600;font-size:12.5px;border-radius:999px;padding:3px 10px;margin-bottom:6px}
+.tile h2{font-size:17px;margin:0 0 4px}
+.tile p{color:var(--mut);font-size:14.5px;margin:0 0 10px}
+.go{display:inline-flex;align-items:center;min-height:44px;background:#1d4e89;color:#fff;font-weight:600;border-radius:10px;padding:8px 16px;font-size:14.5px}
+:root[data-theme="dark"] .go{background:#2b5aa8}
+table{border-collapse:collapse;width:100%;font-size:14.5px;margin:8px 0}
+th,td{border:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{background:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--line);background:var(--card);border-radius:10px;min-height:44px;padding:6px 14px;font-weight:600;font-size:14.5px;text-decoration:none;color:var(--txt)}
+.btn.primary{background:#1d4e89;border-color:#1d4e89;color:#fff}
+.btn.accent{background:var(--saffron);border-color:var(--saffron);color:#1b2333}
+.btn.danger{color:var(--red);border-color:var(--red)}
+.btn:disabled{opacity:.5;cursor:default}
+.btnrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:2px 0 6px}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:0 0 auto;border:1px solid var(--line);background:var(--card);border-radius:999px;min-height:44px;padding:6px 14px;font-size:14px;font-weight:600;white-space:nowrap}
+.chips button[aria-pressed="true"]{background:#1d4e89;border-color:#1d4e89;color:#fff}
+.sticky{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:var(--sh)}
+.sticky .wrap{padding-top:8px;padding-bottom:8px}
+.scorebar{display:flex;gap:6px;align-items:stretch;flex-wrap:wrap}
+.pill{flex:1 1 0;min-width:58px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:3px 6px;text-align:center}
+.pill b{display:block;font-size:15px;line-height:1.25}
+.pill span{font-size:11px;color:var(--mut);white-space:nowrap}
+.pill.ok b{color:var(--green)} .pill.bad b{color:var(--red)} .pill.sc b{color:var(--amber)}
+.q{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;margin:0 0 12px;box-shadow:var(--sh)}
+.q .qh{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;color:var(--mut);font-weight:600;margin-bottom:4px}
+.q .qt{font-weight:600;margin:0 0 10px;white-space:pre-line}
+.opts{display:grid;gap:8px}
+.opt{display:flex;align-items:flex-start;gap:10px;width:100%;text-align:left;border:1px solid var(--line);background:var(--soft);border-radius:10px;min-height:46px;padding:9px 10px;font-size:15px;line-height:1.4}
+.opt .k{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:var(--line);font-weight:700;font-size:13px}
+.opt.correct{background:var(--greenbg);border-color:var(--green)}
+.opt.wrong{background:var(--redbg);border-color:var(--red)}
+.opt.chosen{background:var(--bluebg);border-color:var(--blue)}
+.opt.correct .k{background:var(--green);color:var(--card)}
+.opt.wrong .k{background:var(--red);color:var(--card)}
+.opt:disabled{cursor:default;opacity:1}
+.qfoot{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.expl{margin-top:10px;background:var(--soft);border-left:4px solid var(--blue);border-radius:8px;padding:8px 10px;font-size:14.5px}
+.tag{font-size:12.5px;font-weight:700;border-radius:999px;padding:2px 9px}
+.tag.ok{background:var(--greenbg);color:var(--green)} .tag.bad{background:var(--redbg);color:var(--red)}
+details.sub{background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin:0 0 10px;box-shadow:var(--sh)}
+details.sub>summary{cursor:pointer;list-style:none;padding:14px 16px;font-weight:700;font-size:16px;min-height:48px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::after{content:"▾";color:var(--mut)}
+details.sub[open]>summary::after{content:"▴"}
+details.sub>summary small{display:block;font-weight:500;color:var(--mut);font-size:13px}
+details.sub .body{padding:0 16px 14px}
+details.sub h3{font-size:15.5px;margin:12px 0 4px;color:var(--navy)}
+.note{background:var(--amberbg);border:1px solid var(--amber);border-radius:10px;padding:10px 12px;font-size:14px;margin:8px 0}
+.ok-link{color:var(--green);font-weight:700}
+.nolink{color:var(--mut);font-weight:600}
+footer{color:var(--mut);font-size:13px;text-align:center;padding:18px 14px 28px}
+.hidden{display:none!important}
+.timer{font-variant-numeric:tabular-nums;font-weight:700}
+input[type=search]{width:100%;min-height:44px;border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--card)}
+.navgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px;margin-top:8px}
+.navgrid button{min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--card);font-size:13.5px;font-weight:600;padding:0}
+.navgrid button.ans{background:var(--bluebg);border-color:var(--blue)}
+.navgrid button.cur{outline:2px solid var(--saffron)}
+.pager{display:flex;gap:8px;justify-content:space-between;margin:10px 0}
+.pager .btn{flex:1}
+@media (min-width:640px){.grid.two{grid-template-columns:1fr 1fr}}
+@media print{#themeToggle{display:none!important}}
+
+
+.toc{list-style:none;padding:0;margin:8px 0}
+.toc li{margin:0 0 8px}
+.toc a.t{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;color:inherit;text-decoration:none;box-shadow:var(--sh)}
+.toc a.t b{display:block;font-size:16px;color:var(--navy)}
+.toc a.t span{display:block;color:var(--mut);font-size:13.5px;margin-top:2px}
+.toc .subs{margin:4px 0 0 6px;padding:0;list-style:none;font-size:14px}
+.toc .subs li{margin:2px 0}
+details.topic{background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin:0 0 12px;box-shadow:var(--sh)}
+details.topic>summary{cursor:pointer;list-style:none;padding:14px 16px;font-weight:700;font-size:17px;min-height:48px;display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--navy)}
+details.topic>summary::-webkit-details-marker{display:none}
+details.topic>summary::after{content:"▾";color:var(--mut)}
+details.topic[open]>summary::after{content:"▴"}
+details.topic>summary small{display:block;font-weight:500;color:var(--mut);font-size:13px}
+details.topic>.body{padding:0 12px 12px}
+details.part{border:1px solid var(--line);border-radius:10px;margin:8px 0;background:var(--soft)}
+details.part>summary{cursor:pointer;padding:10px 12px;font-weight:600;font-size:15.5px;min-height:44px}
+details.part>.pb{padding:0 12px 10px}
+.callout{border-radius:10px;padding:8px 12px;margin:10px 0;font-size:14.5px;border:1px solid var(--line)}
+.callout b.lbl{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.03em;margin-bottom:2px}
+.callout ul{margin:4px 0;padding-left:18px}
+.co-rev{background:var(--greenbg);border-color:var(--green)} .co-rev b.lbl{color:var(--green)}
+.co-trap{background:var(--redbg);border-color:var(--red)} .co-trap b.lbl{color:var(--red)}
+.co-mnem{background:var(--amberbg);border-color:var(--amber)} .co-mnem b.lbl{color:var(--amber)}
+.co-faq{background:var(--bluebg);border-color:var(--blue)} .co-faq b.lbl{color:var(--blue)}
+.formula{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--soft);border:1px dashed var(--line);border-radius:8px;padding:6px 10px;margin:6px 0;font-size:14.5px;overflow-x:auto}
+.practice{display:inline-flex;align-items:center;min-height:44px;background:#1d4e89;color:#fff!important;font-weight:600;border-radius:10px;padding:8px 14px;font-size:14.5px;text-decoration:none;margin:4px 0 8px}
+:root[data-theme="dark"] .practice{background:#2b5aa8}
+.tw{overflow-x:auto}
+mark{background:var(--amberbg);color:inherit;padding:0 2px;border-radius:3px}
+.searchrow{margin:8px 0}
+#searchCount{font-size:13.5px;color:var(--mut);margin:4px 0}
+.crumb{font-size:14px;margin:0 0 8px}
+h4{font-size:15px;margin:10px 0 4px}
+
+</style>
+<link rel="stylesheet" href="../../assets/exam-site.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="es" data-es-page="notes">
+<!-- es:chrome start -->
+<div class="es-top"><div class="es-bar">
+<a class="es-brand" href="../index.html"><span class="es-mark" aria-hidden="true">GP</span><span class="es-brand-text"><span class="es-title">GPAT + NIPER JEE 2027 Prep</span><span class="es-sub" lang="mr">GPAT व NIPER JEE</span></span></a>
+<div class="es-actions"><a class="es-all" href="../../all-exams/index.html">All Exams</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark">Dark</span><span class="to-light">Light</span></button></div>
+</div></div>
+<nav class="es-tabs" aria-label="Site sections"><div class="es-tabs-in"><a href="../index.html">Home</a><a href="../practice.html">Practice</a><a href="../model-papers.html">Model Papers</a><a href="../pyq.html">Previous Papers</a><a href="../notes.html" aria-current="page">Notes</a><a href="../planner.html">Planner</a></div></nav>
+<nav class="es-crumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep" aria-hidden="true">›</span><a href="../notes.html">Notes</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">GPAT Notes</span></nav>
+<!-- es:chrome end -->
+<div class="sample-strip"><div class="sample-strip-in"><strong>505 sample questions</strong><span>Full bank: 8,030 questions</span></div></div>
+<header class="top"><div class="wrap">
+<div class="toprow"><div class="tt"><h1>GPAT Notes</h1><div class="sub">Pharmacology & Toxicology</div></div>
+</div>
+<nav class="tabs" aria-label="GPAT pages"><a href="../index.html">Home</a><a href="../notes.html" aria-current="page">Notes</a><a href="../practice.html">Practice MCQs</a><a href="../planner.html">Study Planner</a><a href="../model-papers.html">Model Papers</a><a href="../past-papers.html">Past Papers</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumb"><a href="../notes.html">← All notes</a></p>
+<section class="card"><h2>Pharmacology &amp; Toxicology</h2>
+<p class="small muted">General pharmacology &amp; ANS, CNS, autacoids &amp; respiratory, CVS, renal, blood &amp; GIT, endocrine, chemotherapy &amp; toxicology. About 28 of the 125 GPAT questions come from this area (indicative GPAT 2026 blueprint). Tap a heading to open it.</p>
+<a class="practice" href="../practice.html?topic=pharmacology-toxicology">Practise 112 sample questions on this topic →</a>
+<div class="searchrow"><input type="search" id="noteSearch" placeholder="Search in these notes (e.g. aspirin, HPLC, Schedule H)" aria-label="Search notes"></div>
+<div id="searchCount" aria-live="polite"></div>
+<div class="btnrow"><button type="button" class="btn" id="expandAll">Expand all</button><button type="button" class="btn" id="collapseAll">Collapse all</button></div>
+<details class="part"><summary>Contents of this page</summary><div class="pb"><ol class="toc"><li><a href="#1-general-pharmacology-ans">1. General Pharmacology &amp; ANS</a><ul class="subs"><li><a href="#1-1-introduction-routes-and-basic-terms">1.1 Introduction, routes and basic terms</a></li><li><a href="#1-2-pharmacokinetics-basics">1.2 Pharmacokinetics basics</a></li><li><a href="#1-3-pharmacodynamics-receptors-and-drug-action">1.3 Pharmacodynamics: receptors and drug action</a></li><li><a href="#1-4-adverse-drug-reactions-interactions-and-drug-development">1.4 Adverse drug reactions, interactions and drug development</a></li><li><a href="#1-5-autonomic-nervous-system">1.5 Autonomic nervous system</a></li><li><a href="#1-6-cholinergic-and-anticholinergic-drugs">1.6 Cholinergic and anticholinergic drugs</a></li><li><a href="#1-7-adrenergic-and-antiadrenergic-drugs">1.7 Adrenergic and antiadrenergic drugs</a></li><li><a href="#1-8-neuromuscular-blockers-skeletal-muscle-relaxants-and-loc">1.8 Neuromuscular blockers, skeletal muscle relaxants and local anaesthetics</a></li><li><a href="#1-9-drugs-used-in-glaucoma">1.9 Drugs used in glaucoma</a></li></ul></li><li><a href="#2-cns-autacoids-respiratory">2. CNS, Autacoids &amp; Respiratory</a><ul class="subs"><li><a href="#2-1-cns-neurotransmitters-and-general-anaesthetics">2.1 CNS neurotransmitters and general anaesthetics</a></li><li><a href="#2-2-sedative-hypnotics-and-centrally-acting-muscle-relaxants">2.2 Sedative-hypnotics and centrally acting muscle relaxants</a></li><li><a href="#2-3-antiepileptic-drugs">2.3 Antiepileptic drugs</a></li><li><a href="#2-4-alcohols-and-disulfiram">2.4 Alcohols and disulfiram</a></li><li><a href="#2-5-psychopharmacology">2.5 Psychopharmacology</a></li><li><a href="#2-6-parkinson-s-disease-alzheimer-s-disease-cns-stimulants">2.6 Parkinson's disease, Alzheimer's disease, CNS stimulants</a></li><li><a href="#2-7-opioid-analgesics-and-antagonists">2.7 Opioid analgesics and antagonists</a></li><li><a href="#2-8-drug-addiction-and-dependence">2.8 Drug addiction and dependence</a></li><li><a href="#2-9-autacoids-histamine-serotonin-and-eicosanoids">2.9 Autacoids: histamine, serotonin and eicosanoids</a></li><li><a href="#2-10-angiotensin-bradykinin-substance-p-nsaids-gout-and-rheu">2.10 Angiotensin, bradykinin, substance P, NSAIDs, gout and rheumatoid arthritis</a></li><li><a href="#2-11-respiratory-system-drugs">2.11 Respiratory system drugs</a></li></ul></li><li><a href="#3-cvs-renal-blood-git">3. CVS, Renal, Blood &amp; GIT</a><ul class="subs"><li><a href="#3-1-cardiac-physiology-and-heart-failure-drugs">3.1 Cardiac physiology and heart failure drugs</a></li><li><a href="#3-2-antihypertensive-drugs">3.2 Antihypertensive drugs</a></li><li><a href="#3-3-antianginal-and-antiarrhythmic-drugs">3.3 Antianginal and antiarrhythmic drugs</a></li><li><a href="#3-4-antihyperlipidaemic-drugs">3.4 Antihyperlipidaemic drugs</a></li><li><a href="#3-5-shock-plasma-expanders-haematinics-coagulants-and-antico">3.5 Shock, plasma expanders, haematinics, coagulants and anticoagulants</a></li><li><a href="#3-6-diuretics-and-antidiuretics">3.6 Diuretics and antidiuretics</a></li><li><a href="#3-7-gastrointestinal-drugs">3.7 Gastrointestinal drugs</a></li></ul></li><li><a href="#4-endocrine-chemotherapy-toxicology">4. Endocrine, Chemotherapy &amp; Toxicology</a><ul class="subs"><li><a href="#4-1-pituitary-thyroid-and-calcium-regulating-hormones">4.1 Pituitary, thyroid and calcium-regulating hormones</a></li><li><a href="#4-2-insulin-oral-antidiabetics-and-corticosteroids">4.2 Insulin, oral antidiabetics and corticosteroids</a></li><li><a href="#4-3-sex-hormones-and-drugs-acting-on-the-uterus">4.3 Sex hormones and drugs acting on the uterus</a></li><li><a href="#4-4-general-principles-of-chemotherapy-and-sulphonamides">4.4 General principles of chemotherapy and sulphonamides</a></li><li><a href="#4-5-antibiotics">4.5 Antibiotics</a></li><li><a href="#4-6-antitubercular-antileprotic-antifungal-antiviral-antimal">4.6 Antitubercular, antileprotic, antifungal, antiviral, antimalarial, antiprotozoal and anthelmintic drugs</a></li><li><a href="#4-7-anticancer-drugs-and-immunopharmacology">4.7 Anticancer drugs and immunopharmacology</a></li><li><a href="#4-8-bioassay">4.8 Bioassay</a></li><li><a href="#4-9-toxicology-and-chronopharmacology">4.9 Toxicology and chronopharmacology</a></li></ul></li></ol></div></details>
+</section>
+<details class="topic" id="1-general-pharmacology-ans"><summary><span>1. General Pharmacology &amp; ANS</span></summary><div class="body">
+
+<details class="part" id="1-1-introduction-routes-and-basic-terms"><summary>1.1 Introduction, routes and basic terms</summary><div class="pb">
+<ul>
+<li>Pharmacology: study of drugs and their effects on living systems. Branches: pharmacokinetics (what the body does to the drug), pharmacodynamics (what the drug does to the body), pharmacotherapeutics, toxicology, clinical pharmacology, pharmacogenetics.</li>
+<li>Sources of drugs: plants (morphine, digoxin, atropine), animals (insulin earlier, heparin), minerals (iron, magnesium salts), microorganisms (antibiotics), synthetic and semisynthetic, recombinant DNA (human insulin, erythropoietin).</li>
+<li>Essential medicines: those that satisfy the priority health needs of the population; India's National List of Essential Medicines (NLEM) is revised periodically.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Route</th><th>Key points</th></tr>
+<tr><td>Oral</td><td>Convenient, safe, cheap; first-pass metabolism; slower onset; not for unconscious patients or vomiting</td></tr>
+<tr><td>Sublingual</td><td>Bypasses first-pass; rapid (nitroglycerin)</td></tr>
+<tr><td>Intravenous</td><td>100% bioavailability, immediate, can give large volumes; cannot be recalled</td></tr>
+<tr><td>Intramuscular</td><td>Depot preparations; moderate volumes</td></tr>
+<tr><td>Subcutaneous</td><td>Insulin, heparin</td></tr>
+<tr><td>Inhalation</td><td>Rapid; asthma drugs, general anaesthetics</td></tr>
+<tr><td>Transdermal</td><td>Slow, prolonged (patches)</td></tr>
+<tr><td>Rectal</td><td>Partly avoids first-pass; for vomiting patients</td></tr>
+<tr><td>Intrathecal</td><td>Into CSF; spinal anaesthesia</td></tr>
+</table></div>
+
+</div></details>
+<details class="part" id="1-2-pharmacokinetics-basics"><summary>1.2 Pharmacokinetics basics</summary><div class="pb">
+<ul>
+<li>Membrane transport: passive diffusion, filtration, carrier-mediated (facilitated diffusion, active transport), endocytosis.</li>
+<li>Absorption, distribution, metabolism, excretion — see the pharmaceutics notes for details.</li>
+<li>Plasma protein binding: albumin (acidic drugs), α<sub>1</sub>-acid glycoprotein (basic drugs).</li>
+<li><b>Enzyme induction</b>: increases metabolism, reduces drug effect. Inducers: rifampicin, phenobarbitone, phenytoin, carbamazepine, griseofulvin, chronic alcohol, cigarette smoke. <b>Enzyme inhibition</b>: decreases metabolism, increases drug effect. Inhibitors: cimetidine, ketoconazole, erythromycin, chloramphenicol, ciprofloxacin, ritonavir, grapefruit juice.</li>
+<li>Kinetics of elimination: first order (constant fraction eliminated per unit time — most drugs), zero order (constant amount per unit time — ethanol, high-dose phenytoin).</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-3-pharmacodynamics-receptors-and-drug-action"><summary>1.3 Pharmacodynamics: receptors and drug action</summary><div class="pb">
+<ul>
+<li>Mechanisms of drug action: receptors, enzymes (ACE inhibitors, neostigmine), ion channels (local anaesthetics, calcium channel blockers), transporters (SSRIs, loop diuretics), physical/chemical action (antacids, osmotic diuretics), antimetabolites.</li>
+<li><b>Agonist</b>: binds and activates receptor (has affinity and intrinsic activity = 1). <b>Partial agonist</b>: intrinsic activity between 0 and 1 (buprenorphine, pindolol). <b>Antagonist</b>: affinity but no intrinsic activity. <b>Inverse agonist</b>: reduces constitutive receptor activity.</li>
+<li><b>Competitive antagonist</b>: binds the same site reversibly; parallel right shift of dose–response curve, same maximum (surmountable). <b>Non-competitive antagonist</b>: reduces maximum response; may bind another site or bind irreversibly. <b>Irreversible (non-equilibrium) antagonist</b>: phenoxybenzamine.</li>
+<li><b>Spare receptors</b>: maximum response achieved without occupying all receptors.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Receptor type</th><th>Speed</th><th>Examples</th></tr>
+<tr><td>Ion channel-linked (ionotropic)</td><td>Milliseconds</td><td>Nicotinic ACh receptor, GABA<sub>A</sub>, NMDA, 5-HT<sub>3</sub></td></tr>
+<tr><td>G-protein-coupled (metabotropic)</td><td>Seconds</td><td>Muscarinic, adrenergic, dopamine, opioid, histamine receptors</td></tr>
+<tr><td>Enzyme-linked (kinase)</td><td>Minutes–hours</td><td>Insulin receptor, growth factor receptors</td></tr>
+<tr><td>JAK-STAT-linked</td><td>Minutes–hours</td><td>Cytokine, growth hormone, prolactin receptors</td></tr>
+<tr><td>Nuclear (transcription factors)</td><td>Hours</td><td>Steroid, thyroid, vitamin D, retinoic acid receptors</td></tr>
+</table></div>
+<ul>
+<li>G proteins: G<sub>s</sub> (↑ adenylyl cyclase, ↑ cAMP), G<sub>i</sub> (↓ cAMP), G<sub>q</sub> (↑ phospholipase C → IP<sub>3</sub> + DAG → ↑ Ca<sup>2+</sup>).</li>
+<li>Receptor regulation: up-regulation (chronic antagonist, e.g. β-blockers), down-regulation/desensitisation (chronic agonist).</li>
+<li><b>Dose–response curve</b>: log dose vs response gives a sigmoid curve. <b>Potency</b>: dose needed for a given effect (lower ED<sub>50</sub> = more potent). <b>Efficacy</b>: maximum effect (E<sub>max</sub>). <b>Therapeutic index</b> = LD<sub>50</sub>/ED<sub>50</sub> (animal) or TD<sub>50</sub>/ED<sub>50</sub>; larger = safer. Narrow TI drugs: digoxin, lithium, theophylline, warfarin, phenytoin, aminoglycosides.</li>
+<li>Combined effects: additive (1 + 1 = 2), synergism/supra-additive (1 + 1 &gt; 2; cotrimoxazole), potentiation, antagonism.</li>
+<li>Factors modifying drug action: age, body weight, sex, genetics, route, disease, tolerance, drug interactions, psychological factors (placebo).</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-4-adverse-drug-reactions-interactions-and-drug-development"><summary>1.4 Adverse drug reactions, interactions and drug development</summary><div class="pb">
+<ul>
+<li>ADR types: Type A (augmented, dose-related, predictable), Type B (bizarre, not dose-related, unpredictable — allergy, idiosyncrasy), Type C (chronic), Type D (delayed), Type E (end of use — withdrawal), Type F (failure of therapy).</li>
+<li><b>Tolerance</b>: reduced response with repeated use, needing higher dose. <b>Tachyphylaxis</b>: rapid tolerance (ephedrine, tyramine). <b>Dependence</b>: physical (withdrawal symptoms) and psychological. <b>Addiction</b>: compulsive drug-seeking. <b>Idiosyncrasy</b>: abnormal, genetically determined reaction (primaquine haemolysis in G6PD deficiency). <b>Allergy (hypersensitivity)</b>: immune-mediated.</li>
+<li>Drug interactions: pharmacokinetic (absorption — tetracycline + antacids; metabolism — enzyme inducers/inhibitors; excretion — probenecid + penicillin) and pharmacodynamic (additive CNS depression by alcohol + benzodiazepines; antagonism).</li>
+<li>Drug discovery and development: discovery → preclinical studies (animals) → clinical trials. Phases: Phase 0 (microdosing), Phase I (20–100 healthy volunteers; safety, tolerability, pharmacokinetics), Phase II (100–300 patients; efficacy and dose), Phase III (1000–3000 patients; confirm efficacy, compare with standard; multicentre), Phase IV (post-marketing surveillance).</li>
+<li>Pharmacovigilance: science of detecting, assessing, understanding and preventing adverse effects. Pharmacovigilance Programme of India (PvPI).</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-5-autonomic-nervous-system"><summary>1.5 Autonomic nervous system</summary><div class="pb">
+<ul>
+<li>ANS: sympathetic (thoracolumbar, T1–L2/L3) and parasympathetic (craniosacral: cranial nerves III, VII, IX, X and sacral S2–S4). Enteric nervous system.</li>
+<li>Neurotransmitters: acetylcholine (all preganglionic fibres, parasympathetic postganglionic, sympathetic to sweat glands), noradrenaline (most sympathetic postganglionic), dopamine (renal vessels). Co-transmission: ATP, neuropeptides.</li>
+<li>Cholinergic transmission: synthesis (choline + acetyl-CoA), storage in vesicles, release, action on receptors, breakdown by acetylcholinesterase.</li>
+<li>Adrenergic transmission: synthesis of catecholamines, reuptake (uptake-1) is the main way to end action, then MAO and COMT.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Organ</th><th>Sympathetic</th><th>Parasympathetic</th></tr>
+<tr><td>Heart</td><td>Rate and force ↑ (β<sub>1</sub>)</td><td>Rate ↓ (M<sub>2</sub>)</td></tr>
+<tr><td>Bronchi</td><td>Dilation (β<sub>2</sub>)</td><td>Constriction, secretion ↑ (M<sub>3</sub>)</td></tr>
+<tr><td>Pupil</td><td>Dilation — mydriasis (α<sub>1</sub>)</td><td>Constriction — miosis (M<sub>3</sub>)</td></tr>
+<tr><td>GIT</td><td>Motility ↓, sphincters contract</td><td>Motility and secretion ↑</td></tr>
+<tr><td>Urinary bladder</td><td>Detrusor relaxes (β<sub>3</sub>), sphincter contracts (α<sub>1</sub>)</td><td>Detrusor contracts, sphincter relaxes</td></tr>
+<tr><td>Salivary glands</td><td>Thick, scanty secretion</td><td>Profuse, watery secretion</td></tr>
+<tr><td>Blood vessels</td><td>Constriction (α<sub>1</sub>); dilation in skeletal muscle (β<sub>2</sub>)</td><td>Little direct effect</td></tr>
+</table></div>
+
+</div></details>
+<details class="part" id="1-6-cholinergic-and-anticholinergic-drugs"><summary>1.6 Cholinergic and anticholinergic drugs</summary><div class="pb">
+<ul>
+<li>Choline esters: acetylcholine (not used clinically — rapidly hydrolysed), methacholine, carbachol, bethanechol (postoperative urinary retention, ileus).</li>
+<li>Cholinomimetic alkaloids: pilocarpine (glaucoma, xerostomia), muscarine, arecoline.</li>
+<li>Anticholinesterases: reversible — physostigmine (crosses BBB), neostigmine, pyridostigmine (myasthenia gravis), edrophonium (diagnosis of myasthenia, short acting), rivastigmine, donepezil, galantamine (Alzheimer's); irreversible — organophosphates (echothiophate, malathion, parathion), nerve gases.</li>
+<li>Myasthenia gravis: autoimmune; antibodies to nicotinic receptors; treated with neostigmine/pyridostigmine. Diagnosis: edrophonium test. Cholinergic crisis vs myasthenic crisis.</li>
+<li>Organophosphate poisoning: DUMBBELS — diarrhoea, urination, miosis, bradycardia, bronchorrhoea, emesis, lacrimation, salivation. Treatment: atropine + pralidoxime (before ageing of the enzyme).</li>
+<li>Anticholinergics: atropine (antidote for OP and mushroom poisoning, preanaesthetic, bradycardia), hyoscine (motion sickness), ipratropium and tiotropium (COPD, asthma), dicyclomine (antispasmodic), tropicamide (mydriatic), glycopyrrolate, oxybutynin and tolterodine (overactive bladder), trihexyphenidyl and benztropine (drug-induced Parkinsonism).</li>
+<li>Atropine effects: dry mouth, blurred vision, tachycardia, urinary retention, constipation, hyperthermia, delirium. Contraindicated in glaucoma (angle closure) and prostatic hypertrophy.</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-7-adrenergic-and-antiadrenergic-drugs"><summary>1.7 Adrenergic and antiadrenergic drugs</summary><div class="pb">
+<ul>
+<li>Catecholamines: adrenaline (anaphylactic shock, with local anaesthetics), noradrenaline (hypotension, α action), dopamine (shock — low dose renal vasodilation via D<sub>1</sub>, moderate β<sub>1</sub>, high α<sub>1</sub>), isoprenaline, dobutamine (β<sub>1</sub>, cardiogenic shock).</li>
+<li>Non-catecholamines: ephedrine, amphetamine, phenylephrine (α<sub>1</sub>, decongestant, mydriatic), salbutamol, terbutaline, salmeterol (β<sub>2</sub>, asthma), clonidine and methyldopa (α<sub>2</sub> agonists, hypertension), xylometazoline, oxymetazoline, naphazoline (nasal decongestants).</li>
+<li>Adrenaline actions: ↑ heart rate, ↑ systolic BP, ↓ diastolic BP (β<sub>2</sub> vasodilation), bronchodilation. Dale's vasomotor reversal: after α-blockade, adrenaline lowers BP.</li>
+<li>α-blockers: phenoxybenzamine (irreversible), phentolamine (phaeochromocytoma), prazosin, terazosin, doxazosin (α<sub>1</sub> selective, hypertension, BPH), tamsulosin (α<sub>1A</sub>, BPH). Adverse effect: postural hypotension, first-dose effect.</li>
+<li>β-blockers: propranolol (non-selective), atenolol, metoprolol, bisoprolol (cardioselective β<sub>1</sub>), esmolol (ultra-short), labetalol, carvedilol (α + β), pindolol (partial agonist, ISA), timolol (glaucoma). Uses: hypertension, angina, arrhythmias, MI, heart failure (carvedilol, metoprolol, bisoprolol), migraine prophylaxis, anxiety, glaucoma, hyperthyroidism.</li>
+<li>β-blocker adverse effects: bradycardia, bronchospasm (avoid non-selective in asthma), fatigue, masking of hypoglycaemia, cold extremities, withdrawal rebound.</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-8-neuromuscular-blockers-skeletal-muscle-relaxants-and-loc"><summary>1.8 Neuromuscular blockers, skeletal muscle relaxants and local anaesthetics</summary><div class="pb">
+<ul>
+<li>Neuromuscular blockers act at nicotinic receptors of the neuromuscular junction.</li>
+<li>Non-depolarising (competitive): d-tubocurarine, pancuronium, vecuronium, atracurium, rocuronium. Reversed by neostigmine. Atracurium undergoes Hofmann elimination (useful in liver/kidney failure).</li>
+<li>Depolarising: succinylcholine (suxamethonium) — short acting (hydrolysed by pseudocholinesterase); causes fasciculations; can cause malignant hyperthermia (treated with dantrolene) and prolonged apnoea in pseudocholinesterase deficiency.</li>
+<li>Directly acting muscle relaxant: dantrolene (inhibits Ca<sup>2+</sup> release from sarcoplasmic reticulum). Centrally acting: baclofen (GABA<sub>B</sub>), diazepam, tizanidine (α<sub>2</sub>), thiocolchicoside, chlorzoxazone.</li>
+<li>Local anaesthetics: block voltage-gated sodium channels. Small, myelinated fibres blocked first; order of loss: pain → temperature → touch → pressure → motor. Added adrenaline prolongs action and reduces systemic toxicity (not for fingers, toes, nose, penis, ears — end arteries).</li>
+<li>Uses: surface (lignocaine, benzocaine), infiltration, nerve block, spinal, epidural. Cocaine is a local anaesthetic that also causes vasoconstriction.</li>
+<li>Adverse effects: CNS (stimulation then depression, seizures), cardiovascular (arrhythmias; bupivacaine is cardiotoxic), allergy (esters more), methaemoglobinaemia (prilocaine).</li>
+</ul>
+
+</div></details>
+<details class="part" id="1-9-drugs-used-in-glaucoma"><summary>1.9 Drugs used in glaucoma</summary><div class="pb">
+<ul>
+<li>Glaucoma: raised intraocular pressure damaging the optic nerve. Open-angle (chronic) and angle-closure (acute).</li>
+<li>Drugs reducing aqueous production: β-blockers (timolol, betaxolol), α<sub>2</sub> agonists (brimonidine, apraclonidine), carbonic anhydrase inhibitors (acetazolamide, dorzolamide).</li>
+<li>Drugs increasing aqueous outflow: prostaglandin analogues (latanoprost — first line, darkens iris), pilocarpine (miotic), adrenaline/dipivefrine.</li>
+<li>Osmotic agents for acute attack: mannitol IV, glycerol oral.</li>
+</ul>
+
+<div class="callout co-rev"><b class="lbl">Quick revision</b>
+<ul>
+<li>Competitive antagonist: parallel right shift, same maximum. Non-competitive: lower maximum.</li>
+<li>Therapeutic index = LD<sub>50</sub>/ED<sub>50</sub>.</li>
+<li>Phase I: healthy volunteers; Phase III: large patient trials; Phase IV: post-marketing.</li>
+<li>OP poisoning: atropine + pralidoxime.</li>
+<li>Succinylcholine: depolarising, short acting; reversed? No — not by neostigmine.</li>
+<li>Latanoprost: prostaglandin analogue, increases uveoscleral outflow.</li>
+</ul>
+</div>
+<div class="callout co-trap"><b class="lbl">Common traps</b>
+<ul>
+<li>Potency is not efficacy: a more potent drug may have lower maximum effect.</li>
+<li>Neostigmine reverses non-depolarising blockers but prolongs succinylcholine action.</li>
+<li>Idiosyncrasy is genetic; allergy is immune-mediated.</li>
+</ul>
+</div>
+
+</div></details>
+</div></details>
+<details class="topic" id="2-cns-autacoids-respiratory"><summary><span>2. CNS, Autacoids &amp; Respiratory</span></summary><div class="body">
+
+<details class="part" id="2-1-cns-neurotransmitters-and-general-anaesthetics"><summary>2.1 CNS neurotransmitters and general anaesthetics</summary><div class="pb">
+<ul>
+<li>CNS transmitters: glutamate (main excitatory), GABA (main inhibitory), glycine (inhibitory, spinal cord), dopamine, noradrenaline, serotonin, acetylcholine, histamine, endorphins.</li>
+<li>General anaesthetics: produce reversible loss of consciousness, analgesia, muscle relaxation. Stages: I analgesia, II delirium (excitement), III surgical anaesthesia, IV medullary paralysis.</li>
+<li>Inhalational: nitrous oxide (good analgesic, weak anaesthetic, second gas effect, diffusion hypoxia), halothane (hepatotoxic, sensitises heart to catecholamines), isoflurane, sevoflurane, desflurane, enflurane. <b>MAC</b> (minimum alveolar concentration): measure of potency — lower MAC = more potent. Blood:gas partition coefficient determines induction speed — lower = faster (nitrous oxide, desflurane).</li>
+<li>Intravenous: thiopentone (ultra-short, redistributed), propofol (fast recovery, antiemetic), ketamine (dissociative anaesthesia, ↑ BP, hallucinations), etomidate (cardiovascular stability, adrenal suppression), benzodiazepines (midazolam).</li>
+<li>Preanaesthetic medication: benzodiazepines (anxiety), opioids (pain), anticholinergics (reduce secretions — glycopyrrolate, atropine), antiemetics, H<sub>2</sub> blockers/PPIs.</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-2-sedative-hypnotics-and-centrally-acting-muscle-relaxants"><summary>2.2 Sedative-hypnotics and centrally acting muscle relaxants</summary><div class="pb">
+<ul>
+<li>Benzodiazepines: enhance GABA action at GABA<sub>A</sub> receptors (increase frequency of chloride channel opening). Diazepam, lorazepam, alprazolam, clonazepam, midazolam, nitrazepam, chlordiazepoxide. Uses: anxiety, insomnia, seizures, alcohol withdrawal, muscle spasm, preanaesthetic. Antidote: flumazenil.</li>
+<li>Barbiturates: increase duration of chloride channel opening; at high doses directly open the channel. Phenobarbitone (long acting, epilepsy), thiopentone (ultra-short). No specific antidote; enzyme inducers; contraindicated in porphyria.</li>
+<li>Z-drugs: zolpidem, zaleplon, zopiclone — selective for BZ<sub>1</sub> (ω<sub>1</sub>) site; used for insomnia.</li>
+<li>Benzodiazepines are safer than barbiturates (ceiling effect on respiratory depression).</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-3-antiepileptic-drugs"><summary>2.3 Antiepileptic drugs</summary><div class="pb">
+<div class="tw"><table>
+<tr><th>Drug</th><th>Main mechanism</th><th>Uses / key adverse effects</th></tr>
+<tr><td>Phenytoin</td><td>Prolongs Na<sup>+</sup> channel inactivation</td><td>Tonic-clonic, partial; zero-order kinetics; gingival hyperplasia, hirsutism, megaloblastic anaemia, osteomalacia, teratogenic (fetal hydantoin syndrome)</td></tr>
+<tr><td>Carbamazepine</td><td>Na<sup>+</sup> channel block</td><td>Partial seizures, trigeminal neuralgia (drug of choice), bipolar; hyponatraemia, enzyme inducer</td></tr>
+<tr><td>Sodium valproate</td><td>Na<sup>+</sup> channel, ↑ GABA, T-type Ca<sup>2+</sup></td><td>Broad spectrum; hepatotoxicity, teratogenic (neural tube defects), weight gain, hair loss</td></tr>
+<tr><td>Ethosuximide</td><td>T-type Ca<sup>2+</sup> channel block</td><td>Absence seizures (drug of choice)</td></tr>
+<tr><td>Phenobarbitone</td><td>GABA<sub>A</sub> potentiation</td><td>Tonic-clonic, partial; sedation</td></tr>
+<tr><td>Benzodiazepines (diazepam, lorazepam)</td><td>GABA<sub>A</sub></td><td>Status epilepticus</td></tr>
+<tr><td>Lamotrigine, levetiracetam, topiramate, gabapentin</td><td>Various</td><td>Newer agents; lamotrigine — rash (Stevens–Johnson)</td></tr>
+</table></div>
+<ul>
+<li>Status epilepticus: IV lorazepam or diazepam first, then phenytoin/fosphenytoin.</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-4-alcohols-and-disulfiram"><summary>2.4 Alcohols and disulfiram</summary><div class="pb">
+<ul>
+<li>Ethanol: CNS depressant; metabolised by alcohol dehydrogenase to acetaldehyde, then aldehyde dehydrogenase to acetate; follows zero-order kinetics.</li>
+<li>Disulfiram inhibits aldehyde dehydrogenase → accumulation of acetaldehyde → flushing, nausea, vomiting (aversion therapy).</li>
+<li>Methanol poisoning: metabolised to formaldehyde and formic acid → metabolic acidosis, blindness. Treatment: fomepizole (alcohol dehydrogenase inhibitor), ethanol, haemodialysis, bicarbonate.</li>
+<li>Chronic alcoholism: liver damage, Wernicke–Korsakoff syndrome (thiamine deficiency), withdrawal seizures/delirium tremens (treated with benzodiazepines).</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-5-psychopharmacology"><summary>2.5 Psychopharmacology</summary><div class="pb">
+<ul>
+<li>Antipsychotics: block D<sub>2</sub> receptors. Typical: chlorpromazine, haloperidol, trifluoperazine, fluphenazine. Atypical: clozapine (agranulocytosis — monitor WBC; least EPS), risperidone, olanzapine, quetiapine, aripiprazole (partial D<sub>2</sub> agonist).</li>
+<li>Adverse effects: extrapyramidal symptoms (acute dystonia, akathisia, Parkinsonism, tardive dyskinesia), hyperprolactinaemia, sedation, antimuscarinic effects, neuroleptic malignant syndrome (treated with dantrolene, bromocriptine).</li>
+<li>Antidepressants: TCAs (imipramine, amitriptyline — block NA and 5-HT reuptake; antimuscarinic effects, cardiotoxic in overdose), SSRIs (fluoxetine, sertraline, paroxetine, citalopram — first line), SNRIs (venlafaxine, duloxetine), atypical (bupropion, mirtazapine, trazodone), MAO inhibitors (phenelzine, tranylcypromine, moclobemide — cheese reaction with tyramine).</li>
+<li>Mood stabiliser: lithium — bipolar disorder; narrow therapeutic index (0.6–1.2 mEq/L); toxicity: tremor, GI upset, nephrogenic diabetes insipidus, hypothyroidism, teratogenic (Ebstein's anomaly). Alternatives: valproate, carbamazepine, lamotrigine.</li>
+<li>Antianxiety: benzodiazepines, buspirone (5-HT<sub>1A</sub> partial agonist, non-sedating), SSRIs.</li>
+<li>Hallucinogens: LSD, mescaline, psilocybin; cannabis; phencyclidine.</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-6-parkinson-s-disease-alzheimer-s-disease-cns-stimulants"><summary>2.6 Parkinson's disease, Alzheimer's disease, CNS stimulants</summary><div class="pb">
+<ul>
+<li>Parkinson's disease: loss of dopaminergic neurons in substantia nigra → tremor, rigidity, bradykinesia. Drugs: levodopa + carbidopa (peripheral dopa decarboxylase inhibitor), dopamine agonists (bromocriptine, pramipexole, ropinirole), MAO-B inhibitors (selegiline, rasagiline), COMT inhibitors (entacapone, tolcapone), anticholinergics (trihexyphenidyl — tremor), amantadine (releases dopamine).</li>
+<li>Carbidopa does not cross the BBB, so it reduces peripheral conversion of levodopa and its side effects. Levodopa long-term: on–off phenomenon, dyskinesias.</li>
+<li>Alzheimer's disease: low acetylcholine in brain. Cholinesterase inhibitors: donepezil, rivastigmine, galantamine. NMDA antagonist: memantine.</li>
+<li>CNS stimulants: amphetamines, methylphenidate (ADHD), cocaine, caffeine, modafinil (narcolepsy). Nootropics: piracetam.</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-7-opioid-analgesics-and-antagonists"><summary>2.7 Opioid analgesics and antagonists</summary><div class="pb">
+<ul>
+<li>Opioid receptors: μ (mu — analgesia, euphoria, respiratory depression, dependence), κ (kappa — spinal analgesia, dysphoria), δ (delta).</li>
+<li>Morphine: strong agonist; analgesia, sedation, euphoria, miosis (pinpoint pupil), respiratory depression, cough suppression, constipation, biliary spasm, histamine release, urinary retention. Used in severe pain, MI, pulmonary oedema.</li>
+<li>Other opioids: codeine (antitussive, mild analgesic), pethidine (meperidine), fentanyl (100 times more potent than morphine), methadone (long acting, used in de-addiction), tramadol, pentazocine (κ agonist, μ antagonist), buprenorphine (partial μ agonist), heroin.</li>
+<li>Antagonists: naloxone (IV, short acting, opioid overdose), naltrexone (oral, long acting, alcohol and opioid dependence), nalmefene. Peripheral antagonists for constipation: methylnaltrexone.</li>
+<li>Morphine contraindicated in head injury (↑ intracranial pressure), asthma, infants.</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-8-drug-addiction-and-dependence"><summary>2.8 Drug addiction and dependence</summary><div class="pb">
+<ul>
+<li>Drugs of abuse: opioids, alcohol, barbiturates, benzodiazepines, amphetamines, cocaine, cannabis, nicotine, LSD, inhalants.</li>
+<li>Opioid withdrawal: lacrimation, rhinorrhoea, yawning, goose flesh, dilated pupils, diarrhoea. Treatment: methadone, buprenorphine, clonidine.</li>
+<li>Alcohol withdrawal: treated with benzodiazepines. Nicotine: nicotine replacement, bupropion, varenicline.</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-9-autacoids-histamine-serotonin-and-eicosanoids"><summary>2.9 Autacoids: histamine, serotonin and eicosanoids</summary><div class="pb">
+<ul>
+<li>Autacoids: locally acting substances. Amine autacoids (histamine, serotonin), lipid-derived (prostaglandins, leukotrienes, PAF), peptide (angiotensin, bradykinin, substance P).</li>
+<li>Histamine: from histidine by histidine decarboxylase; stored in mast cells and basophils. H<sub>1</sub>: bronchoconstriction, vasodilation, itch; H<sub>2</sub>: gastric acid secretion; H<sub>3</sub>: presynaptic in CNS; H<sub>4</sub>: immune cells. Triple response: red reaction, flare, wheal.</li>
+<li>H<sub>1</sub> antihistamines: first generation (sedating) — diphenhydramine, promethazine, chlorpheniramine, pheniramine, hydroxyzine, cyclizine and meclizine (motion sickness), cinnarizine; second generation (non-sedating) — cetirizine, levocetirizine, loratadine, desloratadine, fexofenadine. Uses: allergic rhinitis, urticaria, motion sickness, antiemetic.</li>
+<li>Serotonin (5-HT): from tryptophan. 5-HT<sub>3</sub> is a ligand-gated ion channel; others are GPCRs. 5-HT<sub>1B/1D</sub> agonists: sumatriptan (migraine). 5-HT<sub>3</sub> antagonists: ondansetron, granisetron (chemotherapy-induced vomiting). 5-HT<sub>4</sub> agonist: prucalopride. 5-HT<sub>2</sub> antagonists: cyproheptadine, ketanserin. Ergot alkaloids: ergotamine (migraine), ergometrine (postpartum haemorrhage), bromocriptine.</li>
+<li>Eicosanoids from arachidonic acid: cyclo-oxygenase pathway → prostaglandins (PGE<sub>2</sub>, PGF<sub>2α</sub>, PGD<sub>2</sub>), prostacyclin (PGI<sub>2</sub>), thromboxane (TXA<sub>2</sub>); lipoxygenase pathway → leukotrienes.</li>
+<li>Uses: dinoprostone (PGE<sub>2</sub>) and carboprost (PGF<sub>2α</sub>) — labour induction, abortion; misoprostol (PGE<sub>1</sub> analogue) — prevention of NSAID ulcers, abortion with mifepristone; alprostadil (PGE<sub>1</sub>) — erectile dysfunction, keeping ductus arteriosus open; epoprostenol (PGI<sub>2</sub>) — pulmonary hypertension; latanoprost — glaucoma.</li>
+<li>Leukotrienes: LTC<sub>4</sub>, LTD<sub>4</sub>, LTE<sub>4</sub> (cysteinyl leukotrienes — bronchoconstriction, slow-reacting substance of anaphylaxis); LTB<sub>4</sub> (chemotaxis). Antagonists: montelukast, zafirlukast; synthesis inhibitor: zileuton.</li>
+<li>Platelet-activating factor (PAF): bronchoconstriction, platelet aggregation.</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-10-angiotensin-bradykinin-substance-p-nsaids-gout-and-rheu"><summary>2.10 Angiotensin, bradykinin, substance P, NSAIDs, gout and rheumatoid arthritis</summary><div class="pb">
+<ul>
+<li>Renin–angiotensin: angiotensinogen → (renin) → angiotensin I → (ACE) → angiotensin II → vasoconstriction, aldosterone release. ACE also breaks down bradykinin (cause of dry cough with ACE inhibitors). ARBs: losartan, telmisartan.</li>
+<li>Bradykinin: vasodilator, pain, cough; broken down by ACE (kininase II).</li>
+<li>NSAIDs: inhibit COX → reduce prostaglandins. Non-selective: aspirin, ibuprofen, diclofenac, naproxen, indomethacin, piroxicam, ketorolac. Preferential COX-2: nimesulide, meloxicam. Selective COX-2: celecoxib, etoricoxib (less GI toxicity, more cardiovascular risk).</li>
+<li>Aspirin: irreversible COX inhibitor by acetylation; low dose antiplatelet (inhibits TXA<sub>2</sub>). Adverse effects: gastric irritation, bleeding, Reye's syndrome in children with viral infection, salicylism, hypersensitivity.</li>
+<li>Paracetamol: analgesic, antipyretic, weak anti-inflammatory; overdose causes hepatotoxicity (NAPQI); antidote N-acetylcysteine.</li>
+<li>Gout: deposition of monosodium urate crystals. Acute attack: NSAIDs (indomethacin, naproxen), colchicine, corticosteroids. Chronic: allopurinol, febuxostat (xanthine oxidase inhibitors), probenecid (uricosuric), rasburicase (urate oxidase).</li>
+<li>Rheumatoid arthritis — DMARDs: methotrexate (first line), hydroxychloroquine, sulfasalazine, leflunomide; biologics: TNF inhibitors (etanercept, infliximab, adalimumab), rituximab.</li>
+</ul>
+
+</div></details>
+<details class="part" id="2-11-respiratory-system-drugs"><summary>2.11 Respiratory system drugs</summary><div class="pb">
+<ul>
+<li>Asthma: chronic airway inflammation with reversible bronchoconstriction. COPD: chronic bronchitis and emphysema, largely irreversible, linked to smoking.</li>
+<li>Bronchodilators: β<sub>2</sub> agonists — short acting (salbutamol, terbutaline), long acting (salmeterol, formoterol); methylxanthines (theophylline, aminophylline — inhibit phosphodiesterase, adenosine antagonist; narrow TI); anticholinergics (ipratropium, tiotropium — more useful in COPD).</li>
+<li>Anti-inflammatory: inhaled corticosteroids (beclomethasone, budesonide, fluticasone — controller therapy), leukotriene antagonists (montelukast), mast-cell stabilisers (sodium cromoglycate, ketotifen), anti-IgE (omalizumab).</li>
+<li>Adverse effects: β<sub>2</sub> agonists — tremor, tachycardia, hypokalaemia; inhaled steroids — oral candidiasis (rinse mouth), hoarseness.</li>
+<li>Antitussives: codeine, dextromethorphan, noscapine. Expectorants: guaifenesin, potassium iodide, ammonium chloride. Mucolytics: bromhexine, ambroxol, acetylcysteine, carbocisteine. Nasal decongestants: xylometazoline, oxymetazoline, phenylephrine, pseudoephedrine (rhinitis medicamentosa with prolonged use).</li>
+<li>Respiratory stimulants (analeptics): doxapram (limited use).</li>
+</ul>
+
+<div class="callout co-rev"><b class="lbl">Quick revision</b>
+<ul>
+<li>Benzodiazepines ↑ frequency, barbiturates ↑ duration of Cl<sup>−</sup> channel opening.</li>
+<li>Ethosuximide: absence seizures; phenytoin: zero-order kinetics, gingival hyperplasia.</li>
+<li>Flumazenil: benzodiazepine antidote; naloxone: opioid antidote; N-acetylcysteine: paracetamol antidote.</li>
+<li>Lithium: bipolar disorder, narrow TI.</li>
+<li>Ondansetron: 5-HT<sub>3</sub> antagonist; sumatriptan: 5-HT<sub>1B/1D</sub> agonist.</li>
+<li>Montelukast: leukotriene receptor antagonist.</li>
+</ul>
+</div>
+<div class="callout co-trap"><b class="lbl">Common traps</b>
+<ul>
+<li>Lower MAC = more potent inhalational anaesthetic; lower blood:gas coefficient = faster induction.</li>
+<li>Aspirin is irreversible; other NSAIDs are reversible COX inhibitors.</li>
+<li>Allopurinol is not used to treat an acute gout attack (it may worsen it); it is for prevention.</li>
+</ul>
+</div>
+
+</div></details>
+</div></details>
+<details class="topic" id="3-cvs-renal-blood-git"><summary><span>3. CVS, Renal, Blood &amp; GIT</span></summary><div class="body">
+
+<details class="part" id="3-1-cardiac-physiology-and-heart-failure-drugs"><summary>3.1 Cardiac physiology and heart failure drugs</summary><div class="pb">
+<ul>
+<li>Cardiac action potential: Phase 0 rapid depolarisation (Na<sup>+</sup> influx), Phase 1 early repolarisation, Phase 2 plateau (Ca<sup>2+</sup> influx), Phase 3 repolarisation (K<sup>+</sup> efflux), Phase 4 resting potential. SA node: pacemaker, slow depolarisation by Ca<sup>2+</sup>.</li>
+<li>Heart failure: heart cannot pump enough blood. Compensatory mechanisms: sympathetic activation, RAAS activation, ventricular remodelling.</li>
+<li>Drugs: ACE inhibitors (reduce mortality), ARBs, β-blockers (carvedilol, metoprolol, bisoprolol, nebivolol), diuretics (relieve congestion), aldosterone antagonists (spironolactone, eplerenone), ARNI (sacubitril/valsartan), vasodilators (hydralazine + nitrate), digoxin.</li>
+<li><b>Digoxin</b>: inhibits Na<sup>+</sup>/K<sup>+</sup> ATPase → ↑ intracellular Na<sup>+</sup> → ↓ Na<sup>+</sup>/Ca<sup>2+</sup> exchange → ↑ intracellular Ca<sup>2+</sup> → stronger contraction (positive inotrope); also increases vagal tone (slows AV conduction). Narrow TI. Toxicity: anorexia, nausea, vomiting, yellow-green vision, arrhythmias (ventricular bigeminy). Hypokalaemia increases toxicity. Antidote: digoxin-specific antibody fragments (Digibind).</li>
+<li>Other inotropes: dobutamine, dopamine, milrinone (PDE-3 inhibitor), levosimendan (calcium sensitiser).</li>
+</ul>
+
+</div></details>
+<details class="part" id="3-2-antihypertensive-drugs"><summary>3.2 Antihypertensive drugs</summary><div class="pb">
+<div class="tw"><table>
+<tr><th>Class</th><th>Examples</th><th>Key points</th></tr>
+<tr><td>Diuretics</td><td>Hydrochlorothiazide, chlorthalidone, indapamide</td><td>First line; hypokalaemia, hyperuricaemia, hyperglycaemia</td></tr>
+<tr><td>ACE inhibitors</td><td>Captopril, enalapril, lisinopril, ramipril</td><td>Dry cough, hyperkalaemia, angioedema; contraindicated in pregnancy and bilateral renal artery stenosis</td></tr>
+<tr><td>ARBs</td><td>Losartan, telmisartan, valsartan</td><td>No cough; contraindicated in pregnancy</td></tr>
+<tr><td>Calcium channel blockers</td><td>Amlodipine, nifedipine (dihydropyridines); verapamil, diltiazem</td><td>Dihydropyridines: ankle oedema, headache; verapamil: constipation, bradycardia</td></tr>
+<tr><td>β-blockers</td><td>Atenolol, metoprolol, propranolol</td><td>Not first line for uncomplicated hypertension now</td></tr>
+<tr><td>α<sub>1</sub>-blockers</td><td>Prazosin</td><td>Postural hypotension</td></tr>
+<tr><td>Central sympatholytics</td><td>Clonidine, methyldopa</td><td>Methyldopa preferred in pregnancy</td></tr>
+<tr><td>Vasodilators</td><td>Hydralazine, minoxidil, sodium nitroprusside (hypertensive emergency), diazoxide</td><td>Minoxidil: hypertrichosis; nitroprusside: cyanide toxicity</td></tr>
+</table></div>
+
+</div></details>
+<details class="part" id="3-3-antianginal-and-antiarrhythmic-drugs"><summary>3.3 Antianginal and antiarrhythmic drugs</summary><div class="pb">
+<ul>
+<li>Angina: myocardial oxygen demand exceeds supply. Nitrates: nitroglycerin (sublingual for acute attack), isosorbide dinitrate, isosorbide mononitrate — release NO → venodilation → ↓ preload. Tolerance with continuous use (nitrate-free interval). Interaction: PDE-5 inhibitors (sildenafil) → severe hypotension.</li>
+<li>β-blockers reduce heart rate and contractility; calcium channel blockers reduce afterload and coronary spasm (variant angina — diltiazem, amlodipine); ranolazine, trimetazidine, nicorandil (K<sup>+</sup> channel opener), ivabradine.</li>
+<li>Antiarrhythmics (Vaughan–Williams): Class I Na<sup>+</sup> channel blockers — IA quinidine, procainamide, disopyramide; IB lidocaine (IV, ventricular arrhythmias after MI), mexiletine; IC flecainide, propafenone. Class II β-blockers. Class III K<sup>+</sup> channel blockers — amiodarone (long half-life; thyroid, pulmonary, liver, corneal and skin effects), sotalol. Class IV calcium channel blockers — verapamil, diltiazem (SVT). Others: adenosine (PSVT, very short acting), digoxin, atropine (bradycardia).</li>
+</ul>
+
+</div></details>
+<details class="part" id="3-4-antihyperlipidaemic-drugs"><summary>3.4 Antihyperlipidaemic drugs</summary><div class="pb">
+<div class="tw"><table>
+<tr><th>Class</th><th>Examples</th><th>Mechanism / notes</th></tr>
+<tr><td>Statins</td><td>Atorvastatin, simvastatin, rosuvastatin, lovastatin</td><td>Inhibit HMG-CoA reductase; lower LDL most; myopathy, hepatotoxicity; contraindicated in pregnancy</td></tr>
+<tr><td>Fibrates</td><td>Gemfibrozil, fenofibrate</td><td>PPAR-α agonists; lower triglycerides most</td></tr>
+<tr><td>Bile acid sequestrants</td><td>Cholestyramine, colestipol, colesevelam</td><td>Bind bile acids in intestine; interfere with absorption of other drugs</td></tr>
+<tr><td>Cholesterol absorption inhibitor</td><td>Ezetimibe</td><td>Inhibits NPC1L1</td></tr>
+<tr><td>Nicotinic acid</td><td>Niacin</td><td>Raises HDL; flushing</td></tr>
+</table></div>
+
+</div></details>
+<details class="part" id="3-5-shock-plasma-expanders-haematinics-coagulants-and-antico"><summary>3.5 Shock, plasma expanders, haematinics, coagulants and anticoagulants</summary><div class="pb">
+<ul>
+<li>Shock: inadequate tissue perfusion. Types: hypovolaemic, cardiogenic, septic, anaphylactic. Treatment: fluids, vasopressors (noradrenaline in septic shock), dobutamine (cardiogenic), adrenaline (anaphylaxis).</li>
+<li>Plasma expanders: crystalloids (normal saline, Ringer lactate), colloids (dextran, gelatin polymers, hydroxyethyl starch, human albumin).</li>
+<li>Haematinics: iron (ferrous sulphate, ferrous fumarate, ferrous ascorbate; parenteral iron sucrose, iron dextran), vitamin B12 (cyanocobalamin, hydroxocobalamin), folic acid, erythropoietin. Iron poisoning: deferoxamine.</li>
+<li>Coagulants: vitamin K (K<sub>1</sub> phytonadione, K<sub>3</sub> menadione), fibrinogen, antihaemophilic factor, ethamsylate, tranexamic acid (antifibrinolytic).</li>
+<li>Anticoagulants: heparin (activates antithrombin III; IV/SC; monitored by aPTT; antidote protamine sulphate), low molecular weight heparins (enoxaparin), warfarin (oral; inhibits vitamin K epoxide reductase; monitored by PT/INR; antidote vitamin K), direct thrombin inhibitors (dabigatran), factor Xa inhibitors (rivaroxaban, apixaban). Warfarin is teratogenic.</li>
+<li>Fibrinolytics: streptokinase, urokinase, alteplase (t-PA), tenecteplase — dissolve clots in MI, stroke.</li>
+<li>Antiplatelets: aspirin (low dose), clopidogrel, prasugrel, ticagrelor (P2Y<sub>12</sub> blockers), dipyridamole, GP IIb/IIIa inhibitors (abciximab, tirofiban).</li>
+</ul>
+
+</div></details>
+<details class="part" id="3-6-diuretics-and-antidiuretics"><summary>3.6 Diuretics and antidiuretics</summary><div class="pb">
+<div class="tw"><table>
+<tr><th>Class</th><th>Site</th><th>Examples</th><th>Key points</th></tr>
+<tr><td>Carbonic anhydrase inhibitors</td><td>Proximal tubule</td><td>Acetazolamide</td><td>Glaucoma, altitude sickness; metabolic acidosis</td></tr>
+<tr><td>Osmotic</td><td>Proximal tubule, loop</td><td>Mannitol, glycerol</td><td>Raised intracranial/intraocular pressure</td></tr>
+<tr><td>Loop (high ceiling)</td><td>Thick ascending limb (NKCC2)</td><td>Furosemide, torsemide, bumetanide</td><td>Most efficacious; hypokalaemia, ototoxicity, hyperuricaemia</td></tr>
+<tr><td>Thiazides</td><td>Distal convoluted tubule (NCC)</td><td>Hydrochlorothiazide, chlorthalidone</td><td>Hypokalaemia, hypercalcaemia, hyperuricaemia, hyperglycaemia</td></tr>
+<tr><td>Potassium-sparing</td><td>Collecting duct</td><td>Spironolactone, eplerenone (aldosterone antagonists); amiloride, triamterene (ENaC blockers)</td><td>Hyperkalaemia; spironolactone: gynaecomastia</td></tr>
+</table></div>
+<ul>
+<li>Antidiuretics: vasopressin (ADH), desmopressin (diabetes insipidus, nocturnal enuresis, haemophilia A, von Willebrand disease), thiazides (paradoxically reduce urine in nephrogenic diabetes insipidus).</li>
+</ul>
+
+</div></details>
+<details class="part" id="3-7-gastrointestinal-drugs"><summary>3.7 Gastrointestinal drugs</summary><div class="pb">
+<ul>
+<li>Peptic ulcer: imbalance between acid/pepsin and mucosal defence; <i>H. pylori</i>, NSAIDs.</li>
+<li>Drugs reducing acid: PPIs (omeprazole, pantoprazole, rabeprazole, lansoprazole — irreversible H<sup>+</sup>/K<sup>+</sup> ATPase block, prodrugs), H<sub>2</sub> blockers (ranitidine, famotidine, cimetidine), antimuscarinics (pirenzepine).</li>
+<li>Antacids: aluminium hydroxide (constipation), magnesium hydroxide (diarrhoea), calcium carbonate, sodium bicarbonate.</li>
+<li>Ulcer protectives: sucralfate (forms protective layer in acid), colloidal bismuth, misoprostol.</li>
+<li><i>H. pylori</i> eradication: triple therapy — PPI + clarithromycin + amoxicillin (or metronidazole) for 14 days; bismuth quadruple therapy.</li>
+<li>Laxatives: bulk-forming (ispaghula, methylcellulose, bran), stool softeners (docusate), osmotic (lactulose, magnesium sulphate, polyethylene glycol), stimulant (bisacodyl, senna, castor oil). Lactulose also used in hepatic encephalopathy.</li>
+<li>Antidiarrhoeals: oral rehydration salts (mainstay), loperamide, diphenoxylate, racecadotril, probiotics; antibiotics only for specific infections.</li>
+<li>Emetics: apomorphine, ipecacuanha (rarely used now). Antiemetics: 5-HT<sub>3</sub> antagonists (ondansetron), D<sub>2</sub> antagonists (metoclopramide, domperidone — prokinetic), H<sub>1</sub> antagonists (promethazine), anticholinergics (hyoscine — motion sickness), NK<sub>1</sub> antagonists (aprepitant), corticosteroids (dexamethasone).</li>
+<li>Metoclopramide crosses BBB → extrapyramidal effects; domperidone does not.</li>
+<li>Digestants: pepsin, pancreatin, diastase. Carminatives. Appetite stimulants and suppressants.</li>
+<li>Inflammatory bowel disease: sulfasalazine, mesalazine, corticosteroids, immunosuppressants, biologics.</li>
+</ul>
+
+<div class="callout co-rev"><b class="lbl">Quick revision</b>
+<ul>
+<li>Digoxin inhibits Na<sup>+</sup>/K<sup>+</sup> ATPase; toxicity increased by hypokalaemia.</li>
+<li>ACE inhibitors: dry cough, hyperkalaemia; avoid in pregnancy.</li>
+<li>Loop diuretics act on NKCC2 in thick ascending limb; thiazides on NCC in distal tubule.</li>
+<li>Heparin antidote: protamine; warfarin antidote: vitamin K.</li>
+<li>Statins inhibit HMG-CoA reductase; fibrates lower triglycerides.</li>
+<li>PPIs irreversibly block the proton pump.</li>
+</ul>
+</div>
+<div class="callout co-trap"><b class="lbl">Common traps</b>
+<ul>
+<li>Loop diuretics cause hypocalcaemia; thiazides cause hypercalcaemia.</li>
+<li>Nitrates + sildenafil can cause dangerous hypotension.</li>
+<li>Methyldopa, not ACE inhibitors, is preferred in pregnancy hypertension.</li>
+</ul>
+</div>
+
+</div></details>
+</div></details>
+<details class="topic" id="4-endocrine-chemotherapy-toxicology"><summary><span>4. Endocrine, Chemotherapy &amp; Toxicology</span></summary><div class="body">
+
+<details class="part" id="4-1-pituitary-thyroid-and-calcium-regulating-hormones"><summary>4.1 Pituitary, thyroid and calcium-regulating hormones</summary><div class="pb">
+<ul>
+<li>Hypothalamic hormones: TRH, CRH, GnRH, GHRH, somatostatin, dopamine (inhibits prolactin). Anterior pituitary: GH, prolactin, TSH, ACTH, FSH, LH. Posterior pituitary: oxytocin, vasopressin.</li>
+<li>GH excess: acromegaly — treated with octreotide (somatostatin analogue), pegvisomant (GH receptor antagonist). GH deficiency: somatropin. Prolactin excess: bromocriptine, cabergoline (dopamine agonists).</li>
+<li>Oxytocin: induces labour, controls postpartum haemorrhage. Uterine stimulants: oxytocin, ergometrine, prostaglandins (dinoprostone, misoprostol, carboprost). Tocolytics (delay labour): nifedipine, atosiban (oxytocin antagonist), β<sub>2</sub> agonists (isoxsuprine, ritodrine).</li>
+<li>Thyroid hormones: T<sub>4</sub> (levothyroxine) and T<sub>3</sub> (liothyronine). Hypothyroidism: levothyroxine. Hyperthyroidism: thioamides — carbimazole, methimazole, propylthiouracil (inhibit thyroid peroxidase; PTU also inhibits peripheral conversion of T<sub>4</sub> to T<sub>3</sub>; preferred in first trimester of pregnancy), iodides, radioactive iodine (I-131), β-blockers (symptom control).</li>
+<li>Calcium regulation: parathyroid hormone (↑ plasma Ca<sup>2+</sup>), calcitonin (↓ plasma Ca<sup>2+</sup>), vitamin D (↑ absorption of Ca<sup>2+</sup> from intestine). Osteoporosis: bisphosphonates (alendronate, risedronate — take with water, remain upright), calcium, vitamin D, raloxifene (SERM), teriparatide (PTH analogue), denosumab.</li>
+</ul>
+
+</div></details>
+<details class="part" id="4-2-insulin-oral-antidiabetics-and-corticosteroids"><summary>4.2 Insulin, oral antidiabetics and corticosteroids</summary><div class="pb">
+<ul>
+<li>Diabetes mellitus: Type 1 (autoimmune, insulin dependent), Type 2 (insulin resistance). Diagnosis: fasting plasma glucose ≥ 126 mg/dL, HbA1c ≥ 6.5%.</li>
+<li>Insulin: secreted by β-cells of islets of Langerhans. Preparations: rapid acting (lispro, aspart, glulisine), short acting (regular), intermediate (NPH/isophane), long acting (glargine, detemir, degludec). Adverse effects: hypoglycaemia, lipodystrophy, weight gain, allergy.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Class</th><th>Examples</th><th>Mechanism / notes</th></tr>
+<tr><td>Sulphonylureas</td><td>Glibenclamide, glipizide, gliclazide, glimepiride</td><td>Close K<sub>ATP</sub> channels in β-cells → insulin release; hypoglycaemia, weight gain</td></tr>
+<tr><td>Meglitinides</td><td>Repaglinide, nateglinide</td><td>Short-acting insulin secretagogues</td></tr>
+<tr><td>Biguanides</td><td>Metformin</td><td>↓ hepatic gluconeogenesis, ↑ insulin sensitivity; first line in type 2; lactic acidosis (rare), GI upset, no hypoglycaemia</td></tr>
+<tr><td>Thiazolidinediones</td><td>Pioglitazone</td><td>PPAR-γ agonist; fluid retention, weight gain</td></tr>
+<tr><td>α-glucosidase inhibitors</td><td>Acarbose, voglibose, miglitol</td><td>Delay carbohydrate absorption; flatulence</td></tr>
+<tr><td>DPP-4 inhibitors</td><td>Sitagliptin, vildagliptin, linagliptin</td><td>Prolong incretin action</td></tr>
+<tr><td>GLP-1 agonists</td><td>Liraglutide, exenatide, semaglutide</td><td>Injectable (oral semaglutide available); weight loss</td></tr>
+<tr><td>SGLT2 inhibitors</td><td>Dapagliflozin, empagliflozin, canagliflozin</td><td>Increase urinary glucose excretion; genital infections</td></tr>
+</table></div>
+<ul>
+<li>Glucagon: raises blood glucose; used in severe hypoglycaemia.</li>
+<li>Corticosteroids: glucocorticoids (hydrocortisone, prednisolone, methylprednisolone, dexamethasone, betamethasone) and mineralocorticoids (aldosterone, fludrocortisone). Uses: replacement (Addison's disease), anti-inflammatory, immunosuppressive, asthma, allergic reactions, autoimmune diseases.</li>
+<li>Adverse effects of long-term steroids: Cushingoid features, hyperglycaemia, hypertension, osteoporosis, peptic ulcer, immunosuppression, cataract, glaucoma, growth suppression in children, HPA axis suppression (withdraw gradually).</li>
+</ul>
+
+</div></details>
+<details class="part" id="4-3-sex-hormones-and-drugs-acting-on-the-uterus"><summary>4.3 Sex hormones and drugs acting on the uterus</summary><div class="pb">
+<ul>
+<li>Oestrogens: estradiol, ethinylestradiol; SERMs — tamoxifen (breast cancer, antagonist in breast), raloxifene (osteoporosis), clomiphene (ovulation induction). Aromatase inhibitors: letrozole, anastrozole.</li>
+<li>Anti-oestrogen: clomiphene. Antiprogestin: mifepristone (abortion with misoprostol).</li>
+<li>Progestins: progesterone, medroxyprogesterone, norethisterone, levonorgestrel.</li>
+<li>Hormonal contraceptives: combined oral pills (oestrogen + progestin), progestin-only pills, emergency contraception (levonorgestrel), injectables, implants, IUDs.</li>
+<li>Androgens: testosterone; antiandrogens — flutamide, cyproterone; 5α-reductase inhibitor — finasteride (BPH, baldness).</li>
+<li>Anabolic steroids: nandrolone; abuse causes liver damage, infertility, virilisation.</li>
+</ul>
+
+</div></details>
+<details class="part" id="4-4-general-principles-of-chemotherapy-and-sulphonamides"><summary>4.4 General principles of chemotherapy and sulphonamides</summary><div class="pb">
+<ul>
+<li>Chemotherapy: use of drugs that selectively kill or inhibit microorganisms or cancer cells with minimal harm to the host (selective toxicity).</li>
+<li>Bactericidal (kill bacteria): penicillins, cephalosporins, aminoglycosides, fluoroquinolones, vancomycin. Bacteriostatic (inhibit growth): tetracyclines, chloramphenicol, macrolides, sulphonamides, clindamycin.</li>
+<li>Mechanisms: inhibit cell wall synthesis (β-lactams, vancomycin), inhibit protein synthesis (30S: aminoglycosides, tetracyclines; 50S: macrolides, chloramphenicol, clindamycin), inhibit nucleic acid synthesis (fluoroquinolones — DNA gyrase; rifampicin — RNA polymerase), antimetabolites (sulphonamides, trimethoprim), disrupt cell membrane (polymyxins, daptomycin).</li>
+<li>Resistance: mutation, gene transfer (conjugation via plasmids, transduction, transformation). Mechanisms: β-lactamase, altered target (PBP2a in MRSA), efflux pumps, decreased permeability.</li>
+<li>Sulphonamides: structural analogues of PABA; inhibit dihydropteroate synthase. Trimethoprim inhibits dihydrofolate reductase. Cotrimoxazole = sulphamethoxazole + trimethoprim. Uses: UTI, nocardiosis, toxoplasmosis, Pneumocystis jirovecii pneumonia. Adverse effects: crystalluria, hypersensitivity (Stevens–Johnson syndrome), kernicterus in neonates, haemolysis in G6PD deficiency.</li>
+</ul>
+
+</div></details>
+<details class="part" id="4-5-antibiotics"><summary>4.5 Antibiotics</summary><div class="pb">
+<div class="tw"><table>
+<tr><th>Class</th><th>Examples</th><th>Key points</th></tr>
+<tr><td>Penicillins</td><td>Penicillin G, penicillin V, ampicillin, amoxicillin, cloxacillin, piperacillin</td><td>Cell wall synthesis inhibitors; allergy; amoxicillin + clavulanic acid</td></tr>
+<tr><td>Cephalosporins</td><td>Cefazolin, cephalexin, cefuroxime, ceftriaxone, cefepime</td><td>Generations 1–5; ceftriaxone in typhoid, meningitis, gonorrhoea</td></tr>
+<tr><td>Carbapenems</td><td>Imipenem (+ cilastatin), meropenem</td><td>Very broad spectrum</td></tr>
+<tr><td>Monobactams</td><td>Aztreonam</td><td>Gram-negative only</td></tr>
+<tr><td>Glycopeptides</td><td>Vancomycin, teicoplanin</td><td>MRSA; red man syndrome; oral vancomycin for C. difficile</td></tr>
+<tr><td>Aminoglycosides</td><td>Streptomycin, gentamicin, amikacin, tobramycin, neomycin</td><td>30S; bactericidal; ototoxicity, nephrotoxicity; not absorbed orally</td></tr>
+<tr><td>Tetracyclines</td><td>Tetracycline, doxycycline, minocycline</td><td>30S; chelate calcium — teeth discolouration, avoid in children &lt; 8 years and pregnancy; photosensitivity</td></tr>
+<tr><td>Macrolides</td><td>Erythromycin, azithromycin, clarithromycin</td><td>50S; atypical pneumonia, Legionella; cholestatic jaundice (erythromycin estolate)</td></tr>
+<tr><td>Chloramphenicol</td><td>—</td><td>50S; bone marrow suppression, grey baby syndrome</td></tr>
+<tr><td>Fluoroquinolones</td><td>Ciprofloxacin, levofloxacin, ofloxacin, moxifloxacin</td><td>DNA gyrase/topoisomerase IV; cartilage damage — avoid in children and pregnancy; tendon rupture</td></tr>
+<tr><td>Lincosamides</td><td>Clindamycin</td><td>Anaerobes; pseudomembranous colitis</td></tr>
+</table></div>
+
+</div></details>
+<details class="part" id="4-6-antitubercular-antileprotic-antifungal-antiviral-antimal"><summary>4.6 Antitubercular, antileprotic, antifungal, antiviral, antimalarial, antiprotozoal and anthelmintic drugs</summary><div class="pb">
+<ul>
+<li>Tuberculosis: first-line — isoniazid, rifampicin, pyrazinamide, ethambutol, streptomycin. Isoniazid: peripheral neuropathy (prevented by pyridoxine), hepatitis, slow/fast acetylators. Rifampicin: orange-red body fluids, enzyme inducer, hepatitis. Pyrazinamide: hyperuricaemia. Ethambutol: optic neuritis (red-green colour blindness). Streptomycin: ototoxicity.</li>
+<li>Leprosy: dapsone, rifampicin, clofazimine (multidrug therapy). Dapsone: haemolysis, methaemoglobinaemia.</li>
+<li>Antifungals: amphotericin B (polyene, binds ergosterol; nephrotoxic), nystatin, azoles (fluconazole, itraconazole, ketoconazole, voriconazole — inhibit ergosterol synthesis), terbinafine, griseofulvin (dermatophytes; enzyme inducer), echinocandins (caspofungin), flucytosine.</li>
+<li>Antivirals: anti-herpes — acyclovir, valacyclovir; anti-influenza — oseltamivir, zanamivir, amantadine; anti-hepatitis — interferons, ribavirin, sofosbuvir; antiretroviral — NRTIs (zidovudine, lamivudine, tenofovir), NNRTIs (nevirapine, efavirenz), protease inhibitors (ritonavir, lopinavir), integrase inhibitors (dolutegravir). HAART: combination therapy.</li>
+<li>Antimalarials: chloroquine (blood schizonticide), primaquine (liver stages, gametocytes; haemolysis in G6PD deficiency), quinine, mefloquine, artemisinin derivatives (artesunate, artemether — combined therapy ACT), sulfadoxine-pyrimethamine, doxycycline, proguanil, atovaquone.</li>
+<li>Antiamoebic: metronidazole, tinidazole (tissue amoebicides), diloxanide furoate (luminal). Metronidazole also for giardiasis, trichomoniasis, anaerobes; disulfiram-like reaction with alcohol.</li>
+<li>Anthelmintics: albendazole, mebendazole (inhibit microtubules), pyrantel pamoate, levamisole, piperazine (paralyses worms), niclosamide (tapeworm), praziquantel (tapeworm, schistosomiasis), diethylcarbamazine (filaria), ivermectin (onchocerciasis, strongyloidiasis).</li>
+<li>UTIs: nitrofurantoin, cotrimoxazole, fluoroquinolones, fosfomycin. STDs: syphilis — benzathine penicillin; gonorrhoea — ceftriaxone; chlamydia — azithromycin/doxycycline; trichomoniasis — metronidazole.</li>
+</ul>
+
+</div></details>
+<details class="part" id="4-7-anticancer-drugs-and-immunopharmacology"><summary>4.7 Anticancer drugs and immunopharmacology</summary><div class="pb">
+<div class="tw"><table>
+<tr><th>Class</th><th>Examples</th><th>Key toxicity</th></tr>
+<tr><td>Alkylating agents</td><td>Cyclophosphamide, chlorambucil, busulfan, cisplatin</td><td>Cyclophosphamide: haemorrhagic cystitis (mesna); cisplatin: nephrotoxicity, ototoxicity, severe vomiting; busulfan: pulmonary fibrosis</td></tr>
+<tr><td>Antimetabolites</td><td>Methotrexate, 6-mercaptopurine, 5-fluorouracil, cytarabine</td><td>Methotrexate: megaloblastic anaemia, rescued by folinic acid (leucovorin)</td></tr>
+<tr><td>Vinca alkaloids</td><td>Vincristine, vinblastine</td><td>Vincristine: peripheral neuropathy; vinblastine: bone marrow suppression</td></tr>
+<tr><td>Taxanes</td><td>Paclitaxel, docetaxel</td><td>Stabilise microtubules; neuropathy</td></tr>
+<tr><td>Topoisomerase inhibitors</td><td>Etoposide, irinotecan, topotecan</td><td>Myelosuppression</td></tr>
+<tr><td>Anticancer antibiotics</td><td>Doxorubicin, daunorubicin, bleomycin, actinomycin D</td><td>Doxorubicin: cardiotoxicity; bleomycin: pulmonary fibrosis</td></tr>
+<tr><td>Hormonal</td><td>Tamoxifen, letrozole, flutamide</td><td></td></tr>
+<tr><td>Targeted</td><td>Imatinib (BCR-ABL), trastuzumab (HER2), rituximab (CD20)</td><td></td></tr>
+</table></div>
+<ul>
+<li>General toxicity of anticancer drugs: bone marrow suppression, alopecia, nausea and vomiting, mucositis, sterility, teratogenicity, secondary cancers, hyperuricaemia (tumour lysis).</li>
+<li>Immunosuppressants: cyclosporine, tacrolimus (calcineurin inhibitors; nephrotoxicity), sirolimus, mycophenolate mofetil, azathioprine, corticosteroids, monoclonal antibodies. Immunostimulants: levamisole, BCG, interferons, interleukins, thalidomide.</li>
+<li>Monoclonal antibodies and biosimilars: biosimilar is a biological product highly similar to an approved reference biologic.</li>
+</ul>
+
+</div></details>
+<details class="part" id="4-8-bioassay"><summary>4.8 Bioassay</summary><div class="pb">
+<ul>
+<li>Bioassay: estimation of potency or concentration of a substance by measuring its biological response on living tissue or animals, compared with a standard.</li>
+<li>Types: quantal (all-or-none, e.g. LD<sub>50</sub>), graded (dose–response). Graded: matching (direct comparison), interpolation, bracketing, multiple-point assays — 3-point (2 + 1 dose), 4-point (2 + 2), 6-point (3 + 3).</li>
+<li>Examples: insulin (rabbit blood sugar method, mouse convulsion method), oxytocin (rat uterus, chicken blood pressure), vasopressin (rat blood pressure), ACTH (adrenal ascorbic acid depletion), d-tubocurarine (rabbit head-drop), digitalis (guinea pig), histamine (guinea pig ileum), 5-HT (rat uterus/fundus).</li>
+</ul>
+
+</div></details>
+<details class="part" id="4-9-toxicology-and-chronopharmacology"><summary>4.9 Toxicology and chronopharmacology</summary><div class="pb">
+<ul>
+<li>Toxicology: study of adverse effects of chemicals on living organisms. Acute toxicity (single dose, within 24 h), subacute (repeated, up to 28 days), subchronic (up to 90 days), chronic (long term, 6 months or more). LD<sub>50</sub>: dose lethal to 50% of animals.</li>
+<li>Genotoxicity: damage to genetic material. Mutagenicity: causes mutations. Carcinogenicity: causes cancer. Teratogenicity: causes birth defects (thalidomide — phocomelia).</li>
+<li>General principles of poisoning treatment: stabilise airway, breathing, circulation; remove unabsorbed poison (gastric lavage within about 1 hour, activated charcoal), increase elimination (alkaline diuresis, haemodialysis), specific antidotes, supportive care.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Poison</th><th>Features</th><th>Antidote / treatment</th></tr>
+<tr><td>Barbiturates</td><td>Coma, respiratory depression</td><td>Supportive, alkaline diuresis (phenobarbitone), haemodialysis</td></tr>
+<tr><td>Morphine / opioids</td><td>Pinpoint pupils, respiratory depression, coma</td><td>Naloxone</td></tr>
+<tr><td>Organophosphates</td><td>DUMBBELS, SLUDGE</td><td>Atropine + pralidoxime</td></tr>
+<tr><td>Lead</td><td>Anaemia, abdominal colic, wrist drop, lead line on gums</td><td>Calcium disodium EDTA, dimercaprol, penicillamine, succimer</td></tr>
+<tr><td>Mercury</td><td>Tremor, gingivitis, renal damage</td><td>Dimercaprol, penicillamine, succimer</td></tr>
+<tr><td>Arsenic</td><td>Garlic odour, rice-water stools, raindrop pigmentation</td><td>Dimercaprol, succimer</td></tr>
+<tr><td>Cyanide</td><td>Histotoxic hypoxia</td><td>Amyl nitrite + sodium nitrite + sodium thiosulphate; hydroxocobalamin</td></tr>
+<tr><td>Paracetamol</td><td>Hepatotoxicity</td><td>N-acetylcysteine</td></tr>
+<tr><td>Iron</td><td>GI bleeding, shock</td><td>Deferoxamine</td></tr>
+<tr><td>Benzodiazepines</td><td>Sedation</td><td>Flumazenil</td></tr>
+<tr><td>Heparin</td><td>Bleeding</td><td>Protamine sulphate</td></tr>
+<tr><td>Warfarin</td><td>Bleeding</td><td>Vitamin K</td></tr>
+<tr><td>Methanol</td><td>Blindness, acidosis</td><td>Fomepizole, ethanol</td></tr>
+</table></div>
+<ul>
+<li>Chelating agents: dimercaprol (BAL), EDTA, penicillamine, deferoxamine, succimer.</li>
+<li><b>Chronopharmacology</b>: study of how biological rhythms affect drug action. Circadian rhythm (about 24 h), ultradian (&lt; 24 h), infradian (&gt; 24 h). Chronotherapy: timing drug administration to rhythms — e.g. corticosteroids in the morning to match cortisol rhythm; statins at night (cholesterol synthesis higher at night); asthma worse at night.</li>
+</ul>
+
+<div class="callout co-rev"><b class="lbl">Quick revision</b>
+<ul>
+<li>PTU preferred in first trimester; methimazole/carbimazole otherwise.</li>
+<li>Metformin: first line in type 2 diabetes; no hypoglycaemia.</li>
+<li>Isoniazid → neuropathy (pyridoxine); ethambutol → optic neuritis; rifampicin → orange urine.</li>
+<li>Tetracyclines: teeth staining; avoid in children and pregnancy.</li>
+<li>Cyclophosphamide → haemorrhagic cystitis; doxorubicin → cardiotoxicity; bleomycin → pulmonary fibrosis; vincristine → neuropathy.</li>
+<li>Opioid overdose: naloxone; OP: atropine + pralidoxime; paracetamol: N-acetylcysteine.</li>
+</ul>
+</div>
+<div class="callout co-trap"><b class="lbl">Common traps</b>
+<ul>
+<li>Bacteriostatic vs bactericidal can change with concentration.</li>
+<li>Primaquine, not chloroquine, eradicates hypnozoites of P. vivax.</li>
+<li>Steroids must be tapered after long-term use to avoid adrenal insufficiency.</li>
+</ul>
+</div>
+
+</div></details>
+</div></details>
+<p class="crumb"><a href="../notes.html">← All notes</a> · <a class="practice" href="../practice.html?topic=pharmacology-toxicology">Practise this topic →</a></p>
+</main>
+<footer>Independent practice material. Not affiliated with or endorsed by NBEMS, NIPER, NTA, PCI, AICTE or the Government of India. GPAT and NIPER JEE are named only to identify the exams. Always check the latest official information bulletin.<br lang="mr">ही स्वतंत्र सराव सामग्री आहे. NBEMS, NIPER, NTA, PCI, AICTE किंवा भारत सरकारशी संबंधित अथवा त्यांच्याकडून मान्यताप्राप्त नाही.</footer>
+<script>(function(){
+var topics=[].slice.call(document.querySelectorAll('details.topic'));
+var parts=[].slice.call(document.querySelectorAll('details.part'));
+document.getElementById('expandAll').onclick=function(){topics.concat(parts).forEach(function(x){x.open=true})};
+document.getElementById('collapseAll').onclick=function(){topics.concat(parts).forEach(function(x){x.open=false})};
+var box=document.getElementById('noteSearch'),cnt=document.getElementById('searchCount');
+function txt(el){return (el.textContent||'').toLowerCase()}
+function run(){
+ var q=box.value.trim().toLowerCase();
+ if(!q){topics.forEach(function(t){t.classList.remove('hidden');t.open=false});parts.forEach(function(p){p.classList.remove('hidden');p.open=false});cnt.textContent='';return}
+ var hits=0;
+ topics.forEach(function(t){
+  var tt=txt(t.querySelector('summary'));
+  var ps=[].slice.call(t.querySelectorAll('details.part'));
+  var tm=tt.indexOf(q)>=0, any=tm;
+  ps.forEach(function(p){
+   var pm=txt(p).indexOf(q)>=0;
+   var m=tm||pm;
+   p.classList.toggle('hidden',!m);p.open=m;if(pm&&!tm){hits++}
+   if(m)any=true;
+  });
+  if(tm)hits++;
+  if(!ps.length&&txt(t).indexOf(q)>=0)any=true;
+  t.classList.toggle('hidden',!any);t.open=any;
+ });
+ cnt.textContent=hits?hits+' matching section'+(hits>1?'s':''):'No matching section';
+}
+box.addEventListener('input',run);
+function openHash(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var p=el;while(p){if(p.tagName==='DETAILS')p.open=true;p=p.parentElement}el.scrollIntoView()}
+window.addEventListener('hashchange',openHash);openHash();
+})();</script>
+<script id="theme-toggle-script">(function(){
+var root=document.documentElement,b=document.getElementById('themeToggle');
+function apply(t){
+ t=t==='dark'?'dark':'light';
+ root.setAttribute('data-theme',t);root.style.colorScheme=t;
+ var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t);
+ var label=t==='dark'?'Switch to light mode':'Switch to dark mode';
+ b.setAttribute('aria-label',label);b.setAttribute('title',label);
+}
+function saved(){try{return localStorage.getItem('mpsc_hub_theme')==='dark'?'dark':'light'}catch(e){return root.getAttribute('data-theme')||'light'}}
+apply(root.getAttribute('data-theme'));
+b.addEventListener('click',function(){
+ var t=root.getAttribute('data-theme')==='dark'?'light':'dark';
+ apply(t);try{localStorage.setItem('mpsc_hub_theme',t)}catch(e){}
+});
+window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key===null)apply(e.newValue)});
+window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
+})();</script>
+</body>
+</html>

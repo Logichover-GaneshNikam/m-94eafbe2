@@ -1,0 +1,314 @@
+{
+ "exam": "MAH MBA/MMS/PGDM/PGCM CET 2027",
+ "conductingBody": "State Common Entrance Test Cell, Government of Maharashtra",
+ "lastVerifiedIST": "2026-12-31 07:55 IST",
+ "tentativeDates2027": {
+  "attempt1": "28–30 January 2027",
+  "attempt2": "1–3 April 2027",
+  "note": "Tentative schedule published by Maharashtra State CET Cell (16 Nov 2026 notice)"
+ },
+ "officialPattern2027": {
+  "totalQuestions": 150,
+  "totalMarks": 150,
+  "durationMinutes": 120,
+  "marksPerCorrect": 1,
+  "negativeMarking": 0,
+  "optionsPerQuestion": 5,
+  "medium": "English",
+  "mode": "Online Computer-Based Test (CBT)",
+  "revisedFrom2026": "Reduced from 200 questions / 150 minutes to 150 questions / 120 minutes (Nov 2026 CET Cell revision); marking scheme (+1, no negative marking, 5 options) unchanged."
+ },
+ "heldOut": {
+  "paper": "MAH MBA/MMS CET 2026",
+  "reason": "Most recent officially conducted exam held out for independent coverage backtesting. Its questions and 2026 slot question breakdowns were NOT read while constructing this weightage table or authoring the question bank.",
+  "analysisWindowUsed": "2019–2025 historical memory-based slot analyses + official Maharashtra State CET Cell syllabus"
+ },
+ "sources": [
+  {
+   "title": "State Common Entrance Test Cell, Maharashtra — Official Technical Education CET Syllabus (A.Y. 2027–28)",
+   "url": "https://cetcell.mahacet.org/cms-download/syllabus-of-various-cets-under-technical-education-department-for-a-y-2027-2028/"
+  },
+  {
+   "title": "Maharashtra State CET Cell — Tentative CET 2027 Exam Dates Notice (16 Nov 2026)",
+   "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf"
+  },
+  {
+   "title": "Times of India — MAH MBA CET 2027 marking scheme revised: Questions reduced to 150, exam duration shortened (20 Nov 2026)",
+   "url": "https://timesofindia.indiatimes.com/education/news/mah-mba-cet-2027-marking-scheme-revised-questions-reduced-to-150-exam-duration-shortened/articleshow/136020862.cms"
+  },
+  {
+   "title": "Careers360 — MAH MBA CET 2027 exam pattern revised, no change in marking scheme (20 Nov 2026)",
+   "url": "https://news.careers360.com/mah-mba-cet-2027-mms-pgdm-pgcm-exam-pattern-revised-marking-scheme-remains-same-test-duration-questions-topics-cetcell-mahacet-org"
+  },
+  {
+   "title": "Maharashtra State CET Cell — Official MBA/MMS CET Syllabus & Information Brochure (Historical 2025–26 reference)",
+   "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/Information-Brochure_MBA-CET-2025_pdf.pdf"
+  }
+ ],
+ "totalBankQuestions": 4003,
+ "sections": [
+  {
+   "slug": "logical-reasoning",
+   "nameEn": "Logical Reasoning",
+   "nameMr": "तार्किक चाचणी",
+   "examQuestions2027": 60,
+   "examSharePct": 40,
+   "bankQuestions": 2398,
+   "subtopics": [
+    {
+     "name": "Linear & Circular Seating Arrangement",
+     "count": 340,
+     "sharePct": 14.2,
+     "highProbability": true
+    },
+    {
+     "name": "Floor, Box & Scheduling Puzzles",
+     "count": 280,
+     "sharePct": 11.7,
+     "highProbability": true
+    },
+    {
+     "name": "Syllogisms & Venn Diagrams",
+     "count": 260,
+     "sharePct": 10.8,
+     "highProbability": true
+    },
+    {
+     "name": "Coding-Decoding & Letter Shifting",
+     "count": 240,
+     "sharePct": 10.0,
+     "highProbability": true
+    },
+    {
+     "name": "Blood Relations & Family Trees",
+     "count": 220,
+     "sharePct": 9.2,
+     "highProbability": true
+    },
+    {
+     "name": "Number & Alphanumeric Series",
+     "count": 218,
+     "sharePct": 9.1,
+     "highProbability": true
+    },
+    {
+     "name": "Direction Sense & Distance",
+     "count": 200,
+     "sharePct": 8.3,
+     "highProbability": true
+    },
+    {
+     "name": "Inequalities & Coded Comparisons",
+     "count": 180,
+     "sharePct": 7.5,
+     "highProbability": true
+    },
+    {
+     "name": "Order, Ranking & Comparison",
+     "count": 160,
+     "sharePct": 6.7,
+     "highProbability": false
+    },
+    {
+     "name": "Critical Reasoning (Assumptions, Conclusions & Arguments)",
+     "count": 160,
+     "sharePct": 6.7,
+     "highProbability": true
+    },
+    {
+     "name": "Input-Output (Machine Rearrangement)",
+     "count": 140,
+     "sharePct": 5.8,
+     "highProbability": false
+    }
+   ]
+  },
+  {
+   "slug": "abstract-reasoning",
+   "nameEn": "Abstract Reasoning",
+   "nameMr": "अमूर्त तर्कशक्ती",
+   "examQuestions2027": 10,
+   "examSharePct": 6.7,
+   "bankQuestions": 400,
+   "subtopics": [
+    {
+     "name": "Figure Series & Rotation Patterns",
+     "count": 100,
+     "sharePct": 25.0,
+     "highProbability": true
+    },
+    {
+     "name": "Visual Analogies",
+     "count": 80,
+     "sharePct": 20.0,
+     "highProbability": true
+    },
+    {
+     "name": "Odd Figure Out (Visual Classification)",
+     "count": 80,
+     "sharePct": 20.0,
+     "highProbability": true
+    },
+    {
+     "name": "3x3 Pattern Matrices & Missing Figure",
+     "count": 70,
+     "sharePct": 17.5,
+     "highProbability": true
+    },
+    {
+     "name": "Mirror Images, Paper Folding & Cube/Dice Nets",
+     "count": 70,
+     "sharePct": 17.5,
+     "highProbability": false
+    }
+   ]
+  },
+  {
+   "slug": "quantitative-aptitude",
+   "nameEn": "Quantitative Aptitude",
+   "nameMr": "संख्यात्मक अभियोग्यता",
+   "examQuestions2027": 40,
+   "examSharePct": 26.7,
+   "bankQuestions": 1600,
+   "subtopics": [
+    {
+     "name": "Data Interpretation (Tables, Charts & Caselets)",
+     "count": 260,
+     "sharePct": 16.2,
+     "highProbability": true
+    },
+    {
+     "name": "Percentages, Profit, Loss & Discount",
+     "count": 200,
+     "sharePct": 12.5,
+     "highProbability": true
+    },
+    {
+     "name": "Ratio, Proportion, Partnership & Mixtures",
+     "count": 180,
+     "sharePct": 11.2,
+     "highProbability": true
+    },
+    {
+     "name": "Time, Speed, Distance, Trains & Boats",
+     "count": 160,
+     "sharePct": 10.0,
+     "highProbability": true
+    },
+    {
+     "name": "Time & Work, Pipes & Cisterns",
+     "count": 150,
+     "sharePct": 9.4,
+     "highProbability": true
+    },
+    {
+     "name": "Number System, Simplification & Approximation",
+     "count": 150,
+     "sharePct": 9.4,
+     "highProbability": true
+    },
+    {
+     "name": "Simple & Compound Interest",
+     "count": 130,
+     "sharePct": 8.1,
+     "highProbability": true
+    },
+    {
+     "name": "Averages & Ages",
+     "count": 110,
+     "sharePct": 6.9,
+     "highProbability": true
+    },
+    {
+     "name": "Quadratic Equations & Quantity Comparison",
+     "count": 110,
+     "sharePct": 6.9,
+     "highProbability": true
+    },
+    {
+     "name": "Permutation, Combination & Probability",
+     "count": 80,
+     "sharePct": 5.0,
+     "highProbability": false
+    },
+    {
+     "name": "Mensuration & Geometry (2D/3D)",
+     "count": 70,
+     "sharePct": 4.4,
+     "highProbability": false
+    }
+   ]
+  },
+  {
+   "slug": "verbal-ability-rc",
+   "nameEn": "Verbal Ability & Reading Comprehension",
+   "nameMr": "इंग्रजी भाषा व आकलन",
+   "examQuestions2027": 40,
+   "examSharePct": 26.7,
+   "bankQuestions": 1303,
+   "subtopics": [
+    {
+     "name": "Reading Comprehension (Original Passages)",
+     "count": 240,
+     "sharePct": 18.4,
+     "highProbability": true
+    },
+    {
+     "name": "Vocabulary: Synonyms & Antonyms",
+     "count": 240,
+     "sharePct": 18.4,
+     "highProbability": true
+    },
+    {
+     "name": "Grammar: Error Spotting & Sentence Correction",
+     "count": 234,
+     "sharePct": 18.0,
+     "highProbability": true
+    },
+    {
+     "name": "Fill in the Blanks (Single & Double Fillers)",
+     "count": 208,
+     "sharePct": 16.0,
+     "highProbability": true
+    },
+    {
+     "name": "Para-Jumbles & Sentence Rearrangement",
+     "count": 80,
+     "sharePct": 6.1,
+     "highProbability": true
+    },
+    {
+     "name": "Cloze Test (Contextual Passages)",
+     "count": 80,
+     "sharePct": 6.1,
+     "highProbability": true
+    },
+    {
+     "name": "Idioms, Phrases & Phrasal Verbs",
+     "count": 107,
+     "sharePct": 8.2,
+     "highProbability": false
+    },
+    {
+     "name": "One-Word Substitution & Verbal Analogies",
+     "count": 104,
+     "sharePct": 8.0,
+     "highProbability": false
+    },
+    {
+     "name": "Inference, Odd Sentence Out & Para-Summary",
+     "count": 10,
+     "sharePct": 0.8,
+     "highProbability": false
+    }
+   ]
+  }
+ ],
+ "actualCounts": {
+  "logical-reasoning": 700,
+  "abstract-reasoning": 400,
+  "quantitative-aptitude": 1600,
+  "verbal-ability-rc": 1303
+ },
+ "qualityNote": "Pruned on 31 Dec 2026 to genuinely distinct items. Near-copies that only changed names, letters, case tags or starting numbers were removed from critical reasoning, seating, floor/scheduling, blood relations, coding, series, directions and input-output. Honest total: 4003. More original items can be added later."
+}

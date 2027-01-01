@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Arithmetic & Quantitative Aptitude Notes · MPSC Group-B Prelims</title>
+<script id="theme-init">(function(){var t='light';try{if(localStorage.getItem('mpsc_hub_theme')==='dark')t='dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t)})();</script>
+<style>
+
+:root{--bg:#f4f6fb;--card:#fff;--tx:#1b2333;--mut:#5b6478;--bd:#dde2ec;--pri:#1f4fd1;--pri2:#e8eeff;--ok:#137a3a;--okbg:#e6f6ec;--bad:#b42318;--badbg:#fdecea;--sh:0 1px 3px rgba(20,30,60,.08);color-scheme:light}
+:root[data-theme="dark"]{--bg:#0f1420;--card:#182032;--tx:#e7ebf5;--mut:#9aa4ba;--bd:#2b3650;--pri:#7aa2ff;--pri2:#22304f;--ok:#5fd38a;--okbg:#16301f;--bad:#ff8a80;--badbg:#3a1d1d;--sh:none;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;overflow-x:hidden}
+body{background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;line-height:1.55;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:12px 14px 40px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.back{display:inline-flex;align-items:center;min-height:44px;color:var(--pri);text-decoration:none;font-weight:600;font-size:.95rem}
+#themeToggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:44px;min-width:84px;padding:5px 12px;border:1px solid #c8d0df;border-radius:999px;background:#fff;color:#1b2333;font:600 13px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;white-space:nowrap;cursor:pointer;touch-action:manipulation}
+#themeToggle .to-light{display:none}
+:root[data-theme="dark"] #themeToggle .to-light{display:inline}
+:root[data-theme="dark"] #themeToggle .to-dark{display:none}
+:root[data-theme="dark"] #themeToggle{background:#222c42;color:#e7ebf5;border-color:#53617e}
+:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+h1{font-size:1.4rem;margin:4px 0 4px;line-height:1.3}
+h2{font-size:1.12rem;margin:0 0 6px}
+h3{font-size:1rem;margin:12px 0 4px}
+.sub{color:var(--mut);margin:0 0 14px;font-size:.96rem}
+.mr{color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px;box-shadow:var(--sh);margin-bottom:14px}
+a.card{display:block;color:inherit;text-decoration:none}
+a.card:hover{border-color:var(--pri)}
+.badge{display:inline-block;background:var(--pri2);color:var(--pri);font-weight:600;font-size:.78rem;border-radius:999px;padding:3px 10px;margin-bottom:8px}
+.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 16px;border-radius:10px;border:1px solid var(--pri);background:var(--pri);color:#fff;font:600 .95rem inherit;font-family:inherit;cursor:pointer;text-decoration:none;touch-action:manipulation}
+.btn.sec{background:transparent;color:var(--pri)}
+:root[data-theme="dark"] .btn{color:#0f1420}
+:root[data-theme="dark"] .btn.sec{color:var(--pri);background:transparent}
+.btn:disabled{opacity:.5;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+ul{padding-left:20px;margin:6px 0}
+li{margin:4px 0}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{border-bottom:1px solid var(--bd);padding:9px 6px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+th{color:var(--mut);font-weight:600}
+.kv{display:grid;grid-template-columns:minmax(110px,38%) 1fr;gap:6px 10px;font-size:.95rem}
+.kv div:nth-child(odd){color:var(--mut)}
+footer{color:var(--mut);font-size:.86rem;text-align:center;margin-top:26px}
+a{color:var(--pri)}
+.note{font-size:.9rem;color:var(--mut)}
+/* topics */
+details.topic{background:var(--card);border:1px solid var(--bd);border-radius:14px;margin-bottom:10px;box-shadow:var(--sh)}
+details.topic>summary{cursor:pointer;list-style:none;padding:14px 16px;min-height:44px;font-weight:600;display:flex;flex-direction:column;gap:2px}
+details.topic>summary::-webkit-details-marker{display:none}
+details.topic>summary small{font-weight:400;color:var(--mut);font-size:.88rem}
+details.topic .body{padding:0 16px 14px}
+details.topic .body p.mr{margin-top:4px}
+/* questions */
+.q{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;margin-bottom:12px}
+.qn{font-size:.8rem;color:var(--mut);font-weight:600;margin-bottom:4px}
+.qt{white-space:pre-line;font-weight:600}
+.qt.en{font-weight:500;color:var(--mut);margin-top:4px}
+.opts{display:grid;gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;min-height:44px;padding:10px 12px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);font:inherit;cursor:pointer;touch-action:manipulation}
+.opt .k{font-weight:700;color:var(--pri);flex:0 0 auto}
+.opt .en{display:block;color:var(--mut);font-size:.92rem}
+.opt.sel{border-color:var(--pri);box-shadow:inset 0 0 0 1px var(--pri)}
+.opt.correct{border-color:var(--ok);background:var(--okbg)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.opt:disabled{cursor:default}
+.exp{margin-top:10px;padding:10px 12px;border-left:3px solid var(--pri);background:var(--pri2);border-radius:8px;font-size:.94rem}
+.exp .en{color:var(--mut)}
+.small-btn{min-height:44px;padding:8px 14px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--pri);font:600 .92rem inherit;font-family:inherit;cursor:pointer}
+.sticky{position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--bd);margin-bottom:12px}
+.score{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.92rem;font-weight:600}
+.score span b{color:var(--pri)}
+.sets{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.setbtn{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:64px;padding:10px 12px;border-radius:12px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:inherit;cursor:pointer;text-align:left}
+.setbtn small{color:var(--mut)}
+.setbtn.done{border-color:var(--ok)}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.05rem}
+.timer.low{color:var(--bad)}
+label.chk{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
+label.chk input{width:20px;height:20px}
+.pager{display:flex;justify-content:space-between;gap:8px;margin:10px 0}
+.pal{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin:8px 0 12px}
+.pal button{min-height:36px;border-radius:8px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:600 .8rem inherit;font-family:inherit;cursor:pointer;padding:0}
+.pal button.ans{background:var(--pri2);border-color:var(--pri);color:var(--pri)}
+.pal button.cur{outline:2px solid var(--pri)}
+.res{font-size:1rem}
+.res .big{font-size:1.6rem;font-weight:700;color:var(--pri)}
+.hidden{display:none!important}
+.tag{display:inline-block;font-size:.78rem;border-radius:999px;padding:2px 8px;background:var(--pri2);color:var(--pri);font-weight:600}
+.np{color:var(--mut);font-style:italic}
+@media (max-width:380px){.sets{grid-template-columns:1fr}.pal{grid-template-columns:repeat(8,1fr)}}
+
+/* notes */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.search{width:100%;min-height:44px;padding:10px 12px;border:1px solid var(--bd);border-radius:12px;background:var(--card);color:var(--tx);font:inherit;margin:0 0 12px}
+details.topic[open]>summary{border-bottom:1px solid var(--bd)}
+.toc{list-style:none;padding-left:0;margin:6px 0 10px}
+.toc li{margin:0;border-bottom:1px solid var(--bd)}
+.toc li:last-child{border-bottom:0}
+.toc a{display:block;padding:10px 2px;min-height:44px;text-decoration:none;color:var(--tx)}
+ol.toc{padding-left:0}
+.note h3{font-size:1.05rem;margin:20px 0 8px;padding:6px 0 6px 10px;border-left:4px solid var(--pri);line-height:1.4}
+.note h4{font-size:1rem;margin:14px 0 6px;color:var(--pri)}
+.note p{margin:8px 0}
+.note blockquote{margin:10px 0;padding:8px 12px;border-left:4px solid var(--bd);background:var(--bg);border-radius:0 8px 8px 0}
+.note blockquote p{margin:0}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:10px 0;border:1px solid var(--bd);border-radius:8px}
+.tw table{border-collapse:collapse;width:100%;font-size:.92rem}
+.tw th,.tw td{border:1px solid var(--bd);padding:6px 8px;text-align:left;vertical-align:top}
+.tw th{background:var(--pri2);color:var(--tx)}
+mark{background:#fff27a;padding:0 2px;border-radius:2px}
+:root[data-theme="dark"] mark{background:#5b4b12;color:#fff6c7}
+pre.ascii{overflow-x:auto;background:var(--bg);border:1px solid var(--bd);border-radius:8px;padding:8px;font-size:.85rem;line-height:1.3}
+.callout{margin:12px 0;border-radius:8px;border:1px solid var(--bd);border-left:4px solid var(--bd);background:var(--bg);padding:8px 10px}
+.co-title{font-weight:700;font-size:.95rem;margin-bottom:4px}
+.co-body>:first-child{margin-top:0}.co-body>:last-child{margin-bottom:0}
+.co-key{background:#fffbe0;border-left-color:#d4a800}.co-key .co-title{color:#7a5b00}
+.co-trap{background:#fdecec;border-left-color:#c62828}.co-trap .co-title{color:#a31d1d}
+.co-mnem{background:#f3ecfb;border-left-color:#6a3fb0}.co-mnem .co-title{color:#5b2a86}
+.co-ex{background:#eaf6ee;border-left-color:#2e7d32}.co-ex .co-title{color:#1b5e20}
+.co-ca{background:#fff3e6;border-left-color:#e65100}.co-ca .co-title{color:#bf360c}
+.co-tip{background:#e6f6f6;border-left-color:#00796b}
+:root[data-theme="dark"] .co-key{background:#38321b;border-left-color:#e5c451}:root[data-theme="dark"] .co-key .co-title{color:#ffe58a}
+:root[data-theme="dark"] .co-trap{background:#431e25;border-left-color:#ff8a8a}:root[data-theme="dark"] .co-trap .co-title{color:#ffb3b3}
+:root[data-theme="dark"] .co-mnem{background:#302447;border-left-color:#b99af0}:root[data-theme="dark"] .co-mnem .co-title{color:#ddc8ff}
+:root[data-theme="dark"] .co-ex{background:#153526;border-left-color:#6ee7a0}:root[data-theme="dark"] .co-ex .co-title{color:#a7f3c5}
+:root[data-theme="dark"] .co-ca{background:#422b1b;border-left-color:#ffab66}:root[data-theme="dark"] .co-ca .co-title{color:#ffc99c}
+.pager a{flex:1 1 auto}
+</style>
+<link rel="stylesheet" href="../../assets/exam-site.css">
+</head>
+<body class="es" data-es-page="notes">
+<!-- es:chrome start -->
+<div class="es-top"><div class="es-bar">
+<a class="es-brand" href="../index.html"><span class="es-mark" aria-hidden="true">GB</span><span class="es-brand-text"><span class="es-title">MPSC Group-B 2027 Prep</span><span class="es-sub" lang="mr">एमपीएससी गट-ब (PSI / STI / ASO)</span></span></a>
+<div class="es-actions"><a class="es-all" href="../../all-exams/index.html">All Exams</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="to-dark">Dark</span><span class="to-light">Light</span></button></div>
+</div></div>
+<nav class="es-tabs" aria-label="Site sections"><div class="es-tabs-in"><a href="../index.html">Home</a><a href="../practice.html">Practice</a><a href="../model-papers.html">Model Papers</a><a href="../pyq.html">Previous Papers</a><a href="../notes.html" aria-current="page">Notes</a><a href="../planner.html">Planner</a></div></nav>
+<nav class="es-crumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep" aria-hidden="true">›</span><a href="../notes.html">Notes</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">Arithmetic &amp; Quantitative Aptitude</span></nav>
+<!-- es:chrome end -->
+<div class="sample-strip"><div class="sample-strip-in"><strong>500 sample questions</strong><span>Full bank: 7,015 questions</span><span lang="mr">५०० नमुना प्रश्न उपलब्ध</span></div></div>
+<main class="wrap">
+<div class="topbar"><a class="back" href="../notes.html">← All Notes</a></div>
+<h1>Arithmetic &amp; Quantitative Aptitude</h1>
+<p class="sub" lang="mr">अंकगणित · मराठी + English</p>
+<div class="row" style="margin-bottom:12px"><a class="btn" href="../practice.html?topic=arithmetic">Practise 58 sample questions · सराव करा</a><button type="button" class="small-btn" id="toggleAll">Expand all</button></div>
+<label class="sr" for="q">Search in this topic</label>
+<input type="search" id="q" class="search" placeholder="Search in this topic · या विषयात शोधा" autocomplete="off">
+<p class="note" id="qinfo" hidden></p>
+<ul class="toc"><li><a href="#s1" data-open="s1">Number System, LCM/HCF &amp; Simplification <span class="mr" lang="mr">· संख्या, ल.सा.वि./म.सा.वि. व सरलीकरण</span></a></li><li><a href="#s2" data-open="s2">Percentage, Profit-Loss &amp; Discount <span class="mr" lang="mr">· टक्केवारी, नफा–तोटा व सूट</span></a></li><li><a href="#s3" data-open="s3">Ratio, Average, Ages, Partnership &amp; Mixtures <span class="mr" lang="mr">· गुणोत्तर, सरासरी, वय, भागीदारी व मिश्रण</span></a></li><li><a href="#s4" data-open="s4">Time-Work, Pipes &amp; Time-Speed-Distance <span class="mr" lang="mr">· काळ–काम, नळ व काळ–वेग–अंतर</span></a></li><li><a href="#s5" data-open="s5">Simple &amp; Compound Interest <span class="mr" lang="mr">· सरळव्याज व चक्रवाढ व्याज</span></a></li><li><a href="#s6" data-open="s6">Mensuration, P&amp;C, Probability &amp; Data Interpretation <span class="mr" lang="mr">· क्षेत्रफळ, क्रमचय–संचय, संभाव्यता व माहिती विश्लेषण</span></a></li></ul>
+<details class="topic sub" id="s1"><summary><span>1. Number System, LCM/HCF &amp; Simplification</span><small lang="mr">संख्या, ल.सा.वि./म.सा.वि. व सरलीकरण</small></summary><div class="body note">
+<h3>1. Place value and types of numbers | स्थानिक किंमत व संख्यांचे प्रकार</h3>
+<p><strong>Indian place value</strong> (right to left): ones (एकं), tens (दहं), hundreds (शतक), thousands (हजार), ten thousands (दहा हजार), lakhs (लाख), ten lakhs (दहा लाख), crores (कोटी).</p>
+<ul>
+<li><strong>Face value</strong> (दर्शनी किंमत) = the digit itself. <strong>Place value</strong> (स्थानिक किंमत) = digit × its place.</li>
+<li>In 5,83,274 the digit 8 is in the ten-thousands place: place value 80,000; face value 8. Difference between place value and face value of 8 = 79,992.</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Definition</th>
+<th>Example</th>
+<th>मराठी</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Natural</td>
+<td>Counting numbers</td>
+<td>1, 2, 3 …</td>
+<td>नैसर्गिक संख्या</td>
+</tr>
+<tr>
+<td>Whole</td>
+<td>Natural + 0</td>
+<td>0, 1, 2 …</td>
+<td>पूर्ण संख्या</td>
+</tr>
+<tr>
+<td>Integers</td>
+<td>… −2, −1, 0, 1, 2 …</td>
+<td></td>
+<td>पूर्णांक</td>
+</tr>
+<tr>
+<td>Rational</td>
+<td>p/q, q ≠ 0; terminating or recurring decimal</td>
+<td>3/4, 0.333…</td>
+<td>परिमेय</td>
+</tr>
+<tr>
+<td>Irrational</td>
+<td>Non-terminating, non-recurring</td>
+<td>√2, π</td>
+<td>अपरिमेय</td>
+</tr>
+<tr>
+<td>Prime</td>
+<td>Exactly two divisors: 1 and itself</td>
+<td>2, 3, 5, 7, 11</td>
+<td>मूळ संख्या</td>
+</tr>
+<tr>
+<td>Composite</td>
+<td>More than two divisors</td>
+<td>4, 6, 8, 9</td>
+<td>संयुक्त संख्या</td>
+</tr>
+<tr>
+<td>Co-prime</td>
+<td>HCF = 1 (need not be primes)</td>
+<td>8 and 15</td>
+<td>सहमूळ संख्या</td>
+</tr>
+</tbody>
+</table></div>
+<p><mark>2 is the only even prime. 1 is neither prime nor composite.</mark> There are <strong>25 primes from 1 to 100</strong> (15 up to 50).</p>
+<div class="callout co-mnem"><div class="co-title"><span class="co-ico" aria-hidden="true">💡</span> <span class="t-en">Primes up to 100</span> <span class="t-sep">·</span> <span class="t-mr">१०० पर्यंतच्या मूळ संख्या</span></div><div class="co-body"><p>Count per decade: "<strong>4-4-2-2-3-2-2-3-2-1</strong>" → 1–10: 4 (2,3,5,7); 11–20: 4; 21–30: 2; 31–40: 2; 41–50: 3; 51–60: 2; 61–70: 2; 71–80: 3; 81–90: 2; 91–100: 1 (97). Total 25.</p></div></div>
+<p><strong>Divisibility rules (विभाज्यतेच्या कसोट्या):</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>By</th>
+<th>Rule</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>Last digit even</td>
+<td>3,456</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Sum of digits divisible by 3</td>
+<td>4,281 → 15 ✓</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Last two digits divisible by 4</td>
+<td>7,316 → 16 ✓</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Last digit 0 or 5</td>
+<td>9,875</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Divisible by both 2 and 3</td>
+<td>7,122</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Last three digits divisible by 8</td>
+<td>12,104 → 104 ✓</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Sum of digits divisible by 9</td>
+<td>8,271 → 18 ✓</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Last digit 0</td>
+<td></td>
+</tr>
+<tr>
+<td>11</td>
+<td>(Sum of odd-place digits) − (sum of even-place digits) = 0 or multiple of 11</td>
+<td>9,163 → (9+6) − (1+3) = 11 ✓</td>
+</tr>
+</tbody>
+</table></div>
+<h3>2. Operations and BODMAS | क्रियांचा क्रम</h3>
+<p>Order: <strong>B</strong>rackets (and bar/vinculum) → <strong>O</strong>f → <strong>D</strong>ivision and <strong>M</strong>ultiplication (equal rank, left to right) → <strong>A</strong>ddition and <strong>S</strong>ubtraction (equal rank, left to right).<br />
+Signs: (+)(+) = +, (−)(−) = +, (+)(−) = −; a − (−b) = a + b.</p>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">BODMAS examples</span> <span class="t-sep">·</span> <span class="t-mr">उदाहरणे</span></div><div class="co-body"><p><strong>E1.</strong> 48 ÷ 4 × 3 = 12 × 3 = <strong>36</strong> (left to right — NOT 48 ÷ 12 = 4).<br />
+<strong>E2.</strong> 18 − 6 ÷ 3 + 2 × 4 = 18 − 2 + 8 = <strong>24</strong>.<br />
+<strong>E3 (2023 Q88).</strong> [(−2 − 3) × (5 + 3) ÷ (−2 − 3)] ÷ [(−6 − 4) ÷ (−7 − 5)]<br />
+Numerator: (−5) × 8 ÷ (−5) = −40 ÷ (−5) = 8. Denominator: (−10) ÷ (−12) = 5/6. Value = 8 ÷ 5/6 = 8 × 6/5 = <strong>9.6</strong> (official answer option 4). The option −9.6 is the sign trap.</p></div></div>
+<h3>3. Fractions and decimals | अपूर्णांक व दशांश</h3>
+<ul>
+<li><strong>अंश</strong> = numerator, <strong>छेद</strong> = denominator. Proper (3/5), improper (7/4), mixed (1¾ = 7/4).</li>
+<li><strong>Compare</strong> a/b and c/d by cross-multiplying: compare a×d with b×c. Example: 5/7 vs 7/10 → 50 vs 49 → 5/7 is bigger.</li>
+<li><strong>Add/subtract:</strong> use the LCM of denominators: 2/3 + 3/4 = 8/12 + 9/12 = 17/12.</li>
+<li><strong>Multiply:</strong> top × top, bottom × bottom. <strong>Divide:</strong> multiply by the reciprocal.</li>
+<li>Decimals: 0.1 = 1/10, 0.01 = 1/100; ×10 moves the point right. 0.333… = 1/3; 0.142857… = 1/7; 0.125 = 1/8; 0.0625 = 1/16.</li>
+<li><strong>Recurring decimal to fraction:</strong> 0.ababab… (two digits repeating) = ab/99. Example 0.363636… = 36/99 = 4/11. 0.4555… = (45 − 4)/90 = 41/90.</li>
+<li>Powers of decimals: (0.1)² = 0.01, (0.1)³ = 0.001, (0.01)² = 0.0001, (0.02)³ = 0.000008. Count decimal places: places in answer = places in number × power.</li>
+</ul>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><p><strong>E4 (2023 Q83).</strong> (0.1³ + 0.02³) ÷ (0.2³ + 0.04³). Each base in the denominator is <strong>2×</strong> the numerator's base, so the denominator = 2³ × numerator. Value = 1/8 = <strong>0.125</strong>.<br />
+<strong>E5 (2025 Q86).</strong> [(0.11)² − (0.01)²] ÷ 1.2 = (0.11 − 0.01)(0.11 + 0.01) ÷ 1.2 = 0.10 × 0.12 ÷ 1.2 = 0.012 ÷ 1.2 = <strong>0.01</strong>.<br />
+<strong>E6 (2021 Q96).</strong> Denominator is 5 more than the numerator. If 8 is added to the numerator and 1 subtracted from the denominator, the fraction becomes 15/11. Let numerator = x, denominator = x + 5 → (x + 8)/(x + 4) = 15/11 → 11x + 88 = 15x + 60 → 4x = 28 → x = 7. Fraction = <strong>7/12</strong>.<br />
+<strong>E7 (2019 Q90).</strong> Subtract 5 from a number and divide by 7: result 2. Number = 2 × 7 + 5 = 19. Then (19 − 4) ÷ 3 = <strong>5</strong>.</p></div></div>
+<blockquote>
+<p><strong>अपूर्णांक:</strong> तुलना करताना तिरकस गुणाकार करा. बेरीज-वजाबाकीसाठी छेदांचा ल.सा.वि. घ्या. भागाकार म्हणजे व्यस्त अपूर्णांकाने गुणाकार. आवर्ती दशांश: ०.३६३६… = ३६/९९ = ४/११. दशांशाच्या घातात दशांशस्थळे = मूळ स्थळे × घात.</p>
+</blockquote>
+<h3>4. LCM and HCF | ल.सा.वि. व म.सा.वि.</h3>
+<ul>
+<li><strong>म.सा.वि. (महत्तम साधारण विभाजक) / HCF:</strong> the greatest number that divides all given numbers exactly.</li>
+<li><strong>ल.सा.वि. (लघुत्तम साधारण विभाज्य) / LCM:</strong> the smallest number that is a multiple of all given numbers.</li>
+<li><strong>Prime-factor method:</strong> HCF = product of the <strong>lowest</strong> powers of <strong>common</strong> primes; LCM = product of the <strong>highest</strong> powers of <strong>all</strong> primes.</li>
+</ul>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Prime-factor method</span> <span class="t-sep">·</span> <span class="t-mr">मूळ अवयव पद्धत</span></div><div class="co-body"><p>36 = 2² × 3²; 48 = 2⁴ × 3; 60 = 2² × 3 × 5.<br />
+HCF = 2² × 3 = <strong>12</strong>. LCM = 2⁴ × 3² × 5 = <strong>720</strong>.<br />
+Check for two numbers: 36 × 48 = 1728; HCF(36,48) = 12, LCM = 144; 12 × 144 = 1728 ✓.</p></div></div>
+<ul>
+<li>For <strong>two numbers only:</strong> <mark>LCM × HCF = product of the numbers</mark>. Not valid for three numbers.</li>
+<li>Co-prime numbers: HCF = 1, LCM = product.</li>
+<li><strong>Fractions:</strong> HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Word-problem pattern</th>
+<th>Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Largest number dividing a, b, c leaving the same remainder r</td>
+<td>HCF(a − r, b − r, c − r)</td>
+</tr>
+<tr>
+<td>Largest number dividing a, b, c leaving remainders r₁, r₂, r₃</td>
+<td>HCF(a − r₁, b − r₂, c − r₃)</td>
+</tr>
+<tr>
+<td>Largest number dividing a, b, c leaving the <strong>same unknown</strong> remainder</td>
+<td>HCF of differences (b − a), (c − b), (c − a)</td>
+</tr>
+<tr>
+<td>Smallest number which divided by a, b, c leaves the same remainder r</td>
+<td>LCM(a, b, c) + r</td>
+</tr>
+<tr>
+<td>Smallest number short by the same k in each division</td>
+<td>LCM(a, b, c) − k</td>
+</tr>
+<tr>
+<td>Bells/lights together again</td>
+<td>LCM of intervals</td>
+</tr>
+<tr>
+<td>Largest square tile for a floor; largest measuring vessel</td>
+<td>HCF</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">LCM/HCF word problems</span> <span class="t-sep">·</span> <span class="t-mr">शाब्दिक उदाहरणे</span></div><div class="co-body"><p><strong>E8 (2024 Q99).</strong> Mangoes divided among 12 boys leave 8; among 14 boys leave 10. Both are short by 4 (12 − 8 = 14 − 10 = 4). LCM(12, 14) = 84 → number = 84 − 4 = <strong>80</strong> (official option 2). 84 is the distractor.<br />
+<strong>E9.</strong> Three bells ring at intervals of 12, 18 and 30 minutes. They ring together at 8:00 AM. LCM = 180 min → next together at <strong>11:00 AM</strong>.<br />
+<strong>E10.</strong> A floor 6 m 24 cm × 4 m 80 cm is to be paved with the largest square tiles. HCF(624, 480) = 48 cm. Tiles = (624/48) × (480/48) = 13 × 10 = <strong>130</strong>.<br />
+<strong>E11.</strong> Largest number that divides 43, 91 and 183 leaving the same remainder: differences 48, 92, 140 → HCF = <strong>4</strong>.</p></div></div>
+<div class="callout co-mnem"><div class="co-title"><span class="co-ico" aria-hidden="true">💡</span> <span class="t-en">HCF vs LCM words</span> <span class="t-sep">·</span> <span class="t-mr">शब्दांवरून ओळख</span></div><div class="co-body"><p>"<strong>Greatest / largest / maximum / biggest tile / divides</strong> → <strong>HCF</strong>." "<strong>Smallest / least / together again / divisible by / bells</strong> → <strong>LCM</strong>."<br />
+मराठी: "<strong>सर्वात मोठी</strong> संख्या जी <strong>भागते</strong> → म.सा.वि.; <strong>सर्वात लहान</strong> संख्या जी <strong>भाग जाते</strong> → ल.सा.वि."</p></div></div>
+<h3>5. Simplification shortcuts and algebraic identities | सरलीकरण</h3>
+<ul>
+<li>(a + b)² = a² + 2ab + b²; (a − b)² = a² − 2ab + b²; a² − b² = (a − b)(a + b)</li>
+<li>a³ + b³ = (a + b)(a² − ab + b²); a³ − b³ = (a − b)(a² + ab + b²)</li>
+<li>(a + b)² − (a − b)² = 4ab</li>
+<li><strong>Unit-fraction identity:</strong> 1/(ab) + 1/(ac) − 1/(bc) = (c + b − a)/(abc). If a = b + c, the value is 0 → <strong>2022 Q100</strong>: 1/(856×592) + 1/(856×264) − 1/(592×264) = 0 because 592 + 264 = 856.</li>
+<li>Squares to remember: 11² = 121 … 25² = 625; numbers ending in 5: 65² → 6 × 7 = 42, append 25 → 4225.</li>
+<li>Multiplying by 25 = ×100 ÷ 4; by 125 = ×1000 ÷ 8; by 99 = ×100 − number.</li>
+<li><strong>Unit digit:</strong> cycles of 4 for 2, 3, 7, 8 (2: 2,4,8,6); 0, 1, 5, 6 always repeat; 4 and 9 cycle of 2. Unit digit of 7^45: 45 mod 4 = 1 → 7.</li>
+<li><strong>Consecutive odd squares (2025 Q85 type):</strong> (n + 2)² − n² = 4(n + 1) — e.g. 13² − 11² = 4 × 12 = 48.</li>
+</ul>
+<div class="callout co-trap"><div class="co-title"><span class="co-ico" aria-hidden="true">⚠</span> <span class="t-en">Arithmetic traps</span> <span class="t-sep">·</span> <span class="t-mr">अंकगणितातील सापळे</span></div><div class="co-body"><ul>
+<li>Division and multiplication are <strong>equal</strong> rank — go left to right.</li>
+<li>(0.1)³ = 0.001, not 0.01. Look for a² − b² or a common factor before multiplying decimals.</li>
+<li>LCM × HCF = product <strong>only for two numbers</strong>.</li>
+<li>In remainder problems, check whether the shortfall is the same (answer = LCM − shortfall) or the remainder is the same (answer = LCM + remainder).</li>
+<li>Negative marking: a simplification you cannot finish cleanly is better skipped than guessed.</li>
+</ul></div></div>
+<div class="callout co-key"><div class="co-title"><span class="co-ico" aria-hidden="true">⭐</span> <span class="t-en">Quick revision points</span> <span class="t-sep">·</span> <span class="t-mr">जलद उजळणी मुद्दे</span></div><div class="co-body"><ul>
+<li><mark>2 only even prime; 1 neither; 25 primes up to 100.</mark></li>
+<li><mark>BODMAS: D and M equal (left to right); A and S equal.</mark></li>
+<li><mark>HCF = lowest powers of common primes; LCM = highest powers of all primes; LCM × HCF = product (two numbers).</mark></li>
+<li>Same remainder r → LCM + r; same shortfall k → LCM − k.</li>
+<li>Identities: a² − b², a³ ± b³, unit-fraction identity → 0.</li>
+</ul></div></div>
+<div class="callout co-ca"><div class="co-title"><span class="co-ico" aria-hidden="true">📰</span> <span class="t-en">Current affairs</span> <span class="t-sep">·</span> <span class="t-mr">चालू घडामोडी</span></div><div class="co-body"><ul>
+<li>2026 Fields Medals (23 July 2026, ICM Philadelphia): Yu Deng, John Pardon, Jacob Tsimerman, Hong Wang. 2026 Abel Prize: Gerd Faltings. 2026 SASTRA Ramanujan Prize: Sarah Peluse.</li>
+<li>67th International Mathematical Olympiad 2026, Shanghai: India won 2 gold and 4 silver medals (unofficial rank 7). India's programme is run by HBCSE (TIFR), Mumbai.</li>
+<li>Largest known prime (as of the search): 2^136,279,841 − 1, a Mersenne prime with 41,024,320 digits, found 12 Oct 2024 by Luke Durant (GIMPS).</li>
+<li>LCM in real life: the Simhastha Kumbh Mela at Nashik–Trimbakeshwar comes every 12 years; the next is in 2027.</li>
+</ul></div></div>
+<h3>2. Simplification and short cuts | सरळरूप व शॉर्टकट्स</h3>
+<ul>
+<li><strong>BODMAS / VBODMAS:</strong> Vinculum (bar) → Brackets → Of → Division → Multiplication → Addition → Subtraction. "Of" means multiplication but is done <strong>before</strong> division.</li>
+<li><strong>Squares 1–30</strong> and <strong>cubes 1–15</strong> — memorise (e.g. 13² = 169, 17² = 289, 19² = 361, 23² = 529, 25² = 625; 12³ = 1728, 15³ = 3375).</li>
+<li><strong>Multiply by 5</strong> → ×10 ÷ 2; by 25 → ×100 ÷ 4; by 125 → ×1000 ÷ 8; by 11 (two digits) → write the digits apart and put their sum in between (43 × 11 = 473).</li>
+<li><strong>Squares ending in 5:</strong> n5² = n(n + 1) followed by 25 → 65² = 6×7 = 42 → <strong>4225</strong>.</li>
+<li><strong>Near 100:</strong> 97 × 96 = (100 − 3)(100 − 4) → 93 | 12 → <strong>9312</strong>.</li>
+<li><strong>Fraction–percent table:</strong> 1/2 = 50%, 1/3 = 33.33%, 1/4 = 25%, 1/5 = 20%, 1/6 = 16.67%, 1/7 = 14.28%, 1/8 = 12.5%, 1/9 = 11.11%, 1/11 = 9.09%, 1/12 = 8.33%, 1/16 = 6.25%, 1/20 = 5%.</li>
+<li><strong>Divisibility rules:</strong> 2 (last digit even), 3 (digit sum ÷ 3), 4 (last two digits), 5 (0/5), 6 (2 and 3), 8 (last three digits), 9 (digit sum ÷ 9), 11 (difference of alternate digit sums 0 or ÷ 11).</li>
+<li><strong>Unit digit:</strong> cyclicity — 2 (2,4,8,6), 3 (3,9,7,1), 7 (7,9,3,1), 8 (8,4,2,6); 4 and 9 cycle of 2; 0, 1, 5, 6 constant.</li>
+</ul>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><p><strong>E1.</strong> 18 ÷ 3 × 2 + 4 − 6 = 6 × 2 + 4 − 6 = <strong>10</strong>.<br />
+<strong>E2.</strong> 1/2 of 48 ÷ 4 = 24 ÷ 4 = <strong>6</strong> ("of" first).<br />
+<strong>E3.</strong> √1764 = <strong>42</strong> (40² = 1600, ends in 4 → 42 or 48; 42² = 1764 ✓).<br />
+<strong>E4.</strong> Unit digit of 7⁵³: 53 mod 4 = 1 → <strong>7</strong>.<br />
+<strong>E5.</strong> 999 × 999 = 998001 (999² = (1000 − 1)²).<br />
+<strong>E6.</strong> 25% of 480 + 12.5% of 640 = 120 + 80 = <strong>200</strong>.</p></div></div>
+</div></details>
+<details class="topic sub" id="s2"><summary><span>2. Percentage, Profit-Loss &amp; Discount</span><small lang="mr">टक्केवारी, नफा–तोटा व सूट</small></summary><div class="body note">
+<h3>1. Percentage basics | टक्केवारीची मूलतत्त्वे</h3>
+<p><strong>Percent</strong> means "per hundred": x% = x/100. To find x% of N: N × x/100.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Fraction</th>
+<th>%</th>
+<th>Fraction</th>
+<th>%</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1/2</td>
+<td>50%</td>
+<td>1/8</td>
+<td>12.5%</td>
+</tr>
+<tr>
+<td>1/3</td>
+<td>33⅓%</td>
+<td>1/9</td>
+<td>11.11%</td>
+</tr>
+<tr>
+<td>1/4</td>
+<td>25%</td>
+<td>1/10</td>
+<td>10%</td>
+</tr>
+<tr>
+<td>1/5</td>
+<td>20%</td>
+<td>1/11</td>
+<td>9.09%</td>
+</tr>
+<tr>
+<td>1/6</td>
+<td>16⅔%</td>
+<td>1/12</td>
+<td>8⅓%</td>
+</tr>
+<tr>
+<td>1/7</td>
+<td>14.28%</td>
+<td>1/16</td>
+<td>6.25%</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout co-mnem"><div class="co-title"><span class="co-ico" aria-hidden="true">💡</span> <span class="t-en">Fraction table</span> <span class="t-sep">·</span> <span class="t-mr">अपूर्णांक-टक्के युक्ती</span></div><div class="co-body"><p>Learn the <strong>reciprocals 2 to 16</strong> like tables: "<strong>half 50, third 33, quarter 25, fifth 20, sixth 16⅔, seventh 14.28, eighth 12.5</strong>". Then 3/8 = 3 × 12.5 = 37.5%.</p></div></div>
+<p><strong>Key formulas:</strong></p>
+<ul>
+<li><strong>% change</strong> = (Change ÷ Original) × 100.</li>
+<li>If A is r% more than B, then B is less than A by <strong>r/(100 + r) × 100%</strong>. (e.g. A is 25% more than B → B is 20% less than A.)</li>
+<li>If A is r% less than B, then B is more than A by <strong>r/(100 − r) × 100%</strong>.</li>
+<li><strong>Successive change</strong> of a% and b%: net = <strong>a + b + ab/100</strong> (use minus sign for decrease). Example: +20% then −20% → 20 − 20 − 4 = <strong>−4%</strong>.</li>
+<li><strong>Price–consumption:</strong> if price rises r%, to keep spending same, reduce consumption by r/(100 + r) × 100%.</li>
+<li><strong>Population growth:</strong> P(1 + r/100)ⁿ; depreciation: P(1 − r/100)ⁿ.</li>
+</ul>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><p><strong>E1 (2018 Q70 type).</strong> 60% of 1,600 = 80% of x → 960 = 0.8x → <strong>x = 1,200</strong>.<br />
+<strong>E2.</strong> A's salary is 25% more than B's. By what % is B's salary less than A's? 25/125 × 100 = <strong>20%</strong>.<br />
+<strong>E3.</strong> Price of sugar rises 25%. By how much must a family cut consumption to keep the expense same? 25/125 × 100 = <strong>20%</strong>.<br />
+<strong>E4.</strong> A town's population is 50,000; it grows 10% a year. After 2 years: 50,000 × 1.1 × 1.1 = <strong>60,500</strong>.<br />
+<strong>E5 (election).</strong> In a two-candidate election, the winner gets 60% of valid votes and wins by 2,400 votes. Difference = 60 − 40 = 20% of valid votes = 2,400 → valid votes = <strong>12,000</strong>.<br />
+<strong>E6.</strong> A number is increased by 10% and then decreased by 10%. Net = 10 − 10 − 1 = <strong>−1%</strong> (a 1% decrease).</p></div></div>
+<blockquote>
+<p><strong>टक्केवारी:</strong> x% म्हणजे x/१००. बदलाची टक्केवारी = (बदल ÷ मूळ) × १००. A हा B पेक्षा r% जास्त असेल तर B हा A पेक्षा r/(१००+r) × १००% कमी. सलग बदल: a + b + ab/१००. लोकसंख्या वाढ: P(१ + r/१००)ⁿ. निवडणूक प्रश्नात दोन उमेदवारांतील टक्केवारीचा फरक = मतांचा फरक.</p>
+</blockquote>
+<h3>2. Profit, loss and discount | नफा, तोटा व सूट</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Meaning</th>
+<th>मराठी</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CP</td>
+<td>Cost price</td>
+<td>खरेदी किंमत (ख.कि.)</td>
+</tr>
+<tr>
+<td>SP</td>
+<td>Selling price</td>
+<td>विक्री किंमत (वि.कि.)</td>
+</tr>
+<tr>
+<td>MP</td>
+<td>Marked / list price</td>
+<td>छापील किंमत</td>
+</tr>
+<tr>
+<td>Profit</td>
+<td>SP − CP (when SP &gt; CP)</td>
+<td>नफा</td>
+</tr>
+<tr>
+<td>Loss</td>
+<td>CP − SP</td>
+<td>तोटा</td>
+</tr>
+<tr>
+<td>Discount</td>
+<td>MP − SP</td>
+<td>सूट</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><mark>Profit % and loss % are always on CP.</mark> <mark>Discount % is always on MP.</mark></li>
+<li>SP = CP × (100 + P%)/100; SP = CP × (100 − L%)/100.</li>
+<li>SP = MP × (100 − D%)/100.</li>
+<li><strong>Two articles sold at the same SP, one at x% gain and one at x% loss → always a loss of x²/100 %.</strong></li>
+<li><strong>Dishonest dealer</strong> (false weight): Gain % = (Error ÷ (True value − Error)) × 100. Using 900 g for 1 kg → 100/900 × 100 = <strong>11.11%</strong>.</li>
+<li><strong>Successive discounts</strong> d₁, d₂: single equivalent = d₁ + d₂ − d₁d₂/100. (20% and 10% → 28%.)</li>
+<li><strong>Buy x get y free:</strong> discount % = y/(x + y) × 100. (Buy 3 get 1 free = 25%.)</li>
+</ul>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><p><strong>E7.</strong> CP = ₹800, SP = ₹1,000. Profit = 200 → 200/800 × 100 = <strong>25%</strong>.<br />
+<strong>E8.</strong> By selling an article for ₹720, a man loses 10%. To gain 10% he should sell for? CP = 720 × 100/90 = 800; SP = 800 × 1.1 = <strong>₹880</strong>.<br />
+<strong>E9.</strong> MP = ₹1,500; discount 20%; still a profit of 20%. Find CP. SP = 1,500 × 0.8 = 1,200; CP = 1,200 ÷ 1.2 = <strong>₹1,000</strong>.<br />
+<strong>E10.</strong> Two cycles sold at ₹990 each, one at 10% gain, other at 10% loss → overall <strong>loss of 1%</strong> (10²/100).<br />
+<strong>E11.</strong> A shopkeeper marks goods 40% above CP and gives 25% discount. Net: 1.40 × 0.75 = 1.05 → <strong>5% profit</strong>.<br />
+<strong>E12.</strong> CP of 15 articles = SP of 12 articles. Profit% = (15 − 12)/12 × 100 = <strong>25%</strong>.</p></div></div>
+<blockquote>
+<p><strong>नफा-तोटा:</strong> नफा व तोटा नेहमी खरेदी किमतीवर; सूट नेहमी छापील किमतीवर. एकाच विक्री किमतीला एक वस्तू x% नफ्याने व दुसरी x% तोट्याने विकल्यास एकूण x²/१००% तोटा होतो. खोट्या वजनाचा फायदा = चूक ÷ (खरे − चूक) × १००. सलग सूट: d₁ + d₂ − d₁d₂/१००.</p>
+</blockquote>
+<div class="callout co-trap"><div class="co-title"><span class="co-ico" aria-hidden="true">⚠</span> <span class="t-en">Traps</span> <span class="t-sep">·</span> <span class="t-mr">सापळे</span></div><div class="co-body"><ul>
+<li>Profit % is on <strong>CP</strong>, not on SP. Discount % is on <strong>MP</strong>.</li>
+<li>+20% then −20% is <strong>not</strong> zero — it is a 4% decrease.</li>
+<li>Same SP with equal % gain and loss is always a <strong>loss</strong>.</li>
+<li>"Buy 4 get 1 free" is a 20% discount, not 25%.</li>
+</ul></div></div>
+<h3>5. Speed drill strategy | वेगासाठी सराव</h3>
+<ol>
+<li>Convert percentages to fractions (12.5% → 1/8) before multiplying.</li>
+<li>Use <strong>options</strong>: back-substitute when an equation looks long.</li>
+<li>Do not compute CI for 3+ years fully — use the difference formula or options.</li>
+<li>Target: a percentage/profit question in <strong>≤ 60 seconds</strong>. Skip if stuck at 90 seconds.</li>
+</ol>
+<div class="callout co-mnem"><div class="co-title"><span class="co-ico" aria-hidden="true">💡</span> <span class="t-en">Profit-loss in one line</span> <span class="t-sep">·</span> <span class="t-mr">एका ओळीत</span></div><div class="co-body"><p>"<strong>Profit-Loss on Cost, Discount on Mark</strong>" → "<strong>PLC – DM</strong>" ("<strong>PL</strong>ease <strong>C</strong>all <strong>D</strong>octor <strong>M</strong>ehta").<br />
+"<strong>CI − SI (2 yrs) = P × r²</strong>" — "<strong>square of rate</strong>".</p></div></div>
+<div class="callout co-key"><div class="co-title"><span class="co-ico" aria-hidden="true">⭐</span> <span class="t-en">Quick revision points</span> <span class="t-sep">·</span> <span class="t-mr">जलद उजळणी मुद्दे</span></div><div class="co-body"><ul>
+<li><mark>Successive: a + b + ab/100. A r% more than B → B less by r/(100 + r) × 100.</mark></li>
+<li><mark>Profit/loss on CP; discount on MP; same SP equal % gain/loss → x²/100 % loss.</mark></li>
+<li><mark>SI = PRT/100; CI: P(1 + R/100)ᵀ; CI − SI (2 years) = P(R/100)².</mark></li>
+<li>False weight gain = error/(true − error) × 100.</li>
+</ul></div></div>
+</div></details>
+<details class="topic sub" id="s3"><summary><span>3. Ratio, Average, Ages, Partnership &amp; Mixtures</span><small lang="mr">गुणोत्तर, सरासरी, वय, भागीदारी व मिश्रण</small></summary><div class="body note">
+<h3>1. Ratio | गुणोत्तर</h3>
+<ul>
+<li>A <strong>ratio</strong> a : b compares two quantities of the <strong>same kind</strong> (same units). a = antecedent (पूर्वपद), b = consequent (उत्तरपद).</li>
+<li>Ratios do not change when both terms are multiplied/divided by the same number: 12 : 18 = 2 : 3.</li>
+<li><strong>Combining ratios:</strong> if A : B = 2 : 3 and B : C = 4 : 5, make B common (LCM of 3 and 4 = 12): A : B = 8 : 12, B : C = 12 : 15 → <strong>A : B : C = 8 : 12 : 15</strong>.</li>
+<li><strong>Dividing a quantity</strong> in ratio a : b: shares = a/(a + b) × total and b/(a + b) × total.</li>
+<li><strong>Duplicate ratio</strong> a² : b²; <strong>sub-duplicate</strong> √a : √b; <strong>triplicate</strong> a³ : b³; <strong>inverse ratio</strong> b : a.</li>
+<li><strong>Compound ratio</strong> of a : b and c : d = ac : bd.</li>
+</ul>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><p><strong>E1.</strong> Divide ₹1,800 among A, B, C in the ratio 2 : 3 : 4. Total parts 9 → one part ₹200 → <strong>A ₹400, B ₹600, C ₹800</strong>.<br />
+<strong>E2.</strong> A : B = 3 : 4, B : C = 6 : 7. A : B : C? Make B = 12: A : B = 9 : 12, B : C = 12 : 14 → <strong>9 : 12 : 14</strong>.<br />
+<strong>E3.</strong> Two numbers are in the ratio 3 : 5. If 9 is added to each, the ratio becomes 3 : 4. Numbers? (3x + 9)/(5x + 9) = 3/4 → 12x + 36 = 15x + 27 → x = 3 → <strong>9 and 15</strong>.<br />
+<strong>E4 (2022 Q96 type).</strong> Two numbers in ratio 3 : 4 have sum of squares 400. 9x² + 16x² = 25x² = 400 → x = 4 → <strong>12 and 16</strong>.</p></div></div>
+<h3>2. Proportion; direct and inverse variation | प्रमाण; सम व व्यस्त प्रमाण</h3>
+<ul>
+<li><strong>Proportion:</strong> a : b = c : d ⇔ <strong>a × d = b × c</strong> (product of extremes = product of means). d is the <strong>fourth proportional</strong>.</li>
+<li><strong>Mean proportional</strong> of a and b = √(ab). <strong>Third proportional</strong> of a and b = b²/a.</li>
+<li><strong>Direct proportion (समप्रमाण):</strong> both increase together — cost and quantity; distance and time at constant speed. x₁/y₁ = x₂/y₂.</li>
+<li><strong>Inverse proportion (व्यस्त प्रमाण):</strong> one increases, the other decreases — workers and days; speed and time. x₁y₁ = x₂y₂.</li>
+</ul>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><p><strong>E5.</strong> Mean proportional of 9 and 16 = √144 = <strong>12</strong>. Third proportional of 4 and 6 = 36/4 = <strong>9</strong>.<br />
+<strong>E6.</strong> 12 kg rice costs ₹600. Cost of 20 kg? Direct: 600/12 × 20 = <strong>₹1,000</strong>.<br />
+<strong>E7.</strong> 15 workers finish a job in 24 days. How many days for 20 workers? Inverse: 15 × 24 = 20 × d → <strong>d = 18</strong>.<br />
+<strong>E8.</strong> Food for 300 soldiers lasts 40 days. After 10 days, 100 more join. Remaining food (30 days for 300) lasts: 300 × 30 = 400 × d → <strong>22.5 days</strong>.</p></div></div>
+<h3>3. Ages | वयावरील प्रश्न</h3>
+<p>Let the present age be x; "n years ago" = x − n; "after n years" = x + n. The <strong>difference</strong> between two people's ages never changes.</p>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><p><strong>E9.</strong> Ratio of ages of A and B is 4 : 5. After 6 years it becomes 5 : 6. Present ages? (4x + 6)/(5x + 6) = 5/6 → 24x + 36 = 25x + 30 → x = 6 → <strong>A 24, B 30</strong>.<br />
+<strong>E10.</strong> A father is 3 times as old as his son. After 12 years he will be twice as old. Son's age? F = 3S; 3S + 12 = 2(S + 12) → <strong>S = 12</strong>, F = 36.<br />
+<strong>Option trick:</strong> substitute options into both conditions — often faster.</p></div></div>
+<h3>4. Averages | सरासरी</h3>
+<ul>
+<li><strong>Average</strong> = Sum of observations ÷ Number of observations. Sum = Average × Number.</li>
+<li>Average of first n natural numbers = (n + 1)/2; of first n even numbers = n + 1; of first n odd numbers = n.</li>
+<li>If every value increases by k, the average increases by k; if multiplied by k, average × k.</li>
+<li><strong>Replacement:</strong> new average change × number = (new value − old value).</li>
+<li><strong>Weighted average</strong> = (n₁a₁ + n₂a₂)/(n₁ + n₂).</li>
+<li><strong>Average speed</strong> for equal distances at speeds x and y = <strong>2xy/(x + y)</strong> (harmonic mean — NOT (x + y)/2).</li>
+</ul>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><p><strong>E11.</strong> The average of 5 numbers is 24. If one number is excluded, the average becomes 22. Excluded number = 5 × 24 − 4 × 22 = 120 − 88 = <strong>32</strong>.<br />
+<strong>E12.</strong> The average age of 30 students is 14. When the teacher's age is included, the average becomes 15. Teacher = 31 × 15 − 30 × 14 = 465 − 420 = <strong>45</strong>.<br />
+<strong>E13.</strong> Class A: 40 students average 60; Class B: 60 students average 70. Combined average = (2,400 + 4,200)/100 = <strong>66</strong>.<br />
+<strong>E14.</strong> A car goes from Nashik to Pune at 40 km/h and returns at 60 km/h. Average speed = 2 × 40 × 60/100 = <strong>48 km/h</strong>.<br />
+<strong>E15.</strong> A batsman's average after 16 innings is 40. He scores 91 in the 17th. New average = (640 + 91)/17 = 731/17 = <strong>43</strong>.</p></div></div>
+<h3>5. Mixtures and alligation | मिश्रण</h3>
+<p><strong>Alligation rule:</strong> when two ingredients of prices (or concentrations) c (cheaper) and d (dearer) are mixed to get mean price m:<br />
+<strong>Quantity of cheaper : Quantity of dearer = (d − m) : (m − c).</strong></p>
+<pre class="ascii"><code>   Cheaper c        Dearer d
+          \         /
+           Mean  m
+          /         \
+     (d − m)       (m − c)</code></pre>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><p><strong>E16.</strong> Rice at ₹40/kg and ₹60/kg mixed to sell at ₹48/kg (no profit). Ratio = (60 − 48) : (48 − 40) = 12 : 8 = <strong>3 : 2</strong>.<br />
+<strong>E17.</strong> 40 litres of milk contain 10% water. How much water to add to make it 20% water? Milk = 36 L stays constant; in new mixture milk is 80% → total = 45 L → add <strong>5 L</strong>.<br />
+<strong>E18.</strong> A vessel has 60 L of milk. 6 L is removed and replaced by water; this is done twice. Milk left = 60 × (1 − 6/60)² = 60 × 0.81 = <strong>48.6 L</strong>.</p></div></div>
+<blockquote>
+<p><strong>गुणोत्तर व प्रमाण:</strong> a : b = c : d असल्यास a × d = b × c. मध्यम प्रमाण = √(ab). समप्रमाणात दोन्ही राशी एकत्र वाढतात; व्यस्त प्रमाणात एक वाढली की दुसरी कमी होते (कामगार व दिवस). <strong>वय:</strong> दोन व्यक्तींच्या वयातील फरक कधीच बदलत नाही. <strong>सरासरी</strong> = बेरीज ÷ संख्या; समान अंतरासाठी सरासरी वेग = २xy/(x + y). <strong>मिश्रण (ॲलिगेशन):</strong> स्वस्त : महाग = (d − m) : (m − c). वारंवार काढून पाणी घालण्यावर: शिल्लक = मूळ × (१ − काढलेले/एकूण)ⁿ.</p>
+</blockquote>
+<div class="callout co-mnem"><div class="co-title"><span class="co-ico" aria-hidden="true">💡</span> <span class="t-en">Alligation cross</span> <span class="t-sep">·</span> <span class="t-mr">ॲलिगेशनची फुली</span></div><div class="co-body"><p>"<strong>Cross and subtract</strong>": write cheaper and dearer on top, mean in the middle, <strong>subtract diagonally</strong> — the answer appears under the <strong>opposite</strong> ingredient.<br />
+Average speed: "<strong>Two-X-Y over X-plus-Y</strong>" — never the simple average.</p></div></div>
+<div class="callout co-trap"><div class="co-title"><span class="co-ico" aria-hidden="true">⚠</span> <span class="t-en">Traps</span> <span class="t-sep">·</span> <span class="t-mr">सापळे</span></div><div class="co-body"><ul>
+<li>Average speed for equal distances is <strong>not</strong> (x + y)/2.</li>
+<li>In ages, convert "ratio after n years" by adding n to <strong>both</strong> persons.</li>
+<li>Ratios must be in the same units (convert paise to rupees, minutes to hours).</li>
+<li>In mixture problems, keep the <strong>unchanged</strong> component constant.</li>
+</ul></div></div>
+<h3>4. Partnership (brief) | भागीदारी</h3>
+<p>Profit is shared in the ratio of <strong>capital × time</strong>. A invests ₹6,000 for 12 months, B ₹8,000 for 9 months → 72,000 : 72,000 = <strong>1 : 1</strong>. A working partner's salary is paid first, then the rest is divided.</p>
+</div></details>
+<details class="topic sub" id="s4"><summary><span>4. Time-Work, Pipes &amp; Time-Speed-Distance</span><small lang="mr">काळ–काम, नळ व काळ–वेग–अंतर</small></summary><div class="body note">
+<h3>1. Time and work | काळ व काम</h3>
+<p><strong>Core idea:</strong> if A finishes a job in <strong>n days</strong>, A does <strong>1/n</strong> of the job per day. Work done = rate × time.<br />
+<strong>LCM method (fastest):</strong> take total work = LCM of the days; find each person's units per day.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Formula</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A and B together: <strong>AB/(A + B)</strong> days</td>
+<td>two workers</td>
+</tr>
+<tr>
+<td>A, B, C together: 1/(1/A + 1/B + 1/C)</td>
+<td>three workers</td>
+</tr>
+<tr>
+<td>M₁D₁H₁/W₁ = M₂D₂H₂/W₂</td>
+<td>men–days–hours–work</td>
+</tr>
+<tr>
+<td>If A is k times as efficient as B, A takes 1/k of B's time</td>
+<td>efficiency</td>
+</tr>
+<tr>
+<td>Wages are shared in the ratio of <strong>work done</strong> (= efficiency × days)</td>
+<td>wages</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><p><strong>E1.</strong> A does a job in 12 days, B in 18 days. Together? 12 × 18/30 = <strong>7.2 days</strong>. (LCM method: work 36; A 3/day, B 2/day → 36/5 = 7.2.)<br />
+<strong>E2.</strong> A and B together take 10 days; A alone 15 days. B alone? 1/10 − 1/15 = 1/30 → <strong>30 days</strong>.<br />
+<strong>E3.</strong> 12 men finish work in 20 days. How many men for 15 days? 12 × 20 = M × 15 → <strong>16 men</strong>.<br />
+<strong>E4.</strong> A is twice as efficient as B; together they finish in 14 days. A alone? Rates 2 : 1, total 3 units/day × 14 = 42 units → A alone 42/2 = <strong>21 days</strong>.<br />
+<strong>E5.</strong> A can do a job in 20 days, B in 30 days. They work together for 6 days, then A leaves. Remaining time for B? Work 60; A 3, B 2 per day → 6 days × 5 = 30 done; 30 left ÷ 2 = <strong>15 days</strong>.<br />
+<strong>E6.</strong> A, B, C get ₹5,400 for a job; A 6 days, B 8 days, C 12 days alone; together they finish. Share ∝ 1/6 : 1/8 : 1/12 = 4 : 3 : 2 → A <strong>₹2,400</strong>, B ₹1,800, C ₹1,200.</p></div></div>
+<h3>2. Pipes and cisterns | नळ व टाकी</h3>
+<p>Same as time–work: <strong>inlet pipe = positive work</strong>, <strong>outlet/leak = negative work</strong>.</p>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><p><strong>E7.</strong> Pipe A fills a tank in 6 h, pipe B in 8 h. Both open: 6 × 8/14 = <strong>3 3/7 h</strong> (≈ 3 h 26 min).<br />
+<strong>E8.</strong> A fills in 10 h; a leak empties in 15 h. Net: 1/10 − 1/15 = 1/30 → <strong>30 h</strong>.<br />
+<strong>E9.</strong> A tank is filled in 8 h, but due to a leak it takes 10 h. Leak alone empties in? 1/8 − 1/10 = 1/40 → <strong>40 h</strong>.</p></div></div>
+<h3>3. Time, speed and distance | काळ, वेग व अंतर</h3>
+<ul>
+<li><strong>Distance = Speed × Time.</strong></li>
+<li><strong>km/h → m/s: × 5/18</strong>; m/s → km/h: × 18/5 (e.g. 72 km/h = 20 m/s; 36 km/h = 10 m/s; 54 km/h = 15 m/s).</li>
+<li><strong>Average speed</strong> for equal distances = <strong>2xy/(x + y)</strong>.</li>
+<li>If speed ratio is a : b, time ratio for the same distance is <strong>b : a</strong>.</li>
+<li><strong>Relative speed:</strong> same direction = <strong>difference</strong>; opposite directions = <strong>sum</strong>.</li>
+<li>Late/early problems: distance = (product of speeds × time difference) ÷ (difference of speeds).</li>
+</ul>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><p><strong>E10.</strong> A bus covers 240 km in 4 h. Speed = <strong>60 km/h</strong> = 60 × 5/18 = <strong>16.67 m/s</strong>.<br />
+<strong>E11.</strong> Walking at 4 km/h a man is 10 min late; at 5 km/h he is 5 min early. Distance? Time difference 15 min = 1/4 h; d = (4 × 5 × 1/4)/(5 − 4) = <strong>5 km</strong>.<br />
+<strong>E12.</strong> Two cars start towards each other from towns 300 km apart at 60 and 40 km/h. Meet after 300/100 = <strong>3 h</strong>.<br />
+<strong>E13.</strong> A thief runs at 8 km/h; a policeman starts 10 min later at 10 km/h. Lead = 8 × 1/6 = 4/3 km; relative speed 2 km/h → caught in <strong>40 min</strong> after the policeman starts.</p></div></div>
+<h3>4. Trains, platforms; boats and streams | आगगाडी व होडी</h3>
+<p><strong>Trains</strong></p>
+<ul>
+<li>Crossing a <strong>pole/man/signal</strong>: distance = <strong>length of train</strong>.</li>
+<li>Crossing a <strong>platform/bridge/tunnel</strong>: distance = <strong>train length + platform length</strong>.</li>
+<li>Two trains crossing each other: distance = <strong>sum of lengths</strong>; speed = relative speed.</li>
+</ul>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><p><strong>E14.</strong> A 150 m train runs at 54 km/h (= 15 m/s). Time to cross a pole = 150/15 = <strong>10 s</strong>.<br />
+<strong>E15.</strong> Same train crosses a 300 m platform: (150 + 300)/15 = <strong>30 s</strong>.<br />
+<strong>E16.</strong> A train crosses a pole in 12 s and a 240 m platform in 24 s. Length? Speed = L/12 = (L + 240)/24 → 2L = L + 240 → <strong>L = 240 m</strong>; speed 20 m/s = 72 km/h.<br />
+<strong>E17.</strong> Trains of 120 m and 180 m run in opposite directions at 40 and 50 km/h. Relative = 90 km/h = 25 m/s; time = 300/25 = <strong>12 s</strong>. Same direction: 10 km/h = 25/9 m/s → 300 × 9/25 = <strong>108 s</strong>.</p></div></div>
+<p><strong>Boats and streams</strong></p>
+<ul>
+<li>Downstream speed <strong>D = B + S</strong>; upstream speed <strong>U = B − S</strong> (B = boat in still water, S = stream).</li>
+<li><strong>B = (D + U)/2</strong>; <strong>S = (D − U)/2</strong>.</li>
+</ul>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><p><strong>E18.</strong> A boat goes 24 km downstream in 2 h and returns in 4 h. D = 12, U = 6 → boat <strong>9 km/h</strong>, stream <strong>3 km/h</strong>.<br />
+<strong>E19.</strong> Boat speed 10 km/h, stream 2 km/h. Time for 48 km down and back = 48/12 + 48/8 = 4 + 6 = <strong>10 h</strong>.</p></div></div>
+</div></details>
+<details class="topic sub" id="s5"><summary><span>5. Simple &amp; Compound Interest</span><small lang="mr">सरळव्याज व चक्रवाढ व्याज</small></summary><div class="body note">
+<h3>3. Simple and compound interest | सरळव्याज व चक्रवाढव्याज</h3>
+<ul>
+<li><strong>Simple Interest:</strong> SI = P × R × T / 100; Amount A = P + SI. (सरळव्याज)</li>
+<li><strong>Compound Interest:</strong> A = P(1 + R/100)ᵀ; CI = A − P. (चक्रवाढव्याज)</li>
+<li>Half-yearly: rate R/2, time 2T. Quarterly: R/4, 4T.</li>
+<li><mark>Difference between CI and SI for 2 years = P(R/100)²</mark>. For 3 years = P(R/100)²(300 + R)/100.</li>
+<li>A sum doubles in T years at SI → R = 100/T. A sum becomes n times at SI → R = 100(n − 1)/T.</li>
+<li>At CI, if a sum doubles in T years, it becomes 4 times in 2T, 8 times in 3T.</li>
+<li><strong>Rule of 72:</strong> money doubles at CI in about 72/R years.</li>
+</ul>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><p><strong>E13.</strong> SI on ₹5,000 at 8% for 3 years = 5,000 × 8 × 3/100 = <strong>₹1,200</strong>.<br />
+<strong>E14.</strong> CI on ₹10,000 at 10% for 2 years: A = 10,000 × 1.21 = 12,100 → CI = <strong>₹2,100</strong>. SI would be 2,000 → difference 100 = 10,000 × (0.1)² ✓.<br />
+<strong>E15.</strong> Difference between CI and SI on a sum for 2 years at 5% is ₹25. P = 25 ÷ (0.05)² = <strong>₹10,000</strong>.<br />
+<strong>E16.</strong> A sum doubles in 8 years at SI. Rate = 100/8 = <strong>12.5%</strong>.<br />
+<strong>E17.</strong> At CI a sum becomes 2 times in 5 years. In how many years 8 times? 2³ → <strong>15 years</strong>.</p></div></div>
+<blockquote>
+<p><strong>व्याज:</strong> सरळव्याज = P × R × T / १००; चक्रवाढ रक्कम = P(१ + R/१००)ᵀ. दोन वर्षांसाठी चक्रवाढ व सरळव्याजातील फरक = P(R/१००)². सरळव्याजाने रक्कम T वर्षांत दुप्पट होत असल्यास दर = १००/T.</p>
+</blockquote>
+</div></details>
+<details class="topic sub" id="s6"><summary><span>6. Mensuration, P&amp;C, Probability &amp; Data Interpretation</span><small lang="mr">क्षेत्रफळ, क्रमचय–संचय, संभाव्यता व माहिती विश्लेषण</small></summary><div class="body note">
+<h3>Mensuration: area, perimeter and volume | क्षेत्रफळ, परिमिती व घनफळ</h3>
+<div class="tw"><table>
+<thead><tr><th>Shape | आकार</th><th>Area / surface | क्षेत्रफळ</th><th>Perimeter / volume | परिमिती / घनफळ</th></tr></thead>
+<tbody>
+<tr><td>Rectangle | आयत</td><td>l × b</td><td>Perimeter 2(l + b); diagonal √(l² + b²)</td></tr>
+<tr><td>Square | चौरस</td><td>a²</td><td>Perimeter 4a; diagonal a√2</td></tr>
+<tr><td>Triangle | त्रिकोण</td><td>½ × b × h</td><td>Equilateral: (√3/4) a²; perimeter 3a</td></tr>
+<tr><td>Circle | वर्तुळ</td><td>πr²</td><td>Circumference 2πr (π = 22/7 or 3.14)</td></tr>
+<tr><td>Cube | घन</td><td>Total surface 6a²</td><td>Volume a³; diagonal a√3</td></tr>
+<tr><td>Cuboid | इष्टिकाचिती</td><td>2(lb + bh + hl)</td><td>Volume l × b × h; diagonal √(l² + b² + h²)</td></tr>
+<tr><td>Cylinder | वृत्तचिती</td><td>Curved 2πrh; total 2πr(r + h)</td><td>Volume πr²h</td></tr>
+<tr><td>Cone | शंकू</td><td>Curved πrl, where l = √(r² + h²)</td><td>Volume ⅓ πr²h</td></tr>
+<tr><td>Sphere | गोल</td><td>4πr²</td><td>Volume ⁴⁄₃ πr³</td></tr>
+<tr><td>Hemisphere | अर्धगोल</td><td>Curved 2πr²; total 3πr²</td><td>Volume ⅔ πr³</td></tr>
+</tbody></table></div>
+<ul>
+<li>If every side of a square or rectangle increases by x%, its area increases by (2x + x²/100)%. Example: sides +10% → area +21%. / बाजू १०% वाढल्यास क्षेत्रफळ २१% वाढते.</li>
+<li>1 m³ = 1000 litres; 1 litre = 1000 cm³. / १ घनमीटर = १००० लिटर.</li>
+<li>Units: 1 hectare = 10,000 m²; 1 acre ≈ 4047 m²; 1 hectare ≈ 2.47 acres. / १ हेक्टर = १०,००० चौ.मी.</li>
+</ul>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><ul>
+<li>A cylinder has r = 7 cm and h = 10 cm. Volume = 22/7 × 7 × 7 × 10 = <strong>1540 cm³</strong>. / आकारमान १५४० घन सेमी.</li>
+<li>Radius of a circle doubled → area becomes 4 times (area ∝ r²). / त्रिज्या दुप्पट → क्षेत्रफळ चौपट.</li>
+<li>A room 5 m × 4 m × 3 m: volume = 60 m³; area of four walls = 2(5 + 4) × 3 = <strong>54 m²</strong>. / चार भिंतींचे क्षेत्रफळ ५४ चौ.मी.</li>
+</ul></div></div>
+
+<h3>Permutation and combination | क्रमचय व संचय</h3>
+<p><strong>Permutation</strong> (क्रमचय) is an arrangement where <em>order matters</em>. <strong>Combination</strong> (संचय) is a selection where <em>order does not matter</em>. / क्रमचयमध्ये क्रम महत्त्वाचा; संचयामध्ये क्रम महत्त्वाचा नाही.</p>
+<ul>
+<li>n! = n × (n − 1) × … × 2 × 1; &nbsp;0! = 1. Example: 5! = 120, 6! = 720.</li>
+<li><strong>ⁿPᵣ = n! / (n − r)!</strong> — arrangements of r things out of n.</li>
+<li><strong>ⁿCᵣ = n! / [r! (n − r)!]</strong> — selections of r things out of n.</li>
+<li>Relation: ⁿPᵣ = ⁿCᵣ × r!. Also ⁿCᵣ = ⁿCₙ₋ᵣ, ⁿC₀ = ⁿCₙ = 1, ⁿC₁ = n.</li>
+<li>Arrangements of n distinct things in a line: n!. In a circle: <strong>(n − 1)!</strong>.</li>
+<li>If letters repeat, divide by the factorial of each repeat count. Example: LEVEL has 5 letters, with L twice and E twice → 5! / (2! × 2!) = <strong>30</strong>.</li>
+<li>Fundamental principle: if one task can be done in m ways and another in n ways, doing both can happen in m × n ways ("and" → multiply; "or" → add). / 'आणि' असेल तर गुणाकार, 'किंवा' असेल तर बेरीज.</li>
+</ul>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><ul>
+<li>Committees of 2 from 5 people: ⁵C₂ = (5 × 4)/(2 × 1) = <strong>10</strong>. / ५ जणांतून २ ची समिती = १० प्रकारे.</li>
+<li>3-letter arrangements from A, B, C, D (no repetition): ⁴P₃ = 4 × 3 × 2 = <strong>24</strong>.</li>
+<li>Handshakes among 8 people, each pair once: ⁸C₂ = <strong>28</strong>. / ८ व्यक्तींमधील हस्तांदोलने = २८.</li>
+<li>Diagonals of an n-sided polygon = ⁿC₂ − n. Hexagon: 15 − 6 = <strong>9</strong>. / षटकोनाचे कर्ण = ९.</li>
+</ul></div></div>
+
+<h3>Probability | संभाव्यता</h3>
+<ul>
+<li><strong>Probability = favourable outcomes / total possible outcomes</strong>. / अनुकूल घटना ÷ एकूण शक्य घटना.</li>
+<li>0 ≤ P ≤ 1. P = 0 means impossible; P = 1 means certain. P(not A) = 1 − P(A).</li>
+<li>Coin: 2 outcomes (H, T). Die: 6 outcomes. Two dice: 6 × 6 = 36 outcomes. Two coins: 4 outcomes.</li>
+<li>Pack of 52 cards: 4 suits — hearts ♥ and diamonds ♦ (red), spades ♠ and clubs ♣ (black); 13 cards each; 12 face cards (king, queen, jack × 4); 4 aces.</li>
+<li>For independent events A and B: P(A and B) = P(A) × P(B). For any two events: P(A or B) = P(A) + P(B) − P(A and B).</li>
+</ul>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked examples</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेली उदाहरणे</span></div><div class="co-body"><ul>
+<li>A bag has 6 red and 9 blue balls. P(red) = 6/15 = <strong>2/5</strong>. / लाल चेंडू येण्याची संभाव्यता २/५.</li>
+<li>One die: P(even number) = 3/6 = <strong>1/2</strong>; P(number greater than 4) = 2/6 = 1/3.</li>
+<li>Two dice: P(sum = 7) = 6/36 = <strong>1/6</strong>; P(sum = 12) = 1/36.</li>
+<li>One card from 52: P(king) = 4/52 = <strong>1/13</strong>; P(red card) = 26/52 = 1/2; P(face card) = 12/52 = 3/13.</li>
+<li>Two coins: P(at least one head) = 3/4; P(two heads) = 1/4.</li>
+</ul></div></div>
+<div class="callout co-trap"><div class="co-title"><span class="co-ico" aria-hidden="true">⚠</span> <span class="t-en">Traps</span> <span class="t-sep">·</span> <span class="t-mr">सापळे</span></div><div class="co-body"><ul>
+<li>Curved surface and total surface are different: for a cylinder, total = curved + 2πr². / वक्रपृष्ठफळ व एकूण पृष्ठफळ वेगळे.</li>
+<li>"Arrange" or "rank" points to a permutation; "select" or "committee" points to a combination. / रचना = क्रमचय; निवड/समिती = संचय.</li>
+<li>A leap year has 366 days = 52 weeks + 2 days, so P(53 Sundays) = <strong>2/7</strong>; in a normal year it is 1/7. / लीप वर्षात ५३ रविवारची संभाव्यता २/७.</li>
+</ul></div></div>
+
+<h3>1. Data interpretation basics | सांख्यिकी माहितीचे विश्लेषण</h3>
+<p><strong>Steps for every DI set:</strong> (1) read the title, units (thousands? lakh? %), and years; (2) read the question <strong>before</strong> calculating; (3) approximate wherever options are far apart; (4) never recalculate the same total twice — write it down.</p>
+<p><strong>Table example — Maharashtra crop production (illustrative numbers, lakh tonnes)</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Year</th>
+<th>Jowar</th>
+<th>Cotton (lakh bales)</th>
+<th>Sugarcane</th>
+<th>Soybean</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2022</td>
+<td>20</td>
+<td>80</td>
+<td>1,100</td>
+<td>45</td>
+</tr>
+<tr>
+<td>2023</td>
+<td>16</td>
+<td>70</td>
+<td>1,050</td>
+<td>50</td>
+</tr>
+<tr>
+<td>2024</td>
+<td>18</td>
+<td>84</td>
+<td>1,200</td>
+<td>55</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Worked questions</span> <span class="t-sep">·</span> <span class="t-mr">सोडवलेले प्रश्न</span></div><div class="co-body"><p><strong>Q1.</strong> % change in jowar from 2022 to 2023 = (16 − 20)/20 × 100 = <strong>−20%</strong>.<br />
+<strong>Q2.</strong> Average soybean production = (45 + 50 + 55)/3 = <strong>50</strong>.<br />
+<strong>Q3.</strong> Sugarcane 2024 is what % more than 2023? (1,200 − 1,050)/1,050 × 100 ≈ <strong>14.3%</strong>.<br />
+<strong>Q4.</strong> Ratio of cotton 2022 : 2024 = 80 : 84 = <strong>20 : 21</strong>.</p></div></div>
+<p><strong>Bar graph:</strong> compare heights; read the scale carefully. <strong>Line graph:</strong> slope shows growth rate — the steepest segment = highest change. <strong>Pie chart:</strong> whole = <strong>360°</strong> = 100%; <strong>1% = 3.6°</strong>; value = (angle/360) × total.</p>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Pie chart worked example</span> <span class="t-sep">·</span> <span class="t-mr">वर्तुळालेख</span></div><div class="co-body"><p>A family's monthly spending of ₹36,000: food 120°, rent 90°, education 54°, transport 36°, savings 60°.</p>
+<ul>
+<li>Food = 120/360 × 36,000 = <strong>₹12,000</strong>.</li>
+<li>Education % = 54/3.6 = <strong>15%</strong>.</li>
+<li>Savings exceed transport by (60 − 36)/360 × 36,000 = <strong>₹2,400</strong>.</li>
+<li>Check: 120 + 90 + 54 + 36 + 60 = 360 ✓.</li>
+</ul></div></div>
+<p><strong>Basic statistics:</strong> <strong>mean</strong> (average), <strong>median</strong> (middle value when sorted; for even n, average of two middle values), <strong>mode</strong> (most frequent). Empirical relation: <strong>Mode = 3 Median − 2 Mean</strong>. Range = max − min.</p>
+<div class="callout co-ex"><div class="co-title"><span class="co-ico" aria-hidden="true">✏</span> <span class="t-en">Example</span> <span class="t-sep">·</span> <span class="t-mr">उदाहरण</span></div><div class="co-body"><p>Data: 4, 7, 7, 9, 13. Mean = 40/5 = <strong>8</strong>; median = <strong>7</strong>; mode = <strong>7</strong>; range = <strong>9</strong>.</p></div></div>
+<h3>Common mistakes in arithmetic | अंकगणितातील सामान्य चुका</h3>
+<p>For each wrong question write: <strong>topic → mistake type</strong> (concept / calculation / reading / time). Most common mistakes:</p>
+<ul>
+<li>forgetting to convert units (km/h ↔ m/s; months ↔ years in SI/CI);</li>
+<li>percentage <strong>base</strong> error (profit % on CP, not SP);</li>
+<li>in successive percentage changes, adding instead of <strong>x + y + xy/100</strong>;</li>
+<li>misreading "more than" vs "less than".</li>
+</ul>
+<blockquote>
+<p><strong>माहितीचे विश्लेषण व सरळरूप (मराठी सारांश):</strong> वर्तुळालेखात ३६०° = १००%, म्हणजे १% = ३.६°. मूल्य = (कोन/३६०) × एकूण. मध्य (सरासरी), मध्यगा (मधली किंमत), बहुलक (सर्वाधिक वेळा येणारी किंमत); बहुलक = ३ मध्यगा − २ मध्य. BODMAS — कंस, 'चा/ची' (of), भागाकार, गुणाकार, बेरीज, वजाबाकी. ५ ने शेवट होणाऱ्या संख्येचा वर्ग: n(n+1) नंतर २५. अपूर्णांक-टक्केवारी तक्ता पाठ करा (१/८ = १२.५%). एकक अंकाचे चक्र — २, ३, ७, ८ चे चक्र ४ चे.</p>
+</blockquote>
+<div class="callout co-mnem"><div class="co-title"><span class="co-ico" aria-hidden="true">💡</span> <span class="t-en">Memory tricks</span> <span class="t-sep">·</span> <span class="t-mr">स्मरणयुक्ती</span></div><div class="co-body"><ul>
+<li>"<strong>1% = 3.6°</strong>" — "एक टक्का म्हणजे तीन पूर्णांक सहा अंश".</li>
+<li>BODMAS order: "<strong>B</strong>ig <strong>O</strong>ld <strong>D</strong>ogs <strong>M</strong>ake <strong>A</strong>wful <strong>S</strong>ounds".</li>
+<li>Unit digit cycle "<strong>2-4-8-6</strong>" for 2 ("Two For Eight Six").</li>
+</ul></div></div>
+<div class="callout co-trap"><div class="co-title"><span class="co-ico" aria-hidden="true">⚠</span> <span class="t-en">Traps</span> <span class="t-sep">·</span> <span class="t-mr">सापळे</span></div><div class="co-body"><ul>
+<li>In DI, check whether figures are in <strong>thousands/lakhs/%</strong> before answering.</li>
+<li>"% more than" uses the <strong>smaller</strong> (second) value as the base.</li>
+<li>"Of" is evaluated <strong>before</strong> division in BODMAS.</li>
+<li>Median needs the data <strong>sorted</strong> first.</li>
+</ul></div></div>
+</div></details>
+<div class="pager"><a class="btn sec" href="./current-affairs.html">‹ Current Affairs</a><a class="btn sec" href="./reasoning.html">Logical Reasoning (Intelligence Test) ›</a></div>
+<footer><span lang="en">Independent practice material. Not affiliated with or endorsed by MPSC or the Government of Maharashtra. MPSC is named only to identify the exam.</span><br><span lang="mr">हे स्वतंत्र सराव साहित्य आहे. MPSC किंवा महाराष्ट्र शासनाशी याचा कोणताही संबंध किंवा मान्यता नाही.</span></footer>
+</main>
+<script id="theme-toggle-script">(function(){
+var root=document.documentElement,b=document.getElementById('themeToggle');
+function apply(t){t=t==='dark'?'dark':'light';root.setAttribute('data-theme',t);root.style.colorScheme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',t);var label=t==='dark'?'Switch to light mode':'Switch to dark mode';b.setAttribute('aria-label',label);b.setAttribute('title',label);}
+function saved(){try{return localStorage.getItem('mpsc_hub_theme')==='dark'?'dark':'light'}catch(e){return root.getAttribute('data-theme')||'light'}}
+apply(root.getAttribute('data-theme'));
+b.addEventListener('click',function(){var t=root.getAttribute('data-theme')==='dark'?'light':'dark';apply(t);try{localStorage.setItem('mpsc_hub_theme',t)}catch(e){}});
+window.addEventListener('storage',function(e){if(e.key==='mpsc_hub_theme'||e.key===null)apply(e.newValue)});
+window.addEventListener('pageshow',function(e){if(e.persisted)apply(saved())});
+})();</script>
+<script>
+(function(){
+  var q=document.getElementById('q'), info=document.getElementById('qinfo');
+  var subs=[].slice.call(document.querySelectorAll('details.sub'));
+  var toc=[].slice.call(document.querySelectorAll('.toc li'));
+  function openHash(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(el&&el.tagName==='DETAILS'){el.open=true;el.scrollIntoView();}}
+  window.addEventListener('hashchange',openHash);openHash();
+  toc.forEach(function(li){li.querySelector('a').addEventListener('click',function(){var el=document.getElementById(this.getAttribute('data-open'));if(el)el.open=true;});});
+  var all=document.getElementById('toggleAll');
+  all.addEventListener('click',function(){var any=subs.some(function(d){return !d.open});subs.forEach(function(d){d.open=any});all.textContent=any?'Collapse all':'Expand all';});
+  function norm(s){return s.toLowerCase().replace(/\s+/g,' ');}
+  q.addEventListener('input',function(){
+    var v=norm(q.value.trim());
+    if(!v){subs.forEach(function(d,i){d.hidden=false;d.open=false;toc[i].hidden=false;});info.hidden=true;return;}
+    var n=0;
+    subs.forEach(function(d,i){
+      var hit=norm(d.textContent).indexOf(v)>-1;
+      d.hidden=!hit;toc[i].hidden=!hit;if(hit){d.open=true;n++;}
+    });
+    info.hidden=false;info.textContent=n?n+' subtopic(s) contain "'+q.value.trim()+'"':'No match in this topic · या विषयात सापडले नाही';
+  });
+})();
+</script>
+</body>
+</html>
