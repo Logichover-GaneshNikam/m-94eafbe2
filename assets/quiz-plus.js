@@ -135,6 +135,8 @@ function setLayout(v){
 }
 function placeTools(){
  if(!tools)return;
+ // Calm pages keep these controls inside the Settings sheet.
+ if(document.documentElement.classList.contains('calm')&&tools.closest('#pm-panel,#calm-sheet'))return;
  var root=$('pm-root');
  if(root){
    var bar=$('pm-bar');
@@ -548,4 +550,12 @@ function init(){
 var syncT=null;
 function syncToolsSoon(){if(syncT)return;syncT=setTimeout(function(){syncT=null;syncTools();},80);}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(init,300);});else setTimeout(init,300);
+})();
+
+/* Load memory features and the calm look (shared, per exam). */
+(function(){
+ var ref=document.querySelector('script[src*="quiz-plus.js"]');
+ var base=ref?ref.src.replace(/quiz-plus\.js.*$/,''):'';
+ if(!base||document.querySelector('script[src*="memory.js"]'))return;
+ var s=document.createElement('script');s.src=base+'memory.js?v=1';s.defer=true;document.head.appendChild(s);
 })();
